@@ -1,0 +1,1055 @@
+{
+  "date": "2026-12-03",
+  "statistics": {
+    "fetched": 104,
+    "duplicates_removed": 60,
+    "evaluated": 44,
+    "added": 0,
+    "ignored": 44,
+    "average_score": 1.5
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Drivers of wildfire hazard in southern beech and podocarp forests: evidence from surveys and national occurrence records in Aotearoa New Zealand",
+      "abstract": "Aims The capacity of native forests to moderate wildfire behaviour is context-dependent and remains poorly documented despite increasing ignition pressure and a changing climate. Native Nothofagaceae (southern beech) and Podocarpaceae (podocarp) forests of Aotearoa New Zealand are frequently assumed to moderate wildfire behaviour in operational settings. We aimed to identify where, when, and under what conditions these forests attenuate, or fail to attenuate wildfire behaviour. Methods We combined a descriptive survey of 77 unique wildfire events (1958–2024) with 3606 wildfire records from the national Wildfire Occurrence Database (1996–2022) filtered to native forest land covers. Together, these data were used to characterise wildfire occurrence patterns, environmental conditions, and reported fire behaviour in native forests. Key results Wildfires were reported most frequently on north-facing slopes and rolling terrain and spanned broad elevation gradients and weather conditions. Under moderate conditions, respondents commonly reported attenuation of fire behaviour within native forests. In contrast, during drought and/or high-wind conditions, spotting and crown fires (indicators of extreme fire behaviour) were frequently observed, and the likelihood of large fires (>10 ha) increased. Wildfire size increased with decreasing relative humidity. High fuel availability, indicated by build-up index values of >60, was associated with increased likelihood of wildfire occurrence in native forests. Conclusions and implications These findings establish a baseline for wildfire hazard in southern beech and podocarp forests and demonstrate that these forests should not be relied upon as operational fuel breaks during drought, periods of low relative humidity, or when fuel availability is high.",
+      "doi": "10.1071/pc26038",
+      "authors": [
+        "Shana E. Gross",
+        "Samuel Aguilar-Argüello",
+        "E.R. Langer",
+        "Matthew B. Scott",
+        "Laura Kiely",
+        "Veronica Clifford"
+      ],
+      "year": 2026,
+      "journal": "Pacific Conservation Biology",
+      "openalex_id": "W7242022337",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242022337",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 58%: matched 8/18 key interest terms (wildfire occurrence, occurrence, ignition, wildfires, drivers); capped: no US geography terms",
+      "tags": [
+        "wildfire occurrence",
+        "ignition",
+        "wildfires"
+      ],
+      "summary": "Aims The capacity of native forests to moderate wildfire behaviour is context-dependent and remains poorly documented despite increasing ignition pressure and a changing climate.",
+      "added": false
+    },
+    {
+      "title": "CAUSES, DYNAMICS AND ECOLOGICAL CONSEQUENCES OF FOREST FIRES: AN ANALYTICAL REVIEW",
+      "abstract": "Forest fires are among the most disruptive agents acting on terrestrial ecosystems, and their frequency and severity have grown noticeably over the last decades. This paper offers a concise analytical review of the problem in three linked dimensions. First, it classifies the causes of ignition, distinguishing natural sources (primarily lightning) from the much larger share attributable to human activity, such as unattended campfires, discarded smoking materials, agricultural burning and careless equipment use. Second, it outlines the dynamics of fire spread, which are governed by fuel availability, weather conditions and terrain, and it discusses how climate change extends fire seasons and increases the likelihood of high-intensity crown fires and deep-burning ground fires. Third, it systematises the ecological consequences of fires: loss of vegetation cover and habitat, mortality of wildlife, degradation of soil organic matter and microbial activity, altered hydrological regimes, and substantial emissions of carbon dioxide and other combustion products that reinforce atmospheric warming. The paper also considers the feedback loop between fires and climate, in which burned landscapes and released greenhouse gases create conditions favourable to further burning. Finally, it summarises preventive and organisational measures — public education, monitoring and early detection, fuel management, legal enforcement and international co-operation — that together determine the effectiveness of fire protection policy.",
+      "doi": "10.5281/zenodo.24587163",
+      "authors": [
+        "Gulnara Asadova",
+        "S. Huseynova",
+        "Y. Mammadova",
+        "F. Amiraslanov",
+        "Aygun V. Bagirova"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7240228382",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240228382",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 36%: matched 5/18 key interest terms (burning, causes, ignition, regimes, fire)",
+      "tags": [
+        "burning",
+        "causes",
+        "ignition",
+        "fire"
+      ],
+      "summary": "Forest fires are among the most disruptive agents acting on terrestrial ecosystems, and their frequency and severity have grown noticeably over the last decades. This paper offers a concise analytical review of the problem in three linked dimensions.",
+      "added": false
+    },
+    {
+      "title": "Subseasonal Predictability and Atmospheric Dynamics of the 2025 Los Angeles Wildfires Revealed by Hybrid Machine-Learning Simulations",
+      "abstract": "The January 2025 Los Angeles wildfires (7 to 31 January 2025) caused widespread fatalities and extensive structural damage. In the preceding weeks, a strong quasi-stationary wave (QSW), characterized by upper-level anticyclonic circulation, persisted over the western United States. Despite its substantial impacts, the dynamics and subseasonal predictability of this circulation pattern remain unexplored. Here, we investigate the large-scale circulations preceding the fires using a large ensemble of simulations from 1 December 2024 to 31 January 2025, generated by NeuralGCM, a hybrid model combining a dynamical core with machine-learning-based physics. By isolating a 50-member involution ensemble constrained solely to observed North American circulation during 5 to 10 December 2024, we skillfully capture the observed QSW evolution from 11 December 2024 to 7 January 2025, up to one month in advance of the wildfire event. Sensitivity experiments indicate that atmospheric initial conditions account for 52% of the QSW anomaly, with Madden-Julian Oscillation (MJO) convection over the tropical western Pacific acting as a key dynamical pathway. The combined MJO and La Niña-related sea surface temperature anomalies prolonged the QSW persistence to 11 days, compared with 6 days in climatology. These results demonstrate subseasonal predictability of persistent large-scale circulation patterns preceding extreme wildfires up to one month ahead. They also highlight the potential of combining hybrid ML models with physics-guided ensemble sampling to identify windows of opportunity for anticipating such low-likelihood high-impact extreme events on subseasonal timescales.",
+      "doi": "10.48550/arxiv.2611.40166",
+      "authors": [
+        "Ziming Chen",
+        "Lai-Yung Ruby Leung",
+        "Sandro Wellyanto Lubis",
+        "Jian Lu",
+        "Wenyu Zhou",
+        "Sally Wang",
+        "Ya Wang",
+        "Yun Qian"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7241999427",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241999427",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 34%: matched 6/18 key interest terms (wildfires, united states, united, wildfire, states)",
+      "tags": [
+        "wildfires",
+        "united states",
+        "wildfire"
+      ],
+      "summary": "The January 2025 Los Angeles wildfires (7 to 31 January 2025) caused widespread fatalities and extensive structural damage. In the preceding weeks, a strong quasi-stationary wave (QSW), characterized by upper-level anticyclonic circulation, persisted over the western United States.",
+      "added": false
+    },
+    {
+      "title": "Changes in wildfire regimes and simulated fire behaviour across vegetation and fuel types in western Syria",
+      "abstract": "Wildfires are a recurring disturbance in Syria, affecting forests, shrublands and agricultural land. In a 5,586 km² coastal landscape in western Syria, we analysed satellite records from 2002–2025 by period and land cover and assessed fire-spread simulations against a baseline derived from the density of historical starting locations. Mean annual burned fraction rose from 0.15% in 2002–2010 to 0.79% in 2011–2019 and 2.48% in 2020–2025. When 2020 was excluded, the last estimate fell to 1.68%, and the confidence interval for its difference from 2011–2019 included zero. The 2020 season accounted for 27.9% of cumulative mapped burned area. Forest had the highest mean annual burned fraction (1.8%). October 2020 had the highest Fire Weather Index and noon vapour pressure deficit and the lowest rainfall of the 24 Octobers analysed. Models fitted to monthly data from 2002–2019 estimated 7,569 ha burned in 2020 using the Fire Weather Index and 16,453 ha using vapour pressure deficit, compared with 36,352 ha mapped. In the selected FlamStat runs, mean spread rates were 9.85 m min⁻¹ for grass fuel (GR2) and 0.16 m min⁻¹ for conifer litter (TL3) under their respective weather and moisture inputs. In the 2001–2025 spatial assessment, the area under the receiver operating characteristic curve was 0.935 for starting-location density and 0.704–0.836 for simulated burn probability across four weather scenarios. Given the partial overlap between the starting-location record and the evaluation period, these scores describe retrospective spatial agreement.",
+      "doi": "10.21203/rs.3.rs-11902804/v1",
+      "authors": [
+        "Mhd. Wathek Alhaj-Khalaf",
+        "Hasan Alabdullah Alhasno"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7241969711",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241969711",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 34%: matched 4/18 key interest terms (regimes, wildfires, wildfire, fire)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfires are a recurring disturbance in Syria, affecting forests, shrublands and agricultural land. In a 5,586 km² coastal landscape in western Syria, we analysed satellite records from 2002–2025 by period and land cover and assessed fire-spread simulations against a baseline derived from the density of historical sta…",
+      "added": false
+    },
+    {
+      "title": "Lightning under Anthropogenic Climate Forcing: Mechanisms, Evidence and Projections",
+      "abstract": "Anthropogenic climate change is altering the thermodynamic structure of the atmosphere in ways that fundamentally influence the frequency, intensity, and geographic distribution of lightning. This paper synthesises the peer-reviewed evidence on how rising global temperatures affect lightning activity. The primary mechanism is well established: warming increases atmospheric moisture content in accordance with the Clausius-Clapeyron relation, enhancing Convective Available Potential Energy (CAPE) and fuelling more vigorous thunderstorm development. Romps et al. (2014), published in Science, demonstrated that the product of CAPE and precipitation rate explains 77% of the variance in cloud-to-ground lightning over the contiguous United States, projecting a 12 +/- 5% increase in strikes per degree Celsius of warming. Complementary work by Michibata (2024), incorporating prognostic graupel microphysics into a global climate model, projects an 18.4% per kelvin increase in global flash rate under a uniform 4 K sea-surface warming, through synergistic contributions of atmospheric destabilisation and enhanced graupel production. At the upper end, Krause et al. (2026) project global cloud-to-ground lightning to rise by 76% to 140% by 2081 to 2100 under a high-emissions scenario, roughly 30% per degree of warming, although they describe the uncertainty as large. Observational evidence from the Arctic, where the share of global summertime lightning occurring above 65 degrees N tripled between 2010 and 2020 (Holzworth et al., 2021), provides direct empirical support for the temperature-lightning relationship at high latitudes. Increased lightning carries cascading consequences: rising wildfire ignition risk (projected across 98% of the fire-prone western United States by mid-century), amplified production of tropospheric nitrogen oxides and ozone, and altered methane oxidation pathways. The evidence is not uniform, however. Satellite records show no significant long-term trend in global lightning to date, regional observations show both increases and decreases, and projections across sixteen global parameterisations range from an 11% decrease to a 44% increase per kelvin. Projections agree most strongly on increases at high latitudes and over the contiguous United States, while the global and tropical response remains uncertain.",
+      "doi": "10.5281/zenodo.24549256",
+      "authors": [
+        "Christopher Bean"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7240094906",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240094906",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 34%: matched 7/18 key interest terms (ignition, united states, united, wildfire, states)",
+      "tags": [
+        "ignition",
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Anthropogenic climate change is altering the thermodynamic structure of the atmosphere in ways that fundamentally influence the frequency, intensity, and geographic distribution of lightning. This paper synthesises the peer-reviewed evidence on how rising global temperatures affect lightning activity.",
+      "added": false
+    },
+    {
+      "title": "An explainable machine learning framework for wildfire risk assessment in power transmission corridors",
+      "abstract": "Risk assessment is crucial for disaster prevention, particularly in areas where transmission line corridors and surrounding regions are prone to wildfires. However, wildfire risk assessment for transmission corridors remains limited. This study proposes an explainable machine learning-based framework for wildfire risk assessment of power transmission corridors. Five categories of indicators, including transmission-line factors, are considered to characterize wildfire risk conditions. The framework combines Lasso-based feature selection and neural networks for risk prediction, while SHAP analysis is employed to interpret model outputs, and rank-biased overlap is used to access the consistency of feature rankings.. The resulting risk maps reveal spatial and temporal patterns of wildfire occurrence along transmission corridors, with most recorded fire events located within the high-risk areas identified by the model. Meteorological factors exhibit the highest normalized SHAP importance in the two case studies, with values of 0.336 and 0.516. Transmission-line factors also show notable importance, with values of 0.235 and 0.217, reflecting the combined importance of line-specific parameters and environmental correction coefficients in model predictions. The proposed framework provides a practical tool for identifying high-risk corridor segments.",
+      "doi": "10.26599/ses.2026.9590032",
+      "authors": [
+        "Yuchen Lin",
+        "Yiqi Zhou",
+        "Chang Liu"
+      ],
+      "year": 2026,
+      "journal": "Safety Emergency Science",
+      "openalex_id": "W7242017946",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242017946",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 32%: matched 5/18 key interest terms (wildfire occurrence, occurrence, wildfires, wildfire, fire)",
+      "tags": [
+        "wildfire occurrence",
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Risk assessment is crucial for disaster prevention, particularly in areas where transmission line corridors and surrounding regions are prone to wildfires. However, wildfire risk assessment for transmission corridors remains limited.",
+      "added": false
+    },
+    {
+      "title": "Safety-safety dilemmas: Understanding and overcoming conflicts between safe streets interventions and fire/EMS response",
+      "abstract": "This research investigates growing tensions between street safety interventions, such as speed humps and protected bike lanes, and the operational needs of fire and emergency medical services (EMS) agencies across United States cities. We ask how these conflicts, which we call “safety-safety conflicts,” arise and identify promising solutions. The study’s methodology includes creating a database cataloging conflicts and solutions and developing in-depth case studies in four cities: Austin, Baltimore, Berkeley, and Nashville. We find that physical concerns—like conflicts related to limited street width—are often symptomatic of deeper institutional problems, such as conflicting design standards, inconsistent or unclear internal city processes, or over-reliance on narrow performance metrics. Frequently, conflicts are also rooted in deeper cultural tensions, including differing priorities and visions for the future of cities. We conclude that conflicts between street safety and emergency response are often framed around a false choice as these are not incompatible goals. Promising solutions address the complex physical, institutional, and cultural roots of these conflicts, emphasizing both formal and informal cross-departmental collaboration, reevaluation of standard guidelines and performance metrics, and adoption of fire/EMS-informed design standards to pursue the twin goals of street safety and effective emergency response.",
+      "doi": "10.1080/07352166.2026.2760777",
+      "authors": [
+        "Zachary B. Lamb",
+        "Liza Lutzker"
+      ],
+      "year": 2026,
+      "journal": "Journal of Urban Affairs",
+      "openalex_id": "W7241601793",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241601793",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 23%: matched 4/18 key interest terms (united states, united, states, fire)",
+      "tags": [
+        "united states",
+        "fire"
+      ],
+      "summary": "This research investigates growing tensions between street safety interventions, such as speed humps and protected bike lanes, and the operational needs of fire and emergency medical services (EMS) agencies across United States cities.",
+      "added": false
+    },
+    {
+      "title": "Human Mobility and Recreational Activities Shape Exposure to Hantavirus: A Narrative Review of Global Epidemiology and Outbreaks",
+      "abstract": "Hantavirus infection, a rodent‐borne zoonotic disease, is a major public health concern because it can cause severe cardiopulmonary or renal disease. Although environmental conditions are central drivers of hantavirus transmission, human mobility and recreational activities can change where and when people are exposed to infected rodents or contaminated environments. This narrative review examines the epidemiology of hantavirus infection, summarizes major historical outbreaks, and evaluates how human mobility and recreational activities influence exposure and the risk of infection. We reviewed published literature, outbreak investigations, surveillance reports, and public health documents to evaluate historical outbreaks, transmission dynamics, environmental determinants, mobility‐related exposure patterns, and prevention strategies associated with hantavirus infection. Available evidence shows that hantavirus exposure has been reported in settings including campsites, tourist lodges, cruise travel, military deployments, agricultural settings, and ecotourism destinations. Early symptoms are generally nonspecific and may resemble other febrile illnesses, contributing to delayed recognition, especially in non‐endemic settings. Outbreaks in the Four Corners region (1993), Patagonia (1995–1996), Yosemite National Park (2012), and on the M/V Hondius cruise ship (2026) illustrate how mobility‐related exposure can complicate diagnosis and outbreak tracing. For most hantaviruses, mobility changes where and when people are exposed to infected rodents; it does not lead to person‐to‐person spread. Andes virus is the only known exception, with limited person‐to‐person transmission after close contact. Environmental disruption, climate change, urbanization, and changing rodent population dynamics may also influence transmission risk, although their effects vary by region and reservoir species. Emerging surveillance technologies may support earlier outbreak detection and public health preparedness. Hantavirus infection risk is influenced by interactions among human movement, environmental conditions, reservoir ecology, and recreational exposure. Earlier recognition of travel‐ and mobility‐associated risk, along with integrated ecological and clinical surveillance, may improve outbreak detection and strengthen public health response in both endemic and non‐endemic regions.",
+      "doi": "10.1002/puh2.70479",
+      "authors": [
+        "Victor Oluwatomiwa Ajekiigbe",
+        "Nwamaka Chidera Bob-Ume",
+        "Thomas Oluwafiponmile Oyediran",
+        "Olawale Mayomikun",
+        "Akintomiwa Kolawole Olaore",
+        "Titilayo Ayomipo AKINLOSE",
+        "David Olaoluwa Babalola",
+        "Peace Uchechi Bassey",
+        "Elishama Toluwani Abioye",
+        "Zubairu Muktar Umar",
+        "Olumide A. Noah",
+        "Chidera Stanley Anthony, MD",
+        "Grace Okoro",
+        "Ikponmwosa Jude Ogieuhi"
+      ],
+      "year": 2026,
+      "journal": "Public Health Challenges",
+      "openalex_id": "W7241949490",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241949490",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 3/18 key interest terms (ecology, species, drivers)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Hantavirus infection, a rodent‐borne zoonotic disease, is a major public health concern because it can cause severe cardiopulmonary or renal disease. Although environmental conditions are central drivers of hantavirus transmission, human mobility and recreational activities can change where and when people are exposed…",
+      "added": false
+    },
+    {
+      "title": "Explainable Artificial Intelligence in Flood Susceptibility Mapping: A Systematic Review of Methods, Drivers, and Future Directions",
+      "abstract": "Reliable identification of flood-prone areas has become increasingly important under accelerating climate change and rapid urban expansion. In this context, Flood Susceptibility Mapping (FSM) has become a widely used geospatial tool for disaster risk reduction and spatial planning. Although Machine Learning (ML) models have substantially improved predictive performance, many advanced algorithms remain difficult to interpret, increasing interest in Explainable Artificial Intelligence (XAI) methods. This study presents a systematic review of XAI applications in FSM published between 2020 and 2026, based on 30 peer-reviewed studies. The literature was evaluated in terms of publication trends, geographic distribution, predictive models, explanation techniques, dominant conditioning factors, and future research priorities. The results show that dedicated XAI-based FSM studies increased markedly after 2023, highlighting the recent emergence of this field. Random Forest (RF) and XGBoost were the most frequently adopted models, while SHAP was the dominant explanation technique. The most recurrent influential variables were rainfall, slope, elevation, distance to river, and Land Use/Land Cover (LULC). Most published studies were concentrated in Asia, particularly China and India. Despite recent progress, key challenges remain regarding data quality, spatial autocorrelation, model transferability, and limited depth of interpretability analyses. Future studies should prioritize GeoXAI (Geospatial Explainable Artificial Intelligence) frameworks, climate-integrated susceptibility modelling, multi-regional validation, and real-time explainable flood warning systems. Overall, FSM research is shifting from accuracy-oriented black-box modelling toward more transparent, interpretable, and decision-relevant geospatial intelligence systems.",
+      "doi": "10.35193/bseufbd.1973984",
+      "authors": [
+        "Ömer Faruk UZUN"
+      ],
+      "year": 2026,
+      "journal": "Bilecik Şeyh Edebali Üniversitesi Fen Bilimleri Dergisi",
+      "openalex_id": "W7241611732",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241611732",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 2/18 key interest terms (urban, drivers)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Reliable identification of flood-prone areas has become increasingly important under accelerating climate change and rapid urban expansion. In this context, Flood Susceptibility Mapping (FSM) has become a widely used geospatial tool for disaster risk reduction and spatial planning.",
+      "added": false
+    },
+    {
+      "title": "Seasonal aerosol regimes of northern Eurasia and their change over two decades",
+      "abstract": "The seasonal cycle of atmospheric aerosol is an important regional characteristic that reflects the interaction between the surface and the atmosphere. At the same time, aerosol modifies the Earth’s radiation budget, so its seasonal patterns matter for climate system feedbacks. In this work, six regimes of the seasonal cycle of aerosol optical depth (AOD) were identified over northern Eurasia by k-means clustering of the CAMS EAC4 reanalysis. The seasonal cycle of AOD peaks in spring in the southern maritime, desert and East Asian regimes. The fire regime of central and eastern Siberia peaks in July, as does the boreal regime (31% of the area), but more weakly. Between 2003–2012 and 2016–2025, however, 30% of the area changed regime, against 17% expected from interannual variability. Two regimes contribute most to this change. The East Asian regime shrank from 20.5% to 9.6% of the area, beyond interannual variability and consistent with reduced anthropogenic emissions in China. The fire regime very likely expanded from 5.7% to 12.5% of the area. Where it replaced the boreal regime, satellite burned area more than doubled.",
+      "doi": "10.21203/rs.3.rs-11621890/v1",
+      "authors": [
+        "Aleksei A. Poliukhov",
+        "Daria Piskunova",
+        "A D Gvozdeva"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7241633259",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241633259",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 2/18 key interest terms (regimes, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "The seasonal cycle of atmospheric aerosol is an important regional characteristic that reflects the interaction between the surface and the atmosphere. At the same time, aerosol modifies the Earth’s radiation budget, so its seasonal patterns matter for climate system feedbacks.",
+      "added": false
+    },
+    {
+      "title": "From individual wealth to collective health: leveraging wealth-derived capital investments to align consumer spending with public well-being",
+      "abstract": "From a human history perspective, we are witnessing a unique constellation of a chronic disease epidemic, advanced technologies, and unprecedented growth of personal wealth. The United States (US) exemplifies a high-income country in which the wealthiest 1% of households hold approximately USD 55 trillion in accumulated net wealth, while half of the adult population lives with multiple chronic conditions, and the morbidity gap - the number of years lived in poor health - continues to widen. This narrative review describes the relationships among economic growth, consumer spending, wealth management, and public health from the perspective of the high prevalence of cardiometabolic, mental and neurological disorders. Commercial determinants of health and financial pressures can constrain upstream primary prevention of chronic diseases, while cross-sector investment decisions may reinforce health-promoting or health-harming conditions. Drawing on the concepts of brain economy and brain capital, we review potential pathways through which wealth-derived capital investments across digital health technologies, consumer goods and commerce, real estate, energy, and transportation could support public well-being. Accumulating evidence across these sectors points to multiple behavioral and environmental pathways that could collectively promote cardiovascular, metabolic, mental, neurological, and immune health at the population level. Family offices, foundations, venture-philanthropy funds, and program-related investments may provide mechanisms for mobilizing private capital toward long-term, mission-aligned investments that support entrepreneurial and business ecosystems and contribute to more health-centric economic growth. However, evidence linking cross-sector capital allocation to population health has not been established, and several pathways described here should be considered hypothesis-generating. In conclusion, the multifaceted relationships among concentrated wealth, economic growth, and population health suggest opportunities for coordinated, long-term reallocation of investment capital that could support system-level shifts toward a more health-centric economy while reducing the economic burden of chronic diseases.",
+      "doi": "10.3389/fpubh.2026.1984669",
+      "authors": [
+        "Grzegorz W. Bulaj",
+        "Derek Mattsson",
+        "Dorothy Day Huntsman"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Public Health",
+      "openalex_id": "W7240100594",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240100594",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/18 key interest terms (united states, united, states)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "From a human history perspective, we are witnessing a unique constellation of a chronic disease epidemic, advanced technologies, and unprecedented growth of personal wealth.",
+      "added": false
+    },
+    {
+      "title": "A Community Data Commons for Equitable Earth Science",
+      "abstract": "Earth observation has entered an era of extraordinary data abundance, yet the analysis‐ready, well‐documented, reproducible data sets that climate, water, agriculture, and disaster research actually require remain scarce. Every research group that repeats the same preprocessing pays a last‐mile cost that falls hardest on the institutions and communities least able to afford it. Here we describe how a grassroots response to this gap, the Google Earth Engine Community Catalog, has grown over 6 years of unfunded, volunteer operation into critical scientific infrastructure: 4,400 curated, cloud‐ingested data sets totaling 585 TB across 16 thematic domains, serving nearly 4 million monthly data requests, with cumulative reach spanning 228 countries and territories and demand led by Brazil, the United States, and India. Drawing on this experience, we examine what a peer‐produced data commons reveals about equity in global science, including the hosting of Indigenous territory data and data sets built by and for local communities, and about the sustainability paradox facing community infrastructure that the scientific enterprise depends upon but does not fund. We distill five transferable lessons for building community data commons: treat curation as scientific labor, design for findability first, build loops rather than pipelines, meet communities where they are and share stewardship, and plan succession from the start. As Earth observation confronts both accelerating environmental change and accelerating data growth, community data commons are not a convenience; they are essential infrastructure for equitable and anticipatory science.",
+      "doi": "10.1029/2026ef009796",
+      "authors": [
+        "Samapriya Roy",
+        "Sayantan Majumdar",
+        "Tyson Lee Swetnam"
+      ],
+      "year": 2026,
+      "journal": "Earth s Future",
+      "openalex_id": "W7171826369",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7171826369",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/18 key interest terms (united states, united, states)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Earth observation has entered an era of extraordinary data abundance, yet the analysis‐ready, well‐documented, reproducible data sets that climate, water, agriculture, and disaster research actually require remain scarce.",
+      "added": false
+    },
+    {
+      "title": "Influence of Organic Aerosol Loading and Optical Properties on Modeled Ozone in Aged Wildfire Smoke",
+      "abstract": "Key Points: • Misrepresentation of emissions from peat and below-ground combustion may contribute to large underestimates in organic aerosol loading. • Core-shell aerosol optics treatment may overestimate absorption by neglecting brown carbon shielding of the black carbon core. • Simulating optically dense smoke decreased modeled ozone by 3 ppbv relative to the base scenario.",
+      "doi": "10.22541/essoar.15013027/v1",
+      "authors": [
+        "N. S. Desai",
+        "Aryiana Cemari Moore",
+        "A. Ahern",
+        "K. H. Bates",
+        "B. Bohn",
+        "C. A. Brock",
+        "M. Coggon",
+        "H. Fuchs",
+        "H. N. Huynh",
+        "C. M. Jernigan",
+        "M. Lyu",
+        "G. Michailoudi",
+        "A. M. Middlebrook",
+        "G. A. Novak",
+        "A. Novelli",
+        "J. Peischl",
+        "A. E. Perring",
+        "M. A. Robinson",
+        "Nell B. Schafer",
+        "J. 5 P. Schwarz",
+        "Aaron Stainsby",
+        "C. E. Stockwell",
+        "P. Veres",
+        "C. Warneke",
+        "G. M. Wolfe",
+        "C. Womack",
+        "L. Xu",
+        "K. Zuraski",
+        "Y. Hu",
+        "A. Russell",
+        "J. Kaiser"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7241628086",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241628086",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/18 key interest terms (wildfire, large)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Key Points: • Misrepresentation of emissions from peat and below-ground combustion may contribute to large underestimates in organic aerosol loading. • Core-shell aerosol optics treatment may overestimate absorption by neglecting brown carbon shielding of the black carbon core.",
+      "added": false
+    },
+    {
+      "title": "Social Disparities in Hazard Adaptation: The Impact of Hukou Status on Human Mobility in Response to Climate Change‐Associated Hazards",
+      "abstract": "Climate change and associated hazards profoundly reshape societies and urban systems, yet their burdens are disproportionately distributed across population groups and regions. These disparities, entrenched in social hierarchies, emerge through intersecting structural mechanisms. The study examines social disparities in hazard avoidance through the lens of hazard-induced mobility patterns at the everyday scale, taking China's hukou system as a crucial moderator of unequal adaptation. Leveraging large-scale mobile phone data from over three million anonymized users in Chengdu city, the study reveals whether hukou status moderates human mobility in response to environmental hazards. Results indicate that possessing a Chengdu hukou fails to predict the mobility responses, while intra-provincial hukou holders are more likely to respond to severe air pollution and extreme cold events than non-locals. The findings shed light on the institutional barriers that may perpetuate social disparities in risk adaptation and highlight the human-centered perspectives in geographies of health and place.",
+      "doi": "10.1111/risa.70435",
+      "authors": [
+        "Chang Xia",
+        "Huayu Zhou",
+        "Zhang Anqi"
+      ],
+      "year": 2026,
+      "journal": "Risk Analysis",
+      "openalex_id": "W7241600595",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241600595",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 2/18 key interest terms (urban, large)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Climate change and associated hazards profoundly reshape societies and urban systems, yet their burdens are disproportionately distributed across population groups and regions. These disparities, entrenched in social hierarchies, emerge through intersecting structural mechanisms.",
+      "added": false
+    },
+    {
+      "title": "Stakeholder-based quantitative study of the technical challenges faced in solar energy integration",
+      "abstract": "The energy system is vital for achieving a sustainable urban and rural lifestyle. Renewable energy (RE) significantly reduces pollution and improves living conditions. Solar energy (SE) is the most promising source. Analysing, designing and integrating solar energy systems with clean, affordable and renewable standards promotes decarbonisation, energy efficiency, energy security and boost economic activities. With the growing need for green energy transition, it is paramount to investigate the technical challenges in SE integration through the viewpoints of the stakeholders in the developing region. The objective of the paper was to quantitatively analyse the technical challenges faced in the integration of SE in the Global South (GS) from the stakeholders’ perceptions. The study result via 105 stakeholders’ responses, showed that 47.6% of the stakeholders agreed that energy storage limitations influenced SE integration to a very large extent, while 45.7% agreed that intermittency and variability had large impacts on SE integration. 40% of the stakeholders agreed that grid integration issues had very large impacts, 39% of the stakeholders agreed that efficiency and conversion losses influenced SE integration to a large extent while 28.6% of the stakeholders agreed that the end-of-life management influenced SE integration to a moderate extent. According to result, more attention must be on grid capacity, energy storage capacity, intermittency & variability and grid integration issues to facilitate SE integration in the Global South. Recommendations are offered to address drawbacks of SE integration with respect to energy conversion efficiency, storage capacity, grid integration, end-of-life management and intermittency and variability.",
+      "doi": "10.1016/j.nxener.2026.101227",
+      "authors": [
+        "Michael Chuba Okika",
+        "Innocent Musonda"
+      ],
+      "year": 2026,
+      "journal": "Next Energy",
+      "openalex_id": "W7241603062",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241603062",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 2/18 key interest terms (urban, large)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "The energy system is vital for achieving a sustainable urban and rural lifestyle. Renewable energy (RE) significantly reduces pollution and improves living conditions. Solar energy (SE) is the most promising source.",
+      "added": false
+    },
+    {
+      "title": "Concerned but not engaged? Exploring the drivers of political engagement for climate and biodiversity action in Sweden",
+      "abstract": "This study explores to what extent and under what conditions concerns about climate change and biodiversity loss influence support for related environmental policies and willingness to engage politically, i.e. vote, protest, join organisations, or participate in social media discussions, for the realisation of these policies. Using a survey conducted in Sweden, we find that environmental concern is a key predictor of policy support, while political engagement is driven in a more complex way. Climate-related engagement is not primarily predicted by concerns about climate change, but by ideological orientation, particularly left-leaning preferences, whereas engagement for biodiversity policies is more strongly linked to issue-specific concern. Moreover, we find that political engagement is more strongly associated with social and justice-related concerns than with worries about impacts on ecosystems and wildlife, especially for climate action. This is particularly the case when it comes to protesting and joining organisations.",
+      "doi": "10.1080/23251042.2026.2766233",
+      "authors": [
+        "Daniel Lindvall",
+        "Frederik Pfeiffer",
+        "Sverker C. Jagers"
+      ],
+      "year": 2026,
+      "journal": "Environmental Sociology",
+      "openalex_id": "W7240091432",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240091432",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 1/18 key interest terms (drivers)",
+      "tags": [],
+      "summary": "This study explores to what extent and under what conditions concerns about climate change and biodiversity loss influence support for related environmental policies and willingness to engage politically, i.e.",
+      "added": false
+    },
+    {
+      "title": "Predicting an unobserved driver of regime shifts in social-ecological systems with universal dynamic equations",
+      "abstract": "Ecosystems around the world are anticipated to undergo regime shifts as temperatures rise and other climatic and anthropogenic perturbations erode the resilience of present-day states. Forecasting these nonlinear ecosystem dynamics can help stakeholders better prepare. One major challenge though is that regime shifts can be difficult to predict when they are driven by unobserved factors. In this paper, we advance scientific machine learning methods, specifically universal dynamic equations (UDEs), to identify changes in an unobserved bifurcation parameter that is driving an ecosystem regime shift. We demonstrate this approach using simulated data created from a dynamic model of a species population experiencing loss owing to extraction or harvest that is unobserved. This could be, for example, illegal fishing from a fishery or unreported poaching in a game reserve. We show that UDEs can accurately identify changes in the slowly increasing harvest rate (the bifurcation parameter) and predict when a regime shift will occur. Compared to alternative forecasting methods, our UDE approach provides relatively accurate short-term predictions and provides a new set of methods for ecosystem stakeholders and to manage fast-paced ecosystem change likely to happen in the coming decades.",
+      "doi": "10.1098/rsif.2025.1010",
+      "authors": [
+        "Kunal J. Rathore",
+        "Jack H. Buckner",
+        "Zechariah D. Meunier",
+        "Jorge Arroyo-Esquivel",
+        "James R. Watson"
+      ],
+      "year": 2026,
+      "journal": "Journal of The Royal Society Interface",
+      "openalex_id": "W7115179702",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7115179702",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 2/18 key interest terms (species, states)",
+      "tags": [],
+      "summary": "Ecosystems around the world are anticipated to undergo regime shifts as temperatures rise and other climatic and anthropogenic perturbations erode the resilience of present-day states. Forecasting these nonlinear ecosystem dynamics can help stakeholders better prepare.",
+      "added": false
+    },
+    {
+      "title": "Metagenomic strategies reveal fire-driven changes in microbial phosphorus cycling in boreal forest soils of the Greater Khingan Mountains",
+      "abstract": "Phosphorus (P) availability is a key nutrient factor limiting primary productivity and post-fire ecological recovery in cold-temperate forests; however, how different fire severities reshape microbial P-cycling functions and affect soil available phosphorus (AP) remains unclear. Here, using metagenomic sequencing combined with genome-resolved binning, we investigated the adaptive strategies of microbial P-cycling functional genes across an empirical fire severity gradient-unburned control (CK), low (L), moderate (M), and high severity (H)-in the Great Xing’an Mountains. Fire perturbation significantly restructured the diversity of P-cycling functional genes, while PLS-PM identified post-fire edaphic conditions as the dominant proximal predictor of soil AP and revealed a significant negative association between edaphic variation and microbial P uptake/transport. Specifically, low-severity fire suppressed genetic potentials for P uptake (pst system) and inorganic P solubilization (gcb) while stimulating organic P mineralization (phoD) and starvation regulation (phoP). In contrast, moderate fire primarily enriched high-affinity transport machineries (phnC / phnD) and the two-component regulator phoB, whereas high-severity fire selectively enriched the alkaline phosphatase gene phoD. Crucially, soil AP exhibited contrasting relationships with functional profiles: it was negatively correlated with high-affinity transport genes (pstA / pstS / phnC / phnD), reflecting a microbial starvation response, but positively correlated with hydrolytic mineralization (phoD / phoA) and polyphosphate accumulation (ppk1) genes. Genome-centric analyses across 32 recovered metagenome-assembled genomes (MAGs, including 13 high-quality genomes) unveiled taxon-specific functional adaptations governing AP dynamics: Nocardioides H1.2 mediated P storage via ppk1, the uncultivated lineage PALSA-188 H7.9 deployed multi-copy phoP for acute starvation sensing, and Elarobacter M7.6 sustained high-copy pstS for efficient scavenging under P-depleted conditions. In summary, different fire severities drove divergent responses of soil AP in cold-temperate forests by differentially reorganizing microbial phosphorus uptake, organic phosphorus mineralization, and phosphorus-starvation response strategies.",
+      "doi": "10.21203/rs.3.rs-11485079/v1",
+      "authors": [
+        "Zhicheng Cheng",
+        "Siyuan Liu",
+        "Shuohao Dong",
+        "Xinming Lu",
+        "Hong Pan",
+        "Libin Yang"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7241667551",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241667551",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 1/18 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Phosphorus (P) availability is a key nutrient factor limiting primary productivity and post-fire ecological recovery in cold-temperate forests; however, how different fire severities reshape microbial P-cycling functions and affect soil available phosphorus (AP) remains unclear.",
+      "added": false
+    },
+    {
+      "title": "PROTOCOLOS E PADRÕES PARA QUEIMADAS EM INTERFACES URBANO-RURAIS: CRITÉRIOS DE QUALIDADE, REPRODUTIBILIDADE E MONITORAMENTO CONTÍNUO.",
+      "abstract": "Diante desse quadro, o objetivo do artigo consiste em examinar as condições sob as quais protocolos de uso do fogo, registros de ocorrência e sistemas de monitoramento podem compor um arcabouço de qualidade, reprodutibilidade e acompanhamento contínuo aplicável às interfaces urbano-rurais brasileiras. A pergunta que conduz a investigação é a seguinte: que requisitos de delimitação territorial, de padronização de procedimentos, de interoperabilidade de dados e de validação estatística precisam ser reunidos para que o monitoramento da queima na interface deixe de ser um conjunto de registros dispersos e se converta em instrumento de revisão das próprias regras que o originam? A abordagem adotada é a do ensaio teórico de base bibliográfica, que articula fontes clássicas e recentes, artigos, livros, capítulos, teses e dissertações, sem protocolo formal de revisão sistemática, e cujo critério de seleção foi a pertinência de cada fonte aos eixos do sumário. O referencial que sustenta a discussão combina a economia política da urbanização, tal como formulada por Lefebvre (1999) e retomada para o caso brasileiro por Santos (1993), com a teoria da governança de recursos comuns de Ostrom (1990), de modo que os problemas técnicos de delimitação, registro e detecção sejam lidos como expressões de arranjos institucionais e de disputas pelo uso do território.",
+      "doi": "10.5281/zenodo.24612934",
+      "authors": [
+        "Denilde da Silva SARDEIRO"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7240217725",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240217725",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 1/18 key interest terms (interface)",
+      "tags": [
+        "interface"
+      ],
+      "summary": "Diante desse quadro, o objetivo do artigo consiste em examinar as condições sob as quais protocolos de uso do fogo, registros de ocorrência e sistemas de monitoramento podem compor um arcabouço de qualidade, reprodutibilidade e acompanhamento contínuo aplicável às interfaces urbano-rurais brasileiras.",
+      "added": false
+    },
+    {
+      "title": "Hacking the heft: Impacts of virtual fencing for grazing practices on upland commons",
+      "abstract": "Context and Problem: Hefting—the traditional system of grazing that binds sheep to specific areas—has shaped the ecology and culture of UK upland commons for centuries. Yet, socio‐economic precarity and ecological pressures threaten its viability, raising questions about how these landscapes can adapt to meet ambitious nature recovery goals. Innovation and Aim: Digital agriculture offers potential solutions, with Virtual Fencing (VF) emerging as a tool to manage grazing remotely. This paper examines the consequences of ‘hacking the heft’ through VF: can technology reconfigure sheep‐land relationships without eroding cultural practices of care? Methods: We report on the largest known VF deployment with sheep in the UK: a 192‐day co‐designed experiment on an upland common involving over 100 collared animals. Through analysis of animal space‐use data and reflexive farmer interviews, we explored whether VF could re‐heft sheep, alter grazing patterns and reshape farmer‐land interactions. Findings: In general, re‐hefting was successful with VF remotely constraining grazing within a new restricted ‘virtual heft’. This new heft was generally maintained even after the VF was removed. For the farmer, VF introduced new practices of ‘constant mapping’ and strategic care, while provoking ambivalence about cultural identity and techno‐optimisation. Implications: Our findings highlight how VF could support grazing management and nature restoration in upland commons, but caution that digital agriculture intersects deeply with cultural values of belonging. Adoption will depend on balancing ecological benefits with social practices of care. Future research should examine collective VF use across upland commons for landscape‐scale conservation. Read the free Plain Language Summary for this article on the Journal blog.",
+      "doi": "10.1002/pan3.70461",
+      "authors": [
+        "Gareth Enticott",
+        "Tamayo Alzate",
+        "Hywel Morgan",
+        "Damian Maye",
+        "Christopher Short",
+        "Kareemah Chopra",
+        "Edward Codling"
+      ],
+      "year": 2026,
+      "journal": "People and Nature",
+      "openalex_id": "W7221419079",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7221419079",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/18 key interest terms (ecology)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Context and Problem: Hefting—the traditional system of grazing that binds sheep to specific areas—has shaped the ecology and culture of UK upland commons for centuries.",
+      "added": false
+    },
+    {
+      "title": "Final Environmental Impact Statement for the Western Oregon State Forests Habitat Conservation Plan",
+      "abstract": "This environmental impact statement (EIS) evaluates the environmental consequences of the National Marine Fisheries Service (NMFS) and U.S. Fish and Wildlife Service (FWS) issuing incidental take permits associated with the Western Oregon State Forests Habitat Conservation Plan (HCP). The Oregon Department of Forestry (ODF) prepared the HCP in support of its permit applications. ODF is seeking take authorization from NMFS and FWS for the following species: Oregon Coast coho, Oregon Coast Chinook, Southern Oregon/Northern California Coast coho, Southern Oregon/Northern California Coast Chinook, Lower Columbia River coho, Upper Willamette River spring-run Chinook, Upper Willamette River steelhead, Columbia River chum, Lower Columbia River Chinook, eulachon, northern spotted owl, marbled murrelet, Oregon slender salamander, Pacific marten, and red tree vole. The permits, if issued, would authorize take of the ESA-listed covered species that may occur incidental to ODF’s forest and recreation management activities. The EIS presents effects of the proposed HCP and four alternatives on geology and soils, water resources, vegetation, fish and wildlife, air quality, aesthetics, recreation, cultural resources, tribal resources, socioeconomics, and greenhouse gas emissions and carbon storage.",
+      "doi": "10.25923/020r-0s76",
+      "authors": [
+        "Lance Kruzic",
+        "Jennifer Quan"
+      ],
+      "year": 2026,
+      "journal": "NOAA Institutional Repository",
+      "openalex_id": "W7241662400",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241662400",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (species)",
+      "tags": [],
+      "summary": "This environmental impact statement (EIS) evaluates the environmental consequences of the National Marine Fisheries Service (NMFS) and U.S. Fish and Wildlife Service (FWS) issuing incidental take permits associated with the Western Oregon State Forests Habitat Conservation Plan (HCP).",
+      "added": false
+    },
+    {
+      "title": "Beyond known limits: Experimental translocations as an autecological diagnostic tool for threatened island flora",
+      "abstract": "The distribution of many threatened plant species often reflects survival in suboptimal \"stress refuges\" caused by prolonged anthropogenic habitat degradation, rather than intrinsic biological limitations or their true ecological optima. Relying solely on these truncated realized niches masks their \"cryptic autecology,\" severely biasing predictive climate models and conservation policies. To challenge this paradigm, we present an exceptional 15-year dataset (2001–2016) from a systematic, spatially replicated multi-species translocation program across 23 herbivore-exclusion plots along elevational gradients in La Palma’s summit ecosystem (Canary Islands). Working at plant-community scale by translocating a mixed guild of taxa, we provided marginalized species with vital \"breathing space\" beyond their relict boundaries. This allowed us to actively explore their ecological preferences, requirements and chorological limits, while simultaneously observing ecosystem functionality and interspecific competition dynamics across space and time. Integrating these long-term community-level field outcomes with Species Distribution Models (SDMs) for the historically critically threatened endemic Genista benehoavensis, we established a synergistic feedback loop. This dual-benefit approach successfully drove a demographic recovery (from 7 mature survivors to > 20,000 individuals today) while simultaneously unveiling the species' hidden autecology. Crucially, post-management late-century projections revealed a suitable habitat area 2,180% larger than pre-intervention baselines, underscoring management-driven resilience increase in the face of climate change. This framework transcends mere reinforcement; through experimental translocations, practitioners transition from passive observers of decline to active facilitators of expansion. Effective ecosystem restoration must therefore move beyond historically biased ranges, grounding future conservation strategies in a comprehensive understanding of true species autecology and missing dark diversity.",
+      "doi": "10.21203/rs.3.rs-11470046/v1",
+      "authors": [
+        "Joseba Monreal-Mazkiaran",
+        "Ángel Palomares-Martínez",
+        "Juana María González‐Mancebo"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7241637533",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241637533",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (species)",
+      "tags": [],
+      "summary": "The distribution of many threatened plant species often reflects survival in suboptimal \"stress refuges\" caused by prolonged anthropogenic habitat degradation, rather than intrinsic biological limitations or their true ecological optima.",
+      "added": false
+    },
+    {
+      "title": "Green technology innovation and public environmental spending are associated with environmental quality in BRICS countries",
+      "abstract": "This study analyzes the impact of green technology innovation (GTI) and public environmental spending on environmental quality in the context of BRICS countries over the period 1990–2022. While existing literature predominantly emphasizes the direct effects of GTI, it has paid relatively less attention to the fiscal policy conditions under which green innovation effectively contributes to environmental sustainability. Against this backdrop, this study develops a nonlinear empirical model incorporating quadratic and interaction terms to investigate the direct, nonlinear, and moderating impacts of GTI and public environmental spending on CO₂ emissions and the ecological footprint. We utilize both mean-based (fully modified ordinary least squares (FMOLS) and dynamic ordinary least squares (DOLS)) and distribution-based (method of moments quantile regression (MMQR)) econometric techniques for empirical analysis. The findings indicate that GTI is negatively associated with CO₂ emissions in the long run, although this association weakens at higher levels of innovation and industrial development. Public environmental spending is also negatively associated with CO₂ emissions, particularly at higher emission quantiles. For the ecological footprint, GTI exhibits a negative and statistically significant association in the baseline FMOLS and DOLS estimates, whereas public environmental spending is statistically insignificant in both baseline specifications. The interaction estimates indicate that the association between GTI and environmental outcomes varies with public environmental spending, but these conditional relationships should not be interpreted as evidence of causal effects. Quantile analysis indicates heterogeneity across environmental regimes. Driscoll–Kraay standard-error estimates are used as a robustness check. These findings are consistent with the baseline outcomes, supporting green innovation and directing environmental expenditure toward high-emission sectors. The analysis does not directly measure institutional quality; therefore, the role of governance and institutional capacity in shaping these relationships remains an important question for future studies.",
+      "doi": "10.1007/s44274-026-01229-7",
+      "authors": [
+        "Md. Bokhtiar Hasan",
+        "Swadhin Mondal",
+        "Salem Al Abri",
+        "Mohammad Dulal Miah"
+      ],
+      "year": 2026,
+      "journal": "Discover Environment",
+      "openalex_id": "W7240065880",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240065880",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (regimes)",
+      "tags": [],
+      "summary": "This study analyzes the impact of green technology innovation (GTI) and public environmental spending on environmental quality in the context of BRICS countries over the period 1990–2022.",
+      "added": false
+    },
+    {
+      "title": "Social innovation in the Global South: A Dynamic Performance Governance approach in Nam Lau Commune, Vietnam",
+      "abstract": "The research examines how social innovation can address the persistent challenges of Nam Lau Commune, Vietnam, as a representative case study of the Global South. The study utilizes two core theoretical frameworks, which are the value destruction framework and the modular community value creation framework. The integration of the two distinct frameworks provides a comprehensive understanding of how social innovation can both counter value destruction and build a sustainable “place-based” public service ecosystem (PSE). In addition, Dynamic Performance Governance is employed as the main methodological framework in this research. Besides outlining the main cause-and-effect relationships driving social innovation in the Commune, with an outcome-oriented view, this approach helps identify outcomes and outputs as well as performance drivers and shared strategic resources. Moreover, Causal Loop Diagramming is utilized to visualize the feedback structure of the system. The need for identifying “place-based” drivers for Global South as different from those in Global North is emphasized in the research. This need is extremely relevant in consideration of the fact that most social innovation analyses are framed through a global goal perspective. Hence, a “place-based” view is adopted in this study. The reasons driving social innovation in Global South tends to be different than those in Global North. While social innovation in Global North is driven by post-material value orientations as previous studies claimed, it is mainly driven by material survival orientations in Global South. The study analyzes the modular development trajectory in Nam Lau Commune and its current status as a network. The social innovation development in the Commune reflects the process of moving from a network into “theme-focused” PSEs and further into a complete collaborative “place-based” PSE. Moreover, the research signifies the importance of bridging organizations and boundary spanning in developing social innovation in resource-constrained contexts. To achieve sustainable development, having a full integration of modules and building a self-sustaining ecosystem of collaborative governance are essential. This requires active citizenship and a fundamental cultural transition. Moreover, besides adaptive leadership, integrative leadership and transformative leadership should be further developed. The research also points out the current challenges of the social innovation process in the Commune, especially over-reliance on the bridging organization and limited interdependence among the stakeholders who act as participants in a network rather than co-creators in an ecosystem. Practical recommendations are also offered in the study to counter the value destruction process, build collaborative platforms, activate dormant strategic resources, encourage local leadership, and institutionalize successful approaches into local governance.",
+      "doi": null,
+      "authors": [
+        "T.T. Nguyen"
+      ],
+      "year": 2026,
+      "journal": "IRIS UniPA (University of Palermo)",
+      "openalex_id": "W7239610622",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7239610622",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (drivers)",
+      "tags": [],
+      "summary": "The research examines how social innovation can address the persistent challenges of Nam Lau Commune, Vietnam, as a representative case study of the Global South. The study utilizes two core theoretical frameworks, which are the value destruction framework and the modular community value creation framework.",
+      "added": false
+    },
+    {
+      "title": "Conflicts in European rewilding contexts: A systematic literature review",
+      "abstract": "Rewilding is one of the prominent restoration approaches that has been gaining momentum in Europe over the last two decades; popularised both inside and outside of the scientific world, spanning different geographies and timelines. At the same time, increasing attention is being paid to the social dimensions of conservation initiatives and the conflicts which emerge between different goals relating to biodiversity conservation, human well‐being, livelihoods and economic structures. These conflicts risk failing conservation efforts, as well as harming people and contributing to impaired human–nature relationships. This highlights the importance of understanding conflicts, their characteristics and dynamics. To this end, we conducted a systematic literature review to assess the conflicts emerging in rewilding contexts in Europe. We found that an increasing number of studies are published on rewilding conflicts, with a spatial focus on Spain, Italy, Portugal and the United Kingdom, demonstrating a growing engagement of the social sciences with this topic. Through analysing the literature, we identified distinct conflict dimensions relating to interests, knowledge, processes and values. These conflict dimensions can be linked to specific conflict management strategies derived from the literature; technical and economic interventions to address interest‐based conflicts, cognitive interventions and stakeholder engagement to address value conflicts, stakeholder engagement to address process‐related conflicts and cognitive interventions to address knowledge conflicts. Further, we identified a trend in the rewilding conflict literature that conflicts are often studied when they are already present, which feeds into reactive conflict management interventions. Along with various cited authors in this review we propose that proactive and preventive approaches to conflicts, such as building conflict mitigation strategies into the design of rewilding projects, would be better able to address them. Read the free Plain Language Summary for this article on the Journal blog.",
+      "doi": "10.1002/pan3.70499",
+      "authors": [
+        "Ravi van de Port",
+        "Agata Agnieszka Konczal",
+        "Koen Arts",
+        "Georg Winkel"
+      ],
+      "year": 2026,
+      "journal": "People and Nature",
+      "openalex_id": "W7240242192",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240242192",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (united)",
+      "tags": [],
+      "summary": "Rewilding is one of the prominent restoration approaches that has been gaining momentum in Europe over the last two decades; popularised both inside and outside of the scientific world, spanning different geographies and timelines.",
+      "added": false
+    },
+    {
+      "title": "Future warming reduces the buffering of preceding wet years on La Niña droughts in the US Southwest",
+      "abstract": "La Niña suppresses cold-season precipitation across the US Southwest, but whether these deficits propagate into soil drought depends on antecedent soil moisture. Using large ensemble simulations from CESM2, we show that preceding wet summer soils buffer Southwestern La Niña droughts, reducing soil moisture deficits by 42, 47, and 82% in the subsequent spring, summer, and fall, respectively. This buffering arises in this semiarid regime, where precipitation is modest, allowing surplus soil moisture to be depleted slowly by evapotranspiration while limited cold-season recharge maintains the antecedent contrast. In the humid Southeast and western coastal Mediterranean US, by contrast, wet summer soils leave little cross-year impact because sufficient cold-season precipitation promotes soil moisture recharge and erodes antecedent anomalies. Under anthropogenic warming, higher evaporative demand accelerates surplus soil moisture depletion, weakening buffering in the Southwest. Our results highlight emerging drought nonstationarity, implying that the erosion of buffering capacity from preceding wet years may further amplify future southwestern La Niña droughts beyond historical experience.",
+      "doi": "10.1126/sciadv.aeh6977",
+      "authors": [
+        "Yelin Jiang",
+        "Jason E. Smerdon",
+        "Richard Seager",
+        "Benjamin I. Cook",
+        "Mingfang Ting"
+      ],
+      "year": 2026,
+      "journal": "Science Advances",
+      "openalex_id": "W7203491937",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7203491937",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "La Niña suppresses cold-season precipitation across the US Southwest, but whether these deficits propagate into soil drought depends on antecedent soil moisture.",
+      "added": false
+    },
+    {
+      "title": "A child rights-based approach to climate change: Tool for stepping up global accountability",
+      "abstract": "Children and their rights are disproportionally affected by climate change. In this article I discuss why and how children’s rights and climate change law are increasingly interpreted and applied in an integrated manner. This has generated a compelling framework for assessing state practice in this realm, and for holding states to account. While the review of three examples of diverse concrete global accountability efforts — by the International Court of Justice and the UN Committee on the Rights of the Child respectively, and the civil society initiative the KidsRights Index — shows somewhat mixed results, overall they reveal a positive trend in stepping up global-level accountability for a child rights-based approach to climate change.",
+      "doi": "10.35295/osls.iisl.2582",
+      "authors": [
+        "Karin Arts"
+      ],
+      "year": 2026,
+      "journal": "Oñati Socio-legal Series",
+      "openalex_id": "W7241998561",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7241998561",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (states)",
+      "tags": [],
+      "summary": "Children and their rights are disproportionally affected by climate change. In this article I discuss why and how children’s rights and climate change law are increasingly interpreted and applied in an integrated manner.",
+      "added": false
+    },
+    {
+      "title": "Hotspots of droughts and floods under climate change in South America",
+      "abstract": "Droughts and floods are expected to become more severe in a warming climate, increasing risk to communities, ecosystems, and economic activities. Identifying areas most prone to changes in droughts or floods is essential to support water management, given the spatial heterogeneity of climate change impacts. Here, we proposed an index to assess areas vulnerable to climate change effects in South America, from the perspective of droughts and floods. Eight variables were evaluated for the index, including the mean water balance variables (precipitation, discharge, evapotranspiration and terrestrial water storage), maximum precipitation and discharge, the number of consecutive dry days and the 95% flow duration. A continental-scale, hydrological-hydrodynamic model was forced with 28 daily climate projections (ensemble) from the 6th Phase of the Coupled Model Intercomparison Project (CMIP6) to estimate the projected change in the variables through 2100. Overall, Northern South America presented the highest risk due to climate change (combining droughts and floods), encompassing four hotspots: the Amazon River, the Brazilian Northeast and the Southern Amazonia (higher risk for droughts) and the Western Amazonia (higher risk for floods). This index provides unique insights into areas most susceptible to drought and flooding, and it can be integrated with additional data layers on population, infrastructure, and ecosystems to support water risk management.",
+      "doi": "10.1007/s10584-026-04348-5",
+      "authors": [
+        "Júlia Brusso Rossi",
+        "Rodrigo Cauduro Dias de Paiva",
+        "Walter Collischonn",
+        "Pedro Torres Miranda",
+        "Hugo de Oliveira Fagundes",
+        "Arthur Kolling Neto",
+        "Wilany Rodrigues Galvão Alves",
+        "Ingrid Petry",
+        "Gabriel Matte Rios Fernandez",
+        "Alexandre Abdalla Araújo",
+        "Saulo Aires de Souza"
+      ],
+      "year": 2026,
+      "journal": "Climatic Change",
+      "openalex_id": "W7241656824",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241656824",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Droughts and floods are expected to become more severe in a warming climate, increasing risk to communities, ecosystems, and economic activities. Identifying areas most prone to changes in droughts or floods is essential to support water management, given the spatial heterogeneity of climate change impacts.",
+      "added": false
+    },
+    {
+      "title": "Fine-grid PM₂.₅ exposure mapping using calibrated microsensors and explainable Geo-AI ensemble models in Taiwan",
+      "abstract": "Low-cost microsensor networks provide spatial coverage for air pollution monitoring, but measurement bias and environmental sensitivity limit their use in regulatory and exposure research. This study develops a microsensor–Geo-AI platform to map PM₂.₅ across western Taiwan. More than 10,000 microsensor observations were calibrated against AS-LUNG-O reference monitors using a Random Forest model with spatiotemporal covariates, achieving strong agreement with reference measurements (training R² = 0.98; testing R² = 0.95) and increasing mean concentrations by 73% after correcting underestimation. A Geo-AI ensemble framework combined SHAP-based variable selection with stacking of five tree-based algorithms to estimate PM₂.₅ across northern, central, southern, and combined sensor-supported domains using season-specific models, with mapped concentration estimates restricted to the sensor-supported western Taiwan domain. Although performance varied slightly across domains and metrics, the ensemble model consistently outperformed individual models in the vast majority of cases. The mapped estimates showed regional gradients and spatial heterogeneity within the sensor-supported domain. The resulting daily and seasonal surfaces on a 50 m prediction grid revealed persistent hotspots in central and southern Taiwan and monsoon-driven increases in winter and spring. Meteorological and aerosol indicators served as core predictors, while land-use and emission variables showed region-specific relevance. This microsensor–Geo-AI system offers a scalable pathway for detailed exposure assessment, supporting pollution mitigation, environmental justice, health risk modeling, and policy development.",
+      "doi": "10.1038/s41598-026-78880-w",
+      "authors": [
+        "Chien-Hao Sung",
+        "Aji Kusumaning Asri",
+        "Yu-Ting Zeng",
+        "Shih‐Chun Candice Lung",
+        "Candera Wijaya",
+        "Chih-Da Wu"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7241603596",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241603596",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Low-cost microsensor networks provide spatial coverage for air pollution monitoring, but measurement bias and environmental sensitivity limit their use in regulatory and exposure research. This study develops a microsensor–Geo-AI platform to map PM₂.₅ across western Taiwan.",
+      "added": false
+    },
+    {
+      "title": "A scoping review of psychosocial factors of climate change inaction: implications for climate change communication and education",
+      "abstract": "Climate change communication and education efforts often focus on the cognitive aspects of addressing climate change, emphasizing that a key path to solving climate change-related challenges may be achieved through an educated public that better understands the science of this issue. However, despite decades of information-heavy communication and education efforts, designed with knowledge-related outcomes in mind, meaningful and sustained action to address climate change has yet to occur at a broad scale. This lack of effective, sustained action has motivated researchers from a range of fields to examine other factors that prevent climate change action. We undertook a systematic scoping review of peer-reviewed, empirical studies (n = 92) focusing on psychological and sociological (psychosocial) factors associated with climate change inaction. Through thematic analysis, we identified trends and patterns across the studies, but also noted that no obvious list of discrete psychosocial factors associated with climate inaction emerged. Political ideology and emotions were the most common factors discussed as influencing climate change inaction. Other psychosocial factors receiving notable attention included climate change perceptions, trust in institutions and leaders, values, and efficacy beliefs. The most-recommended strategies for improving effectiveness of climate change communication and education were attending to climate-related emotions; addressing issues of ideology and trust; and targeting systemic and structural barriers. Findings also emphasize that quality climate communication and education must acknowledge and build on people’s unique relationships with their places, communities, and stories.",
+      "doi": "10.1088/1748-9326/aebcfd",
+      "authors": [
+        "Nicole M. Ardoin",
+        "Alison W. Bowers",
+        "Kathleen O’Connor",
+        "Marcia McKenzie"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Letters",
+      "openalex_id": "W7225167298",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7225167298",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate change communication and education efforts often focus on the cognitive aspects of addressing climate change, emphasizing that a key path to solving climate change-related challenges may be achieved through an educated public that better understands the science of this issue.",
+      "added": false
+    },
+    {
+      "title": "WHEN THE STATE TURNS AWAY FROM ITS PEOPLE: Indonesia’s Democratic Crisis Under the Jokowi–Prabowo Era",
+      "abstract": "The decline of a nation is rarely announced through war, revolution, or the immediate collapse of its governing institutions. More often, it unfolds progressively through the erosion of political legitimacy, the deterioration of public trust, the normalization of institutional failure, and the gradual abandonment of the state's fundamental obligation to protect the lives, rights, and dignity of its citizens. This editorial critically examines Indonesia's political and institutional trajectory during the final years of Joko Widodo's presidency and the subsequent administration of Prabowo Subianto, arguing that the country has entered a period of profound democratic and governance-related strain. It examines several consequential developments: the death of online motorcycle taxi driver Affan Kurniawan during a police operation, recurrent food-poisoning incidents associated with the Free Nutritious Meals programme (Makan Bergizi Gratis, or MBG), persistent forest and land fires reflecting deficiencies in environmental governance, and the implementation of the Sekolah Rakyat programme, whose affirmative objectives raise broader questions about whether targeted social interventions can adequately address structural inequalities in education and poverty. These developments are examined alongside the erosion of democratic safeguards, the concentration of political power, and Vice President Gibran Rakabuming Raka's resignation as a culminating episode in Indonesia's continuing crisis of political and constitutional accountability. Drawing on Ibn Khaldun's conception of social cohesion ('asabiyyah), Arnold J. Toynbee's challenge-and-response framework, Robert I. Rotberg's analysis of state failure, and Nancy Bermeo's theory of democratic backsliding, this editorial argues that Indonesia's predicament extends far beyond isolated administrative shortcomings or ineffective policy implementation. At its core lies a widening structural rupture between the expanding reach of political power and the weakening capacity of public institutions to constrain that power, enforce accountability, and translate governmental authority into meaningful public protection. When political ambition takes precedence over institutional responsibility, public welfare becomes vulnerable to political instrumentalization, and citizens are increasingly exposed to the consequences of governance failures. Although these developments do not, in themselves, establish that Indonesia has become a failed state, their cumulative implications reveal a serious trajectory of institutional deterioration. Without fundamental political and institutional correction, this trajectory risks deepening public distrust, weakening national solidarity, normalizing the absence of accountability, and ultimately undermining the moral, social, and institutional foundations upon which the Indonesian state and its civilization depend.",
+      "doi": "10.66236/senarai.2026.3.1.i-xv",
+      "authors": [
+        "Mohammad Irfan Farraz Haecal"
+      ],
+      "year": 2026,
+      "journal": "Senarai Journal of Islamic Heritage and Civilization",
+      "openalex_id": "W7240547326",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240547326",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The decline of a nation is rarely announced through war, revolution, or the immediate collapse of its governing institutions. More often, it unfolds progressively through the erosion of political legitimacy, the deterioration of public trust, the normalization of institutional failure, and the gradual abandonment of th…",
+      "added": false
+    },
+    {
+      "title": "The impact of School-Based Violence on academic performance: A case study of two selected schools in the O.R. Tambo Inland District, Tsolo",
+      "abstract": "This paper looks at how students’ academic performance is affected by school-based violence in two schools in the O.R. Tambo Inland District of Tsolo during the years 2023-2024. Based on Bronfenbrenner’s Ecological Systems Theory, the study investigates the detrimental effects of exposure to several types of violence on students’ academic performance and psychological health, including bullying, physical punishment, involvement in gang activities, and sexual harassment. Principals, teachers, and students participated in semi-structured interviews as part of a qualitative research technique employing a case study design. Findings reveal that violence is a pervasive issue in the selected schools and is largely driven by socio-economic factors, community violence, dysfunctional family structures, and a lack of effective disciplinary policies. The study highlights that continuous exposure to violence leads to reduced concentration, school avoidance, emotional distress, and ultimately poor academic performance. It concludes that school violence is a learned behavior that can be mitigated through a multi-stakeholder approach involving educators, families, and community structures. Key recommendations include the implementation of violence prevention policies, psycho-social support systems, and training for educators in non-violent disciplinary methods.",
+      "doi": "10.38159/jelt.202671018",
+      "authors": [
+        "Nomalibongwe Ntweni",
+        "Owen Madalambana"
+      ],
+      "year": 2026,
+      "journal": "Journal of Education and Learning Technology",
+      "openalex_id": "W7242006700",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242006700",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "This paper looks at how students’ academic performance is affected by school-based violence in two schools in the O.R. Tambo Inland District of Tsolo during the years 2023-2024.",
+      "added": false
+    },
+    {
+      "title": "Spatially convergent partial cross mapping for identifying direct causal influence in cross-sectional data",
+      "abstract": "Causal discovery is important for understanding complex systems and supporting reliable computational decision making. Temporal change in time series data and spatial variation in spatial cross-sectional data both provide rich information for data-driven causal discovery. Methods for inferring direct causal influences from spatial cross-sectional data, however, are largely missing. This limits causal analysis in studies with scarce longitudinal and abundant cross-sectional observations. Here we show a spatially convergent partial cross mapping model identifies direct causal influences from cross-sectional data by jointly evaluating pairwise and conditional cross mapping skills. An open-source R package, spEDM, is provided to facilitate its application. Benchmark systems with simulated causal structures and two real-world applications demonstrate its ability to identify direct causal influences and its robustness to observational noise. This model extends causal inference based on state-space models beyond the temporal domain and provides a general method for causal discovery from spatial cross-sectional data.",
+      "doi": "10.1038/s42005-026-02959-z",
+      "authors": [
+        "Wenbo Lv",
+        "Yiming Qin",
+        "Pengcheng Zhang",
+        "Wen Yi",
+        "Yongze Song",
+        "Xiao Li",
+        "Shaoqing Dai",
+        "Tianyu Yuan",
+        "Chunmiao Zheng",
+        "Alfred Stein",
+        "Wufan Zhao"
+      ],
+      "year": 2026,
+      "journal": "Communications Physics",
+      "openalex_id": "W7241644904",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241644904",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Causal discovery is important for understanding complex systems and supporting reliable computational decision making. Temporal change in time series data and spatial variation in spatial cross-sectional data both provide rich information for data-driven causal discovery.",
+      "added": false
+    },
+    {
+      "title": "Health Lens Integration in Evaluations: Navigating the Complex Intersections of Environmental and Climate Change, Development, and Public Health",
+      "abstract": "Adopting a holistic perspective by incorporating a health lens in evaluating programs across environmental, climate change, and development sectors can significantly improve the accuracy, relevance, and utility of evaluations. This approach is particularly urgent in the wake of the COVID-19 pandemic, which highlighted the interconnections between environmental and climate change, development, and human health. The pandemic emphasized the enduring and evolving impacts of communicable diseases, such as COVID-19, while also revealing the growing and increasing burden of noncommunicable diseases (NCDs) worldwide. Since 2020, COVID-19 disproportionately affected people living with NCDs, and disruptions to NCD care services exacerbated this issue. Climate change further compounds these health challenges, with effects on both physical and mental health that disproportionately impact vulnerable socioeconomic groups, presenting new public health challenges. Unsustainable development practices such as urbanization, deforestation, and industrial agriculture have intensified the risk factors for NCDs, linking these issues with health. This chapter focuses on the critical overlap between environmental and climate change, development, and human health (particularly NCDs), recognizing that while communicable diseases remain a global priority, NCDs, such as cardiovascular disease, diabetes, and cancers, have become the dominant health challenge in many regions and require urgent attention in evaluation frameworks. We draw on recent literature including the work of key public health agencies such as the World Health Organization and the Pan American Health Organization. We introduce a conceptual model designed to integrate a human health lens into evaluations of environmental and climate change and development programs, facilitating the design of evaluations that more effectively address these interconnected domains. This chapter further explores the implications of integrating a human health lens at each stage of the evaluation process. We describe how this approach can enhance evaluations that successfully incorporate a health perspective. As the world emerges from the COVID-19 pandemic, it is crucial to develop resilient global systems capable of withstanding shocks such as environmental crises and future pandemics. Integrating a health lens can enable evaluators to understand better what works, why, and under which circumstances, while identifying unintended consequences of complex programs. This comprehensive approach allows for the adaptation of future actions based on recommendations from evaluations, ultimately fostering learning and promoting more integrated and effective responses to global challenges.",
+      "doi": "10.1007/978-3-032-34870-8_5",
+      "authors": [
+        "Roberto La Rovere",
+        "Jonathan Lara-Árevalo",
+        "Katherine Lord"
+      ],
+      "year": 2026,
+      "journal": "Springer eBooks",
+      "openalex_id": "W7240221379",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240221379",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Adopting a holistic perspective by incorporating a health lens in evaluating programs across environmental, climate change, and development sectors can significantly improve the accuracy, relevance, and utility of evaluations.",
+      "added": false
+    },
+    {
+      "title": "Artificial intelligence and geospatial analytics for disaster-resilient renewable energy infrastructure: solar, wind and hydropower perspectives",
+      "abstract": "The growing vulnerability of solar, wind, and hydro-energy facilities to natural disasters and extreme weather conditions calls for intelligent approaches to increase their resilience. The purpose of this paper is to review the use of artificial intelligence (AI) and geospatial analysis in the evaluation of infrastructure vulnerabilities, energy losses, and disaster recovery with consideration of the interactions between technology type, hazard characteristics, and geography. A structured literature review analyzed 136 studies categorized by technology, hazard, evidence type, and region. The review examines how satellite imagery, unmanned aerial vehicles (UAVs), light detection and ranging (LiDAR), the Internet of Things (IoT) and other sensors are combined with machine learning and deep learning to detect faults, forecast energy, map vulnerability, assess risk and plan disaster recovery. Seven documented disasters are analysed, including Hurricane Maria, Winter Storm Uri, the Chamoli disaster and the Sikkim glacial lake outburst flood. The findings suggest that a combination of AI and geospatial intelligence is beneficial for better identification of damage at an early stage, determining the most vulnerable assets, reducing uncertainty, and enabling fast recovery. However, 68% of reviewed studies address no specific hazard, and none of the assessed asset-level AI models was validated using data from an actual extreme event. Data quality, limited generalizability, and insufficient integration between asset-level assessments and grid-level decisions remain major challenges. Further research should focus on the use of multimodal real-time sensing, explainable and physics-driven AI, digital twins and adaptive geospatial intelligence.",
+      "doi": "10.3389/feart.2026.2002823",
+      "authors": [
+        "Rakesh Kumar Pattanaik",
+        "Rajesh Kumar Patnaik",
+        "J. Maniraj",
+        "Vijayakumar Sivasundar",
+        "Vamsi Krishna Kudapa",
+        "Santosh Kumar Sahu",
+        "Ravi Kumar V.",
+        "Mohammed Khouj",
+        "Mohammed Aman"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Earth Science",
+      "openalex_id": "W7241986049",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241986049",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The growing vulnerability of solar, wind, and hydro-energy facilities to natural disasters and extreme weather conditions calls for intelligent approaches to increase their resilience.",
+      "added": false
+    },
+    {
+      "title": "Attacks on Nuclear Facilities under International Law: Legal Gaps and Humanitarian Implications",
+      "abstract": "Nuclear facilities are critical infrastructure. Due to their dual-use nature, they serve both civilian and military purposes. In any attack on a nuclear facility, humans become the first casualties. As the nature of war is transforming, nuclear installations are particularly vulnerable to attacks. Despite their vulnerable nature, the existing legal framework offers very fragile legal cover to nuclear facilities. Existing instruments, Additional Protocols I and II to the Geneva Conventions, provide very limited protection. Also, a similar convention permits attacks on nuclear infrastructure under specific conditions, leaving a huge room for ambiguity in international law. Hence, this paper identifies deficiencies in the existing legal framework. Based on the analysis, the paper provides policy recommendations to build a comprehensive framework to prohibit attacks on nuclear facilities. Key Words: Nuclear Facilities, Conflict, Humanitarian Law, Legal Frameworks, Protection",
+      "doi": "10.5281/zenodo.24686753",
+      "authors": [
+        "Perspectives in Social Sciences"
+      ],
+      "year": 2026,
+      "journal": "Perspectives in Social Sciences",
+      "openalex_id": "W7241611471",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241611471",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Nuclear facilities are critical infrastructure. Due to their dual-use nature, they serve both civilian and military purposes. In any attack on a nuclear facility, humans become the first casualties. As the nature of war is transforming, nuclear installations are particularly vulnerable to attacks.",
+      "added": false
+    },
+    {
+      "title": "Price signals and credit penalties in the home insurance market",
+      "abstract": "Economic theory contends that aligning insurance prices to disaster risk can send useful price signals to consumers that might reduce risk exposure in the population. Still, beyond characteristics of the home and its location, insurers increasingly use data about the homeowner to set prices, such as their credit score. I use standardized industry data on home insurance quotes from 2021 to 2024 generated using 157 inputs about prospective buyers, including policy details and home characteristics, where all inputs are held constant except credit score and zip code. I find that low credit homeowners pay $2,005 (100%) more than high credit homeowners for the same policy. My findings challenge the theory that price signaling in the home insurance market might effectively mitigate the impacts of climate change. I situate these findings within the racialized political economy of American housing and discuss implications for how the costs of climate change are shared.",
+      "doi": "10.1093/ser/mwag079",
+      "authors": [
+        "Nicholas Graetz"
+      ],
+      "year": 2026,
+      "journal": "Socio-Economic Review",
+      "openalex_id": "W4413236782",
+      "citation_count": 0,
+      "url": "https://openalex.org/W4413236782",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Economic theory contends that aligning insurance prices to disaster risk can send useful price signals to consumers that might reduce risk exposure in the population. Still, beyond characteristics of the home and its location, insurers increasingly use data about the homeowner to set prices, such as their credit score.",
+      "added": false
+    },
+    {
+      "title": "Microplastics as co-transport vectors for environmental contaminants: Implications for human health",
+      "abstract": "Microplastics (MPs), defined as plastic fragments smaller than 5 mm, are now pervasive and globally distributed environmental pollutants. Their ubiquity spans ecosystems from deep-sea sediments to human tissues, establishing them as a critical emerging health concern. Beyond their physical presence, MPs act as dynamic “Trojan horse” vectors, adsorbing and co-transporting complex mixtures of chemical contaminants (e.g., persistent organic pollutants, heavy metals, pharmaceuticals) and biological agents, including pathogenic bacteria and antimicrobial resistance (AMR) genes. This review synthesizes current research to provide a mechanistic understanding of how the hydrophobic surfaces and high surface-to-volume ratios of MPs facilitate this co-transport, thereby amplifying human exposure and health risks. We detail the primary uptake pathways (ingestion, inhalation, dermal) and elucidate the ensuing combined toxic effects such as oxidative stress, chronic inflammation, genotoxicity, and immune dysregulation driven by the synergistic action of MPs and their contaminant cargo. Key emerging insights include the enhanced translocation capacity of nanoplastics (NPs) across biological barriers, the influence of climate change on pollutant loading, and omics-validated impacts on microbiome dysbiosis and AMR propagation. In contrast to prior reviews focusing on individual contaminants or vectors, this work integrates multi-contaminant interactions with predictive modeling to advance risk assessment frameworks. However, critical knowledge gaps persist, particularly the absence of longitudinal human exposure data. We conclude that addressing this complex threat demands innovative, cross-disciplinary, and systems-level strategies to mitigate a looming “plastic pandemic” of chronic disease.",
+      "doi": "10.25259/ajc_158_2026",
+      "authors": [
+        "Zahid Ullah",
+        "Tauseef Ahmad",
+        "Sumaira Gul",
+        "Valeria Palma Onetto",
+        "Asfandyar Shahab",
+        "Peng Licheng"
+      ],
+      "year": 2026,
+      "journal": "Arabian Journal of Chemistry",
+      "openalex_id": "W7240533748",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240533748",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Microplastics (MPs), defined as plastic fragments smaller than 5 mm, are now pervasive and globally distributed environmental pollutants. Their ubiquity spans ecosystems from deep-sea sediments to human tissues, establishing them as a critical emerging health concern.",
+      "added": false
+    },
+    {
+      "title": "At the Origins of Pop Conspiracy Preaching. The Arrivals: Analysis of a Conspiracy Theory Video Series That Helped Launch a New Genre",
+      "abstract": "The Arrivals, a video series first released on YouTube in 2008, has played a significant yet understudied role in contemporary online radicalization dynamics. Despite its wide circulation, amounting to millions of views, the series remains scarcely present in academic literature. Many individuals engaged in jihadist ideologies, encountered by the author during fieldwork, and web-users have referred to it as a meaningful element of their ideological shift, and elements gathered through fieldwork revealed it has been mobilized in some recruitment processes by Islamic State recruiters. The series seems to have resonated strongly within Muslim suburban youth and has widely circulated in the Arab world, while remaining relatively unknown to the public. This study examines the origins, production context, and dissemination of The Arrivals. Through a qualitative analysis of the series’ visual and narrative features, this article demonstrates how its style has shaped subsequent productions across both extremist and non-extremist communities, contributing to the diffusion of narratives that may facilitate pathways towards ideologically motivated violence.",
+      "doi": "10.14762/jll.2026.2.186",
+      "authors": [
+        "Fabrice Teicher"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Language & Law",
+      "openalex_id": "W7241577979",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241577979",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The Arrivals, a video series first released on YouTube in 2008, has played a significant yet understudied role in contemporary online radicalization dynamics. Despite its wide circulation, amounting to millions of views, the series remains scarcely present in academic literature.",
+      "added": false
+    },
+    {
+      "title": "Climate and land-use change pressures are reshaping conservation needs across UNESCO-designated sites",
+      "abstract": "Anthropogenic climate change and land-use change pose growing challenges to UNESCO-designated sites (UDSs) 1–3, including World Heritage Sites, Biosphere Reserves and UNESCO Global Geoparks. UDSs form a globally distributed network of long-term conservation and sustainable management systems safeguarding significant cultural, geological and ecological values. Yet how these pressures are converging across the network, and what their implications for conservation, remains poorly understood. Here, we combine environmental observations, climate and land-use projections, and site-level management-related documentation to assess historical and future compound pressures across 2,202 UDSs, and the management responses potentially relevant to these changing pressure configurations. During 2000–2020, climate extremes occurred in nearly all sites, with a significant proportion of these sites also experiencing moderate-to-high land-use pressure. Projections indicate a substantial expansion in exposure to compound climate–land-use pressures under stronger forcing pathways, increasing from 7.0% of sites under SSP1–2.6 to 48.6% under SSP5–8.5 by 2100. Emerging multi-pressure hotspots are projected to concentrate in coastal and small-island settings, where potential sea-level-rise exposure may further intensify conservation challenges. With increasing multi-pressure exposure across future scenarios, pressure-relevant site–level management response associations are 2.6-fold higher across the network under SSP5–8.5 than under SSP1–2.6, and 3.6-fold higher among multi-pressure hotspots. Our findings underscore the need for deep and sustained greenhouse-gas emission reductions, alongside integrated and place-specific conservation planning capable of addressing increasingly complex management needs, to safeguard UNESCO-designated sites under intensifying compound pressures.",
+      "doi": "10.21203/rs.3.rs-11867424/v1",
+      "authors": [
+        "Guolong Chen",
+        "Ruixia Yang",
+        "Tales Carvalho Resende",
+        "Martin Delaroche",
+        "António Abreu",
+        "Hans Thulstrup",
+        "Nicholas P. Simpson",
+        "P. Ciais",
+        "Huadong Guo"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7242008499",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242008499",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Anthropogenic climate change and land-use change pose growing challenges to UNESCO-designated sites (UDSs) 1–3, including World Heritage Sites, Biosphere Reserves and UNESCO Global Geoparks.",
+      "added": false
+    },
+    {
+      "title": "“Protecting the Parks from the People, People from the Parks, and the People from the People”: An Investigation of the Occupational Identity of State Park Peace Officers",
+      "abstract": "This study investigates how state park peace officers construct their occupational identity within a hybrid high reliability organization (HRO) that joins law enforcement with natural resource stewardship. Drawing on in-depth interviews with 15 officers, their radio communication, and archival data, we examine how they navigate the identity tensions arising from these dual roles and how those tensions shape their views of law enforcement. Officers constructed their identities in tension—through association versus dissociation with police, and through absolutist versus subjectivist enforcement philosophies. These findings extend HRO theory to hybrid organizational forms and inform ongoing calls for police reform.",
+      "doi": "10.1080/10570314.2026.2767281",
+      "authors": [
+        "Sofia A. Cavaness",
+        "Jennifer L. Gibbs"
+      ],
+      "year": 2026,
+      "journal": "Western Journal of Communication",
+      "openalex_id": "W7240226131",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240226131",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "This study investigates how state park peace officers construct their occupational identity within a hybrid high reliability organization (HRO) that joins law enforcement with natural resource stewardship.",
+      "added": false
+    },
+    {
+      "title": "The Art of Commerce: A Business Built on Care, from Founding to Handing On",
+      "abstract": "SHA-256 of the PDF of this edition: 250e6de57543d99c017e34e8b8e16e528d1b17c65def6f3d77b968ad37f8062e This edition replaces the edition registered on 29 November 2026, whose PDF has SHA-256 a766496a10eed03cfcf80f5439c773908ce6ec352d641c0711c7b7144b0d6dc5.",
+      "doi": "10.67291/xivc6198",
+      "authors": [
+        "Forrest Landry"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7240922960",
+      "citation_count": 2,
+      "url": "https://openalex.org/W7240922960",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "SHA-256 of the PDF of this edition: 250e6de57543d99c017e34e8b8e16e528d1b17c65def6f3d77b968ad37f8062e This edition replaces the edition registered on 29 November 2026, whose PDF has SHA-256 a766496a10eed03cfcf80f5439c773908ce6ec352d641c0711c7b7144b0d6dc5.",
+      "added": false
+    },
+    {
+      "title": "The Smallest Container: Community, Practice, and Where a Teaching Comes to Rest",
+      "abstract": "SHA-256 of the PDF of this edition: 20687a8170922d1c359654585245df6b003e8df7cc66e62522c6632ee820e4c5",
+      "doi": "10.67291/qizq1592",
+      "authors": [
+        "Forrest Landry"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7242024218",
+      "citation_count": 2,
+      "url": "https://openalex.org/W7242024218",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "SHA-256 of the PDF of this edition: 20687a8170922d1c359654585245df6b003e8df7cc66e62522c6632ee820e4c5",
+      "added": false
+    },
+    {
+      "title": "Equal coverage, different rankings: Joint outage timing in daily PM₂.₅ comparisons",
+      "abstract": "Using complete US EPA AirData monitor pair-days, this study measures how shared and independently timed six-hour outages affect the ranking of daily PM₂.₅ concentrations at matched monitoring coverage. It compares available-hour, common-hour and imputation approaches. OpenAI GPT-6.2 Astra and GPT-6.2 Sol assisted with the study, verification and manuscript preparation. Qwen3-Coder-30B-A3B-Instruct generated the schema-only SQL query.",
+      "doi": "10.5281/zenodo.24628976",
+      "authors": [
+        "S. M. Abdulla Al Mamun"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7240561094",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240561094",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Using complete US EPA AirData monitor pair-days, this study measures how shared and independently timed six-hour outages affect the ranking of daily PM₂.₅ concentrations at matched monitoring coverage. It compares available-hour, common-hour and imputation approaches.",
+      "added": false
+    }
+  ]
+}
