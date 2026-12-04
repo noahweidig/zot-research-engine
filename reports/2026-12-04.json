@@ -1,0 +1,1063 @@
+{
+  "date": "2026-12-04",
+  "statistics": {
+    "fetched": 129,
+    "duplicates_removed": 88,
+    "evaluated": 41,
+    "added": 1,
+    "ignored": 40,
+    "average_score": 1.49
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland–Urban Interface (WUI) Fire",
+      "abstract": "The series of fires that broke out along the wildland–urban interface (WUI) in Los Angeles, California, USA in January 2025 caused regional environmental effects. This work describes SEM/EDS analyses of dust collected using direct tape lift sampling, within 10 homes located either within islands of unburned structures in the burned area or within three blocks of the edge of the burned area in Altadena, CA. Particles were characterized using Scanning Electron Microscopy/Energy Dispersive Spectroscopy (SEM/EDS) to determine morphology and elemental composition. A modified tape lift method optimized for SEM/EDS was employed for rapid sampling convenience and preserving dust particle morphology. Toxic elements identified included lead, chromium, nickel, zinc, cobalt, manganese, and copper. Some samples also contained fibers consistent with asbestos and fiberglass. In five of the eight lead-containing samples, the lead was present primarily as submicrometer, spherical particles that are likely to have been vaporized at high temperature, consistent with the conditions prevailing in the 2025 fires. Some Pb particles were associated with chlorine, potentially from burned PVC. Other metals that were observed as submicrometer particles included chromium, nickel, zinc, copper, and cobalt. In the remaining instances, the particles were 10–100 times larger, non-spherical, and may represent fragments of paint or building materials. Asbestos (morphology and EDS composition consistent with chrysotile) and glass fibers were found more frequently in islands surrounded by burned homes than locations outside the burned area. These SEM/EDS analyses are more rapid than many tests that identify multiple metals, offer distinct information about toxic metals in dust within WUI homes impacted by fires and provide very useful information for future public health planning and monitoring.",
+      "doi": "10.3390/environments13120668",
+      "authors": [
+        "Zhong-Min Wang",
+        "Jeff Wagner",
+        "Kazukiyo Kumagai",
+        "Suzaynn F. Schick"
+      ],
+      "year": 2026,
+      "journal": "Environments",
+      "openalex_id": "W7242300971",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242300971",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 63%: matched 6/20 key interest terms (wildland urban, urban interface, interface, wildland, urban)",
+      "tags": [
+        "wildland urban",
+        "urban interface"
+      ],
+      "summary": "The series of fires that broke out along the wildland–urban interface (WUI) in Los Angeles, California, USA in January 2025 caused regional environmental effects.",
+      "added": true
+    },
+    {
+      "title": "Interpreting molecular fire proxies in tropical peatlands: insights from a 10,000-year anhydrosugar record from Central Cameroon",
+      "abstract": "Complex interactions between climate, vegetation, and human activities govern fire regimes in tropical forests. However, long-term reconstructions remain scarce, particularly in Central Africa. We present a 10,000-year record of anhydrosugars (levoglucosan, mannosan, and galactosan), molecular proxies for low-temperature biomass burning, from the Ngaoundaba peat bog (North Cameroon) located at the humid–dry savanna boundary. By combining anhydrosugar quantification with pollen and geochemical data, we investigate the drivers of Holocene fire dynamics in this transition zone. Anhydrosugar concentrations remained low throughout the African Humid Period (AHP; ∼9.7–5.7 ka cal. BP), reflecting limited on-peat fuel availability under sustained wet conditions and peatland flooding. A brief levoglucosan peak between 9 and 8.5 ka cal. BP, unaccompanied by other isomers, likely reflects burning of palm-dominated vegetation during a short dry interval. After the AHP, reduced precipitation and the expansion of grasses and sedges on the peat surface coincided with increased anhydrosugar concentrations, suggesting that local peatland vegetation amplified the regional fire signal. The levoglucosan/(mannosan + galactosan) ratio showed limited diagnostic value for vegetation-type reconstruction, highlighting the need for caution in using it as a standalone proxy. Comparison with regional archaeological and paleofire records suggests limited human influence on fire activity at Ngaoundaba. Although direct evidence of local human impact is lacking, elevated anhydrosugar concentrations around 3.5 ka cal. BP coincides with the regional emergence of Nok populations, suggesting a possible early, localized anthropogenic contribution. These results demonstrate the sensitivity of anhydrosugar records to climate and peatland vegetation changes while emphasizing the need to account for peatland-specific confounding factors when interpreting molecular paleofire proxies.",
+      "doi": "10.1016/j.quascirev.2026.110389",
+      "authors": [
+        "Mathias Pineau",
+        "Valentine Schaaff",
+        "Salomé Ansanay-Alex",
+        "Yannick Garcin",
+        "Benjamin Ngounou Ngatcha",
+        "Pierre Deschamps",
+        "Guillemette Ménot"
+      ],
+      "year": 2026,
+      "journal": "Quaternary Science Reviews",
+      "openalex_id": "W7242530706",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242530706",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 27%: matched 5/20 key interest terms (fire regimes, burning, drivers, regimes, fire)",
+      "tags": [
+        "fire regimes",
+        "burning"
+      ],
+      "summary": "Complex interactions between climate, vegetation, and human activities govern fire regimes in tropical forests. However, long-term reconstructions remain scarce, particularly in Central Africa.",
+      "added": false
+    },
+    {
+      "title": "Detecting Prescribed Fire with AlphaEarth Foundations Embeddings",
+      "abstract": "Although wildfire activity is extensively mapped, prescribed fire is generally less comprehensively documented despite its importance for land management. We use AlphaEarth Foundations (AEF) embeddings, compact learned representations that integrate multiple remote-sensing signals, to distinguish prescribed fire from broader patterns of landscape change. Simple comparisons of AEF embeddings, such as measuring the magnitude of change between time points, can reveal that a landscape has changed but not necessarily what kind of change occurred. We evaluate whether models trained on labeled examples of prescribed fire can isolate fire-related signals from the broader space of landscape change captured by AEF embeddings. Random Forest, TabPFN, Temporal Convolutional Network (TCN), and Transformer models were trained on annual 10 m AEF embeddings from 2017-2024 across seven sites and compared with a cosine-similarity change-magnitude baseline. Supervised models outperformed the baseline at every site, with the strongest models achieving balanced accuracies of up to 0.94, although performance varied across sites and architectures. Feature-importance analysis further showed that the embedding dimensions driving predictions differed across sites, suggesting that the models learned partly site-specific fire signatures rather than a single transferable fire signal. These results demonstrate that labeled examples can help models recover fire-specific signals from AEF representations. With further validation across sites and processes, this framework could support other change-attribution tasks, including disturbance monitoring, recovery mapping, and land-cover conversion.",
+      "doi": "10.48550/arxiv.2612.00313",
+      "authors": [
+        "Zachary Crennen",
+        "Patrick Nicholas Hadinata",
+        "Adam Atchley",
+        "Michael Gallagher",
+        "Rodman Linn"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7242030066",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242030066",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 3/20 key interest terms (prescribed, wildfire, fire)",
+      "tags": [
+        "prescribed",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Although wildfire activity is extensively mapped, prescribed fire is generally less comprehensively documented despite its importance for land management. We use AlphaEarth Foundations (AEF) embeddings, compact learned representations that integrate multiple remote-sensing signals, to distinguish prescribed fire from b…",
+      "added": false
+    },
+    {
+      "title": "A Portable Wildfire Smoke Exposure Chamber for Demonstrating Air Cleaner Efficacy: Assessing the Clean Air Delivery Rate of Do-It-Yourself Box Fan with MERV13 Filter",
+      "abstract": "Wildfire smoke (WFS) events are an important public health concern in the Pacific Northwest of the United States. Portable air cleaners were shown to be an effective way to reduce indoor exposures to fine particulate matter in residential settings during WFS episodes. The lower-cost, easy-to-build instructions, and availability of materials of DIY box fan filters have made their distribution by both public health agencies and community groups an attractive approach to improving community preparedness. Here, we describe a low-cost, easy-to-assemble, and portable exposure chamber system that is useful for supporting community-engaged demonstrations of WFS-removal efficiency and providing a mechanism for estimating the efficiency of filtration systems in a controlled environment. We conducted experiments using the chamber to assess the clean air delivery rate (CADR) of a minimum efficiency reporting value (MERV)-13-rated DIY box fan filter, which was found to be 92.2 and 145.2 cfm at low and high fan speeds, respectively. We also provide a case-study example, working with a tribal community in Central Washington at their community gathering, who used the chamber for a live demonstration of a particle removal experiment to promote WFS and air quality intervention knowledge and box fan-filter distribution.",
+      "doi": "10.3390/fire9120541",
+      "authors": [
+        "Lilian Liu",
+        "Ching-Hsuan Shirley Huang",
+        "Alison Hirata",
+        "Ione Jones",
+        "Ningrui Liu",
+        "Jeffry Hiroshi Shirai",
+        "Christopher Zuidema",
+        "Elena Austin",
+        "Edmund Seto"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7242028715",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242028715",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 4/20 key interest terms (united states, united, states, wildfire)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Wildfire smoke (WFS) events are an important public health concern in the Pacific Northwest of the United States. Portable air cleaners were shown to be an effective way to reduce indoor exposures to fine particulate matter in residential settings during WFS episodes.",
+      "added": false
+    },
+    {
+      "title": "Multi-Parameter Analysis of Debris-Flow Occurrences in Post-Wildfire Landscapes: A Case Study in Western Greece",
+      "abstract": "Wildfires can substantially alter vegetation cover, soil properties, and hydrological processes, thereby increasing slope instability and the occurrence of earthflows and landslides. This study investigates the factors controlling post-wildfire earthflows and landslides within a recently burned area in Western Greece. To achieve this objective, an integrated approach combining remote sensing, topographic, geological, hydrological, climatological, vegetation, and field data was employed. Satellite imagery was used to characterize wildfire impacts and vegetation conditions and post-fire vegetation recovery, while topographic and hydrological parameters were analyzed to identify their influence on slope instability. Climatic and rainfall data were further examined to assess the role of post-fire precipitation in triggering recurrent earthflow and landslide activity. The results indicate that steep slopes, watershed morphology, and post-fire vegetation loss exacerbate runoff and slope instability, while precipitation acts as the primary triggering factor, with approximately 40 mm of daily rainfall identified as a critical threshold for debris flow occurrence during the first year following a wildfire. Overall, the findings contribute to a better understanding of post-wildfire geomorphic processes and provide valuable information for hazard assessment and monitoring.",
+      "doi": "10.3390/fire9120543",
+      "authors": [
+        "Aggeliki Kyriou",
+        "Konstantinos G. Nikolakopoulos",
+        "Ioannis Koukouvelas",
+        "Maria Tsakiri"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7242252330",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242252330",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 4/20 key interest terms (occurrence, wildfires, wildfire, fire)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfires can substantially alter vegetation cover, soil properties, and hydrological processes, thereby increasing slope instability and the occurrence of earthflows and landslides. This study investigates the factors controlling post-wildfire earthflows and landslides within a recently burned area in Western Greece.",
+      "added": false
+    },
+    {
+      "title": "The Donkey as a Landscape Keeper on the Mediterranean Desertification Front: A Nutritional-Ecology Narrative Review with a Screening Life Cycle Assessment",
+      "abstract": "Climate crisis, rural depopulation and fuel build-up are pushing Mediterranean marginal land towards drought-driven desertification. This narrative review, integrated with a screening life cycle assessment, examines the donkey (Equus asinus) as a functional herbivore that roams and forages selectively. Searching Scopus, Web of Science, PubMed/MEDLINE and Crossref with seven Boolean strings retained 61 peer-reviewed articles and two guidelines. The donkey is chiefly a grazer in temperate vegetation, but can turn to shrubs with its mobile upper lip; in Mediterranean vegetation it consumes fine fuels and antipastoral species, so its diet may complement, rather than compete with, that of sheep, goats and cattle. Per unit of metabolic body size, its enteric methane factor is about half that of small ruminants. On inaccessible hills otherwise abandoned, donkeys emit 257–314 kg CO2e per ton of fine fuel, repaid if each ton eaten spares 0.14–1.5 t of macchia (Mediterranean evergreen sclerophyllous shrubland) from fire. On accessible land, a herd kept for clearing (168–218 kg CO2e ha−1) emits more than brush-cutting (14–65 kg CO2 ha−1), unless kept for other uses. Donkey welfare is a value, not a means to the service. The donkey is therefore a complementary species for sustainable farming on the desertification front.",
+      "doi": "10.3390/agriculture16232664",
+      "authors": [
+        "Maria Grazia Cappai",
+        "Biggio Giovanni Paolo",
+        "Sabine Aboling",
+        "Raffaele Cherchi",
+        "Andrea Bragaglio"
+      ],
+      "year": 2026,
+      "journal": "Agriculture",
+      "openalex_id": "W7242305397",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242305397",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/20 key interest terms (ecology, species, fire)",
+      "tags": [
+        "ecology",
+        "fire"
+      ],
+      "summary": "Climate crisis, rural depopulation and fuel build-up are pushing Mediterranean marginal land towards drought-driven desertification. This narrative review, integrated with a screening life cycle assessment, examines the donkey (Equus asinus) as a functional herbivore that roams and forages selectively.",
+      "added": false
+    },
+    {
+      "title": "Potentially toxic elements in alaskan red squirrels provide first open-access data mining implications with a one-health outlook",
+      "abstract": "Exceedingly high or low concentrations of essential elements and potentially toxic elements can disrupt homeostasis and organismal health. While baseline elemental ranges are well established for domesticated species, they remain largely unknown for squirrels, particularly in remote regions such as Alaska (United States). North American red squirrels ( Tamiasciurus hudsonicus ) function as mesopredators interacting with diverse ecosystem components and thriving in semi-urbanized Anthropocene landscapes, making them suitable sentinel species as indicators of environmental health or pollution. We collected 158 Interior Alaskan squirrels via citizen crowdsourcing, grouped them into 11 location-based composite liver samples, and analyzed 71 elements using ICP-MS. Most concentrations fell within reported Sciuridae ranges but ranked in the highest quartile for Mn, Cd, Hg, Ni, and Pb, often exceeding levels in experimentally exposed rodents. We modeled 21 health-relevant elements using TreeNet stochastic gradient boosting in Salford Predictive Modeler with 224 predictors, generating ~ 656,000 pixel-level predictions per element. Hotspots near military sites raise contamination concerns and can guide future sampling.",
+      "doi": "10.1038/s41598-026-82448-z",
+      "authors": [
+        "Moriz Steiner",
+        "Falk Huettmann",
+        "Marianne Lian"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7242160022",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242160022",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 4/20 key interest terms (united states, united, states, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Exceedingly high or low concentrations of essential elements and potentially toxic elements can disrupt homeostasis and organismal health. While baseline elemental ranges are well established for domesticated species, they remain largely unknown for squirrels, particularly in remote regions such as Alaska (United State…",
+      "added": false
+    },
+    {
+      "title": "Residential Botanical Pesticide Applications Reduce Both Tick Density and Non-target Invertebrate Populations",
+      "abstract": "Despite global declines in invertebrate populations, residential use of botanical pesticides for tick control is expanding rapidly in the northeastern United States. Few research studies have examined how these pesticides simultaneously affect both tick and non-target invertebrate populations in field settings. We assessed the short-term effects of seven botanical pesticides on tick and non-tick invertebrates following application across 177 properties in the Upper Valley of Vermont and New Hampshire over two field seasons (2023-2024). Using pre- and post-treatment surveys and hierarchical Bayesian generalized linear mixed models, we compared tick drag-and-flag transects and beat-sheet invertebrate samples on 84 treatment properties (receiving botanical pesticide applications) and 93 control properties (no pesticide use). Across 7,255 drag transects, we captured 334 ticks (0.005 ticks/m2) representing two species (Ixodes scapularis and Dermacentor variabilis) with densities roughly three times higher at lawn edges than interiors, and unrelated to a property's spraying history or annual spray frequency. Pesticide application was nevertheless associated with a 70.1% reduction in tick density within days of treatment. Among 21,474 non-tick invertebrates recorded across 5,030 beat-sheet samples, responses varied among taxonomic groups (range 29% decline to 31% increase), but four taxonomic groups—Araneae, Lepidoptera, Hemiptera, and Hymenoptera—showed credible declines of 23–29%, while Collembola exhibited an uncertain increase. The absence of a relationship between spraying history and baseline tick density in lawn settings suggests that botanical applications provide only transient suppression, with populations potentially rebounding between treatment events. Our results document measurable, taxonomically variable costs to non-target invertebrate communities from a growing residential pest-control practice, and highlight the need for intentional, integrated approaches that balance tick-borne disease risk with invertebrate conservation.",
+      "doi": "10.60102/stacks-26021",
+      "authors": [
+        "Jason M. Hill",
+        "Amber Lynn Jones",
+        "Juno Stahl"
+      ],
+      "year": 2026,
+      "journal": "Stacks Journal",
+      "openalex_id": "W7242082183",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242082183",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 4/20 key interest terms (united states, united, states, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Despite global declines in invertebrate populations, residential use of botanical pesticides for tick control is expanding rapidly in the northeastern United States. Few research studies have examined how these pesticides simultaneously affect both tick and non-target invertebrate populations in field settings.",
+      "added": false
+    },
+    {
+      "title": "Decreasing Burned Area but Increasing Fire-Active Days in Eurasian Drylands: Climate Drivers and Pre-Fire Vegetation Dynamics",
+      "abstract": "Fires profoundly affect carbon cycling and ecological security in Eurasian drylands, yet regional differences in fire activity and their relationship with climate and vegetation remain incompletely characterized. Here, we assessed changes in fire-burned areas and fire-active days, quantified the contribution of climatic drivers and investigated pre-fire vegetation conditions across the Eurasian drylands. Our results found that fire-burned areas decreased at a mean rate of 0.30 ± 0.02 km2/yr, whereas the number of days with fire activity per pixel increased by 0.23 ± 0.02 days/yr. Temperature and precipitation were the dominant contributors, with temperature identified as the most important variable in 37.61% of the assessed pixels, and precipitation was the second contributing factor, accounting for approximately 35.87% of the pixels. Their relative contributions varied across vegetation types and the aridity gradient, with particularly high contributions in high-latitude shrublands and dry-subhumid areas. Before fire-active days, Gross Primary Productivity (GPP) was generally above its pixel-specific historical mean, with 69.49% showing strong positive anomalies (>1σ), while Vegetation Optical Depth (VOD) was mostly within ±1 standard deviation. These findings highlight the necessity of integrating aridity gradients and vegetation types into differentiated fire risk prediction and management in Eurasian drylands.",
+      "doi": "10.3390/fire9120532",
+      "authors": [
+        "Huiqian Yu",
+        "Qingyi Wu",
+        "Siquan Yang",
+        "Hongquan Sun",
+        "Qichao Yao",
+        "Ruxin Zhao",
+        "Di Wang",
+        "Weizhen Ji"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7242008895",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242008895",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 2/20 key interest terms (drivers, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Fires profoundly affect carbon cycling and ecological security in Eurasian drylands, yet regional differences in fire activity and their relationship with climate and vegetation remain incompletely characterized.",
+      "added": false
+    },
+    {
+      "title": "Woodsmoke alters the secreted metabolome and proteome: Evidence from in vivo and in vitro models in reference to wildland firefighters",
+      "abstract": "Wildland firefighters experience prolonged exposure to wildfire smoke. Epidemiologic studies have linked smoke exposure to adverse health outcomes, but the underlying biological mechanisms remain incompletely understood. We developed in vivo and in vitro models of woodsmoke exposure that recapitulate the respiratory and metabolite changes observed in firefighters. Mice and mouse tracheal epithelial cells (MTECs) were exposed to woodsmoke or filtered air. Mouse urinary metabolites were analyzed using untargeted high-resolution metabolomics (HRM). MTEC gene expression, basolateral metabolites, and apically secreted proteins were evaluated using RT-qPCR, HRM, and quantitative proteomics, respectively. Woodsmoke produced systemic and airway epithelial responses. HRM identified 34 differential metabolites in vivo and 62 from MTECs. Many of these metabolites overlapped with those previously detected in firefighters. In MTECs, exposure increased CYP1A1 expression for 24h and decreased CC16 expression at 24h and 48h post-exposure. Metabolomic analysis identified alterations in pathways related to amino acid, carbon, and lipid metabolism. Proteomic analysis identified 183 differential proteins from MTECs, with increases in antiviral and interferon-related responses, and several metabolic pathways. Downregulated pathways included inflammatory signaling, cytokine-receptor interactions, and complement-associated processes. In summary, exploratory studies of complementary mouse and airway epithelial models of woodsmoke exposure reproduced metabolite profiles observed in firefighters, revealing alterations in metabolism, epithelial homeostasis, and innate immune signaling. Woodsmoke exposure may activate xenobiotic response pathways, alter metabolite and secretory profiles, suppress expression of CC16, and produce coordinated changes consistent with oxidative stress. These models provide a translational platform for mechanistic studies of smoke-induced health effects and confirming biomarkers of exposure.",
+      "doi": "10.1016/j.envint.2026.110622",
+      "authors": [
+        "Riley D. Hellinger",
+        "Tuo Liu",
+        "Weiguo Han",
+        "Samyukta Sah",
+        "Douglas Ian Walker",
+        "Paul R. Langlais",
+        "Frank A. von Hippel",
+        "Estela J Jauregui",
+        "Zelieann Rivera Craig",
+        "Jefferey L. Burgess",
+        "Xinxin Ding",
+        "Melissa Furlong",
+        "Julie G. Ledford"
+      ],
+      "year": 2026,
+      "journal": "Environment International",
+      "openalex_id": "W7240549716",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240549716",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/20 key interest terms (wildland, wildfire)",
+      "tags": [
+        "wildland",
+        "wildfire"
+      ],
+      "summary": "Wildland firefighters experience prolonged exposure to wildfire smoke. Epidemiologic studies have linked smoke exposure to adverse health outcomes, but the underlying biological mechanisms remain incompletely understood.",
+      "added": false
+    },
+    {
+      "title": "PM 2.5 Composition, Sources, Chemistry and SOA Formation over Manila: Insights from ASIA-AQ",
+      "abstract": "Despite organic aerosol (OA) contributing to urban air pollution and negative human health impacts, its sources and evolution in urban environments remain undercharacterized, especially in the developing world. A major reason is that most urban OA is formed in the atmosphere from gaseous volatile organic compound (VOC) precursors (secondary organic aerosol, SOA), rather than directly emitted (primary organic aerosol, POA). This work analyzes aircraft data acquired over the Philippines during the NASA Airborne and Satellite Investigation of Asian Air Quality (ASIA-AQ) field campaign in February 2024, and it focuses on the large metropolitan region of Metro Manila. We find that for the sampled period (representative of the Northeastern Monsoon), average concentrations of fine particulate matter (PM2.5) aloft over Manila were dominated by OA and usually no higher than 5 μg sm-3. OA was in fact the dominant species almost everywhere over the Philippines at ~62% of the mass concentration for all data. The mass fraction of black carbon (BC) over Manila was found to be no more than about 5%, in contrast to some previous reports of as high as 75%. Transport from the Asian continent contributed a non-negligible amount of PM pollution (up to about 3 μg sm-3 in the boundary layer) to the Philippines during transport events. This was shown to be more important for remote areas in the Philippines. However, transported PM is not the dominant source of pollution for Manila during this period, as local sources dominate. The strong correlation of the apportioned urban SOA with other secondary gas species over Manila supports the interpretation of this SOA being locally produced from urban emissions and chemistry. Furthermore, the OA formation rate of Manila was found to be similar to that of previously sampled locations in other countries. However, Manila’s anthropogenic SOA concentrations compared to these same locations appear to be lower than expected given local aromatic OH reactivity. This is also true for Manila’s anthropogenic SOA compared to other secondary tracers. Variations in emissions in different parts of Manila might explain some of the discrepancy.",
+      "doi": "10.5194/ar-2026-55",
+      "authors": [
+        "Guy Symonds",
+        "Pedro Campuzano‐Jost",
+        "Dongwook Kim",
+        "Benjamin A. Nault",
+        "Douglas A. Day",
+        "Seonsik Yun",
+        "Rebecca S. Hornbrook",
+        "Alan J. Hills",
+        "Daun Jeong",
+        "Eric C. Apel",
+        "Taehyun Park",
+        "Jihee Ban",
+        "Taehyoung Lee",
+        "Felix M. Piel",
+        "Tobias Reinecke",
+        "W. Wojnowski",
+        "Stefan James Swift",
+        "Armin Wisthaler",
+        "Luke D. Ziemba",
+        "Michael A. Shook",
+        "Richard H. Moore",
+        "Linda Arterburn",
+        "L. G. Huey",
+        "Barbara Barletta",
+        "Isobel J. Simpson",
+        "Simone Meinardi",
+        "Donald Ray Blake",
+        "Haiyan Jin",
+        "Meehye Lee",
+        "Jack E. Dibb",
+        "Yonghoon Choi",
+        "Jason A. Miech",
+        "Joshua Paul DiGangi",
+        "Amy Scarino",
+        "Taylor Shingler",
+        "R. A. Ferrare",
+        "Jonathan Hair",
+        "Glenn S. Diskin",
+        "Thomas Frost Hanisco",
+        "Jason M. St. Clair",
+        "Erin R. Delaria",
+        "Abby E. Sebol",
+        "Glenn M. Wolfe",
+        "Changmin Cho",
+        "Kirk Lesko",
+        "Courtney Owen",
+        "Alessandro Franchin",
+        "Katherine Ball",
+        "Young Ro Lee",
+        "Christoph Knote",
+        "Maria Obiminda Cambaliza",
+        "Melliza Templonuevo Cruz",
+        "James Bernard Simpas",
+        "Katherine R. Travis",
+        "Jose Luis Jimenez"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7242189258",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242189258",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/20 key interest terms (urban, large, species)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Despite organic aerosol (OA) contributing to urban air pollution and negative human health impacts, its sources and evolution in urban environments remain undercharacterized, especially in the developing world.",
+      "added": false
+    },
+    {
+      "title": "Aboveground Biomass and Carbon Stock Dynamics in Miombo Woodlands of Tanzania.",
+      "abstract": "Miombo woodlands are important carbon reservoirs, yet most biomass assessments in Tanzania rely on single inventories, providing limited evidence of carbon stock changes for measurement, reporting and verification (MRV). This study assessed changes in aboveground biomass, carbon stocks and the occurrence of direct drivers of forest degradation in the miombo woodlands of Liwale District between 2012 and 2025. Using a double-sampling-for-stratification design, 80 circular plots across 10 NAFORMA clusters were remeasured using procedures consistent with the baseline inventory. Tree diameters and heights were measured, and missing heights were estimated using selected height–diameter models. Basal area was calculated from tree diameters, stem volume and biomass were estimated using miombo-specific allometric equations, and aboveground carbon was derived from biomass. Paired t-tests were used to compare inventories, and descriptive statistics summarised visible signs of disturbance. The study revealed that mean basal area increased significantly from 10.96 to 12.58 m² ha?¹, while stand volume increased from 94.60 to 123.94 m³ ha?¹. Mean aboveground biomass increased significantly from 68.66 to 90.42 Mg ha?¹, and mean aboveground carbon stock increased from 34.33 to 45.21 Mg C ha?¹, equivalent to annual gains of 1.67 Mg ha?¹ yr?¹ and 0.84 Mg C ha?¹ yr?¹, respectively. The proportion of plots with visible disturbance declined from 70.9% to 41.9%, with agriculture and fire remaining the most frequently recorded drivers. In disturbed plots, mean biomass declined from 73.67 to 67.46 Mg ha?¹ and carbon stock declined from 36.84 to 33.73 Mg C ha?¹. In undisturbed plots, mean biomass increased from 84.72 to 101.13 Mg ha?¹ and carbon stock increased from 42.36 to 50.56 Mg C ha?¹.These findings indicate that Liwale contains both disturbed and relatively well-stocked undisturbed stands. The estimates provide a local reference for developing forest carbon baselines, supporting MRV and assessing carbon project feasibility in Liwale District.",
+      "doi": "10.64898/2026.12.01.770568",
+      "authors": [
+        "Dismas Bakari Mrwana",
+        "Ernest William Mauya",
+        "Charles Joseph Kilawe"
+      ],
+      "year": 2026,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "openalex_id": "W7242206521",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242206521",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 3/20 key interest terms (occurrence, drivers, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Miombo woodlands are important carbon reservoirs, yet most biomass assessments in Tanzania rely on single inventories, providing limited evidence of carbon stock changes for measurement, reporting and verification (MRV).",
+      "added": false
+    },
+    {
+      "title": "Performance of a Multipurpose Forest Machine for Removal of Trees and Shrubs in Wildfire Preventive Operations",
+      "abstract": "The increasing risk of wildfires in Mediterranean regions requires innovative forest management solutions for wildfire prevention. Fuel reduction and protective infrastructure such as fuelbreaks are regarded as crucial for an effective risk reduction strategy. Yet, the treatment and maintenance costs per hectare are high and largely dependent on public subsidies. This study focuses on the performance of a multipurpose forestry machine in the context of fuelbreak maintenance. The tested equipment is a self-leveling tracked harvester equipped with a quick coupler to switch attachments: a processor head with timber grapple functions and a mulcher. The processor head was used to fell and process trees as well as to extract and pile the timber at the roadside. Subsequently, slash and shrubs were masticated with the mulcher, eliminating all above-ground fuels. Processor-based operations required 29 machine hours per hectare while full mastication was accomplished in 14 machine hours per hectare. Overall, this represents about 44% of the machine hours required for the same task under the traditional system, based on motor-manual felling assisted by excavators and tractors for mastication. These results suggest that the proposed solution could significantly reduce the cost of establishment and management of wildfire preventive infrastructure as well as fuel reduction in Mediterranean forests, allowing a larger area to be covered with the same budget. Furthermore, the high off-road mobility and work flexibility of the equipment can increase the annual utilization of the machine reducing its overall cost, while the simplified logistics for the relocation of a single small-sized machine provide a significant advantage over the current deployment of several larger machines.",
+      "doi": "10.3390/fire9120533",
+      "authors": [
+        "Martino Rogai",
+        "Carla Nati",
+        "David Pellegrini",
+        "Jacopo Primicerio",
+        "Gianni Picchi"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7242027948",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242027948",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/20 key interest terms (wildfires, wildfire)",
+      "tags": [
+        "wildfires",
+        "wildfire"
+      ],
+      "summary": "The increasing risk of wildfires in Mediterranean regions requires innovative forest management solutions for wildfire prevention. Fuel reduction and protective infrastructure such as fuelbreaks are regarded as crucial for an effective risk reduction strategy.",
+      "added": false
+    },
+    {
+      "title": "Modeling Household Multi-Vehicle Use and Roadway-Type Choice During Wildfire Evacuation",
+      "abstract": "Household behavior during evacuation from wildfire-prone areas, especially in terms of the number of vehicles used and the type of road selected, can play a role in shaping traffic demand and distributing vehicle flows across different parts of the network. The present study aimed to examine these two dimensions of decision-making under evacuation conditions by analyzing data from 831 coded responses in a 2022 survey. This survey was administered to households that reside in wildfire risk areas within California, Oregon, and Colorado. A binary logit model was developed to assess how likely it is for a household to utilize more than one vehicle. The model used 734 observations. Additionally, the preferences for road types for those respondents who utilized a motor vehicle were assessed through the use of a multinomial logit model. The multinomial logit model was developed from 794 observations. The research also analyzed cross-model relationships, sensitivity through the use of a nested logit model, and provided adjusted road choice probabilities along with confidence intervals. For private vehicle users, 38 percent stated they would be utilizing at least two vehicles during evacuation; therefore, this is considered a conservative lower-bound estimate of 1.49 vehicles per household. The results showed that household decisions to use more than one vehicle during evacuation were related to factors such as the number of vehicles owned, previous experience of evacuation during wildfires, and the level of preparedness for emergency conditions. In terms of route selection, individuals for whom the use of navigation systems was part of their usual travel behavior had a relatively greater preference for highways. In contrast, respondents who made the decision to evacuate following emergency conditions or receiving an official order showed a greater tendency to use local roads. Despite these patterns, the ability of the multinomial logit model to explain variations in road type selection was low, and the McFadden index value was only 0.041. In addition, examining the unadjusted relationship between the number of vehicles intended for evacuation and the selected route type showed that the strength of the association was very limited (Cramer’s V = 0.063), and this relationship was not statistically significant (p = 0.401). Based on these results, the number of vehicles used by each household for evacuation and its preferences in road type selection are considered two related but distinct dimensions of evacuation behavior that should be considered together in travel demand modeling. Considering these two dimensions at the same time can help develop evacuation scenarios with more realistic behavioral assumptions and provide better estimates of traffic flow distribution across the network. However, to examine the validity of the findings and their applicability to different areas and conditions, additional studies based on actual evacuation behavior and information about the structure and characteristics of transportation networks are necessary.",
+      "doi": "10.3390/futuretransp6060293",
+      "authors": [
+        "Emad Hamdi Salih",
+        "Hamid Ahmed Awad",
+        "Mahnaz Babapour"
+      ],
+      "year": 2026,
+      "journal": "Future Transportation",
+      "openalex_id": "W7241977148",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241977148",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/20 key interest terms (wildfires, wildfire)",
+      "tags": [
+        "wildfires",
+        "wildfire"
+      ],
+      "summary": "Household behavior during evacuation from wildfire-prone areas, especially in terms of the number of vehicles used and the type of road selected, can play a role in shaping traffic demand and distributing vehicle flows across different parts of the network.",
+      "added": false
+    },
+    {
+      "title": "Cross-country transferability of wildfire susceptibility models in Bulgaria and Iran",
+      "abstract": "Wildfire susceptibility models can perform well within one country yet lose discrimination when transferred to a different environmental domain. We assembled a monthly natural-cover case–control panel on a 500-m equal-area grid for Bulgaria and Iran using 11,062 GlobFire events, ESA WorldCover 2021, elevation and six antecedent NASA POWER variables. Climate inputs were restricted to the previous month and the mean of the preceding three complete months. Four classifiers were evaluated using temporal, spatial and cross-country designs. To address non-comparable test populations and target-based model selection in the earlier zero-shot pilot, we added a matched transfer experiment: algorithms were selected by three-fold spatial GroupKFold validation within the source country using 2018–2020 data, then evaluated once on the same 2021 target test set used by the within-country benchmark. Matched ROC-AUC was 0.522 for Bulgaria-to-Iran and 0.626 for Iran-to-Bulgaria, compared with within-country benchmarks of 0.696 and 0.837, respectively; the corresponding transfer penalties were 0.174 and 0.212. Marginal covariate-support diagnostics showed that 88.1% of the Iranian 2021 test rows fell outside Bulgarian source ranges, compared with 16.9% outside Iran’s own training ranges; the corresponding values for Bulgaria were 43.9% and 38.1%. Five-fold 100-km spatial sensitivity tests yielded random-forest ROC-AUC values of 0.783 in Bulgaria and 0.670 in Iran. These findings support a clear portability concern, while all metrics remain conditional on the balanced case–control sample and are not national fire probabilities.",
+      "doi": "10.1016/j.tfp.2026.101598",
+      "authors": [
+        "Alireza Sharifi",
+        "Parnian Peymani"
+      ],
+      "year": 2026,
+      "journal": "Trees Forests and People",
+      "openalex_id": "W7242511595",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242511595",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/20 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfire susceptibility models can perform well within one country yet lose discrimination when transferred to a different environmental domain. We assembled a monthly natural-cover case–control panel on a 500-m equal-area grid for Bulgaria and Iran using 11,062 GlobFire events, ESA WorldCover 2021, elevation and six a…",
+      "added": false
+    },
+    {
+      "title": "Post-fire recovery in Brazilian tropical high-altitude grasslands",
+      "abstract": "Changes in the fire regime, driven by land-use change, climate change, and anthropogenic factors, pose a severe threat to the conservation of tropical high-altitude grasslands that are characterized by a high number of endemic and endangered species restricted to mountaintops. However, the effects of fire on them remain poorly understood compared to tropical forests and savannas. Our objective was to assess the impact of fire on vegetation recovery (plant biomass) in recently burned areas in high-altitude grasslands. Additionally, we compared biomass accumulation, species richness and composition, and vegetation cover in areas with different time intervals since the last fire. Biomass was strongly reduced immediately after fire but recovered to pre‑fire levels within one year. Species richness one year after fire was lower (only 30% of the species found in sites burned before 27, 14, and 8 years), and species composition differed from sites with longer fire exclusion, indicating short‑term diversity losses despite structural resilience. This rapid biomass recovery but slower compositional convergence suggests that more frequent or intense fires, expected under a changing climate and land use, could reinforce high fuel loads while constraining the persistence of some endemic and threatened species. Communities that experienced a fire one year ago had lower species richness than other sites. Our results highlighted the rapid post-fire recovery of biomass in high-altitude grasslands, suggesting the resilience of these ecosystems.",
+      "doi": "10.1007/s12224-026-09487-2",
+      "authors": [
+        "Izar Aximoff",
+        "Rodolfo Cesar Real de Abreu",
+        "Alessandra Fidélis",
+        "Jerônimo Boelsums Barreto Sansevero",
+        "João Marcelo Alvarenga Braga"
+      ],
+      "year": 2026,
+      "journal": "Folia Geobotanica",
+      "openalex_id": "W7242445317",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242445317",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 2/20 key interest terms (species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Changes in the fire regime, driven by land-use change, climate change, and anthropogenic factors, pose a severe threat to the conservation of tropical high-altitude grasslands that are characterized by a high number of endemic and endangered species restricted to mountaintops.",
+      "added": false
+    },
+    {
+      "title": "ORACLE-lite (v3.0): a reduced-complexity module for simulating organic aerosol formation and evolution in long-term chemistry-climate simulations",
+      "abstract": "The representation of organic aerosol (OA) in global chemistry–climate models remains computationally challenging due to the large number of volatility-resolved tracers required to simulate gas–particle partitioning and aging. We present ORACLE-lite (v3.0), a reduced-complexity version of the ORACLE module implemented within the ECHAM/MESSy Atmospheric Chemistry (EMAC) model, specifically designed for multi-decadal simulations. ORACLE-lite preserves the core mechanisms governing OA formation while employing the minimum number of surrogate tracers required to represent organic compounds across the principal volatility classes, including low-volatility (LVOC), semi-volatile (SVOC), intermediate-volatility (IVOC), and volatile organic compounds (VOC). This structured reduction lowers the computational cost per model time step by a statistically robust speed-up of 13.9±1.1 %, enabling efficient multi-decadal simulations while maintaining a dynamic representation of volatility evolution. ORACLE-lite is evaluated in a 21-year global simulation (2000–2020) and compared against the standard ORACLE configuration. The simplified volatility basis set modifies gas–particle partitioning, leading to enhanced primary organic aerosol (POA) concentrations of up to 5 µg m −3 over major biomass-burning and industrial regions, while secondary organic aerosol (SOA) concentrations decrease over biomass-burning regions and increase over anthropogenic source regions due to differences in precursor allocation among volatility bins. Model performance is assessed against long-term aerosol mass spectrometer (AMS) and aerosol chemical speciation monitor (ACSM) observations across North America, Europe, and Eastern Asia. Simulated total OA agrees well with observations over North America (normalized mean bias, NMB = −4 %) and Eastern Asia (NMB = −29 %), while larger seasonal biases occur in Europe, particularly in winter. Over tropical and subtropical regions, the model shows an overall underestimation (NMB ≈ −39 %) with substantial regional variability. Across all regions, the model reproduces the observed spatial distribution and seasonal variability of OA mass and its primary and secondary components within a factor of two for the majority of sites. These results demonstrate that ORACLE-lite provides a computationally efficient and physically grounded framework capable of reproducing the key features of global OA variability, making it suitable for long-term chemistry–climate simulations.",
+      "doi": "10.5194/gmd-19-11475-2026",
+      "authors": [
+        "Alexandra P. Tsimpidi",
+        "Vlassis A. Karydis"
+      ],
+      "year": 2026,
+      "journal": "Geoscientific model development",
+      "openalex_id": "W7151996328",
+      "citation_count": 3,
+      "url": "https://openalex.org/W7151996328",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 2/20 key interest terms (burning, large)",
+      "tags": [
+        "burning"
+      ],
+      "summary": "The representation of organic aerosol (OA) in global chemistry–climate models remains computationally challenging due to the large number of volatility-resolved tracers required to simulate gas–particle partitioning and aging.",
+      "added": false
+    },
+    {
+      "title": "Spatiotemporal variations in ground temperature and airborne particulate matter in Utqiagvik, Alaska: A high resolution micrometeorological sensor array",
+      "abstract": "The Arctic experiences amplified effects of climate change at rates of 2–4 times the global average. Due to the unique physical and atmospheric properties of the Arctic environment, Arctic communities are at increased risk from warming and pollution-based events. My research analyzed the influence of the built environment on the natural environment in Utqiaġvik, Alaska, through high-resolution micrometeorological sensing and air quality measurements. Data from a terrestrial micrometeorological array deployed from summer 2022 through summer 2025 across urban infrastructure and the tundra revealed an urban heat island effect, albeit with complex spatiotemporal relationships between infrastructure and ground temperature regimes. Ground temperatures varied across infrastructure types, building aspects, and depths, with differences in ground moisture, micrometeorological conditions, and freeze-thaw dynamics. Interannual analyses revealed general cooling at urban sites during summers and warming during fall seasons, whereas the undeveloped tundra site exhibited overall warming trends across years. Despite generally higher near-surface temperatures at urban sites, these conditions did not consistently correspond with earlier thaw onset, later freeze onset, or longer thaw durations. My findings suggest that infrastructure modifies ground thermal regimes at fine spatial and temporal scales, with implications for permafrost stability and infrastructure vulnerability. Particulate matter measurements utilizing novel low-cost, open hardware sensors identified spatial hotspots and acute pollution events across the urban center during the summer of 2025 associated with roadways and wind dynamics that were greatly obscured by daily averaging. The findings of my research emphasize the value of high-resolution environmental monitoring in identifying localized vulnerabilities associated with infrastructure, permafrost, and air quality in an Arctic community.",
+      "doi": "10.18130/kdxn-ar20",
+      "authors": [
+        "Mirella Shaban"
+      ],
+      "year": 2026,
+      "journal": "Libra",
+      "openalex_id": "W7242303033",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242303033",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/20 key interest terms (urban, regimes)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "The Arctic experiences amplified effects of climate change at rates of 2–4 times the global average. Due to the unique physical and atmospheric properties of the Arctic environment, Arctic communities are at increased risk from warming and pollution-based events.",
+      "added": false
+    },
+    {
+      "title": "Regulating Litigation Finance",
+      "abstract": "Third-party litigation finance (TPLF) has grown into a multibillion-dollar industry, prompting proposals ranging from light-touch deregulation to disclosure mandates, licensing regimes, interest-rate caps, attorney-ethics reforms, limits on foreign investment, and even outright prohibition. Yet one regulatory framework has been largely overlooked: the mature body of state law governing contingency fee arrangements. Through a set of case studies spanning torts, bankruptcy, intellectual property, foreign sovereign litigation, and revenge-motivated lawsuits, we show that TPLF produces the same core benefits—access to justice, risk spreading, and internalization of externalities—and the same central risks—usury, informational asymmetries, and misaligned incentives. States already regulate those risks in the contingency fee context, and those regimes reflect decades of iterative development. We argue that states should treat contingency fee regulations as the baseline for TPLF. Where TPLF differs materially—such as the involvement of foreign funders or the possibility of hedged, multisided investments—states may justifiably deviate from that baseline.",
+      "doi": null,
+      "authors": [
+        "Sarah E. Robinson",
+        "Michael K. Velchik",
+        "Jeffery Y. Zhang"
+      ],
+      "year": 2026,
+      "journal": "FLASH - Fordham Law Archive of Scholarship & History (Fordham University)",
+      "openalex_id": "W7242347510",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242347510",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/20 key interest terms (regimes, states)",
+      "tags": [],
+      "summary": "Third-party litigation finance (TPLF) has grown into a multibillion-dollar industry, prompting proposals ranging from light-touch deregulation to disclosure mandates, licensing regimes, interest-rate caps, attorney-ethics reforms, limits on foreign investment, and even outright prohibition.",
+      "added": false
+    },
+    {
+      "title": "Unraveling scale effect propagation in remote sensing–based wildfire prediction",
+      "abstract": "Observation scale fundamentally affects how environmental information is represented and translated into spatial prediction products. However, how scale effects propagate through remote sensing–based prediction systems remains poorly understood. This study develops a scale-effect propagation framework that systematically evaluates scale effects across four stages: environmental representation, variable attribution, model responses, and spatial prediction products. For wildfire prediction in the eastern Qinling Mountains of China, four Random Forest models were constructed under a 2 × 2 factorial design combining two spatial resolutions (30 m and 960 m) and two temporal resolutions (daily and monthly). The four models showed similar AUCs (0.926–0.962) on the held-out sample-level test set, despite substantial differences in spatial products. Spatial aggregation exerted stronger effects than temporal aggregation, particularly by altering heterogeneous vegetation and land-cover information. Priority-risk areas showed much lower overlap across spatial resolutions (IoU = 22.55–23.27%) than across temporal resolutions (42.90–51.47%). Geographic Detector analysis suggested that land-cover and vegetation heterogeneity had the highest explanatory power among the examined factors (q = 0.107 and 0.096). These findings demonstrate that scale effects extend beyond model accuracy and provide a framework for evaluating scale sensitivity and cross-scale consistency in remote sensing–based environmental prediction.",
+      "doi": "10.1080/17538947.2026.2769670",
+      "authors": [
+        "Yiting Wang",
+        "Xinran Han",
+        "Xin Zhang",
+        "Dan Zhao",
+        "Donghui Xie",
+        "Kai Yan"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Digital Earth",
+      "openalex_id": "W7242095903",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242095903",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 1/20 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Observation scale fundamentally affects how environmental information is represented and translated into spatial prediction products. However, how scale effects propagate through remote sensing–based prediction systems remains poorly understood.",
+      "added": false
+    },
+    {
+      "title": "Static Land-Cover and Fire-Related Information in Low-Dimensional Tessera Embeddings",
+      "abstract": "We compare two low-dimensional projections of annual Tessera embeddings for land-cover classification and for distinguishing burned locations from matched controls. Using Tessera v1.1 embeddings from 2018 to 2021, we fit a stable principal component basis to four-year location means and a dynamic basis to annual residuals. In the land-cover experiment, both bases use the same training locations. At 16 dimensions, mean macro-F1 across five spatial splits is 0.6693 for the stable projection and 0.5713 for the dynamic projection. The fire experiment uses 4,351 matched fire-control pairs from Monitoring Trends in Burn Severity (MTBS), and here too both bases are fitted to the same training fire and control locations. At 16 dimensions, the dynamic projection leads by 0.0215 in area under the receiver operating characteristic curve (AUROC) for change magnitude and by 0.0180 in macro-F1 for signed differences. Both metrics give equal weight to each held-out component. These gaps narrow at 32 dimensions and are below 0.001 on both measures at 64.",
+      "doi": "10.48550/arxiv.2611.39007",
+      "authors": [
+        "Jing Zhang",
+        "Zhengpeng Feng"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7241957705",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241957705",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/20 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "We compare two low-dimensional projections of annual Tessera embeddings for land-cover classification and for distinguishing burned locations from matched controls.",
+      "added": false
+    },
+    {
+      "title": "Cascaded Deep Neural Networks for Real-Time Forest Fire Detection and Boundary Segmentation",
+      "abstract": "Rapid forest fire monitoring is essential for timely emergency response and ecological risk mitigation, yet early-stage detection remains challenging due to canopy occlusion and highly variable flame morphology. This study proposes a lightweight two-stage framework integrating DMBF-YOLO for early fire detection and MASPNet for burned-area assessment. DMBF-YOLO incorporates hybrid attention and adaptive multi-scale feature modeling to improve the detection of small, occluded, and irregular fire targets. MASPNet employs a lightweight backbone with multi-scale contextual aggregation and multi-resolution feature fusion to achieve accurate boundary reconstruction at low computational cost. Experiments demonstrate that DMBF-YOLO achieves 85.8% mAP@0.5 at 82.7 FPS, while MASPNet attains 89.4% mIoU with a model size of 10.4 MB, confirming an effective balance between accuracy and efficiency.",
+      "doi": "10.21203/rs.3.rs-11297573/v1",
+      "authors": [
+        "Peng Tan",
+        "Mingliang Liu",
+        "JiaLe Sun",
+        "BaoJie Dou",
+        "JunJun Ding",
+        "JiaXian Chang",
+        "YiKe Li"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7168289264",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7168289264",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/20 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Rapid forest fire monitoring is essential for timely emergency response and ecological risk mitigation, yet early-stage detection remains challenging due to canopy occlusion and highly variable flame morphology.",
+      "added": false
+    },
+    {
+      "title": "Strong Winds and Potential Ember Spotting in the Extreme Spread of the 2025 Gyeongbuk Megafire, South Korea: Evidence from Multisensor Observations and Fire Spread Modeling",
+      "abstract": "On 22 March 2025, the Gyeongbuk megafire began in Uiseong, South Korea. Its satellite-derived maximum front distance increased by 46.6 km in 6 h on 25 March and reached 75.4 km. Combining GK2A, VIIRS, Landsat, weather station, and radar observations with FARSITE experiments, we tested wind forcing and forward ignitions consistent with potential ember spotting. The event-wide peak gust was 26.1 m s−1 on the coast, and the maximum modeled torching-tree ember flight was 5.8 km. Near Gounsa Temple, where a designated heritage building was destroyed, a station 9 km away recorded a peak gust of 21.9 m s−1. Network-maximum gust forcing, selected for agreement with 22–24 March, did not reproduce the evening of 25 March, the evaluation period. With the forcing extended into the evening, coastal arrival was matched within 1 h by either a further 25% wind increase to about 33 m s−1 or added forward ignitions. Both yielded areas above the Landsat-derived final area and were equifinal only for arrival time. At the temple, a deep radar plume preceded the satellite-indicated fire approach by 0.6–1.6 h, providing event-specific baseline data for evaluating radar plume echoes as early-warning indicators for heritage sites.",
+      "doi": "10.3390/fire9120538",
+      "authors": [
+        "Kounghoon Nam",
+        "Youngkyu Lee",
+        "Sungsu Lee",
+        "Gyo-Cheol Jeong",
+        "Jongtae Kim"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7241948366",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241948366",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/20 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "On 22 March 2025, the Gyeongbuk megafire began in Uiseong, South Korea. Its satellite-derived maximum front distance increased by 46.6 km in 6 h on 25 March and reached 75.4 km.",
+      "added": false
+    },
+    {
+      "title": "Changes in the economic structure and environmental sustainability: the spatial analysis for developed and developing countries",
+      "abstract": "The paper analyses the impact of changes in economic structures on achieving environmental sustainability worldwide. The ongoing transformations of the modern economy are reshaping countries’ production structures. More and more countries are focusing on developing the service sector, which alters the economic structure and, in turn, affects the achievement of sustainable development (SD). The analysis is conducted for 124 countries in the years 2015–2020. The environmental situation of each country is evaluated using a composite indicator based on ecological indicators from the set of characteristics defined by the United Nations. In turn, the economic structure is characterised by the share of value added by agriculture, industry, and services in Gross Domestic Product. The relationship between changes in the economic structure and environmental sustainability is verified using a spatio-temporal sensitivity model, which is further enhanced by accounting for spatial dependence between neighbouring units. The results of the conducted analysis show the significant differences in the influence of economic structure changes and environmental sustainability between developed and developing countries. These differences are most evident in the expansion of the agricultural and services sectors. First published online 1 December 2026",
+      "doi": "10.3846/tede.2026.28930",
+      "authors": [
+        "Mateusz Jankiewicz"
+      ],
+      "year": 2026,
+      "journal": "Technological and Economic Development of Economy",
+      "openalex_id": "W7241988743",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241988743",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/20 key interest terms (united)",
+      "tags": [],
+      "summary": "The paper analyses the impact of changes in economic structures on achieving environmental sustainability worldwide. The ongoing transformations of the modern economy are reshaping countries’ production structures.",
+      "added": false
+    },
+    {
+      "title": "Environmental Ethics Lessons for Astronomers: Telescopes, Squirrels, and Community-Consultation",
+      "abstract": "Research telescopes are overwhelmingly constructed in remote, environmentally vulnerable sites, including indigenous lands, national parks and UNESCO biodiversity hotspots. This has led to an increasing number of confrontations between environmentalists and astronomers. The environmental aspect is, however, often neglected or de-prioritized by existing literature when considering how and where to responsibly build telescopes. This paper fills that gap, showing how work within environmental ethics can help guide meaningful environmental planning for large-scale scientific infrastructure, and arguing that community consultation is important for meeting environmental goals for telescopes in the modern age. Moreover, because environmental conservation is inherently value-ladened, community consultation isn’t just pragmatically useful, but is inherent to fulfilling normative obligations surrounding land-use and protection. This paper also discusses several possible barriers toward meaningful community engagement, including community mistrust, structural barriers within science funding, and past cases where environmental issues have been weaponized against communities.",
+      "doi": "10.1080/21550085.2026.2761922",
+      "authors": [
+        "Ann C. Thresher"
+      ],
+      "year": 2026,
+      "journal": "Ethics Policy & Environment",
+      "openalex_id": "W7241995258",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241995258",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/20 key interest terms (large)",
+      "tags": [],
+      "summary": "Research telescopes are overwhelmingly constructed in remote, environmentally vulnerable sites, including indigenous lands, national parks and UNESCO biodiversity hotspots. This has led to an increasing number of confrontations between environmentalists and astronomers.",
+      "added": false
+    },
+    {
+      "title": "Advances in Estimating Soil Moisture from Field to Regional Scale Using Remote Sensing and Machine Learning Models: A Review",
+      "abstract": "Soil moisture (SM) is a key variable governing agricultural productivity, hydrological processes, irrigation scheduling, and water-resource management. Accurate soil moisture information is essential for drought assessment, precision irrigation, and sustainable agricultural management. However, conventional in situ measurements, although accurate, are labor-intensive, costly, and spatially limited, constraining large-scale monitoring. This review synthesizes recent advances in SM estimation from field to regional scales using remote sensing (RS), ancillary environmental data, hydrological models, machine learning (ML), and artificial intelligence (AI). It examines active and passive microwave observations from Sentinel-1, Soil Moisture Active Passive (SMAP), and Advanced Microwave Scanning Radiometer-Earth Observing System (AMSR-E), together with Sentinel-2 optical imagery. The contribution of ancillary soil, topographic, meteorological, land-cover, and hydrological information to improving SM estimation at multiple depths is also evaluated. It summarizes the capabilities, limitations, and performance of various ML algorithms for estimating SM across regional scales. The review demonstrates that integrating RS observations with ancillary datasets, including SSURGO, DEM, CDL, weather data, and hydrological models, enables the generation of high-resolution, near-real-time soil moisture products. We conclude that emerging hybrid, ensemble, knowledge-guided, and physics-informed machine learning frameworks improve predictive accuracy, model interpretability, and transferability across various environmental conditions. Future research should also emphasize multi-sensor data fusion, explainable AI, physics-informed ML, transfer learning, and satellite embedding techniques to support precision agriculture, hydrological forecasting, drought monitoring, climate studies, and sustainable water resource management.",
+      "doi": "10.3390/rs18234139",
+      "authors": [
+        "Saliha Maqbool",
+        "Muhammad Asif Tahir",
+        "David J. MULLA"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing",
+      "openalex_id": "W7242023128",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242023128",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/20 key interest terms (large)",
+      "tags": [],
+      "summary": "Soil moisture (SM) is a key variable governing agricultural productivity, hydrological processes, irrigation scheduling, and water-resource management. Accurate soil moisture information is essential for drought assessment, precision irrigation, and sustainable agricultural management.",
+      "added": false
+    },
+    {
+      "title": "Improving the accuracy of daily actual evapotranspiration estimates from the ESTIMET model: a machine-learning, data-driven approach",
+      "abstract": "Actual evapotranspiration (ET) can be estimated using physical models based on remote sensing data at both regional and continental scales. However, even the best physically based products face challenges in complex, heterogeneous biomes, where microclimatic and vegetation dynamics can vary markedly over short spatial and temporal scales, underscoring the need for further methodological refinements. This research develops and evaluates a machine-learning-based statistical post-processing approach to refine ET estimates from the remotely sensed, process-based model ESTIMET V1 (Enhanced and Spatial-Temporal Improvement of MODIS EvapoTranspiration Version 1) across heterogeneous tropical regions. Using data from 14 eddy covariance (EC) towers and 25 unimpaired catchments as reference datasets, we calibrated and tested six ML models (Random Forest, Linear Regression, Gradient Boosting, Decision Trees, Support Vector Machines and K-Nearest Neighbours) across daily to annual scales. We derived predictor variables from remote sensing and reanalysis products (IMERG BraMaL-D, ERA5-Land, and GLDAS 2.1), including precipitation, wind speed, soil temperature at multiple depths, and surface and root-zone soil moisture. We further benchmarked model outputs against three widely used global ET products (MOD16A2GF, PML_V2, and GLEAM 4.1a) at an 8-day timescale. Results indicate substantial performance gains. Where ESTIMET V1 yielded mean errors of MAE = 1.41 mm day −1 and RMSE = 1.92 mm day −1 , the enhanced version using the Random Forest (i.e., ESTIMET V2) model reduced errors to MAE = 0.29 mm day −1 and RMSE = 0.48 mm day −1 , increasing the agreement ( ρ C ) from 0.56 to 0.97. Overall, the proposed ML-based refinement framework, which applies an RF-based post-processing correction to ESTIMET V1, effectively captures nonlinear relationships between ET and environmental drivers and reduces systematic biases in ESTIMET V1 outputs. Additionally, ESTIMET V2 showed improved agreement with the reference data than the three evaluated global ET products in the 8-day assessment.",
+      "doi": "10.1016/j.jhydrol.2026.136921",
+      "authors": [
+        "Eduardo Gonçalves Patriota",
+        "Guillaume Bertrand",
+        "Tim R. McVicar",
+        "Cristiano das N. Almeida",
+        "Cinthia M. de A. Claudino",
+        "Emerson da S. Freitas",
+        "Rodolfo Nóbrega",
+        "Suzana M.G.L. Montenegro",
+        "Bernardo Barbosa da Silva",
+        "Abelardo A.A. Montenegro",
+        "Alan Moraes",
+        "José Lindemberg Vidal-Barbosa",
+        "Bianca Marques Barreiro",
+        "Walleska Maria de Melo Silva",
+        "Filipe de Carvalho Lemos",
+        "Alexandro Medeiros Silva",
+        "Chiara Corbari",
+        "Yufang Jin",
+        "Kosana Suvočarev",
+        "Victor Hugo R. Coelho"
+      ],
+      "year": 2026,
+      "journal": "Journal of Hydrology",
+      "openalex_id": "W7242216927",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242216927",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/20 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Actual evapotranspiration (ET) can be estimated using physical models based on remote sensing data at both regional and continental scales. However, even the best physically based products face challenges in complex, heterogeneous biomes, where microclimatic and vegetation dynamics can vary markedly over short spatial…",
+      "added": false
+    },
+    {
+      "title": "How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings",
+      "abstract": "Geospatial foundation models (GFMs) are increasingly used as frozen representations for downstream prediction, but their embedding dimensions lack direct physical meaning, making standard feature attribution difficult to interpret. We introduce Geospatial Concept Attribution (GCA), a method for explaining not what GFM embeddings encode, but how trained models use them to make predictions. GCA re-expresses expected gradients along Geospatial Concept Vectors (GCVs), directions fitted from labeled geospatial covariates. To obtain compact, additive explanations, we greedily select a subset of concepts and orthonormalize their directions using symmetric Löwdin orthonormalization. This yields concept-level contributions that sum to the model attribution within the selected span, while explicitly accounting for the unexplained residual. GCA provides local explanations at individual locations, global explanation across the trained region, and attribution regimes, groups of locations that share similar attribution patterns. Across five GFMs and two geographic regions, a median of four to nine concepts captures 78-95% of attribution variance for 17 regression targets and 71-88% for 19 classification targets. By shifting the focus from what GFMs encode to how downstream models use their representations, GCA makes geospatial predictions interpretable in terms of named properties of the Earth's surface.",
+      "doi": "10.48550/arxiv.2612.03331",
+      "authors": [
+        "Yuya Kawakami",
+        "Kwan-Liu Ma"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7242438600",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242438600",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/20 key interest terms (regimes)",
+      "tags": [],
+      "summary": "Geospatial foundation models (GFMs) are increasingly used as frozen representations for downstream prediction, but their embedding dimensions lack direct physical meaning, making standard feature attribution difficult to interpret.",
+      "added": false
+    },
+    {
+      "title": "Health Risk-Oriented Assessment of Photochemical Air Pollution Management Driven by Nitrogen Oxides Emission Controls",
+      "abstract": "Reductions in nitrogen oxide (NOx) emissions align closely with decarbonization strategies yet may unintentionally elevate ozone (O3) concentrations in volatile organic compound (VOC)-limited regions. This photochemical feedback considerably complicates integrated air quality and climate management. In this study, we revisit ozone management frameworks from a public health perspective for China’s Greater Bay Area (GBA). We applied the Ozone Isopleth Plotting Programme for Research (OZIPR) model to characterize nonlinear precursor-O3 relationships. Coupling these outputs with an integrated health risk model, we extended the conventional O3 isopleths into health risk-oriented isopleths that explicitly capture the health risk trade-offs between O3 and nitrogen dioxide (NO2). Our analyses reveal that even with rising O3, health gains from NO2 abatement can outweigh the additional health burden imposed by elevated O3, yielding net reductions in total health risk at most GBA monitoring sites. Accordingly, most chemically VOC-limited sites shift to transitional or NOx-limited regimes under this health risk framework. The health risk-oriented isopleth diagrams developed here offer an intuitive, visually explicit depiction of the net public health outcomes arising from NOx emission controls. This paradigm shift from concentration-oriented to risk-oriented assessment lends robust support to ambitious NOx emission reductions.",
+      "doi": "10.3390/urbansci10120704",
+      "authors": [
+        "Yushan Song",
+        "Changqing Lin",
+        "Alexis K.H. Lau",
+        "Jimmy Chi Hung Fung",
+        "Xuguo Zhang",
+        "Tianshu Zhang",
+        "Ying Li"
+      ],
+      "year": 2026,
+      "journal": "Urban Science",
+      "openalex_id": "W7242264969",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242264969",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/20 key interest terms (regimes)",
+      "tags": [],
+      "summary": "Reductions in nitrogen oxide (NOx) emissions align closely with decarbonization strategies yet may unintentionally elevate ozone (O3) concentrations in volatile organic compound (VOC)-limited regions. This photochemical feedback considerably complicates integrated air quality and climate management.",
+      "added": false
+    },
+    {
+      "title": "From Climate Risk Assessment to Building Design Action: A Traceability Audit of LEED v4.1 and LEED v5",
+      "abstract": "Climate resilience requirements can influence building design only when hazard information remains connected to design decisions, verification, and operation. This study audits that connection in the July 2020 LEED v4.1 BD+C rating system and the November 2025 and July 2026 LEED v5 states. Eighteen functions were scored across seven domains using normative requirements for New Construction and Core and Shell; a targeted 24-study map supported interpretation. Two separate AI coding runs were documented and their outputs adjudicated by an author; this was not independent human reliability testing. Conservative requirement coverage was 4/36 in v4.1 and 28/36 in both v5 states, with interpretation ranges of 3–6/36 and 28–29/36. Domain-weighted means were 10.7% and 78.6%. Adding handover, periodic retesting, and post-occupancy resilience evidence reduced coverage to 4/42 and 28/42. July 2026 broadened detailed assessment from priority hazards to each applicable hazard without changing the ordinal totals. Implementation and selected commissioning remain elective, while a continuous hazard-to-operation record is not universally required. An illustrative design traceability register connects assumptions, thresholds, responses, verification, operating triggers, and residual risk without claiming demonstrated building performance.",
+      "doi": "10.3390/buildings16234796",
+      "authors": [
+        "Jingwen Lyu",
+        "Yikang Sun",
+        "Xiangyu Chen"
+      ],
+      "year": 2026,
+      "journal": "Buildings",
+      "openalex_id": "W7241950626",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241950626",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/20 key interest terms (states)",
+      "tags": [],
+      "summary": "Climate resilience requirements can influence building design only when hazard information remains connected to design decisions, verification, and operation. This study audits that connection in the July 2020 LEED v4.1 BD+C rating system and the November 2025 and July 2026 LEED v5 states.",
+      "added": false
+    },
+    {
+      "title": "Detectable Coupling Between Gross Primary Productivity and Annual Tree Growth Across Canada's Boreal Forest",
+      "abstract": "Gross primary productivity (GPP) is widely assumed to drive annual tree growth, an assumption that has been embedded in many terrestrial ecosystem models. However, empirical evidence from boreal forests has often reported weak or inconsistent coupling between eddy-covariance GPP and tree growth, a phenomenon attributed to physiological constraints and mismatched measurement scales. Here, we revisit this apparent discrepancy in GPP-growth relationships by integrating harmonized eddy-covariance GPP records from six Canadian boreal flux sites with tree-ring basal area increments from a continental-scale dataset of more than 40,000 tree samples from over 4500 sites. Scale and representativeness were accounted for by combining physiologically aligned GPP metrics with spatial correlation-field analyses and radius-based tree-ring aggregation, complemented by tree-level mixed-effects models. Results indicated that five flux sites exhibited significant positive correlations between annual growth changes and GPP (r = 0.69-0.83); a northern black spruce (Picea mariana) site showed no association. The spatial correlation fields revealed that growth changes and GPP exhibit coherent regional covariance patterns extending hundreds of kilometers. As for the mixed-effects models, they showed that the strength of this covariance depends jointly on sampling scale and biological heterogeneity within stands: species, tree size, and spatial proximity to flux towers each significantly modulated growth sensitivity to GPP at multiple sites. In conclusion, our findings help reconcile previously conflicting results by showing that the detectability of GPP-growth coupling depends critically on scale alignment and sampling design. Our observations provide empirical support for modeling approaches that specifically link interannual tree growth variability to ecosystem carbon uptake.",
+      "doi": "10.1111/gcb.71220",
+      "authors": [
+        "Martin P. Girardin",
+        "Juha M. Metsaranta"
+      ],
+      "year": 2026,
+      "journal": "Global Change Biology",
+      "openalex_id": "W7242488840",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242488840",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/20 key interest terms (species)",
+      "tags": [],
+      "summary": "Gross primary productivity (GPP) is widely assumed to drive annual tree growth, an assumption that has been embedded in many terrestrial ecosystem models. However, empirical evidence from boreal forests has often reported weak or inconsistent coupling between eddy-covariance GPP and tree growth, a phenomenon attributed…",
+      "added": false
+    },
+    {
+      "title": "Forecasting the Economic Cost of the 2026-27 Super El Niño in California",
+      "abstract": "Based on late November 2026 El Niño forecasts, we expect California's net weather-related economic costs from October 2026 through September 2027 to be \\$4.7 billion higher, on average, than in a normal winter, with a 90% range that runs from a \\$0.2 billion statewide saving to a \\$12.4 billion economic cost. All dollar figures are in 2026 dollars, and rainfall data runs through 23 November 2026.",
+      "doi": "10.5281/zenodo.24682126",
+      "authors": [
+        "Samuel Maury-Holmes",
+        "Johnathan Cahill"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7241628989",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241628989",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Based on late November 2026 El Niño forecasts, we expect California's net weather-related economic costs from October 2026 through September 2027 to be \\$4.7 billion higher, on average, than in a normal winter, with a 90% range that runs from a \\$0.2 billion statewide saving to a \\$12.4 billion economic cost.",
+      "added": false
+    },
+    {
+      "title": "Evaluation of Offline-Coupled SOCOL-WRF-Chem for Climate Projections in Russia",
+      "abstract": "The observed fast and pronounced environmental changes require careful projections of the climate and atmospheric composition on a regional scale (~1000 km), which are necessary for policymakers and local governments. For implementation of such kind of projections, a model framework SOCOL-WRF-Chem was assembled. It consists of the Chemistry Climate model (CCM) SOCOLv3 (SOlar, Climate and Ozone Links version 3) and regional model WRF-Chem, in which SOCOLv3 results were used as boundary conditions in offline mode. In the current study, the focus was made on the intercomparison between the SOCOLv3 CCM and the SOCOL-WRF-Chem regional modelling system with a 30 km spatial resolution. The modelling runs were carried out for January and July of 2098 and the same months of 2014 mostly on the territory of Russia under the SSP5-8.5 scenario. Both SOCOLv3 and SOCOL-WRF-Chem demonstrate near-surface air temperature warming and ozone mixing ratio enhancement in both months of 2098 compared to 2014. The most significant changes were found in the northern part of Russia. SOCOL-WRF-Chem in general simulated higher differences between 2098 and 2014 with smoother fields, which were partially attributed to higher spatial resolution. The worst correspondence for near-surface ozone mixing ratio between SOCOLv3 and regional models was found in July. The zonal-vertical distributions of O3 and CO between the global and regional models fit each other well and the largest differences were found for NO2 above 200 hPa.",
+      "doi": "10.3390/cli14120264",
+      "authors": [
+        "G. M. Nerobelov",
+        "Vladimir Zubov",
+        "Alexander A. Baklanov",
+        "Sergei P. Smyshlyaev",
+        "Eugene Rozanov"
+      ],
+      "year": 2026,
+      "journal": "Climate",
+      "openalex_id": "W7241973407",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241973407",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "The observed fast and pronounced environmental changes require careful projections of the climate and atmospheric composition on a regional scale (~1000 km), which are necessary for policymakers and local governments. For implementation of such kind of projections, a model framework SOCOL-WRF-Chem was assembled.",
+      "added": false
+    },
+    {
+      "title": "Global aerosol composition constraints from simultaneous data assimilation of satellite AOD and trace gas observations",
+      "abstract": "The integration of satellite aerosol optical depth (AOD) and trace gas observations using data assimilation has the potential to improve our understanding of aerosol composition. This study evaluates these synergistic effects through combined constraints on total aerosols by AOD and on secondary aerosol formation by trace gases. The simultaneous data assimilation (DA) of NO 2, SO 2, CO, and HNO 3 from OMI, TROPOMI, MOPITT, and MLS, together with AOD from MODIS and VIIRS, improved aerosol analyses in most cases compared to conventional DA runs that separately assimilate AOD or trace gases satellite observations. Validation against independent surface observations of sulfate, nitrate, and ammonium (SNA), and PM 2.5 showed improved agreements by 6 %–98 % compared to the conventional DA runs and the control simulation without any data assimilation. Notably, the reduction in PM 2.5 model biases exceeded that achieved by the conventional DA of AOD by 56 % in Northeast Asia. These improvements were achieved by reduced SO 2 and soil dust emissions by 30 % and 60 % globally and increased NO x and carbonaceous aerosol emissions by 30 % and 15 %. The simultaneous DA provides even larger reductions in SNA and AOD biases by up to 25 % and 48 % respectively, when the current generation instruments (TROPOMI and VIIRS) is used, instead of the previous generation instruments (OMI and MODIS). This coupled aerosol and trace gas DA framework offers significant advantages for improving global aerosol composition analyses, informing policy decisions with co-benefits for air quality and climate, and optimizing the use of the current satellite observing network.",
+      "doi": "10.5194/acp-26-17081-2026",
+      "authors": [
+        "Takashi Sekiya",
+        "Kazuyuki Miyazaki",
+        "Henk J. Eskes",
+        "Pieter Rijsdijk",
+        "Kengo Sudo",
+        "Yugo Kanaya"
+      ],
+      "year": 2026,
+      "journal": "Atmospheric chemistry and physics",
+      "openalex_id": "W7156132251",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7156132251",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "The integration of satellite aerosol optical depth (AOD) and trace gas observations using data assimilation has the potential to improve our understanding of aerosol composition.",
+      "added": false
+    },
+    {
+      "title": "The association between extreme heat and PM2.5 with birthweight in Maryland, USA: 2011–2021",
+      "abstract": "Extreme heat and PM 2.5 affect fetal growth, yet evidence on exposure timing and racial differences remains limited. We conducted a retrospective cohort study of 756,973 singleton live births using Maryland birth certificate data (2011–2021), linked to county-level temperature and PM 2.5 . Multivariable linear regression models estimated associations with birthweight (grams) and effect modification by maternal race, adjusted for covariates. Extreme heat (number of streaks (≥ 3 consecutive days at ≥ 32.2 °C)), was associated with lower birthweight, with greater reductions among Black mothers [Tri1: −3.5 g (95% CI: −5.1, − 2.0), Tri2: −4.9 g (95% CI: −6.4, − 3.5), Tri3: −4.5 g (95% CI: −6.1, − 2.9)] compared with non-Black mothers [Tri1: −2.1 g (95% CI: −3.4, − 0.8), Tri2: −3.5 g (95% CI: −4.8, − 2.2), Tri3: −0.8 g (95% CI: −2.1, 0.6)]. PM 2.5 (24-hour mean, per 1 µg/m³ increase) was associated with lower birthweight among Black mothers [Tri1: −3.0 g (95% CI: −4.2, − 1.8), Tri2: −1.2 g (95% CI: −2.6, 0.1), Tri3: −1.6 g (95% CI: −2.8, − 0.3)] and non-Black mothers [Tri1: −1.9 g (95% CI: −2.8, − 1.0), Tri2: −0.1 g (95% CI: −1.0, 0.9), Tri3: −0.9 g (95% CI: −1.8, 0.1)]. Prenatal exposure to extreme heat and PM 2.5 is associated with reduced birthweight, varying by trimester and race, though evidence for effect modification by race was sensitive to modeling assumptions.",
+      "doi": "10.1038/s41598-026-82425-6",
+      "authors": [
+        "Yanxi Hu",
+        "Morrison Luke Smith",
+        "Marian E. Lane",
+        "K. J. Davis",
+        "Maritha Du",
+        "W. Eliott Foust",
+        "Mia Ray",
+        "Baichen Zhou",
+        "Kristin K. Sznajder"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7241670233",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241670233",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Extreme heat and PM 2.5 affect fetal growth, yet evidence on exposure timing and racial differences remains limited. We conducted a retrospective cohort study of 756,973 singleton live births using Maryland birth certificate data (2011–2021), linked to county-level temperature and PM 2.5 .",
+      "added": false
+    },
+    {
+      "title": "Composición química e isotópica de agua de lluvia de dos sitios con diferente elevación topográfica en México",
+      "abstract": "El objetivo de este estudio fue analizar las variaciones en la composición isotópica de agua de lluvia en dos sitios con características climáticas y de orografía distintas: Ciudad de México y Querétaro, durante 5 años de estudio, del 2010 al 2014. Se integraron a la investigación los principales iones mayoritarios, para conocer el origen de la lluvia a partir de la composición química con influencia antropogénica y los procesos químicos que forman la precipitación. Las muestras se colectaron en las azoteas del Instituto de Ciencias de la Atmósfera y Cambio Climático (CU-ICAyCC), Ciudad Universitaria (CU) y del Instituto de Geociencias, Campus Juriquilla, Querétaro (IGeo-Jur), ambas estaciones pertenecen a la Red Universitaria de Observatorios Atmosféricos (RUOA) de la Universidad Nacional Autónoma de México (UNAM). Se determinó el fraccionamiento de δ¹⁸O y δ²H, así como las concentraciones de los iones mayoritarios (Na+, K+, Ca²+, Mg²+, SO₄²-, NO₃-, Cl-, NH₄+ y HCO₃-). El valor promedio ponderado de δ¹⁸O VSMOW en el sitio CU-ICAyCC fue de -6,42 ‰, mientras que el de δ²H VSMOW fue de -37.4 ‰. En el sitio IGeo-Jur, el valor medido de δ¹⁸O VSMOW fue de -5,78 ‰ y el de δ²H VSMOW, de -34,8 ‰. Se calcularon los valores anuales de la media ponderada por volumen (VWM) para el agua de lluvia en CU-ICAyCC e IGeo-Jur, lo que reveló una composición isotópica progresivamente más baja a medida que aumentaban la intensidad de la precipitación y la cantidad de lluvia recolectada (en milímetros) en ambos sitios. Con los resultados obtenidos las concentraciones isotópicas en agua de lluvia se definieron con la ecuación de regresión lineal, que define la variación de δ18O y δ2H, la pendiente (m) de la línea meteórica local correspondiente a los 5 años de estudio, para el caso de CU-ICAyCC m = 6.73 y IGeo-Jur m =7.58, respectivamente. Esta diferencia puede estar influida por fenómenos meteorológicos como los ocurridos en el 2013, con las tormentas tropicales Ingrid y Manuel, conectado con la Zona de Convergencia Intertropical (ZCIT), formando densas nubes y lluvia intensas proveniente del Golfo México y del Océano Pacifico, debido a la interacción de canales de baja presión sobre el interior del país, por lo tanto, el efecto de la altitud no fue relevante, la humedad tiene una menor influencia, ya que su origen (trayectoria de la parcela de aire) y las condiciones físicas en las que el agua se evapora y condensa son los factores más relevantes para la composición isotópica variable. Lo que nos permitió formular hipótesis sobre las fuentes, la intensidad, la componente química de la lluvia, la influencia de los fenómenos climatológicos globales que afectan las condiciones de precipitación local y normal en los sitios de estudio. En este trabajo también se destaca la importancia en la cuantificación de los iones SO42- y NO3-, como productos secundarios de sus precursores (SO2 y NO2) en la atmosfera. Para CU-ICAyCC-el ión SO42- presentó la más alta concentración promedio ponderada (VWM), seguido por NO3-y NH4+; mientras que, para IGeo-Jur, el ión SO42- presentó la más alta VWM seguido por NO3-y Ca2+. En IGeo-Jur, la concentración de SO42- (4.65 mg L-1) fue 1.66 veces más elevada que la encontrada en CU-ICAyCC (2.80 mg L-1); mientras que, la concentración de NO3-, en IGeo-Jur (3.69 mg L-1) fue 2.02 veces más elevada que la encontrada en CU-ICAyCC (1.83 mg L-1). A este respecto, las concentraciones tanto de SO42- como de NO3-, están de acuerdo con lo reportado para sitios urbanos con influencia antropogénica, logrando rastrear los orígenes de la contaminación atmosférica y los procesos químicos que forman la precipitación. Se utilizó el modelo HYSPLIT para la obtención de los mapas de trayectorias, mostrando las masas de aire, así como, las posibles fuentes de vapor (Sánchez-Murillo et al., 2023).",
+      "doi": "10.22201/igc.20072902e.2026.3.1925",
+      "authors": [
+        "Rocío M. García",
+        "Alejandro Carrillo-Chávez",
+        "Luisa Fernanda Rueda-Garzón",
+        "Maria De La Luz Espinosa-Fuentes",
+        "Alejandro Ramírez-Guzmán",
+        "Enrique Azpra-Romero",
+        "Miguel Flores",
+        "Benedetto Schiavo",
+        "Julia Griselda Ceron-Breton",
+        "Rosa María Cerón Bretón"
+      ],
+      "year": 2026,
+      "journal": "Revista Mexicana de Ciencias Geológicas",
+      "openalex_id": "W7241958733",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241958733",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "El objetivo de este estudio fue analizar las variaciones en la composición isotópica de agua de lluvia en dos sitios con características climáticas y de orografía distintas: Ciudad de México y Querétaro, durante 5 años de estudio, del 2010 al 2014.",
+      "added": false
+    },
+    {
+      "title": "Weather, Climate, and the Rise and Fall of an Unprecedented Outbreak of Mountain Pine Beetle in Alberta's Mountain Parks, 1999–2023",
+      "abstract": "An outbreak of mountain pine beetle (Dendroctonus ponderosae Hopkins) of unprecedented scope emerged in Alberta's Rocky Mountain National Parks in the early 2000s. During the initial phase (1999–2012), individual red trees were counted and mapped. In the second phase (2013–2023), characterized by rapid expansion around the Jasper and Banff townsites followed by sudden collapse, aerial outbreak extents were mapped and populations sampled. Here, we report population trends from these data and examine their relationship to fluctuations in summer and winter temperatures. Our analysis shows that the rise and fall of this outbreak were driven largely by climatic variables, consistent with diagnostic patterns observed in previous outbreaks within the beetle's historical range. The outbreak began earlier in Banff National Park but reached a higher peak in Jasper. A key difference between the two parks was the severity of drought during peak years of population growth and spread, with Jasper experiencing drier conditions from 2013 to 2017. Although summer and winter weather variables were highly correlated between locations, population trajectories were uncorrelated—apparently due to a nonlinear threshold response of growth rates to summer drought. The outbreak ended abruptly in 2020 following the cold winter of 2019–2020, when temperatures on January 14–15, 2020 reached −45.4 C at Jasper and −37.9 C at Banff.",
+      "doi": "10.1111/jen.70187",
+      "authors": [
+        "Barry J. Cooke",
+        "R. Brett",
+        "J. Olesinski",
+        "Alex M Chubaty",
+        "Allan  Louis Carroll"
+      ],
+      "year": 2026,
+      "journal": "Journal of Applied Entomology",
+      "openalex_id": "W7241939208",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241939208",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "An outbreak of mountain pine beetle (Dendroctonus ponderosae Hopkins) of unprecedented scope emerged in Alberta's Rocky Mountain National Parks in the early 2000s. During the initial phase (1999–2012), individual red trees were counted and mapped.",
+      "added": false
+    },
+    {
+      "title": "Coaxing Paleoclimate Information from Fossil Dicot Leaves: A Review for Users and a Test in the Ancient Rainforest of Queensland, Australia",
+      "abstract": "The leaves of woody dicot angiosperms encode Earth’s climate history. We describe and test three non-taxonomic methods that model modern leaf form against associated meteorological data with the goal of inferring past climate. Our objective is to provide potential users with the background needed to apply these methods to fossil floras. The simplest approach uses univariate regressions relating leaf margin (leaf margin analysis, LMA) and size (leaf area analysis, LAA) to temperature and precipitation. A modern analog study of 23 latitudinally distributed localities in Queensland’s rainforest showed that most such equations performed well for temperature and less well for precipitation. The Climate Leaf Analysis Multivariate Program (CLAMP) ordinates 31 categorical leaf form characters with climate data to return several climate variables. In the Australian test, CLAMP estimated mean annual temperature and precipitation well but consistently overestimated warm-month mean temperature and underestimated cold-month mean temperature, probably due to covariation between mean annual temperature and seasonal high and low temperature in the modern climate. Digital leaf physiognomy (DiLP) measures continuous leaf characters, returning mean annual temperature, precipitation, and leaf economic metrics like leaf mass per area. DiLP accurately reconstructed mean annual temperature, with single-variable regressions more precise than its multivariable models. DiLP models were less accurate for precipitation.",
+      "doi": "10.3390/geosciences16120506",
+      "authors": [
+        "Nan Crystal Arens",
+        "Nicholas B. Humphries"
+      ],
+      "year": 2026,
+      "journal": "Geosciences",
+      "openalex_id": "W7242143787",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242143787",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "The leaves of woody dicot angiosperms encode Earth’s climate history. We describe and test three non-taxonomic methods that model modern leaf form against associated meteorological data with the goal of inferring past climate.",
+      "added": false
+    },
+    {
+      "title": "Long‐Term Monitoring Studies of Small Mammal Populations in South America: A Systematic Review",
+      "abstract": "Introduction Long‐term population monitoring studies (LTPMS) provide a unique foundation for understanding ecological dynamics and informing conservation in rapidly changing environments. In South America, where biodiversity is exceptionally high yet increasingly threatened, sustained datasets are essential to detect demographic trends and anticipate future change. Aims The primary objective of this review was to outline the LTPMS conducted on small mammals in South America. Methods We conducted a systematic search and provided a broad assessment of LTPMS based on their characteristics (e.g., location, duration and sampling frequency), followed by an in‐depth examination of three case studies. We then evaluated their importance, challenges and contributions to conservation. Results We identified 22 LTPMS, concentrated in Brazil, Chile and Argentina, with a mean duration of 16.73 (±9.34) years. Nine studies (40.91%) lasted 10 years or less, were sampled monthly (36%) or bimonthly (28%), employed live traps (81.82%) and used grid‐based designs (78.95%). Four studies incorporated experimental designs, and six documented stochastic events. We showed how LTPMS support conservation assessments, evidence‐based management and the evaluation of conservation interventions in South America, and conclude by proposing five priority actions to strengthen long‐term monitoring in the region. Conclusion LTPMS in South America are not a luxury but a necessity. In one of the world's most biodiverse and rapidly changing regions, sustained monitoring underpins reliable conservation assessments, supports predictive and adaptive management, evaluates intervention outcomes and ensures that we measure today what will matter most for biodiversity conservation tomorrow.",
+      "doi": "10.1111/mam.70062",
+      "authors": [
+        "Mariana Silva Ferreira",
+        "M. Andrea Previtali",
+        "Camila dos Santos de Barros",
+        "Natália Oliveira Leiner"
+      ],
+      "year": 2026,
+      "journal": "Mammal Review",
+      "openalex_id": "W7242498972",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242498972",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Introduction Long‐term population monitoring studies (LTPMS) provide a unique foundation for understanding ecological dynamics and informing conservation in rapidly changing environments.",
+      "added": false
+    },
+    {
+      "title": "MORE, a new convection-permitting reanalysis dataset over Italy and the Alpine region: validation and application in weather, climate and hydrology",
+      "abstract": "This study presents a new convection-permitting atmospheric dataset over Italy and the Alpine region, produced through dynamical downscaling of the ERA5 reanalysis with the non-hydrostatic mesoscale model MOLOCH, without additional observational data assimilation. MORE (MOloch-downscaled ERA5 REanalysis) is a very high spatial resolution (∼ 1.7 km) gridded dataset, covering the 1990–present period. The dataset includes hourly outputs of a wide range of variables at the surface and on pressure levels. MORE validation follows a multiscale framework applied to precipitation and near-surface air temperature using dense and quality-controlled observational datasets. MORE is benchmarked against other convection-permitting products and coarser-resolution reanalyses. Results show that MORE realistically reproduces the spatial and temporal variability of precipitation, with spatially averaged relative biases for the evaluated daily and hourly precipitation indices ranging approximately from −16 % to +14 % in summer and autumn. However, local biases exhibit substantially larger spatial variability, particularly for hourly precipitation during summer convective conditions. Near-surface temperature is generally reproduced with a systematic cold bias of approximately 1 °C, while daily temperature anomalies and long-term trends are well represented. These results support the use of MORE for high-resolution hydro-meteorological and climatological applications, while highlighting the need for caution when analysing highly localized precipitation extremes and temperature-sensitive thresholds. As an application example, the May 2023 Emilia-Romagna (northern Italy) catastrophic flood is analyzed. MORE successfully reproduces the meteorological evolution of the two heavy rainfall events, providing added value in the representation of the mesoscale features resulting in localized precipitation extremes. In cascade, hydrological simulations driven by MORE data improve the representation of catchment-scale discharge, and soil moisture dynamics. Overall, MORE represents the highest-resolution convection-permitting reanalysis currently available for Italy and the Alpine region. Its comprehensive set of variables at hourly resolution makes it a valuable reference for hydrometeorological studies, climate change adaptation, and climate services in regions with complex terrain and high exposure to extremes. The first public release of MORE (v1.0) provides hourly precipitation and 2 m air temperature for 1991–2020 and is openly available at https://doi.org/10.5281/zenodo.18470948 (Stocchi, 2026). Additional variables and temporal extensions from the complete MORE dataset are planned for future public release.",
+      "doi": "10.5194/essd-18-9223-2026",
+      "authors": [
+        "Paolo Stocchi",
+        "Francesco Cavalleri",
+        "Mohsin Tariq",
+        "Michele Brunetti",
+        "Stefania Camici",
+        "Daniele Mastrangelo",
+        "Fabio Di Sante",
+        "Silvio Davolio"
+      ],
+      "year": 2026,
+      "journal": "Earth system science data",
+      "openalex_id": "W7143628448",
+      "citation_count": 4,
+      "url": "https://openalex.org/W7143628448",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "This study presents a new convection-permitting atmospheric dataset over Italy and the Alpine region, produced through dynamical downscaling of the ERA5 reanalysis with the non-hydrostatic mesoscale model MOLOCH, without additional observational data assimilation.",
+      "added": false
+    },
+    {
+      "title": "From Prefabricated Housing to Grid-Interactive Dwellings: Lifecycle Carbon, Cost, and Resilience Assessments of Solar-Plus-Storage Accessory Dwelling Units (ADUs)",
+      "abstract": "Accessory dwelling units (ADUs) offer opportunities to integrate infill housing, distributed solar generation, and residential energy storage. This study evaluates the lifecycle cost, lifecycle carbon, and electrical resilience of an 800 ft2 all-electric ADU in three illustrative California locations (Los Angeles, Fresno, and Santa Rosa) for four configurations: site-built grid-only (S1), prefabricated grid-only (S2), prefabricated photovoltaic (PV)-only (S3), and prefabricated PV with battery energy storage (PV+BESS; S4). The analysis uses synthetic hourly demand normalized to 5600 kWh/year, PVWatts-based generation, rule-based battery dispatch, and deterministic outage scenarios; construction costs are specified assumptions. A 4 kWdc array with a 13.5 kWh BESS covers 84.2–91.8% of annual load. The cost-optimal energy configuration of the ADU depends on the retail tariff structure and the export compensation mechanism. Under a flat tariff, PV-only costs USD 3593–5743 less over 30 years than PV with the central 13.5 kWh battery; under the time-of-use rates and Net Billing export credits for new solar customers of California’s investor-owned utilities, PV+BESS costs less than PV-only in Los Angeles and Fresno, and PV with a 10 kWh battery is cheapest in all three locations. PV+BESS reduces 30-year lifecycle carbon by 26.2–29.7% relative to S1 under the current grid, whereas the effect of prefabrication on embodied carbon remains unresolved. Across all start hours of 72 h outages, essential loads are fully served in at least 99% of cases and expanded critical loads in 87–95%. Climate-responsive heating and cooling demand reduces PV+BESS self-sufficiency most in Fresno, from 92% to 66%. PV and battery sizing for small all-electric dwellings should therefore match the applicable tariff and backup need.",
+      "doi": "10.3390/buildings16234795",
+      "authors": [
+        "Bowen He",
+        "Han Zheng",
+        "Huaizhi Tang",
+        "Laiwei Wei",
+        "Qun Guan"
+      ],
+      "year": 2026,
+      "journal": "Buildings",
+      "openalex_id": "W7241965809",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7241965809",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Accessory dwelling units (ADUs) offer opportunities to integrate infill housing, distributed solar generation, and residential energy storage. This study evaluates the lifecycle cost, lifecycle carbon, and electrical resilience of an 800 ft2 all-electric ADU in three illustrative California locations (Los Angeles, Fres…",
+      "added": false
+    }
+  ]
+}
