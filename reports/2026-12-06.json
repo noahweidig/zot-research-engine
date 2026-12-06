@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-06",
+  "statistics": {
+    "fetched": 133,
+    "duplicates_removed": 124,
+    "evaluated": 9,
+    "added": 0,
+    "ignored": 9,
+    "average_score": 1.33
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Review on Wildfire Spread from a Fluid Dynamics and Heat-Transfer Perspective",
+      "abstract": "Wildfire spread is governed by coupled momentum and heat and mass transfer between vegetation and the surrounding atmosphere. The current review critically evaluates the coupled effects of fuel structure, fuel moisture content, wind and terrain slope influence on wildfire ignition, propagation, and intensity based on experimental studies and physics-based numerical simulations. This synthesis critically distinguishes between evidence that establishes a physical mechanism and empirical correlations between an input parameter and the resulting wildfire rate of spread. Fuel heterogeneity modifies aerodynamic drag and radiative exposure, while wind and slope alter flame geometry, flame attachment and the intermittent convective heating of unburned fuels ahead of the fire front. These processes cannot generally be represented by independent parameter corrections because of their strongly coupled and nonlinear interactions. A central modelling difficulty is that resolving large turbulent structures does not remove uncertainties associated with sub-grid-scale turbulence and mixing, gas–solid interactions, particle-scale heat transfer and mass transfer, moisture evaporation, pyrolysis, and combustion closure models. Reported disagreements regarding the effects of fuel height and relative dominance of radiative and convective heat-transfer mechanisms therefore require careful comparison of controlled variables, spatial and temporal resolution, ignition procedures, fuel-bed characteristics, and measurement definitions. Rate of spread alone is insufficient to establish that a model correctly captures the underlying transport and combustion mechanisms governing wildfire propagation. This review proposes a multi-parameter validation framework incorporating heat-flux histories, fuel temperature evolution, mass loss rate and turbulent flow statistics, alongside spread and fire intensity. Implications for the wildland–urban interface are framed in terms of heat, mass and ember exposure pathways, as well as their interactions and associated modelling uncertainties, rather than a universal rankings of fuel types or generalised recommendations for prescribed separation distances.",
+      "doi": "10.3390/fire9120552",
+      "authors": [
+        "Ali Hassan",
+        "Mohammad U. H. Joardder",
+        "Prasad Yarlagadda",
+        "Sabrina Fawzia",
+        "Azharul Karim"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7242648779",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242648779",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 100%: matched 10/11 key interest terms (urban, ignition, fire, urban interface, wildland); capped: no US geography terms",
+      "tags": [
+        "ignition",
+        "fire",
+        "urban interface",
+        "wildland"
+      ],
+      "summary": "Wildfire spread is governed by coupled momentum and heat and mass transfer between vegetation and the surrounding atmosphere. The current review critically evaluates the coupled effects of fuel structure, fuel moisture content, wind and terrain slope influence on wildfire ignition, propagation, and intensity based on e…",
+      "added": false
+    },
+    {
+      "title": "Wild bee responses to forest regrowth after timber harvests depend on species' habitat associations",
+      "abstract": "Current management recommendations for wild bees primarily support species associated with open habitats, thus excluding the many species associated with deciduous forest. To develop recommendations for forest‐associated bees, we must understand their responses to forest management, including timber harvesting. Past research on this topic has not differentiated between species with different habitat associations and has only considered the years immediately following harvests. These gaps limit evidence‐based recommendations because forest‐associated species may have distinct responses and because timber management occurs on multidecadal timelines. We studied spring wild bee communities in a 32‐year chronosequence of shelterwood regeneration harvests. We analysed the effects of time since harvest on bee species richness, total abundance, abundances of species with different habitat associations and site characteristics such as floral resources and coarse woody debris. Using our dataset of 23,127 bee specimens of 139 species, we found that total bee abundance and richness had a U‐shaped response to time since harvest, with highest values approximately 1–10 years after harvesting and after >20 years of forest regrowth. Abundance and richness did not differ between 20‐to 30‐year‐old forests and unharvested (>85‐year‐old) forests. Responses differed, however, depending on bees' habitat association. Forest‐associated bees had a U‐shaped response to time since harvest, while open habitat‐associated bees decreased monotonically. Responses also differed with time of year, suggesting that recently harvested and older forests provide phenologically complementary resources. Floral composition differed between forest age classes; coarse woody debris declined with time since harvest; and temperature had a U‐shaped response to time since harvest, but only after canopy leafout. Synthesis and applications. By considering long‐term effects and focusing on forest‐associated species, our study advances understanding of how forest management can support diverse bee communities. Our results indicate that forest openings created by timber harvesting provide beneficial habitat diversity for bees in deciduous forests, including forest‐associated species. Importantly, we expect that these results are contingent on landscape context. In our study system of small shelterwood harvests within a forest‐dominated landscape, forest‐associated bees could readily forage across harvested and unharvested habitats, which are likely complementary. However, harvesting may be less beneficial when it occurs at a larger spatial scale and/or in a less extensively forested landscape.",
+      "doi": "10.1111/1365-2664.70696",
+      "authors": [
+        "Joanna W. Greenwood",
+        "Katherine J. Turo",
+        "Marlyse C. Duguid",
+        "Mark S. Ashton",
+        "River Pasquale",
+        "Katherine A. Odanaka",
+        "Rachael Winfree"
+      ],
+      "year": 2026,
+      "journal": "Journal of Applied Ecology",
+      "openalex_id": "W7244544059",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7244544059",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 1/11 key interest terms (species)",
+      "tags": [],
+      "summary": "Current management recommendations for wild bees primarily support species associated with open habitats, thus excluding the many species associated with deciduous forest. To develop recommendations for forest‐associated bees, we must understand their responses to forest management, including timber harvesting.",
+      "added": false
+    },
+    {
+      "title": "From Value Signal to Financial Burden: China's Environmental Protection Tax Law and the ESG–Financial Performance Nexus",
+      "abstract": "Using the 2018 implementation of China's Environmental Protection Tax Law (EPTL) as a quasi‐natural experiment and a Triple Difference‐in‐Differences (DiD) approach, we examine how EPTL regulation reshapes the ESG‐Financial Performance (FP) nexus for non‐financial A‐share listed firms over 2015–2024. We find that the EPTL significantly attenuates the positive ESG‐FP relationship for heavily polluting firms, effectively converting ESG investment from a value‐creating signal into a financial burden. Decomposing ESG pillars reveals distinct channels: Social (S) initiatives generate immediate financial erosion, while Environmental (E) efforts create long‐term trade‐offs as mandatory compliance costs crowd out performance‐enhancing investments. Heterogeneity analysis shows that the attenuation effect is concentrated among large‐cap firms, highly competitive industries and Eastern‐region firms, where regulatory enforcement is most stringent. Ultimately, our findings suggest that while the EPTL successfully drives source control of pollution, it creates significant financial friction by forcing firms to reallocate capital toward immediate compliance, transitioning high ESG scores from strategic value signals into financial burdens for taxed entities. These findings carry important implications for policymakers, investors and firm managers.",
+      "doi": "10.1002/bse.71897",
+      "authors": [
+        "Thuong Tien Le",
+        "Ariful Hoque",
+        "Thi Le"
+      ],
+      "year": 2026,
+      "journal": "Business Strategy and the Environment",
+      "openalex_id": "W7242625085",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242625085",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/11 key interest terms (large)",
+      "tags": [],
+      "summary": "Using the 2018 implementation of China's Environmental Protection Tax Law (EPTL) as a quasi‐natural experiment and a Triple Difference‐in‐Differences (DiD) approach, we examine how EPTL regulation reshapes the ESG‐Financial Performance (FP) nexus for non‐financial A‐share listed firms over 2015–2024.",
+      "added": false
+    },
+    {
+      "title": "Damming evidence? A synthesis of beaver effects on fish in Alaska",
+      "abstract": "North American beaver Castor canadensis populations are robust or expanding across much of Alaska, while many Pacific salmon Oncorhynchus spp. populations are declining for a variety of known and unknown reasons, raising questions about how beaver dams and ponds affect fish. Most beaver–fish research comes from the Pacific Northwest and Europe and focuses on juvenile salmonids, and no comprehensive synthesis of these effects exists for Alaska. We review 75 documents describing beaver effects on fish in Alaska and transboundary watersheds, including theses and dissertations, agency reports, and written records of traditional ecological knowledge. Only 19 out of 75 (25%) were peer-reviewed papers, suggesting there is substantial knowledge about beaver effects on fish outside of published scientific literature. Negative effects were reported most often (49 documents), followed by positive (12), mixed (10), and neutral (4) effects. The most consistent negative effect was dams blocking adult fish migrating to spawning habitat, which was reported from all regions and for several species, and sometimes led to local loss of spawning populations and subsistence harvest. Negative effects were especially consistent where dams crossed main channels (41 of 55 documents, 75%), whereas documents describing only off-channel dams reported more balanced effects. Southeast Alaska was the only region where negative effects were not the most commonly reported effect, largely because beaver ponds provided rearing habitat for juvenile Coho Salmon O. kisutch and Dolly Varden Salvelinus malma. Traditional ecological knowledge and management records described almost exclusively negative or mixed effects, whereas empirical studies showed a more even mix but were still mostly negative. These patterns may reflect regional differences in precipitation and stream gradient, and in dam position, permeability, and persistence. Findings from other regions therefore provide only a partial guide for Alaska. Management should be site-specific, targeting persistent main-channel dams that block key spawning runs and conserving beaver habitat where ponds support rearing fish. Research is most needed on non-salmon fishes, adult life stages, and low-water conditions.",
+      "doi": "10.32942/x2f702",
+      "authors": [
+        "William Samuel",
+        "Erin Larson"
+      ],
+      "year": 2026,
+      "journal": "EcoEvoRxiv",
+      "openalex_id": "W7242589413",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242589413",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/11 key interest terms (species)",
+      "tags": [],
+      "summary": "North American beaver Castor canadensis populations are robust or expanding across much of Alaska, while many Pacific salmon Oncorhynchus spp. populations are declining for a variety of known and unknown reasons, raising questions about how beaver dams and ponds affect fish.",
+      "added": false
+    },
+    {
+      "title": "Climate refugia and dispersal constraints in selective vertebrate survival across the Cretaceous– Paleogene boundary",
+      "abstract": "Why birds, crocodilians and mammals survived the Cretaceous–Paleogene (K–Pg) boundary while non-avian dinosaurs disappeared remains uncertain. Fossils document pre-impact and post-recovery distributions but cannot resolve survival and migration during the intervening years. We applied post-impact climate-zone changes from higher-resolution modern-Earth soot and SO₂ aerosol simulations to the published Maastrichtian climate reconstruction, then estimated terrestrial net primary productivity (NPP) with reduced sunlight and wildfire effects. Cooling transformed temperate regions into tundra and tropical regions into cold deserts, while narrow temperate refugia formed in western parts of former subtropical deserts. Refugial NPP reached grassland–shrubland levels within 2–3 years but declined to desert-like levels by year 6. Hypothetical dispersal and establishment scenarios yielded 32–6,000-fold higher establishment probabilities for birds than non-avian dinosaurs. Crocodilian habitats contracted to 15°N–15°S. Integrating Maastrichtian and Danian fossil distributions with reconstructed climate, temperature and NPP suggests that birds survived by migrating into newly temperate western parts of former subtropical deserts at 20–30°N and 25–35°S, whereas crocodilians survived by migrating into, or remaining within, 15°N–15°S. Both groups subsequently recolonized former habitats as conditions recovered. Mammals may instead have survived locally using shelters and alternative foods.",
+      "doi": "10.21203/rs.3.rs-11836997/v1",
+      "authors": [
+        "Kunio Kaiho",
+        "Naga Oshima",
+        "Tatsuro Ando"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7243650213",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243650213",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/11 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Why birds, crocodilians and mammals survived the Cretaceous–Paleogene (K–Pg) boundary while non-avian dinosaurs disappeared remains uncertain. Fossils document pre-impact and post-recovery distributions but cannot resolve survival and migration during the intervening years.",
+      "added": false
+    },
+    {
+      "title": "Energy Sovereignty, Energy Security, Energy Justice",
+      "abstract": "When we need solutions for energy problems, we often look to scientists and engineers for technological fixes, such as alternative energy sources, or carbon capture and storage. Do we need to include humanists and social scientists in the conversation? This volume argues that since energy systems are fundamentally social systems, any real solutions to energy problems must address the human dimensions of energy production and use. Energy Security, Energy Sovereignty, Energy Justice brings together a multidisciplinary group of scholars to ponder questions about the human and social aspects of our past and current energy landscapes. What are the historical precedents for energy transition? What does energy sovereignty mean, and for whom? What are the wider implications of energy justice? Who should be included in these conversations? This innovative book stages a conversation across a range of disciplines. Each chapter is followed by a response from one of the other contributors, building the ethic of dialogue that the book argues for into its very structure. The book concludes with an afterword by engineer Steven Bryant reflecting on the conversation as a whole, and on the value of taking a human-centred approach to energy issues.",
+      "doi": "10.11575/prism/52323",
+      "authors": [
+        "Petra Dolata",
+        "Jim Ellis",
+        "Noreen Humble"
+      ],
+      "year": 2026,
+      "journal": "Libraries and Cultural Resources (University of Calgary)",
+      "openalex_id": "W7242647168",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242647168",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "tags": [],
+      "summary": "When we need solutions for energy problems, we often look to scientists and engineers for technological fixes, such as alternative energy sources, or carbon capture and storage. Do we need to include humanists and social scientists in the conversation?",
+      "added": false
+    },
+    {
+      "title": "Introducing Second Homes and Multilocal Living: Theoretical Perspectives, Methodological Innovations, Empirical Insights",
+      "abstract": "Second-home tourism research has a long scholarly history spanning more than a century (Müller & Hoogendoorn, 2013). Early research on the topic emerged primarily from the Nordic countries and the Americas. One of the first major contributions to the field was made by Roy Wolfe (1951, 1952, 1962, 1965), who examined the spatial distribution of second homes in the Canadian context. However, it was not until the 1970s that a broader geographical understanding of second homes was established, particularly with the publication of Terry Coppock’s (1977) edited collection Second Homes: Curse or Blessing? (Pergamon). This volume brought together case studies largely from Europe, Central America, and North America, and for many years served as the preeminent reference text in the field.",
+      "doi": "10.1007/978-3-032-40275-2_1",
+      "authors": [
+        "Gijsbert Hoogendoorn",
+        "Andreas Bäck"
+      ],
+      "year": 2026,
+      "journal": "Geographies of tourism and global change",
+      "openalex_id": "W7242589434",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242589434",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "tags": [],
+      "summary": "Second-home tourism research has a long scholarly history spanning more than a century (Müller & Hoogendoorn, 2013). Early research on the topic emerged primarily from the Nordic countries and the Americas.",
+      "added": false
+    },
+    {
+      "title": "The Concept of Human Rights in the Brazilian Legal Tradition",
+      "abstract": "The article examines the evolution of human rights concept within the Brazilian legal tradition through a doctrinal, historic, legal, and comparative methodology, supplemented by a civilizational approach. The study is based on an analysis of constitutional texts, legislation, and judicial practice, including the jurisprudence of the Brazilian Supreme Federal Court and the Inter-American Court of Human Rights. The article traces the historical trajectory of human rights in Brazil from the colonial and imperial periods to the adoption of the 1988 Constitution, demonstrating how international human rights standards were incorporated into national law through a process of contextual adaptation rather than mechanical reception. The findings reveal a structurally dual model of human rights protection in Brazil: on the one hand, an exceptionally progressive constitutional framework centered on the principle of human dignity and the recognition of collective and diffuse rights; on the other. The authors demonstrate persistent systemic gaps between constitutional guarantees and their practical implementation, particularly in the areas of police violence, indigenous land rights, transitional justice, and social inequality. Through the case analysis, the study identifies recurring institutional deficiencies in enforcement and accountability, as well as normative tensions between national sovereignty and international human rights oversight. These tensions are most clearly illustrated by Brazil’s interaction with the Inter-American Court of Human Rights, especially in cases concerning the legacy of the military dictatorship and indigenous peoples’ rights. The article concludes that the Brazilian experience exemplifies a hybrid model of human rights, shaped by historical and cultural factors that challenges the universality of Eurocentric approaches while remaining open to international standards. On this basis, the study substantiates the relevance of developing alternative, pluralistic mechanisms of international human rights protection within frameworks such as BRICS, including the prospective establishment of a BRICS Human Rights Court grounded in civilizational pluralism and contextual legitimacy.",
+      "doi": "10.21684/2412-2343-2026-13-4-29-62",
+      "authors": [
+        "Sergey Vladimirovich Malikov",
+        "A. A. Vasiliev",
+        "Yulia Vadimovna Pechatnova"
+      ],
+      "year": 2026,
+      "journal": "BRICS Law Journal (University of Tyumen)",
+      "openalex_id": "W7242606552",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242606552",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "tags": [],
+      "summary": "The article examines the evolution of human rights concept within the Brazilian legal tradition through a doctrinal, historic, legal, and comparative methodology, supplemented by a civilizational approach.",
+      "added": false
+    },
+    {
+      "title": "How the climate-mining nexus produces compound exposure, why governance fails to see it, and how to make it visible",
+      "abstract": "Communities at the climate-mining nexus simultaneously face the harms of resource extraction and climate change. Existing scholarship catalogues these co-occurring harms without specifying the dynamics through which they compound, and documents governance failure without explaining its consistency. This paper addresses both gaps through a rapid scoping review with a qualitative analytical orientation. We characterise the literature and then document compound exposure across four grouped domains: livelihood, labour and displacement; health and bodily exposure; sovereignty, dispossession and neocolonial legacies; and operational governance and adaptive response. From these we specify three mechanisms through which climate and extractive stressors interact to compound harm: amplification, harm cascade, and governance displacement. Governance displacement is the most heavily evidenced across our literature sample, converging across methodologically distinct research traditions and operating through at least seven pathways, from deliberate state enablement to the use of climate attribution as an alibi for extractive harm. All three mechanisms converge most fully on water use and impacts, where the institutional separation of climate and mining governance proves most consequential. We argue this separation is architectural rather than a coordination failure. We propose a compound-exposure screening tool that would operationalise the three mechanisms alongside existing assessment instruments.",
+      "doi": "10.1016/j.exis.2026.102086",
+      "authors": [
+        "Nicholas A. Bainton",
+        "Faranak Hardcastle",
+        "Rini Astuti"
+      ],
+      "year": 2026,
+      "journal": "The Extractive Industries and Society",
+      "openalex_id": "W7242565675",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242565675",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "tags": [],
+      "summary": "Communities at the climate-mining nexus simultaneously face the harms of resource extraction and climate change. Existing scholarship catalogues these co-occurring harms without specifying the dynamics through which they compound, and documents governance failure without explaining its consistency.",
+      "added": false
+    }
+  ]
+}
