@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-07",
+  "statistics": {
+    "fetched": 89,
+    "duplicates_removed": 79,
+    "evaluated": 10,
+    "added": 1,
+    "ignored": 9,
+    "average_score": 1.8
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Community science images reveal climate and phenology drivers of dragonfly body melanism",
+      "abstract": "Insect coloration evolves under multiple selective pressures, and in dragonflies (Odonata: Anisoptera) body color likely plays roles in visual signaling and thermoregulation. Melanin-based dark body coloration in particular may aid muscle warming for flight under the thermal melanism hypothesis (TMH) and enhance immune protection in humid environments (Gloger’s rule). Recent work has shown phenology and climate jointly impact melanism at the assemblage level, but understanding processes that generate these patterns requires explicit consideration of intraspecific variation. Here we use a computer-vision pipeline to quantify threshold-based darkness metrics from ~75,000 iNaturalist images, representing 159 species. We also introduce new methods to account for lighting bias, key for best use of field images. Focusing on the conterminous United States, we test whether temperature, solar radiation, and humidity interact with phenology to shape melanism within and between species. We find phenology strongly mediates temperature effects: the darkest individuals are among the earliest fliers in the coldest climates. We also find support for a solar-radiation component of TMH and a nonlinear humidity–melanism relationship consistent with Gloger’s rule. Our results demonstrate that dragonfly body coloration reflects multiple interacting ecological pressures. We also provide scalable tools and methods broadly applicable in studies of color biology.",
+      "doi": "10.1038/s42003-026-11249-x",
+      "authors": [
+        "Jacob H. Idec",
+        "Seth Bybee",
+        "Jessica L. Ware",
+        "John Abbott",
+        "Vincent J. Kalkman",
+        "Robert Guralnick"
+      ],
+      "year": 2026,
+      "journal": "Communications Biology",
+      "openalex_id": "W7128444067",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7128444067",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 62%: matched 5/10 key interest terms (united states, united, species, drivers, states)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Insect coloration evolves under multiple selective pressures, and in dragonflies (Odonata: Anisoptera) body color likely plays roles in visual signaling and thermoregulation.",
+      "added": true
+    },
+    {
+      "title": "Forest persistence after repeated wildfire is compromised by first-entry moderate-severity fire",
+      "abstract": "In dry conifer forests of the western US, it is well documented that low-severity fire acts as a stabilizing mechanism and promotes forest persistence even after repeated burning, and that high-severity fire acts as a destabilizing mechanism and threatens forest resilience and persistence. Between these two endpoints, does moderate severity fire promote or degrade forest resilience to subsequent fire? In this study, we measured canopy cover in twice-burned sites in dry conifer forest across four study areas spanning a broad climatic and spatial gradient across the western US. We then modelled forest persistence in these twice-burned sites as a function of the severity of the initial wildfire, as measured by the satellite-derived composite burn index (CBI). Forest persistence after two wildfires declined sharply with increasing severity of the first fire. The first-fire CBI at which dry conifer forests were equally likely to persist or transition to non-forest conditions was 1.36, near the lower end of the moderate-severity range. The probability of forest persistence was 0.73 following low-severity fire, 0.37 following moderate-severity fire, and 0.15 following high-severity fire. Using the CBI threshold of 1.36, we estimate that approximately 16,000 km² of dry conifer forest in the western US transitioned to non-forest conditions following repeated burning between 1985 and 2023, with an additional 34,500 km² predisposed to such a transition if reburned. As fire activity and severity continue to increase in the western US under a warmer and more arid climate, dry conifer forests will be increasingly threatened by destabilizing fire unless proactive prefire and postfire management activities are widely implemented.",
+      "doi": "10.1016/j.foreco.2026.124474",
+      "authors": [
+        "Sean A. Parks",
+        "Jonathan D. Coop",
+        "Michelle Coppoletta",
+        "Zachary L. Steel",
+        "Camille S. Stevens‐Rumann"
+      ],
+      "year": 2026,
+      "journal": "Forest Ecology and Management",
+      "openalex_id": "W7243573190",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243573190",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 56%: matched 4/10 key interest terms (wildfires, burning, fire, wildfire); capped: no US geography terms",
+      "tags": [
+        "wildfires",
+        "burning",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "In dry conifer forests of the western US, it is well documented that low-severity fire acts as a stabilizing mechanism and promotes forest persistence even after repeated burning, and that high-severity fire acts as a destabilizing mechanism and threatens forest resilience and persistence.",
+      "added": false
+    },
+    {
+      "title": "Quantifying the impacts of improved urban representation in kilometer-scale E3SM Regionally Refined Models and implications for energy generation",
+      "abstract": "Urban lower-boundary data are often much coarser than kilometer-scale atmospheric grids. We incorporated U-Surf, a global 1 km urban dataset, into the E3SM land model and compared paired summer 2023 SCREAMv0--ELM simulations over California at 3.25 km and 800 m. U-Surf increases the extent and heterogeneity of modeled urban land, alters surface heat storage, radiation, and evaporation, and produces warmer near-surface air and weaker hub-height wind speed. Temperature evaluation against the 1 km U-HAT product and independent stations shows regional dependence: warming reduces the San Francisco cold bias but tends to increase error where the control simulation is already warm. Modeled wind-generation potential, expressed as capacity factor, decreases most where a substantial urban-data change overlaps a strong background wind resource. Near Los Angeles, the largest reduction occurs in terrain-channeled flow through Lancaster--Palmdale and is accompanied by a deeper, more turbulent boundary layer. Responses in solar-generation potential are smaller but extend widely into rural areas. Their spatial patterns closely follow top-of-atmosphere shortwave cloud radiative forcing, with low-cloud changes most relevant near the coast and middle-cloud changes inland. Radiation evaluation against CIMIS and NSRDB further identifies cloudy conditions and insufficient cloud-radiative attenuation as the main sources of shortwave error. The two resolutions yield the same first-order pathways, while 800 m resolves sharper urban--terrain contrasts. These results show that realistic urban data can alter kilometer-scale meteorology and renewable-energy potential through interactions with background climate, terrain, and clouds.",
+      "doi": "10.22541/essoar.15013393/v1",
+      "authors": [
+        "Jishi Zhang",
+        "Qi Tang",
+        "Yunyan Zhang",
+        "Yifan Cheng",
+        "Lei Zhao",
+        "Yiwen Zhang",
+        "Pratapaditya Ghosh",
+        "Erwan Monier",
+        "Peter Bogenschutz"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7242585882",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242585882",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 1/10 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Urban lower-boundary data are often much coarser than kilometer-scale atmospheric grids. We incorporated U-Surf, a global 1 km urban dataset, into the E3SM land model and compared paired summer 2023 SCREAMv0--ELM simulations over California at 3.25 km and 800 m.",
+      "added": false
+    },
+    {
+      "title": "From Random to Spatial Validation: An Explainable GeoAI Framework for Wildfire Susceptibility Mapping",
+      "abstract": "Random validation can overstate how well a wildfire susceptibility model ranks new areas when neighboring cells appear in both training and test sets. We compared random and spatial validation for Missouri using 7229 grid cells at 5 km resolution. Of 11,434 eligible wildfire reports during 2021–2025, 11,369 fell within the grid and occupied 2988 cells (41.3%). We modeled whether a cell contained at least one report using Random Forest (RF) and XGBoost with terrain, vegetation, climate, fuel, population, and accessibility predictors. With identical RF settings, mean ROC-AUC declined from 0.768 under random validation to 0.673 when 50 km blocks were withheld. Random-cell ROC-AUC was higher in all 100 repeat partitions. Across five nested folds of geographically interleaved blocks, mean ROC-AUC was 0.699 for an RF using only cell coordinates, 0.662 for the full RF, 0.647 for XGBoost, and 0.646 for ridge logistic regression. When each ecoregion was withheld with a 50 km buffer, full RF ROC-AUC ranged from 0.518 to 0.579 within the six regions. SHAP analysis of the full RF identified population, vegetation greenness, canopy cover, precipitation, and distance to roads among the leading predictors. In every outer test fold, a larger proportion of Very High than Very Low cells contained a wildfire report. Because High and Very High changed order across spatial folds, Missouri Department of Conservation staff and county emergency managers could consider the two classes together when selecting landscapes for field review. Local incident histories and fuel conditions can then guide individual site visits.",
+      "doi": "10.3390/rs18234197",
+      "authors": [
+        "Mehdi Javid",
+        "Reda M. Amer"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing",
+      "openalex_id": "W7242590670",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242590670",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 1/10 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Random validation can overstate how well a wildfire susceptibility model ranks new areas when neighboring cells appear in both training and test sets. We compared random and spatial validation for Missouri using 7229 grid cells at 5 km resolution.",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: BioProWRAP (Region of Eastern Macedonia & Thrace)",
+      "abstract": "BioProWRAP: Biodiversity Protection through Wildfire Risk Associated Planning. Deliverable reports of the BioProWRAP project, implemented by Region of Eastern Macedonia & Thrace within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the BioProWRAP project.",
+      "doi": "10.5281/zenodo.24840414",
+      "authors": [
+        "Region of Eastern Macedonia & Thrace"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242578942",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242578942",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/10 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "BioProWRAP: Biodiversity Protection through Wildfire Risk Associated Planning. Deliverable reports of the BioProWRAP project, implemented by Region of Eastern Macedonia & Thrace within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "Hydrometric Blind Spots and Hydroclimatic Volatility in Central Arizona Canyons and Arroyos",
+      "abstract": "Steep mountain canyons and incised ephemeral washes (arroyos) in the semiarid American Southwest swing between multi-year megadrought baseflow stress and destructive flash floods, yet continuous stage monitoring in upper reaches remains sparse or masked by downstream dams and valley-margin rain gauges. We developed programmatic cloud-archive pipelines and hydraulic screening models to audit multi-decadal public records across two central Arizona corridors: Queen Creek Canyon (U.S. Geological Survey Station 09478500 below Whitlow Ranch Dam; 373.0 km², >848,000 15-minute flow records across water years [WY] 2003–2026 and peaks since 1917) and Lost Dog Wash (Flood Control District of Maricopa County ALERT Station 58800 in Scottsdale; 12.6 km², 36 water years of rain records). Along Queen Creek, annual runoff varied 42.5-fold (0.53–22.47 hm³ [429–18,216 acre-ft]; whiplash |ΔZ| up to 3.67), while Lyne–Hollick baseflow (mean 1.30 hm³ yr⁻¹ [1,051 acre-ft yr⁻¹]; mean BFI = 39.5%) buffered riparian habitat through droughts of up to 355 days yr⁻¹ below 0.028 m³ s⁻¹ (1.0 ft³ s⁻¹). Unregulated pre-dam peaks (1,215 m³ s⁻¹ [42,900 ft³ s⁻¹]) exceeded post-dam peaks (33.7 m³ s⁻¹ [1,190 ft³ s⁻¹]) by 36.1-fold, masking upstream canyon floods such as the November 1, 2026 Boyce Thompson Arboretum overflow (66.5 mm rain). At Lost Dog Wash (N = 34, mean 194.3 mm), records showed high whiplash (|ΔZ| = 1.17 σ), a 127.5-fold monsoon reversal (WY 2020–2021), and all four largest 15-minute bursts (21.1–27.9 mm; modeled canyon peaks ~130–174 m³ s⁻¹) between 2018 and 2025. Closing these blind spots requires adaptable, non-intrusive sensors for rugged terrain.",
+      "doi": "10.31223/x5z22j",
+      "authors": [
+        "Michael Casteel"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7244251461",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7244251461",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/10 key interest terms",
+      "tags": [],
+      "summary": "Steep mountain canyons and incised ephemeral washes (arroyos) in the semiarid American Southwest swing between multi-year megadrought baseflow stress and destructive flash floods, yet continuous stage monitoring in upper reaches remains sparse or masked by downstream dams and valley-margin rain gauges.",
+      "added": false
+    },
+    {
+      "title": "Km-scale weather forecasts in regions with little to no data",
+      "abstract": "Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill and computational cost of regional weather forecasts, but ML training requires km-scale (re-)analysis datasets that are unavailable across much of the world. So, km-scale emulators only exist in a few regions. We propose a km-scale emulator that can generalize outside of its training region. In a \"zero-shot\" setting the emulator has never seen the test regions during training and can simulate mesoscale atmospheric phenomena, match a weather model's (HRRRv1) mean surface forecasting skill, and resolve mountain winds better than most global ML weather emulators (represented by ERA5). In a \"few-shot\" setting in which limited km-scale reanalysis data over the test regions is available, we show that pretraining on other regions can reduce data requirements by up to 97% in comparison to training a region-specific emulator from scratch. We achieved these results by pretraining our emulator, Prithvi-WxCv2, on randomly sampled tiles from km-scale WRF data in North and South America, replacing lat-lon encodings with boundary forcings, and introducing a hemisphere flip augmentation. Our results demonstrate that emulators can learn internal representations of atmospheric dynamics that generalize to a new region -- even across hemispheres -- taking a step towards km-scale forecasts anywhere in the world.",
+      "doi": null,
+      "authors": [
+        "Björn Lütjens",
+        "Paolo Giani",
+        "Campbell D Watson",
+        "Sujit Roy",
+        "Johannes Jakubik",
+        "Ildar Khabibrakhamanov",
+        "Juan Bernabé-Moreno",
+        "Rahul Ramachandran",
+        "Johannes Schmude"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7247341237",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247341237",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/10 key interest terms",
+      "tags": [],
+      "summary": "Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill and computational cost of regional weather forecasts, but ML training requires km-scale (re-)analysis datasets that are una…",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: C-RAKUN (Municipality of Kula Norinska)",
+      "abstract": "C-RAKUN: Climate Risk Assessment and Adaptation Strategies for Kula Norinska Municipality in Neretva Delta, Croatia. Deliverable reports of the C-RAKUN project, implemented by Municipality of Kula Norinska within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the C-RAKUN project.",
+      "doi": "10.5281/zenodo.24838492",
+      "authors": [
+        "Municipality of Kula Norinska"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242614106",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242614106",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/10 key interest terms",
+      "tags": [],
+      "summary": "C-RAKUN: Climate Risk Assessment and Adaptation Strategies for Kula Norinska Municipality in Neretva Delta, Croatia. Deliverable reports of the C-RAKUN project, implemented by Municipality of Kula Norinska within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "From high-resolution air pollution to community health and mitigation prioritization: A source-to-health framework using mobile monitoring data",
+      "abstract": "Mobile monitoring has been increasingly used for high-resolution air pollution exposure mapping, yet few studies have translated these measurements into quantitative health impacts and source-specific mitigation benefits. This study develops an integrated source-to-health decision-support framework linking exposure assessment, health risk assessment, source apportionment, and quantitative evaluation of mitigation strategies. The framework was demonstrated using a one-year multipollutant mobile monitoring campaign across 70 census tracts in Westchester County, New York. The median temporally weighted annual average PM2.5 and NO2 concentrations were 6.8 μg/m3 (range: 5.8-8.2 μg/m3) and 9.6 ppb (range: 5.5-15.3 ppb). Health risk assessment further estimated 71.0 and 46.9 attributable all-cause deaths per 100,000 adults, respectively. To reduce this burden, we identified sources through non-negative matrix factorization, with traffic contributing 25%-55% of PM2.5 and 60%-90% of NO2 exposure. Health benefits were evaluated for two traffic-related mitigation strategies, including vehicle electrification and low emission zones. Targeting diesel vehicles yielded substantially greater health benefits than gasoline vehicles. A 20% replacement of diesel vehicles was estimated to prevent 3.4 PM2.5-related and 5.0 NO2-related deaths per 100,000, yielding 4.8% and 10.7% reduction in the attributable mortality burden, respectively. This proposed framework provides a transferable approach for prioritizing mitigation strategies and advancing air quality management.",
+      "doi": "10.64898/2026.12.02.26369515",
+      "authors": [
+        "Ningrui Liu",
+        "Timothy V. Larson",
+        "Edmund Seto",
+        "Elena Austin",
+        "Raya Salter",
+        "Max Shron",
+        "Magali N. Blanco"
+      ],
+      "year": 2026,
+      "journal": "medRxiv",
+      "openalex_id": "W7246970837",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7246970837",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/10 key interest terms",
+      "tags": [],
+      "summary": "Mobile monitoring has been increasingly used for high-resolution air pollution exposure mapping, yet few studies have translated these measurements into quantitative health impacts and source-specific mitigation benefits.",
+      "added": false
+    },
+    {
+      "title": "A Systems Approach to Understanding Household Protective Action Decision-Making: Insights from the 2023 East Palestine, Ohio Disaster",
+      "abstract": "Industrial disasters pose complex challenges to infrastructure, emergency management, and community recovery. For example, the 2023 train derailment, chemical spill, and fires in East Palestine, Ohio released toxic compounds, contaminating air, water, and soil in surrounding communities. As the disaster unfolded, crucial questions went unanswered about contamination and the actions households needed to take to stay safe. Understanding how residents perceive and respond to such uncertainty is critical for improving response efforts, yet little is known about how systemic barriers to information and resource access arise and impact household protective actions in industrial disasters. To fill this gap, we applied a systems-thinking approach, conducting and qualitatively analyzing 53 semi-structured interviews with residents impacted by the East Palestine disaster to understand their experiences, perceptions, and protective action decision-making. We developed cognitive systems maps to identify barriers to information and resource access that shaped protective action response. We found that sampling and testing issues were a prevalent driver of disaster response concerns, revealing gaps in hazard identification. While nearly all interviewees reported taking some form of protective action, many did so without official guidance. The systems-thinking approach also revealed an emergent form of information seeking and processing through which community members organized to fill gaps in the official response and coordinate collective action. Results from this study point to the need for evidence-based in-home sampling and testing standards, more effective and inclusive risk communication and warning strategies, and support for community-driven organizations.",
+      "doi": "10.1016/j.ijdrr.2026.106611",
+      "authors": [
+        "Joseph Toland",
+        "Bennett Smith",
+        "Andrew J. Whelton",
+        "Lauryn A. Spearing"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Disaster Risk Reduction",
+      "openalex_id": "W7243453784",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243453784",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/10 key interest terms",
+      "tags": [],
+      "summary": "Industrial disasters pose complex challenges to infrastructure, emergency management, and community recovery. For example, the 2023 train derailment, chemical spill, and fires in East Palestine, Ohio released toxic compounds, contaminating air, water, and soil in surrounding communities.",
+      "added": false
+    }
+  ]
+}
