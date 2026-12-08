@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-08",
+  "statistics": {
+    "fetched": 82,
+    "duplicates_removed": 71,
+    "evaluated": 11,
+    "added": 0,
+    "ignored": 11,
+    "average_score": 2.0
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Sub-seasonal wet-dry transitions mark global wildfire hotspots",
+      "abstract": "Climate change is expected to intensify sub-seasonal wet–dry transitions (WDTs), with uncertain wildfire implications. Here, we assess WDT-associated burned area and wildland–urban interface (WUI) exposure using nonlinear association analyses. We find that burned area is associated with WDTs (median strength: 0.86; p < 0.05), while after adjustment for location and season, wildfire occurrence probability is 12% higher under WDT conditions. We find links that extend from Africa and South America for shorter WDTs to North America, Asia, and Oceania for longer WDTs. During 2001–2021, burned area and WDT intensity, duration, and transition time showed spatially coherent, field-significant positive trends. Trend-derived intensity and transition-time changes equaled 35.2% and 34.3% of their respective period means. Burned-area increases are concentrated in southeastern South America, eastern Southern Africa, Central Africa, Southeast Asia, and northern Australia, with burned area being larger in shrublands, savannas, and grasslands than in forests or croplands. WDT intensity contributes most in moderately productive, fuel-limited landscapes. Intermix WUIs show higher exposure and steeper increases than interface WUIs, particularly in Africa and Asia. These findings highlight WDTs as potential hydroclimatic precursors, suggesting that wildfire assessments that account for interacting hazards are essential.",
+      "doi": "10.1038/s41467-026-80375-1",
+      "authors": [
+        "Kunlong He",
+        "Dongmei Zhao",
+        "Kunlong He",
+        "John T. Abatzoglou",
+        "Chunyu Dong",
+        "Amir AghaKouchak",
+        "Chong-Yu Xu",
+        "Qiuhua Liang",
+        "Huili Chen",
+        "Xuezhi Tan",
+        "Luca Brocca",
+        "Jun Xia",
+        "Cong Yin",
+        "Vijay Pal Singh",
+        "Glen M. Sproul Dit MacDonald"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7247573248",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247573248",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 38%: matched 8/23 key interest terms (urban, urban interface, wildland urban, wildfire occurrence, interface)",
+      "tags": [
+        "urban interface",
+        "wildland urban",
+        "wildfire occurrence"
+      ],
+      "summary": "Climate change is expected to intensify sub-seasonal wet–dry transitions (WDTs), with uncertain wildfire implications. Here, we assess WDT-associated burned area and wildland–urban interface (WUI) exposure using nonlinear association analyses.",
+      "added": false
+    },
+    {
+      "title": "Assessing native mammal responses to prescribed low-intensity fire in a high-rainfall savanna of northern Australia using multiple data types and analytical approaches",
+      "abstract": "Context Prescribed early dry-season (EDS) burning is widely used for savanna management in northern Australia, yet its effects on biodiversity remain debated. Aims We investigated how longer-term fire frequency and a single prescribed EDS burn influenced native mammal populations in a northern Australian savanna. Methods Sixteen sites spanning contrasting fire histories were established on the Tiwi Islands, with a before–after control–impact design comparing experimentally burnt and unburnt sites. Camera trapping and live trapping were used to investigate abundance and density of three native mammals: the black-footed tree-rat (Mesembriomys gouldii melvillensis), northern brushtail possum (Trichosurus vulpecula arnhemensis) and northern brown bandicoot (Isoodon macrourus). Key results Long-term fire frequency was a stronger determinant of mammal abundance than a low-intensity prescribed burn. Tree-rats were more abundant at sites with low fire frequency, whereas possums and bandicoots were more abundant at sites with high fire frequency. Short-term post-fire responses were subtle and species-specific, with different data types and analytical approaches yielding complementary insights. Live trapping data indicated that bandicoot abundance temporarily declined at burnt sites 6 weeks post-fire but recovered within a year. No short-term changes were detected for possums or tree-rats. Conclusions Low-intensity EDS burns had negligible short-term effects on these mammal populations, whereas longer-term fire history was strongly but differently, associated with species abundance. Implications Maintaining spatial heterogeneity in fire frequency through low-intensity prescribed burning could aid mammal conservation on the Tiwi Islands. Although caution is required when extrapolating our findings elsewhere, species-specific investigation of fire responses provides a transferable framework for spatially tailored fire management.",
+      "doi": "10.1071/pc26098",
+      "authors": [
+        "Georgina Neave",
+        "Alexander R. Carey",
+        "Teigan Cremona",
+        "Sam C. Banks",
+        "Geoffrey J. Cary",
+        "Brett P. Murphy",
+        "Toby Barton",
+        "Tiwi Land Rangers",
+        "Hugh F. Davies"
+      ],
+      "year": 2026,
+      "journal": "Pacific Conservation Biology",
+      "openalex_id": "W7247206030",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247206030",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 27%: matched 5/23 key interest terms (prescribed, prescribed burning, burning, species, fire)",
+      "tags": [
+        "prescribed burning",
+        "fire"
+      ],
+      "summary": "Context Prescribed early dry-season (EDS) burning is widely used for savanna management in northern Australia, yet its effects on biodiversity remain debated. Aims We investigated how longer-term fire frequency and a single prescribed EDS burn influenced native mammal populations in a northern Australian savanna.",
+      "added": false
+    },
+    {
+      "title": "Stand age influences burn severity in subboreal forest plantations",
+      "abstract": "With record‐setting wildfire seasons commonplace and a rapidly warming climate, increasing the resistance of forests to wildfire is becoming a critical management issue in western Canada. We analyzed patterns of burn severity in harvested subboreal mixed‐conifer forests from six large wildfires (~280,000 hectares) that burned in 2018. These wildfires occurred under a regionally severe wildfire year in British Columbia. Plantations established after timber harvest varied in age (0–51 years), size (2–300 hectares), and site characteristics (elevation, aspect, slope) but were similar in tree species planted following harvest. We estimated the influence of silvicultural history, stand structure, topography, previous wildfire, climate, fuel moisture, fire behavior, and fire weather on burn severity (represented by the differenced normalized burn ratio, dNBR) in plantations located within wildfire perimeters. Despite extreme (90th percentile and above) fire weather, the six wildfires burned heterogeneously through managed and unmanaged forests, creating mosaics of live and dead trees in variably sized patches. We found that conifer plantations experienced the full range of burn severities (unburned, low, moderate, and high). Burn severity classification error for the random forest analysis ranged from 20% to 40% across the six wildfires. The most important legacy of the establishment of a conifer plantation following forest harvest on subsequent burn severity is the age of the plantation at the time of fire. This response was variable across the six fires, but generally nonlinear, with temporary increases (in plantations <15 years old) and decreases (in plantations 20–40 years old) in burn severity over time. After stand age and structure, other important predictors of burn severity in plantations included spatial autocorrelation, fire spread rate, fuel moisture, climate, topography, fire behavior, fire weather, and silviculture practices (e.g., broadcast burning, spacing, brushing). Overall, this study suggests that subboreal forests that have been managed for timber can reduce fire impacts during extreme fire years, but this effect is age dependent. We also found evidence that silviculture practices that impact ground fuels, ladder fuels, and stand density can contribute to this temporary increase in resistance of managed stands to subsequent fire.",
+      "doi": "10.1002/ecs2.70875",
+      "authors": [
+        "Alana J. Clason",
+        "Kira M. Hoffman",
+        "Ingrid Farnell",
+        "Sam Coggins",
+        "Philip J. Burton"
+      ],
+      "year": 2026,
+      "journal": "Ecosphere",
+      "openalex_id": "W7246833209",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7246833209",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 25%: matched 7/23 key interest terms (large wildfires, burning, large, wildfires, species)",
+      "tags": [
+        "large wildfires",
+        "burning"
+      ],
+      "summary": "With record‐setting wildfire seasons commonplace and a rapidly warming climate, increasing the resistance of forests to wildfire is becoming a critical management issue in western Canada.",
+      "added": false
+    },
+    {
+      "title": "Strategic monitoring of post-wildfire water-quality: a prototype regional observation network",
+      "abstract": "Post-wildfire water-quality responses remain difficult to predict because of limited pre-wildfire data, inconsistent sampling designs, and the storm-driven nature of constituent transport. To address these challenges, the U. S. Geological Survey (USGS) established a coordinated monitoring network spanning 12 burned watersheds in six ecoregions across the western United States. We created a standardized set of field and monitoring protocols based on USGS methods, standardized laboratory analyses, high-frequency in-stream sensors, and targeted storm and routine sampling. We used these protocols to develop a harmonized dataset that supports cross-site comparison of post-wildfire hydrologic and water-quality dynamics. Lessons learned from this effort emphasize that continuous sensors and frequent storm-focused sampling are critical for quantifying post-wildfire mobilization of sediment and water-quality constituents. Collectively, the results demonstrated that coordinated, process-focused monitoring is essential for capturing short-duration constituent pulses and understanding how wildfire interacts with intrinsic watershed properties to influence water-quality conditions. This approach provides a foundation for advancing and supporting post-wildfire water-quality assessments, modeling, and management of regions increasingly affected by wildfires.",
+      "doi": "10.3389/frwa.2026.1944288",
+      "authors": [
+        "Cara L. Peterman",
+        "Sheila F. Murphy",
+        "Gregory D. Clark",
+        "Garrett A. Akie",
+        "Charles N. Alpers",
+        "Johanna M. Blake",
+        "Sarah M. Elliott",
+        "Zachary C. Johnson",
+        "Benjamin S. Linhoff",
+        "Richard Blaine McCleskey",
+        "Rachel R. Sleeter",
+        "Sharon L. Qi",
+        "Sean E. Payne",
+        "Brian A. Ebel"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Water",
+      "openalex_id": "W7247794617",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247794617",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 24%: matched 5/23 key interest terms (united, united states, states, wildfires, wildfire)",
+      "tags": [
+        "united states",
+        "wildfires",
+        "wildfire"
+      ],
+      "summary": "Post-wildfire water-quality responses remain difficult to predict because of limited pre-wildfire data, inconsistent sampling designs, and the storm-driven nature of constituent transport. To address these challenges, the U. S.",
+      "added": false
+    },
+    {
+      "title": "Final Wildfire Size from Pre-Ignition Conditions: Temporally Evaluated Multi-Threshold and Ordinal Models for a 22-Year Mediterranean Incident Archive",
+      "abstract": "Final wildfire size prediction can support initial attack resource decisions, provided predictors precede ignition, evaluation is chronological, and ordered size thresholds remain coherent. We analyzed 1898 fires recorded in Mersin, Türkiye, a Pinus brutia-dominated Mediterranean region, during 2004–2025 under full suppression. Pre-ignition predictors combined hourly NASA POWER reanalysis weather, previous-day summaries, antecedent precipitation, forest stand type and concurrent incident load. Models were developed using nested expanding-window folds in 2004–2020 and evaluated on 471 incidents from 2021–2025. Prespecified L2-penalized logistic regression achieved precision–recall areas under the curve of 0.378/0.167/0.234 and receiver operating characteristic areas of 0.706/0.784/0.861 at ≥1/≥5/≥10 ha thresholds, against prevalences of 15.7%, 4.5% and 3.6%. Retrospective same-day weather gave no clear improvement; the hourly block after ignition raised ≥1 ha PR-AUC slightly. Fire Weather Index components and first intervention time added no detectable discrimination, whereas terrain improved ≥10 ha discrimination in the georeferenced subset. With matched L2 regularization, nested threshold models and a proportional odds model performed similarly. A severity threshold fixed on development data flagged 22.1% of evaluation incidents and captured 12 of 17 fires ≥10 ha (95% interval 44–90%), including all eight fires ≥500 ha. These results establish the predictive information in pre-ignition conditions and translate rankings into review workload. Reanalysis inputs delayed by three days lost most of the weather signal, so operational implementation requires station observations or forecast analyses and prospective evaluation.",
+      "doi": "10.3390/atmos17121205",
+      "authors": [
+        "Ali Akdağlı",
+        "Gökhan Yüksek",
+        "Timur Lale",
+        "Serdar Ekinci",
+        "Cebrail Turkeri",
+        "Erdal Akin",
+        "Ali Yıldız"
+      ],
+      "year": 2026,
+      "journal": "Atmosphere",
+      "openalex_id": "W7247764339",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247764339",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 3/23 key interest terms (ignition, wildfire, fire)",
+      "tags": [
+        "ignition",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Final wildfire size prediction can support initial attack resource decisions, provided predictors precede ignition, evaluation is chronological, and ordered size thresholds remain coherent.",
+      "added": false
+    },
+    {
+      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+      "abstract": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due to cost and logistical constraints. Satellite-only approaches, in contrast, have more frequent revisits. However, it has coarser resolution and requires rigorous data cleaning, bias correction, and spatial alignment. Recent advances in remote sensing foundation models, such as Google's AlphaEarth Foundations (AEF), have generated dense multimodal embeddings that can mitigate this gap by accounting for heterogeneous data from various sources, but their effectiveness in discriminating tree species or genus remains unexplored. We benchmark AEF embeddings on NEON field inventories from several ecologically diverse U.S. sites, probing (i) cross-site consistency of species-specific embeddings, (ii) the effect of different classifier heads, (iii) performance relative to conventional multi-sensor satellite inputs, (iv) the usefulness of AEF alone for site-specific genus classification, (v) the benefit of adding tree-structure information, (vi) the effect of higher-spatial-purity pure-pixel subsets, (vii) transferability from GBIF occurrence records, and (viii) the effect of restricting the prediction set using prior information on locally occurring taxa. The results show that AEF embeddings provide useful species or genus information when labels are sufficient locally. We show that AEF embeddings outperform traditional multisensor baselines and adding supplementary structural information or finer-resolution pixel selections only adds a modest improvement. However, transferring this information to large scale regions requires substantially better spatial and temporal sampling.",
+      "doi": "10.48550/arxiv.2612.07850",
+      "authors": [
+        "Patrick Nicholas Hadinata",
+        "Zachary Crennen",
+        "Rodman Linn",
+        "Adam Lee Atchley",
+        "Ertuǧrul Taciroğlu"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7247589751",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247589751",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 4/23 key interest terms (large, occurrence, species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due…",
+      "added": false
+    },
+    {
+      "title": "Hierarchical patterns of habitat use by a nocturnal aerial insectivore revealed through passive acoustic monitoring",
+      "abstract": "Understanding species–habitat relationships is fundamental to biodiversity conservation. Such knowledge can facilitate using biodiversity to assess the condition of an ecosystem and as a guide for ecosystem restoration. We quantify hierarchical patterns of habitat use by a data deficient avian aerial insectivore, the Common Poorwill, to understand its ecology and promote its conservation. By doing so, we also reveal its potential to inform forest management. We collected audio recordings from 327 locations within managed forests of northeastern Oregon, U.S.A. using a nested sampling design. We processed recordings using BirdNETv2.4 and generated detection/non-detection data using a novel mixed modeling approach. We quantified habitat use at local and landscape scales using Bayesian multi-scale occupancy models, created a species distribution map, and related occurrence to an emergent property of forests, predicted fire severity. The proportion of stations occupied was estimated to be 0.30 [95% CI: 0.29, 0.31]. Landscape-scale occupancy increased with Ponderosa Pine and decreased with Lodgepole Pine and Douglas-fir basal area. Local occupancy was negatively related to Western Larch basal area. Lastly, Common Poorwill occurrence was negatively related to predicted fire severity. We introduce a novel approach to validating species detections that provides considerable gains in classifier performance. We also demonstrate how passive acoustic monitoring and multi-scale models can reveal hierarchical species-habitat relationships and fill important knowledge gaps for data deficient species. Lastly, our study identifies how current restoration efforts could influence Common Poorwill habitat and demonstrates how biodiversity can be used to understand emergent properties of forested landscapes.",
+      "doi": "10.1016/j.gecco.2026.e04557",
+      "authors": [
+        "Ben J. Vernasco",
+        "Adam Duarte",
+        "Maille Moynahan",
+        "Jamie Ratliff"
+      ],
+      "year": 2026,
+      "journal": "Global Ecology and Conservation",
+      "openalex_id": "W7247677507",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247677507",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 4/23 key interest terms (ecology, occurrence, species, fire)",
+      "tags": [
+        "ecology",
+        "fire"
+      ],
+      "summary": "Understanding species–habitat relationships is fundamental to biodiversity conservation. Such knowledge can facilitate using biodiversity to assess the condition of an ecosystem and as a guide for ecosystem restoration.",
+      "added": false
+    },
+    {
+      "title": "California's threatened, endangered, and rare plants: a systematic threat assessment",
+      "abstract": "Plant declines and extinctions are difficult to detect and often underestimated, yet plants form the foundation on which all other terrestrial biodiversity depends. California's threatened, endangered, and rare (TER) plant taxa are critical conservation priorities: the state harbors more than 6500 native vascular plant taxa and faces mounting anthropogenic pressure from climate change, land-use change, and shifting disturbance regimes. Despite rich floristic databases, no synthesis has evaluated the full suite of threats facing California's listed plants or how those threats vary across life forms, habitat types, or space. We compiled threat data for 290 TER plant taxa using the IUCN Threats Classification Scheme. Most TER taxa (84%) are impacted by at least five distinct threats, highlighting that extinction risk is rarely driven by a single stressor. The most prevalent threats are invasive and other problematic species (84% of taxa), human intrusion and disturbance (82%), transportation and service corridors (71%), and residential and commercial development (70%), reflecting pressure from recreation and California's history of rapid urbanization and expansive system of highways. Threat profiles vary markedly across the state's ten Jepson ecoregions, with desert systems showing the highest proportional impacts from human disturbance, especially recreation and off-road vehicles. Although climate change is listed as a potential or documented threat for 61% of taxa, only ~6.5% have documented climate impacts in the federal, state, and online databases we reviewed. Our findings highlight the urgency of multi-threat conservation strategies and the need to better integrate climate vulnerability into plant species assessments and recovery planning across California and other plant diversity hotspots facing similar threats.",
+      "doi": "10.1016/j.biocon.2026.112217",
+      "authors": [
+        "Miranda Brooke Rose",
+        "Janet Franklin",
+        "Georgina Thomas",
+        "Gabrielle Shen",
+        "Victoria J. Mendez",
+        "Jennifer V. Nguyen",
+        "Catherine Shannon",
+        "Kendall Groninger",
+        "Acadia Engelman",
+        "Alexandra D. Syphard",
+        "Helen M. Regan"
+      ],
+      "year": 2026,
+      "journal": "Biological Conservation",
+      "openalex_id": "W7247249621",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247249621",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 3/23 key interest terms (regimes, invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Plant declines and extinctions are difficult to detect and often underestimated, yet plants form the foundation on which all other terrestrial biodiversity depends.",
+      "added": false
+    },
+    {
+      "title": "Climate Change-Related Hazard Vulnerability Assessment: Borough of Butler",
+      "abstract": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026. As of 2021, the MLUL requires municipalities to include a CCRHVA in the land use plan element of their Master Plans to incorporate the current and future climate change risks into municipal planning efforts. Each CCRHVA analyzes community exposure to heat, storms (extreme precipitation and wind), drought, flooding, and wildfire, as well as vulnerability of developable land, facilities and infrastructure, land uses, community assets, housing, and people. This hazard analysis was cross walked with each municipality’s Master Plan elements and other local plans such as Hazard Mitigation and Emergency Management to identify potential strategies to increase resilience. The CCRHVAs are intended to help municipalities identify land use and zoning approaches to increase resilience to climate change impacts.",
+      "doi": "10.7282/00000717",
+      "authors": [
+        "Miriam Salerno",
+        "Fatima Oliva",
+        "Pritpal Bamhrah",
+        "Vanessa D Tropiano",
+        "Shravani Kallur",
+        "Jonathan Delura",
+        "Lucas Marxen",
+        "New Jersey Climate Change Resource Center"
+      ],
+      "year": 2026,
+      "journal": "Rutgers University Community Repository (Rutgers University)",
+      "openalex_id": "W7242097750",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242097750",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/23 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026.",
+      "added": false
+    },
+    {
+      "title": "Terpenoids and NO x drive the composition of low volatility organic compounds in the agricultural Southern Great Plains",
+      "abstract": "The composition of low volatility organic compounds in the agricultural Southern Great Plains is determined by emissions of volatile terpenoid precursors and atmospheric oxidation mechanisms influenced by elevated NO x.",
+      "doi": "10.1039/d6ea00151c",
+      "authors": [
+        "Daniel John Katz",
+        "Bri Dobson",
+        "Mitchell W. Alton",
+        "Harald J. Stark",
+        "Doug (author) Worsnop",
+        "Manjula R. Canagaratna",
+        "Eleanor Browne"
+      ],
+      "year": 2027,
+      "journal": "Environmental Science Atmospheres",
+      "openalex_id": "W7240027243",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240027243",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/23 key interest terms",
+      "tags": [],
+      "summary": "The composition of low volatility organic compounds in the agricultural Southern Great Plains is determined by emissions of volatile terpenoid precursors and atmospheric oxidation mechanisms influenced by elevated NO x.",
+      "added": false
+    },
+    {
+      "title": "Extreme weather and climate policies in Canadian sport: a systematic policy review and call to action",
+      "abstract": "As climate change worsens, Canadian sport organisations are facing an increased likelihood of disruptions, damage and harm from extreme weather events. The purpose of this study is to examine the extent to which sport organisations are prepared to navigate extreme weather and its sequelae by analysing the diffusion of climate and weather policies within the Canadian sport system. A search was conducted to find climate and weather-related policies for national sport organisations in Canada, the sport organisations they govern (i.e. provincial/territorial sport organisations) and the sport organisations that govern them (i.e. international sport federations). After searching publicly available platforms (websites and published documents) of 766 sport organisations across 54 different sports, 387 climate and weather-related policies were retained and analysed, covering air quality, heat, cold, lightning/thunder, rain, temperature (general), weather (general) and other hazards. The main finding is that major policy gaps exist: nearly 75% of the organisations included in this study did not have any climate or weather policies. Content analysis revealed that heat policies are the most common, though the level of specificity in the policies varied considerably with most lacking specific recommendations or actions. Dedicated parasport organisations had no policies, the sport of Equestrian had the most comprehensive weather policies, and the vast majority of weather policies provided recommendations, rather than firm directives on what to do in the case of extreme weather, leaving many organisations vulnerable to climate change and extreme weather.",
+      "doi": "10.1080/19406940.2026.2766118",
+      "authors": [
+        "Tracy Blake",
+        "Madeleine Orr",
+        "Mathew Blundell"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Sport Policy and Politics",
+      "openalex_id": "W7246381706",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7246381706",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/23 key interest terms",
+      "tags": [],
+      "summary": "As climate change worsens, Canadian sport organisations are facing an increased likelihood of disruptions, damage and harm from extreme weather events. The purpose of this study is to examine the extent to which sport organisations are prepared to navigate extreme weather and its sequelae by analysing the diffusion of…",
+      "added": false
+    }
+  ]
+}
