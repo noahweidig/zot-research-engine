@@ -1,0 +1,1433 @@
+{
+  "date": "2026-12-09",
+  "statistics": {
+    "fetched": 139,
+    "duplicates_removed": 80,
+    "evaluated": 59,
+    "added": 1,
+    "ignored": 58,
+    "average_score": 1.29
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Forest fuel reduction treatments limit fire spread and severity, but effectiveness declines with age and fire-conducive weather in the western United States",
+      "abstract": "Growing wildfire threats to ecosystems and society compel effective fuel management. Forest fuel reduction treatments, including mechanical thinning, prescribed burning, and their combination, have been implemented across millions of hectares in the western United States (US) and represent a considerable financial investment. While treatments can reduce subsequent wildfire impacts, their effectiveness likely varies with fire weather, treatment age, and forest type, and broad-scale empirical research can help quantify these relationships. We compiled a new database of fuel treatments, day-of-burning wildfire progression maps, burn severity data, and gridded daily fire weather to quantify treatment effects across 1,498 large wildfires that occurred across the western US between 2002 and 2023. Fuel treatments reduced wildfire progression and burn severity in both frequent- and infrequent-fire forests, with effects often comparable to those of prior wildfire. Treatments became less effective as Fire Weather Index (FWI) increased, allowing us to identify thresholds at which fuel reduction no longer had detectable effects. Treatments reduced fire spread up to FWI of 50 in frequent-fire forests and 83 in infrequent-fire forests, values exceeding typical burning conditions of large fires. In contrast, reductions in burn severity persisted across all fire weather conditions in both forest types. Treatment age also influenced fire outcomes. In frequent-fire forests, treatments and prior wildfires no longer impeded fire progression after about two decades, whereas in infrequent-fire forests these effects persisted for up to four decades. After three decades, burn severity in treated frequent-fire forests was indistinguishable from untreated forests, though prior low-to-moderate-severity wildfires reduced burn severity for nearly four decades. In infrequent-fire forests, treatments and prior low-to-moderate-severity wildfire reduced burn severity for up to four decades, while high-severity wildfires were the least durable in both forest types. Across forests in the western US, treatment effectiveness depends strongly on historical fire regime characteristics, treatment type, fire weather, and time since treatment. Declines in treatment effectiveness under extreme fire weather and with increasing treatment age highlight the importance of periodic re-entry and opportunities to use beneficial fire to influence subsequent wildfire outcomes. Thus, treatments should not be viewed as one-time investments, but as assets requiring long-term maintenance.",
+      "doi": "10.1186/s42408-026-00607-z",
+      "authors": [
+        "Jessika R. McFarland",
+        "Jared A. Balik",
+        "Jonathan D. Coop",
+        "Matthew Harris",
+        "Kyle C. Rodman"
+      ],
+      "year": 2026,
+      "journal": "Fire Ecology",
+      "openalex_id": "W7247594361",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247594361",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 65%: matched 11/22 key interest terms (large wildfires, prescribed burning, prescribed, united states, wildfires)",
+      "tags": [
+        "large wildfires",
+        "prescribed burning",
+        "united states"
+      ],
+      "summary": "Growing wildfire threats to ecosystems and society compel effective fuel management. Forest fuel reduction treatments, including mechanical thinning, prescribed burning, and their combination, have been implemented across millions of hectares in the western United States (US) and represent a considerable financial inve…",
+      "added": true
+    },
+    {
+      "title": "Costs of forest fuel treatment programs: Spatially explicit estimates for California",
+      "abstract": "Wildfires in California have become increasingly severe and costly, prompting efforts to reduce risk through forest fuel treatments. We evaluate costs of attaining statewide fuel treatment priorities. With data from the US Forest Service (USFS) Forest Activity Tracking System and Landscape Fire and Resource Management Planning Tools program, we (1) use hierarchical clustering to aggregate USFS activities into two treatment types: mechanical thinning and prescribed burns, (2) use a choice model to predict treatment choice at each site based on landscape characteristics, and (3) identify variation in per-acre treatment costs using regression models and calibrate predicted costs to full treatment costs reported in published literature. We find mechanical thinning is more likely where slopes and elevation are higher; prescribed burns are more likely in flatter areas farther from populations, and proximity to populated areas, vegetation type, and topography significantly influence treatment costs. We project treatment costs for statewide policy scenarios based on wildfire hazard potential (WHP) and proximity to the wildland\\textendash{}urban interface (WUI). Treating 18 million acres in high-WHP areas is projected to cost $30.6 billion, and treating only high-WHP areas near the WUI (8.6 million acres) would cost $15.7 billion. A hybrid scenario, which includes all moderate-WHP areas near the WUI and high-WHP areas elsewhere, treats 30.7 million acres at an estimated cost of $53.0 billion. Current levels of state and federal funding may reach the lower end of the range of funding needed to achieve the lowest-cost treatment goals, but more ambitious strategies would require substantial increases.",
+      "doi": "10.5281/zenodo.24987616",
+      "authors": [
+        "David N. Wear",
+        "Matthew J. Wibbenmeyer"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7248793301",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248793301",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 36%: matched 8/22 key interest terms (interface, urban interface, prescribed, wildland, wildfires)",
+      "tags": [
+        "urban interface",
+        "prescribed",
+        "wildland",
+        "wildfires"
+      ],
+      "summary": "Wildfires in California have become increasingly severe and costly, prompting efforts to reduce risk through forest fuel treatments. We evaluate costs of attaining statewide fuel treatment priorities.",
+      "added": false
+    },
+    {
+      "title": "Taxonomic revisions, strategic decisions: Review of the ecology and research and management priorities for the threatened greater glider complex",
+      "abstract": "Synthesising ecological information is critical for guiding conservation policy and management, particularly for threatened species. Taxonomic revisions can complicate conservation efforts, as species previously managed as a single taxon may be reclassified into multiple species requiring species-specific management. Until 2020, greater gliders were recognised as a single species (Petauroides volans) distributed along Australia’s east coast. However, recent genetic evidence supports earlier descriptions of three greater glider species: Petauroides minor, P. armillatus, and P. volans (northern, central, and southern greater glider, respectively). All three species are arboreal, hollow-dependent folivores that rely on mature eucalypt forests, making them vulnerable to habitat destruction, logging, wildfire, and climate change. The Environment Protection and Biodiversity Conservation Act 1999 currently recognises only P. volans (southern and central) and P. minor (northern) as unique species, which are listed as Endangered and Vulnerable, respectively. We conducted a systematic literature review of ecological research on greater gliders. Our aim was to inform conservation and management actions and identify future research priorities for the three species. We identified 178 greater glider studies and categorised them by geographic location and thematic focus, assigning them to each species based on previous work on distributional boundaries to evaluate the species-specific knowledge base. Most research addressed occurrence, abundance, anthropogenic habitat destruction, fire, and spatial distribution, with a strong bias toward the southern greater glider. Ecological knowledge for the central and northern species remains limited, potentially curtailing evidence-based conservation and management for these taxa. Climate change, habitat destruction, logging, and wildfire are key threats to all species. Additional research across all greater glider species is needed to understand drivers of population dynamics, including climate change, heatwaves, drought, wildfire, planned burning, life history, genetics, physiology, predation, competition, disease, habitat quality, and spatial ecology. This information is needed for extinction risk assessment and effective threat mitigation. Ensuring long-term persistence of greater gliders requires coordinated, species-specific conservation strategies informed by research, supported by legislative reform, and underpinned by environmental protections and habitat restoration. Our synthesis demonstrates the value of re-evaluating existing ecological evidence following taxonomic revision to identify research priorities and guide species-specific conservation responses for threatened species. Take-home messages • Australia has three greater glider species, each with their own conservation context. • Most research has studied the southern species, leaving the central and northern species poorly understood and at risk. • Protecting old forests with tree hollows from logging, severe fire and clearing is vital for all three species. • Stronger protection laws, habitat restoration, and research on the impacts of climate change are needed to secure greater gliders' future. • Reviewing existing research after species are split helps reveal knowledge gaps and guide future research and conservation actions.",
+      "doi": "10.1139/er-2026-0093",
+      "authors": [
+        "Luke Daniel Emerson",
+        "Kristal Kostaglou",
+        "Kita Ashman",
+        "Jemma K. Cripps",
+        "Louise K. Durkin",
+        "Teresa J. Eyre",
+        "Amanda Lo Cascio",
+        "Karen J. Marsh",
+        "Rachel T. Mason",
+        "Vivianna Miritis",
+        "Jenny L. Nelson",
+        "Benjamin Wagner",
+        "Euan G. Ritchie",
+        "Ana Gračanin",
+        "David B. Lindenmayer",
+        "Kara N. Youngentob"
+      ],
+      "year": 2026,
+      "journal": "Environmental Reviews",
+      "openalex_id": "W4416134882",
+      "citation_count": 2,
+      "url": "https://openalex.org/W4416134882",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 32%: matched 7/22 key interest terms (ecology, occurrence, species, burning, drivers)",
+      "tags": [
+        "ecology",
+        "burning"
+      ],
+      "summary": "Synthesising ecological information is critical for guiding conservation policy and management, particularly for threatened species. Taxonomic revisions can complicate conservation efforts, as species previously managed as a single taxon may be reclassified into multiple species requiring species-specific management.",
+      "added": false
+    },
+    {
+      "title": "Personal adversity, not area environment, tracks biological aging across the United States",
+      "abstract": "Where people live is thought to shape how fast they age, but area exposures are hard to separate from regional differences and have rarely been compared with personal circumstances in the same people. Here we linked 166,990 participants of the US All of Us Research Program to area-level environmental and social indicators and estimated biological age from routine blood tests and plasma proteins. Once we accounted for differences between states and laboratories, all seven area exposures had associations near zero. By contrast, food insecurity, low income and education, smoking and depressive symptoms had associations several times larger that replicated in a held-out region. Each standard-deviation increase in psychosocial adversity was associated with a 24% higher hazard of incident dementia. At a regional scale, biological aging was associated with personal circumstances rather than with area environment. Addressing personal adversity might do more to slow biological aging than area-based targeting.",
+      "doi": "10.64898/2026.12.04.26369678",
+      "authors": [
+        "K Schubert",
+        "Miranda Stattmann",
+        "Katharina Schuler",
+        "Carolina Ferreira‐Atuesta",
+        "Maria Pagiantza",
+        "Peter Westarp",
+        "Anton Schmick",
+        "Luisa Delazer",
+        "Nicholas Fearns",
+        "Matthias J. Koepp",
+        "Marian Galovic"
+      ],
+      "year": 2026,
+      "journal": "medRxiv",
+      "openalex_id": "W7246831761",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7246831761",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 3/22 key interest terms (united states, states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Where people live is thought to shape how fast they age, but area exposures are hard to separate from regional differences and have rarely been compared with personal circumstances in the same people.",
+      "added": false
+    },
+    {
+      "title": "A decade of change: fire regime shifts following the implementation of savanna fire management emissions reduction projects across northern Australia",
+      "abstract": "Background Savanna fire management (SFM) projects aim to mitigate emissions from late dry season (LDS) wildfires in northern Australia. Aims We assessed whether long-running (≥10 years) projects have produced measurable changes in fire regimes, and whether these changes exceeded background regional trends. Methods Using 30 years of satellite burnt-area data, we examined fire regime metrics for 41 projects across high-rainfall savannas, comparing project 10 year baselines with a decade of operation (2015–2024), and with non-project areas. Key results Relative to project-specific baselines, SFM projects produced significant reductions in LDS fire and total area burnt, alongside increases in early dry season (EDS) fire and long-unburnt vegetation (≥3 and ≥5 years). Relative to non-project areas, all effects remained significant except for total area burnt, which showed a non-significant reduction. Total fire frequency declined across 59% of the project area, while LDS fire frequency declined across 84%. Peak EDS burning in projects occurred in May (Western Australia), June (Northern Territory) and July (Queensland), with no concentration of burning immediately before the transition across the EDS–LDS accounting boundary of 31 July. Conclusions SFM projects delivered sustained improvements in fire regimes aligned with carbon abatement objectives. Implications SFM methods effectively incentivise landscape-scale fire regime transformation. The fire regime metrics assessed in this study provide little support for concerns that SFM projects adversely affect biodiversity, although ecological responses were not measured directly.",
+      "doi": "10.1071/wf26030",
+      "authors": [
+        "Jarrad Holmes",
+        "Leigh-Ann Woolley",
+        "Rohan Fisher"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Wildland Fire",
+      "openalex_id": "W7247648377",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7247648377",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 25%: matched 5/22 key interest terms (fire regimes, regimes, wildfires, burning, fire)",
+      "tags": [
+        "fire regimes",
+        "wildfires",
+        "burning"
+      ],
+      "summary": "Background Savanna fire management (SFM) projects aim to mitigate emissions from late dry season (LDS) wildfires in northern Australia. Aims We assessed whether long-running (≥10 years) projects have produced measurable changes in fire regimes, and whether these changes exceeded background regional trends.",
+      "added": false
+    },
+    {
+      "title": "Influences of warming on heat and drought indicators relevant to wildland fire in Alaska",
+      "abstract": "Wildland fire activity in Alaska has increased in magnitude and extent over the past several decades, with large fire seasons occurring in regions historically too cool and wet to support them. This study examines observed trends (1959–2025) in heat and drought indicators relevant to the Alaska wildland fire season, including the Standardized Precipitation Index (SPI), Standardized Precipitation Evapotranspiration Index (SPEI), vapor pressure deficit (VPD), Heat Index (HI), and convective precipitation, derived from the ERA5 reanalysis and ERA5-Drought datasets. Trends were calculated using the Theil-Sen slope estimator and tested for significance using the Mann-Kendall test at the 95% confidence level, for the full Alaska fire season (April–September) and its first (April–June) and second (July–September) halves, across five Alaska Predictive Service Area (PSA) groups. Results show that while 6-month SPI trends are broadly positive (wetter) across Alaska, SPEI trends are drier than the corresponding SPI trends in every PSA group, reflecting the influence of rising temperatures and evaporative demand. This drying signal is most pronounced during April–June, when VPD and HI trends are also significant across nearly all PSA groups, indicating an earlier onset of fire-conducive conditions. Convective precipitation trends are positive across Alaska – significantly on the North Slope – underscoring that rising precipitation does not necessarily correspond to reduced fire risk. VPD, HI, and SPEI are significantly correlated with annual area burned in most PSA groups, most strongly in April–June. These findings, broadly consistent with patterns across much of the circumpolar north, suggest that Alaska’s fire season is not only becoming more severe, but is also beginning earlier, with implications for fire management, permafrost stability, and human health.",
+      "doi": "10.1088/2752-5295/aecaf2",
+      "authors": [
+        "Rick T. Lader",
+        "Jacob R Coffey",
+        "Uma S. Bhatt",
+        "Peter A. Bieniek",
+        "Christine F. Waigl"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Climate",
+      "openalex_id": "W7247677194",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247677194",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/22 key interest terms (wildland, large, fire)",
+      "tags": [
+        "wildland",
+        "fire"
+      ],
+      "summary": "Wildland fire activity in Alaska has increased in magnitude and extent over the past several decades, with large fire seasons occurring in regions historically too cool and wet to support them.",
+      "added": false
+    },
+    {
+      "title": "Understanding dynamics of forest fire occurrence and severity and its driving factors and thresholds in the Himalayan state",
+      "abstract": "Forest fires are emerging as a major environmental concern in the Himalayan region. Forest fires cause significant damage to ecosystem, such as biodiversity loss and soil degradation, as well as long-term consequences, including ecological imbalance and increased carbon emissions. This study focuses on Himachal Pradesh, a Himalayan state, to analyse the spatiotemporal variability of forest fire occurrence over the past two decades (2001–2024) and to understand its driving factors. The analysis reveals that most fire events occurred in May, followed by June and April, with higher occurrence between 1,000 and 2,000 m of elevation. Hotspot analysis showed an increase in high fire hotspots from 17.77% to 29.6% (2001–2024). Similarly, moderate-high burn severity increased from 0.28% (2002) to 0.71% (2024). Forest fire occurrence was significantly higher in needle-leaf and dense forests, increasing by $$\\:4x$$ and $$\\:16x$$, respectively, in May 2024 compared to May 2002. Larger fire events triggered when monthly average air temperature fd exceeded 26.8 °C, monthly average specific humidity fd dropped below 0.578%, and monthly average soil moisture fd reduced below 0. 127 m³/m³. MARS highlighted the role of annual average air temperature fd, annual average specific humidity fd, and annual average soil moisture fd in triggering forest fire events. These results can be used to develop a forest fire early warning system in Himachal Pradesh. Further, with proper administrative supervision and scientific understanding, localized burning of dry fuel can be used as a forest fire management tool.",
+      "doi": "10.1038/s41598-026-78293-9",
+      "authors": [
+        "Nisha Jindwal",
+        "Aliva Nanda"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7247751533",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247751533",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/22 key interest terms (occurrence, burning, fire)",
+      "tags": [
+        "burning",
+        "fire"
+      ],
+      "summary": "Forest fires are emerging as a major environmental concern in the Himalayan region. Forest fires cause significant damage to ecosystem, such as biodiversity loss and soil degradation, as well as long-term consequences, including ecological imbalance and increased carbon emissions.",
+      "added": false
+    },
+    {
+      "title": "Short-term post-fire adaptations in arboreality, temporal activity and moonlight avoidance of the garden dormouse (Eliomys quercinus) in a fire-prone Mediterranean ecosystem",
+      "abstract": "Fires may exert dramatic impacts particularly on small species with relatively small ranges and arboreal habits, but thanks to behavioural plasticity, some of these species may cope with dramatic habitat changes. We aimed to assess the vertical and temporal habitat use of the garden dormouse (Eliomys quercinus), in a Mediterranean ecosystem, focusing on the short-term effects of a fire. The study area was located in a mountain-hilly forested system of Monte Pisano (Tuscany, Italy) partially affected in September 2018 by a mixed-severity fire. During late spring-summer 2021, sampling was carried in 50 randomly selected sites, stratified according to forest type and to burnt status, and in each site the occurrence of the garden dormouse along the vertical layers was sampled using both camera traps and hair-tubes checked weekly. The arboreality of the garden dormouse resulted influenced only by habitat category: in the high-severely burnt pine forests the garden dormice were mainly ground-dwelling, whereas in unburnt forests they displayed semi-arboreal habitat use. There were no differences in locomotory activity patterns between burnt and unburnt pine forests, although dormice showed greater use of burnt pine forest during the bright nights, compared to the unburnt pine forest. These findings provide insights into the behavioural plasticity of this glirid, highlighting its adaptability to the post-fire habitats. Understanding these dynamics is essential for conservation strategies targeting arboreal small mammals in fire-prone Mediterranean ecosystems.",
+      "doi": "10.1007/s42991-026-00643-x",
+      "authors": [
+        "Orlando Tomassini",
+        "Anna Aghemo",
+        "Gianni Bedini",
+        "Giulio Petroni",
+        "Dimitri Giunchi",
+        "Alessandro Massolo"
+      ],
+      "year": 2026,
+      "journal": "Mammalian Biology",
+      "openalex_id": "W7134198221",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7134198221",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 3/22 key interest terms (occurrence, species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Fires may exert dramatic impacts particularly on small species with relatively small ranges and arboreal habits, but thanks to behavioural plasticity, some of these species may cope with dramatic habitat changes.",
+      "added": false
+    },
+    {
+      "title": "Global wildfire activity trends and climate forcing since pre-industrial times",
+      "abstract": "Quantifying historical changes in wildfire is essential to help understand the role of fire in climate evolution. Pre-industrial to present-day wildfire radiative forcing has not been explored conclusively so far, partly due to the limited availability of historical data, and because assessing radiative forcing in the industrial period has largely focused on anthropogenic emissions. Both climate and humans affect wildfire activity via changes in temperature and the hydrological cycle, but also in land-use, fire suppression, and forestry management, all leading to a complex picture of climate-human-wildfire interactions. This study reviews the literature on the pre-industrial to present-day changes in burned area, emissions, and consequent radiative forcing. Although the global trends vary significantly depending on model and assumptions, there is a general agreement that anthropogenic interventions, such as fire suppression, land-use changes, and deforestation/degradation fires, have been the dominant drivers of long-term trends from the pre-industrial period into the present day, with climate change now emerging as an increasingly dominant driver in some regions and expected to play a larger role going forward. The synergistic wildfire radiative forcing remains inadequately studied, as research has mainly focused on direct aerosol radiative effects. As a result, even the sign of the net pre-industrial to present-day wildfire radiative forcing remains uncertain, with estimates spanning a wide range in both sign and magnitude depending on the adopted model and emissions dataset. Therefore, here we identify the main sources of disagreement among studies, and discuss priorities for improving historical fire reconstruction, emission datasets, model representation and coordinated multi-model assessment of wildfire radiative forcing.",
+      "doi": "10.1088/2752-5295/aecaf1",
+      "authors": [
+        "Rafaila-Nikola Mourgela",
+        "Matthew R. Kasoar",
+        "Apostolos Voulgarakis"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Climate",
+      "openalex_id": "W7247758658",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247758658",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 3/22 key interest terms (drivers, fire, wildfire)",
+      "tags": [
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Quantifying historical changes in wildfire is essential to help understand the role of fire in climate evolution. Pre-industrial to present-day wildfire radiative forcing has not been explored conclusively so far, partly due to the limited availability of historical data, and because assessing radiative forcing in the…",
+      "added": false
+    },
+    {
+      "title": "Parsing forest-tundra ecotone responses over ten years in the Northwest Territories, Canada using species and plant functional type analysis",
+      "abstract": "The Arctic-Boreal forest is experiencing rapid climate change, and the impacts are being integrated within the vegetation (plants and lichen). The forest-tundra ecotone is the frontline of boreal forest expansion and acts as a bellwether for future changes to the tundra. However, the vegetation response can be difficult to parse, as different species and genera are adapted to certain environmental conditions, and are responding independently to shifting environmental gradients. Using highly resolved species distribution and cover data from Canada’s National Forest Inventory from 2008 - 2018, we have analyzed the shifts at multiple plant scales (plant functional types [PFTs], genera, and species). We used the species-level analysis to track changes in species and community distribution. To determine species and genus level responses to biotic and abiotic drivers to assess how different taxa within each PFT are responding on the landscape. We found that biotic interactions were the most reliable predictors for the plant functional types, but that annual mean temperature and tree biomass were also consistent drivers for most PFTs. Our analysis of PFT biotic and abiotic drivers highlighted the utility of multipronged statistical approaches, and the importance of assessing vegetation responses at multiple scales. When analyzed by taxa, we were able to increase the reliability of our models and gained greater insight into the often contradictory drivers of taxa within the same PFT. Ultimately, we confirmed that genus and species level analyses highlight important response variables that may be masked at the PFT level. This study emphasizes the importance of species-level responses, not just plant functional types, in determining drivers of community change.",
+      "doi": "10.1088/2752-664x/aecadd",
+      "authors": [
+        "Elise Heffernan",
+        "Amanda Armstrong",
+        "Howard E. Epstein",
+        "Paul Montesano"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Ecology",
+      "openalex_id": "W7247558281",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247558281",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/22 key interest terms (species, drivers)",
+      "tags": [],
+      "summary": "The Arctic-Boreal forest is experiencing rapid climate change, and the impacts are being integrated within the vegetation (plants and lichen). The forest-tundra ecotone is the frontline of boreal forest expansion and acts as a bellwether for future changes to the tundra.",
+      "added": false
+    },
+    {
+      "title": "Spatiotemporal Assessment of Environmental Change, Degradation, and Recovery in Syria, 2011–2026 Using Multi-Temporal Satellite Imagery",
+      "abstract": "The prolonged conflict in Syria since 2011 has raised significant environmental concerns. This research assesses the environmental impact in Syria for the period 2011–2026 using remote sensing and geographic information system methods. The study employs Landsat, Sentinel-1, Sentinel-2, MODIS, and digital elevation data to evaluate the effect of conflict on vegetation, agriculture, forests, surface water, landslides, burned areas, land cover, fire detection, and surface disturbances. Various satellite image indices including normalized difference vegetation, water, and burn indices, modified normalized difference water index, normalized burn ration, and differenced normalized burn ration were computed to quantify and assess the environmental changes. The analysis reveals that Syria’s environment has undergone substantial disturbances, with the most affected features being agricultural land, forests, water bodies, natural vegetation, and urban regions. The changes were attributed to the direct and indirect effects of conflict and military activities as critical drivers of environmental degradation in addition to climate change, prolonged drought, groundwater overexploitation, agricultural practices, and governance issues. The study concludes that the use of satellite imagery and geographic information systems is an effective tool for auditing the environment and identifying priority areas for environmental management and restoration, including conservation, sustainable management of natural resources, and post-conflict reconstruction.",
+      "doi": "10.36602/jsras.2026.3.2.51",
+      "authors": [
+        "Osama Rahil Shaltami",
+        "Asma Farhat Mohammed",
+        "Mustafa A. Ben Hkoma"
+      ],
+      "year": 2026,
+      "journal": "Journal of sustainable research in applied sciences",
+      "openalex_id": "W7242795608",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242795608",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 3/22 key interest terms (urban, drivers, fire)",
+      "tags": [
+        "urban",
+        "fire"
+      ],
+      "summary": "The prolonged conflict in Syria since 2011 has raised significant environmental concerns. This research assesses the environmental impact in Syria for the period 2011–2026 using remote sensing and geographic information system methods.",
+      "added": false
+    },
+    {
+      "title": "And why do you care? A discourse analysis on the EU’s motivations towards climate migration and displacement",
+      "abstract": "The discourse on climate migration and displacement – situated within social, political, and academic debates – is fragmented, shaped by competing ideas and perspectives across empirical and theoretical dimensions. Human geography and related fields have engaged only limitedly with institutions, particularly multi-scalar entities like the European Union, and the governance challenges they face. Applying discursive institutionalism, this study analyses European Commission discourses on climate migration and displacement, examining the motivations articulated for engagement and how climate hazards and physical vulnerability are invoked to justify it. Findings show that humanitarian and reputational motivations, which reflect the European Union’s complex supranational role toward third countries, predominate in European Commission debates. Climate hazards and physical vulnerability emerge as key root causes framing the issue and justifying the European Commission’s engagement. However, these impacts are perceived as more severe outside the European Union’s borders, while climate-related mobility within member states receives limited attention.",
+      "doi": "10.1016/j.geoforum.2026.104933",
+      "authors": [
+        "Laura Steel Pascual",
+        "Antonella Maiello"
+      ],
+      "year": 2026,
+      "journal": "Geoforum",
+      "openalex_id": "W7247657484",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247657484",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 2/22 key interest terms (causes, states)",
+      "tags": [
+        "causes"
+      ],
+      "summary": "The discourse on climate migration and displacement – situated within social, political, and academic debates – is fragmented, shaped by competing ideas and perspectives across empirical and theoretical dimensions.",
+      "added": false
+    },
+    {
+      "title": "Climate Risks and Adaptation Priorities in National Climate Action Plans: A Synthesis of Reporting Across 36 Mountainous Developing Countries",
+      "abstract": "Mountain systems regulate climate, water, and biodiversity but are increasingly threatened by accelerating climate change. This study provides a synthesis of how climate risks and adaptation priorities are reported in the official climate policy documents of 36 mountainous developing countries across 6 mountain regions—the Hindu Kush Himalaya (HKH), Central Asia, the South Caucasus, the Western Balkans, East Africa, and the Andes. We reviewed the latest nationally determined contributions, national adaptation plans, and biennial transparency reports submitted to the United Nations Framework Convention on Climate Change. Based on the Intergovernmental Panel on Climate Change Sixth Assessment Report risk framework, we examined how the hazards, exposure, and vulnerability reported by countries interact to shape mountain risk profiles and adaptation responses. Results show that although all mountain regions consistently prioritize floods, landslides, droughts, and temperature extremes, certain hazards are region specific, such as cryospheric hazards in the HKH and the Andes and drought–storm regimes in Central Asia. Exposed elements reported to be at risk are mainly related to agriculture, water resources, infrastructure, and ecosystems, whereas vulnerabilities are largely driven by socioeconomic dependence, weak institutions, and limited adaptive capacity. Planned adaptation measures focus on water resources, agriculture, and disaster risk management but remain fragmented and underfunded. The synthesis shows that mountain risks are perceived as multihazard, multidimensional, and socially embedded. Because this synthesis reflects what countries choose to report rather than an independent assessment of risk, these insights should be read as a picture of national prioritization—one that nonetheless highlights the need for integrated, well-financed, and mountain-specific adaptation strategies.",
+      "doi": "10.1659/mrd.2025.00091",
+      "authors": [
+        "Dipesh Chapagain",
+        "Nkemakonam Naomi Ukatu",
+        "Stefan Schneiderbauer"
+      ],
+      "year": 2026,
+      "journal": "Mountain Research and Development",
+      "openalex_id": "W7242451490",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7242451490",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/22 key interest terms (regimes, united)",
+      "tags": [],
+      "summary": "Mountain systems regulate climate, water, and biodiversity but are increasingly threatened by accelerating climate change. This study provides a synthesis of how climate risks and adaptation priorities are reported in the official climate policy documents of 36 mountainous developing countries across 6 mountain regions…",
+      "added": false
+    },
+    {
+      "title": "Urban daily virtual–physical activity integration: Built-environment thresholds, spatial heterogeneity, and the moderating role of location — Evidence from Suzhou, China",
+      "abstract": "Digital and intelligent technologies are increasingly interweaving residents’ online and offline daily activities, yet most studies examine single activity channels or simple online–offline relationships, lacking an integrated measure of virtual–physical activity integration and evidence on its nonlinear, location-conditional links with the built environment. Using mobile phone signaling data for the central urban area of Suzhou, China, we measure virtual–physical activity integration at a fine-grained grid scale with a coupling coordination degree model and apply a CatBoost–GeoShapley spatially interpretable machine learning framework. Integration follows a clear core–periphery gradient dominated by synergistic agglomeration rather than substitution. Built-environment effects form three nonlinear patterns (monotonic increase, rise-then-fall, and multi-stage fluctuation), with factor-specific sign-reversal thresholds and optimal intervals. Mature urban cores show multi-factor synergy (“innovation diffusion”), whereas peripheral areas show single-factor effects (“efficiency compensation”). Location significantly moderates factor contributions, indicating that the effectiveness of built-environment elements hinges on element–location matching. The study provides an integrated, spatially explicit measurement framework for digital-era activity geography, challenges the monotonic assumption of linear models, and extends the digital divide from access and skills to an integration divide, offering empirical evidence for spatially targeted planning and equitable service allocation.",
+      "doi": "10.21203/rs.3.rs-11423996/v1",
+      "authors": [
+        "Honghu Sun",
+        "Mengnan Wu",
+        "Yupei Jiang",
+        "Yuanyuan Cai"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7248778020",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248778020",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 1/22 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Digital and intelligent technologies are increasingly interweaving residents’ online and offline daily activities, yet most studies examine single activity channels or simple online–offline relationships, lacking an integrated measure of virtual–physical activity integration and evidence on its nonlinear, location-cond…",
+      "added": false
+    },
+    {
+      "title": "Modelling disease risk and predicting scenarios to prevent and control outbreaks in wild lowland tapir (Tapirus terrestris) populations",
+      "abstract": "Lowland tapirs (Tapirus terrestris) are among the largest terrestrial mammals in South America and are listed as vulnerable by the International Union for Conservation of Nature, with populations threatened by habitat fragmentation, human activities, and infectious diseases. Despite increasing recognition of disease as a conservation concern, substantial gaps remain in understanding the epidemiology, drivers, and population-level consequences of health issues in this species. Addressing these gaps is essential for informing preventative and conservation strategies. The four studies in this thesis investigated complementary aspects of disease risk and its implications for wild lowland tapir populations.",
+      "doi": "10.60867/00000197",
+      "authors": [
+        "Renata C Fernandes Santos"
+      ],
+      "year": 2026,
+      "journal": "Murdoch University Research Portal",
+      "openalex_id": "W7242170050",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242170050",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 2/22 key interest terms (species, drivers)",
+      "tags": [],
+      "summary": "Lowland tapirs (Tapirus terrestris) are among the largest terrestrial mammals in South America and are listed as vulnerable by the International Union for Conservation of Nature, with populations threatened by habitat fragmentation, human activities, and infectious diseases.",
+      "added": false
+    },
+    {
+      "title": "Modern Development Trends and Innovation Drivers of the Canadian Economy",
+      "abstract": "Canada's economy kept expanding in 2025 (real GDP +1.9%)but converts growth into productivity and innovation more slowly than theOECD average: R&D spending was about 1.8% of GDP in 2023 against anOECD mean of 2.7%. This article analyses the structure of the Canadianeconomy, its macroeconomic position in 2025–2026, the development of itsleading sectors and the factors of innovation-driven growth from an economicgeographic perspective. It examines digital technologies and artificialintelligence, research and development, the efficient use of natural resources,the energy transition and international trade. Problems of labour productivity,business investment and interprovincial economic integration are discussed, andpriorities for accelerating sustainable development are proposed.",
+      "doi": "10.5281/zenodo.24900592",
+      "authors": [
+        "Shakhinabonu To'xtayeva Olimdjon Elov"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7246381311",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7246381311",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 1/22 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Canada's economy kept expanding in 2025 (real GDP +1.9%)but converts growth into productivity and innovation more slowly than theOECD average: R&D spending was about 1.8% of GDP in 2023 against anOECD mean of 2.7%.",
+      "added": false
+    },
+    {
+      "title": "Barriers and facilitators to early-life wildfire smoke protection in a rural population: the role of community in research and public health practice",
+      "abstract": "Background Millions of U.S. families are exposed to unhealthy levels of wildfire smoke (WFS) annually. Interventions to reduce the impacts of WFS on child health are urgently needed, especially for families in vulnerable communities where WFS exposure is high yet resources and opportunities for self-protection are limited. Little is known about parents’ current engagement in protective behaviors, a knowledge gap that challenges development of feasible and acceptable interventions. We aimed to address this gap in a rural community in Washington State with strong concerns about WFS and child health. Methods We drafted a survey informed by community advisory board (CAB) meetings and the Risks, Attitudes, Norms, Abilities and Self-regulation (RANAS) framework for environmental health behavior change, to collect data on N = 11 hypothesized barriers and facilitators to WFS reduction behaviors (i.e., potential predictors). Additional survey content assessed sources of WFS information and interest in potential future resources. Surveys were pilot tested with 13 community members (including CAB members) for local relevance and face validity and administered with the support of local college students at community events and online, in English and Spanish. Linear regression with robust standard errors estimated associations between z-scores of potential predictors and total action score, a sum of frequencies of protective actions (N = 6) taken in past smoke events. Predictors of each individual action were analyzed in secondary analyses. Results This convenience sample included N = 199 parents; 84.8% were Hispanic, 55.3% were born in Mexico, and 58.8% had an annual income < 40 K. The most frequent protective action was staying indoors, and the least was leaving the region, with 54.8% and 1.5% reporting doing so “often,” respectively. Impacts on child health in past WFS events and observations of other community members taking actions were most strongly associated with action scores (ß=0.91 [95% CI: 0.50, 1.31] and 0.67 [95% CI: 0.16, 1.18] per standard deviation, respectively). Chronic health conditions, general WFS knowledge, and practical knowledge about WFS mitigation also predicted more actions. Associations with individual actions were largely consistent with analyses of total action scores. Conclusions These novel data described the actions parents take to protect their families from WFS and barriers to actions not taken in a vulnerable community. We identified several predictors of protective actions, some which could be targeted in future interventions, including WFS related knowledge and social norms.",
+      "doi": "10.1186/s12889-026-30523-5",
+      "authors": [
+        "Javier Silva",
+        "Aileen R. Andrade-Torres",
+        "Corbin J. Schuster",
+        "Jessica L. Black",
+        "Jari Tavira",
+        "Virginia Yelechin",
+        "Aaliyah Villa",
+        "Karolynn Tom",
+        "Shelby Clark",
+        "Catherine J. Karr",
+        "Christine T. Loftus"
+      ],
+      "year": 2026,
+      "journal": "BMC Public Health",
+      "openalex_id": "W4414391700",
+      "citation_count": 2,
+      "url": "https://openalex.org/W4414391700",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Background Millions of U.S. families are exposed to unhealthy levels of wildfire smoke (WFS) annually. Interventions to reduce the impacts of WFS on child health are urgently needed, especially for families in vulnerable communities where WFS exposure is high yet resources and opportunities for self-protection are limi…",
+      "added": false
+    },
+    {
+      "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "abstract": "Increasing fire activity in the Amazon has garnered widespread scientific and media attention because of the risk it poses to the resilience of some of Earth's most biodiverse and carbon-rich ecosystems. Satellite data also show increasing fire activity across the Congo Basin, the world's second-largest tropical forest and largest tropical peatland complex. However, little is known about the region's fire dynamics and how they are changing. Satellite-based fire detection capabilities in the Congo Basin are limited by persistent cloud cover, dense overstory vegetation, and the small, short-lived, and low-intensity nature of fire activity, suggesting under detection of fires and underestimation of carbon emissions. Widespread fire ignitions along forest frontiers in the Congo Basin, primarily from small-scale agriculture, may increase the potential for fire spread to forests and peatlands. Combined with accelerating pressure from climate and land use change, the likelihood of fire-driven feedbacks in the Congo Basin may be increasing. Here, we synthesize what is known about fire in the region and examine trends in active fire data from satellite sensors. We hypothesize the trajectory of Congo Basin forests in response to increasing fire activity and provide a road map for future research and management in light of the Belém Call to Action for Congo Basin forests. Advancing understanding of fire dynamics in the Congo Basin, supporting regional fire management, and improving the representation of fire in Earth system models are essential to assess how fire may shape the trajectory of the Congo Basin, and tropical forests and peatlands globally.",
+      "doi": "10.1073/pnas.2535035123",
+      "authors": [
+        "Hannah Stouter",
+        "Douglas C. Morton",
+        "Paulo Monteiro Brando",
+        "Shane Coffield",
+        "Benis Nchine Egoh",
+        "Yue Li",
+        "Landing Mané",
+        "Florence Palla",
+        "Dénis Sonwa",
+        "Isabella Zouh",
+        "Elsa M. Ordway"
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "openalex_id": "W7242595166",
+      "citation_count": 2,
+      "url": "https://openalex.org/W7242595166",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/22 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Increasing fire activity in the Amazon has garnered widespread scientific and media attention because of the risk it poses to the resilience of some of Earth's most biodiverse and carbon-rich ecosystems.",
+      "added": false
+    },
+    {
+      "title": "The Wildfire Prevention Tax Credit: Supplement B – Financial Methodology and Transaction Assumptions",
+      "abstract": "Supplement B to the working paper \"The Wildfire Prevention Tax Credit: Sponsor Economics Across Five CFLRP Landscapes\" (Working Paper v1.0). This supplement documents the financial methodology and transaction assumptions underlying the sponsor-economics analysis of the proposed Wildfire Prevention Tax Credit (WPTC). It explains how modeled treatment costs determine eligible basis, how the funding-integrity ceiling accounts for modeled public support in determining credit Reservations and Issuance, how issued credits are converted into net WPTC financing through a modeled forward sale, and how the aggregation, sensitivity, and timing results are calculated. Supplement A documents the accompanying landscape evidence, treatment costs, and public funding.",
+      "doi": "10.5281/zenodo.24847142",
+      "authors": [
+        "Brandon Corcoran"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7247724645",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7247724645",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Supplement B to the working paper \"The Wildfire Prevention Tax Credit: Sponsor Economics Across Five CFLRP Landscapes\" (Working Paper v1.0). This supplement documents the financial methodology and transaction assumptions underlying the sponsor-economics analysis of the proposed Wildfire Prevention Tax Credit (WPTC).",
+      "added": false
+    },
+    {
+      "title": "The Wildfire Prevention Tax Credit: Supplement A – Landscape Evidence, Treatment Costs, and Public Funding",
+      "abstract": "Supplement A to the working paper \"The Wildfire Prevention Tax Credit: Sponsor Economics Across Five CFLRP Landscapes\" (Working Paper v1.0). This supplement documents the landscape evidence, treatment-cost inputs, and public-funding records underlying the financial analysis of the proposed Wildfire Prevention Tax Credit (WPTC). It examines five Collaborative Forest Landscape Restoration Program (CFLRP) landscapes, documenting the sources, scope, vintage, and evidentiary standing of the modeled inputs and distinguishing documented evidence from analytical judgments and assumptions. Supplement B documents the accompanying financial methodology and transaction assumptions.",
+      "doi": "10.5281/zenodo.24847067",
+      "authors": [
+        "Brandon Corcoran"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7247655559",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7247655559",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Supplement A to the working paper \"The Wildfire Prevention Tax Credit: Sponsor Economics Across Five CFLRP Landscapes\" (Working Paper v1.0). This supplement documents the landscape evidence, treatment-cost inputs, and public-funding records underlying the financial analysis of the proposed Wildfire Prevention Tax Credi…",
+      "added": false
+    },
+    {
+      "title": "The Anthropocene: Economics and Finance Reimagined — Living Systems Textbooks, Volume 32",
+      "abstract": "Rethinking economics and finance for sustainability in the Anthropocene era. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references. Volume 32 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026), in 13 chapters. Each is also deposited on its own, with its own DOI, and linked to this record. Introduction: The Great Transformation - From Industrial Age to Anthropocene (doi:10.5281/zenodo.24864790) Living Systems Thinking: Ecology, Economy, and Beyond (doi:10.5281/zenodo.24864813) Reframing Value: Beyond GDP - Measuring What Matters in the Anthropocene (doi:10.5281/zenodo.24864825) The Limits of Growth: Understanding Planetary Boundaries and Carrying Capacity (doi:10.5281/zenodo.24864852) Circular Economy: Designing Out Waste and Pollution for a Regenerative Future (doi:10.5281/zenodo.24864878) Investing in Nature: Ecosystem Services and Natural Capital Accounting (doi:10.5281/zenodo.24864898) Sustainable Finance: Aligning Investments with Environmental and Social Goals (doi:10.5281/zenodo.24864916) Green Bonds, Impact Investing, and the Rise of ESG (Environmental, Social, and Governance) Factors (doi:10.5281/zenodo.24864940) The Role of Technology: Innovations for Sustainability in the Anthropocene (doi:10.5281/zenodo.24864962) Policy and Regulation: Shaping a Sustainable Future through Legislation and Incentives (doi:10.5281/zenodo.24864977) Behavioral Economics and the Anthropocene: Nudging Towards Sustainable Choices (doi:10.5281/zenodo.24865003) The Future of Work: Green Jobs and a Just Transition to a Sustainable Economy (doi:10.5281/zenodo.24865021) Living Systems Leadership: Cultivating Collaboration, Innovation, and Resilience for the Anthropocene (doi:10.5281/zenodo.24865046) Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+      "doi": "10.5281/zenodo.24864783",
+      "authors": [
+        "Ammanuel Santa Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7244578391",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7244578391",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/22 key interest terms (ecology)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Rethinking economics and finance for sustainability in the Anthropocene era. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references.",
+      "added": false
+    },
+    {
+      "title": "Aerosol impacts on post-monsoon meteorology in North India predicted by the Japan Meteorological Agency’s online-coupled meteorology–chemistry model NHM-Chem v2.0",
+      "abstract": "The Japan Meteorological Agency’s online-coupled meteorology–chemistry model with aerosol-to-meteorology feedback, NHM-Chem v2.0, was developed and applied to post-monsoon air pollution episodes associated with Kharif crop residue burning (CRB) over North India in 2022. Model performance in simulating increases in surface concentrations of PM 2.5 owing to aerosol–radiation feedback (referred to as “positive feedback”) was intercompared with those of WRF-Chem. Both models successfully reproduced high PM 2.5 episodes exceeding 300 µg m −3 caused by CRB plume transport under northwesterly winds, whereas the models failed to reproduce CRB plume transport during convective conditions. During the plume event (2–4 November), daytime solar radiation and PBL height decreased by 30–40% and 50%–80%, respectively, increasing surface PM 2.5 concentrations by up to 100% over the Delhi National Capital Region compared with clean-air scenarios. The contribution of CRB to surface PM 2.5 varied from 40 to 80%, depending on the selection of models. Both model simulations indicated that CRB increased surface PM 2.5 from anthropogenic and CRB sources equally by 15–50% through positive feedback. Thus, discontinuing CRB would not only reduce CRB-related PM 2.5 but also lower anthropogenic surface PM 2.5 by 15–50%.",
+      "doi": "10.1186/s40645-026-00868-x",
+      "authors": [
+        "Mizuo Kajino",
+        "Makoto Deushi",
+        "Akihiro Hashimoto",
+        "Rei Kudo",
+        "Ryoji Nagasawa",
+        "Tsuyoshi Thomas Sekiyama",
+        "Tomoki Kajikawa",
+        "Satoko Kayaba",
+        "Rio Ishikawa",
+        "Yukari Hara",
+        "Keiya Yumimoto",
+        "Dilip Ganguly",
+        "Sachiko Hayashida",
+        "T. Mäki"
+      ],
+      "year": 2026,
+      "journal": "Progress in Earth and Planetary Science",
+      "openalex_id": "W7248817467",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248817467",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (burning)",
+      "tags": [
+        "burning"
+      ],
+      "summary": "The Japan Meteorological Agency’s online-coupled meteorology–chemistry model with aerosol-to-meteorology feedback, NHM-Chem v2.0, was developed and applied to post-monsoon air pollution episodes associated with Kharif crop residue burning (CRB) over North India in 2022.",
+      "added": false
+    },
+    {
+      "title": "California Tribal Advisors share contemporary data and information needs for environmental adaptation and hazard planning",
+      "abstract": "Environmental changes and extreme events negatively affect the human and ecosystem health of Indigenous and other rural communities across immediate and long-term timescales. While Tribes possess deep place-based knowledge and stewardship capabilities, systemic sociotechnical barriers obstruct how complementary environmental information from external entities (e.g., federal, state, local agencies, university researchers, non-governmental organizations) is accessed, integrated, and applied by Tribes for adaptation and hazard management. To elevate Tribal perspectives on sociotechnical barriers presented by external environmental information, we conducted ten semi-structured interviews with Tribal environmental professionals across California. Acknowledging that each Tribe possesses unique values, knowledge, and challenges, we used qualitative thematic analysis to capture recurrent patterns. Results revealed that themes fell into two overarching, interrelated sets: (i) internal sovereign adaptation challenges (demonstrating how Tribal environmental professionals rely on Tribally-held knowledge and information systems to evaluate holistic, cascading environmental risks across ecocultural species, community health, and infrastructure) and (ii) external sociotechnical and institutional barriers (capturing sociotechnical barriers to and needs for external information access, use, and utility). Findings inductively demonstrated that environmental information cannot be separated from Tribal self-determination and land co-management. We distill thematic findings into actionable recommendations for external entity consideration including: delivering localized, visual decision-support tools; offering flexible, long-term monitoring support; co-developing templates and guidance for adaptation and hazard response purposes; and encouraging formal co-management agreements that uphold Indigenous Data Sovereignty and CARE Principles. Informed by Tribal perspectives, we offer these recommendations as actionable pathways for external entities to support Tribal adaptation and hazard management on Tribal terms.",
+      "doi": "10.1371/journal.pone.0363430",
+      "authors": [
+        "Emily M. Wells",
+        "Benjamin J. Hatchett",
+        "Laurie Monserrat",
+        "Shasta Gaughen",
+        "Bryce Lewis-Smith",
+        "Isabel Corcos"
+      ],
+      "year": 2026,
+      "journal": "PLoS ONE",
+      "openalex_id": "W7165546265",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7165546265",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (species)",
+      "tags": [],
+      "summary": "Environmental changes and extreme events negatively affect the human and ecosystem health of Indigenous and other rural communities across immediate and long-term timescales.",
+      "added": false
+    },
+    {
+      "title": "Climate-impact science still has an internal-variability blind spot",
+      "abstract": "Large climate-model ensembles with slightly different starting conditions show that internal climate variability is an irreducible uncertainty that no single simulation can capture. Climate-impact science has not yet absorbed that lesson. Here, we argue that this blind spot matters most where impacts are defined, at thresholds, in multi-month sequences and in compound coincidences, because impact systems are non-linear filters that amplify internal variability rather than average it out. Internal variability in an impact therefore cannot be inferred from that in its climate driver alone. Hence, we argue that large ensembles must be run through impact models, not only at the climate-model level.",
+      "doi": "10.1038/s41467-026-80535-3",
+      "authors": [
+        "Benjamin Poschlod",
+        "Simon Michael Papalexiou"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7248841472",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248841472",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (large)",
+      "tags": [],
+      "summary": "Large climate-model ensembles with slightly different starting conditions show that internal climate variability is an irreducible uncertainty that no single simulation can capture. Climate-impact science has not yet absorbed that lesson.",
+      "added": false
+    },
+    {
+      "title": "The Failure of Centrist Liberal Ideology to Successfully Address Climate Change and Biodiversity Loss by Prioritizing Capital Accumulation over Sustainability",
+      "abstract": "Climate and environmental scientists have spoken in virtual unison over the past four decades, expressing profound concern over the dual threats to human civilization posed by climate change and biodiversity loss. Despite this, atmospheric concentrations of greenhouse gases have continued to rise linearly, accompanied by surface warming, along with an increase in the frequency, duration and intensity of climatic extremes such as heat waves, droughts and storms. Furthermore, biological diversity, represented by population and genetic diversity of well-studied plants and animals, has declined by almost 73% between 1970 and 2022, and continues to fall rapidly. Over most of this time, the Western world has been governed by a single, unifying political ideology under the guise of neoliberal capitalism. This ideology, ushered in under the conservative governments of Margaret Thatcher (UK) and Ronald Reagan (US), is based on prioritizing free markets, large-scale deregulation, capital accumulation and a ‘trickle-down’ of wealth to address social concerns such as poverty and environmental protection. Most importantly, neoliberal ideology has been adopted by both right-wing and centrist parties across Europe and North America with little pushback. Whereas right-wing parties tend to reduce or even eliminate regulations that conflict with corporate profit, liberal centrist parties more readily institute them, but they are abandoned if, under economic hardship, they conflict with capital accumulation. This explains why, despite holding power in many Western countries since 1980, centrist parties have only paid lip service to the environment. We argue that a steady-state political ideology, emphasizing de-growth and sustainability over economic growth and capital accumulation, is urgently needed to address the current environmental crisis.",
+      "doi": "10.3390/su182312439",
+      "authors": [
+        "Jeanne Marit Bogert",
+        "Jeffrey A. Harvey"
+      ],
+      "year": 2026,
+      "journal": "Sustainability",
+      "openalex_id": "W7247744701",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247744701",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (large)",
+      "tags": [],
+      "summary": "Climate and environmental scientists have spoken in virtual unison over the past four decades, expressing profound concern over the dual threats to human civilization posed by climate change and biodiversity loss.",
+      "added": false
+    },
+    {
+      "title": "Toward a roadmap for climate-relevant robotics research",
+      "abstract": "Climate change is one of the defining challenges of the 21st century, and many in the robotics community are looking for ways to contribute. This paper surveys opportunities for climate-relevant robotics research, preparing researchers to identify high-impact opportunities for collaboration between roboticists and experts across climate domains such as energy, the built environment, transportation, industry, land use and Earth sciences. These applications include problems such as building envelope retrofits, energy systems optimization, construction, precision agriculture, autonomous trucking and large-scale environmental monitoring. Critically, we include opportunities to apply not only physical robots but also the broader robotics toolkit − including planning, perception, control and estimation algorithms − to climate-relevant problems. A central goal of this paper is to inspire new research directions and collaboration by highlighting specific, actionable problems at the intersection of robotics and climate. This work represents a collaboration between robotics researchers and domain experts in various climate disciplines, and it serves as an invitation to the robotics community to bring their expertise to bear on urgent climate priorities.",
+      "doi": "10.1108/ftrob-08-2025-0088",
+      "authors": [
+        "Alan Papalia",
+        "Charles Dawson",
+        "Laurentiu L. Anton",
+        "Norhan Bayomi",
+        "Bianca Champenois",
+        "Jung-Hoon Cho",
+        "Levi Cai",
+        "Joseph DelPreto",
+        "Kristen Edwards",
+        "Bilha-Catherine Githinji",
+        "Cameron Hickert",
+        "Vindula Jayawardana",
+        "Matthew Kramer",
+        "S. Raghavan",
+        "David Russell",
+        "Shide Salimi",
+        "Jingnan Shi",
+        "Soumya Sudhakar",
+        "Yanwei Wang",
+        "Shouyi Wang",
+        "Luca Carlone",
+        "Vijay R. Kumar",
+        "Daniela L. Rus",
+        "John Fernández",
+        "Cathy H. Wu",
+        "George A. Kantor",
+        "Derek J. N. Young",
+        "Hanumant Singh"
+      ],
+      "year": 2026,
+      "journal": "Foundations and Trends in Robotics",
+      "openalex_id": "W4415308990",
+      "citation_count": 6,
+      "url": "https://openalex.org/W4415308990",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (large)",
+      "tags": [],
+      "summary": "Climate change is one of the defining challenges of the 21st century, and many in the robotics community are looking for ways to contribute. This paper surveys opportunities for climate-relevant robotics research, preparing researchers to identify high-impact opportunities for collaboration between roboticists and expe…",
+      "added": false
+    },
+    {
+      "title": "Remote sensing and modelling for the analysis of temporal dynamics in freshwater reservoir water quality",
+      "abstract": "trophication is a major environmental concern that threatens freshwater quality and drinking water resources. Satellite-derived spectral indices offer opportunities for monitoring water quality dynamics across large spatial and temporal scales. This study evaluated the relationships between three spectral indices (FAI, NDVI, and WAVI) and in situ chlorophyll-a concentrations in the Río Tercero Reservoir, Argentina, to identify a suitable spectral proxy for long-term monitoring. Field measurements collected between 2006 and 2019 were combined with Sentinel-2 imagery acquired from 2016 to 2024. Correlations between spectral indices and chlorophyll-a were assessed using temporally matched observations from 2016 to 2019. FAI showed significant positive correlations with chlorophyll-a at all four sampling sites and was subsequently selected for temporal modelling using Prophet. The model captured the main temporal patterns of FAI, although its performance varied among sampling sites and was less accurate in reproducing abrupt fluctuations and extreme values. These findings demonstrate the potential of integrating satellite-derived spectral indices with time-series modelling to characterize long-term changes in reservoir optical conditions. The proposed approach provides complementary information for water quality monitoring while acknowledging that FAI represents a spectral proxy rather than a direct quantitative estimate of chlorophyll-a.",
+      "doi": "10.4995/raet.2027.25857",
+      "authors": [
+        "Micaela Ledesma",
+        "Nazarena Solla",
+        "Claudia Ledesma",
+        "Claudia N. Rodriguez"
+      ],
+      "year": 2026,
+      "journal": "Revista de teledetección: Revista de la Asociación Española de Teledetección",
+      "openalex_id": "W7247572750",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247572750",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (large)",
+      "tags": [],
+      "summary": "trophication is a major environmental concern that threatens freshwater quality and drinking water resources. Satellite-derived spectral indices offer opportunities for monitoring water quality dynamics across large spatial and temporal scales.",
+      "added": false
+    },
+    {
+      "title": "Climate Scenarios for Financial Modelling",
+      "abstract": "This Element explains the architecture of current climate scenarios and discusses whether it is well-suited to the needs of financial analysts and investment professionals. The author argues that prevailing models underrepresent the uncertainty surrounding climate outcomes. The author shows that current scenarios architecture mechanically produces a negative climate risk premium, but that this result only obtains under very special circumstances. This Element quantifies the economic impact of a misspecification of the sign of the climate risk premium, finding that it is large. The current scenario architecture also unwarrantedly emphasizes transition risk over the potentially more severe physical risks, leading to a skewed picture of climate related financial exposure. The lack of probabilistic weighting in scenario design undermines their usefulness for asset valuation and risk assessment. The Element suggests how a new generation of climate scenarios for investors should be structured, emphasizing transparency, sensitivity analysis, and a more balanced representation of possible outcomes.",
+      "doi": "10.1017/9781047778213",
+      "authors": [
+        "Riccardo Rebonato"
+      ],
+      "year": 2026,
+      "journal": "Cambridge University Press eBooks",
+      "openalex_id": "W7247674192",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247674192",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (large)",
+      "tags": [],
+      "summary": "This Element explains the architecture of current climate scenarios and discusses whether it is well-suited to the needs of financial analysts and investment professionals. The author argues that prevailing models underrepresent the uncertainty surrounding climate outcomes.",
+      "added": false
+    },
+    {
+      "title": "Rare jaguar attacks as sentinel events for human–carnivore coexistence in the Brazilian Pantanal",
+      "abstract": "Attacks by large carnivores can have consequences for human safety, public perceptions, and wildlife management, yet their rarity and heterogeneous documentation limit conventional risk inference. We examine reported jaguar (Panthera onca) attacks on people in the Brazilian Pantanal from 2002 to 2025 using an auditable evidence framework that separates event verification, contextual observations, and causal interpretation. Thirteen candidate incidents were identified; 10 met the primary evidentiary threshold, two were retained for sensitivity analyses, and one remained unresolved. Dogs, carcasses, reproductive circumstances, intentional provisioning, and individual condition were documented or reported in specific events, but these observations do not establish causal effects. We propose treating well‐documented attacks as sentinel events that reveal vulnerabilities and information gaps at human–jaguar interfaces. Management should focus on reducing modifiable exposure, strengthening rapid and proportionate post‐incident response, and standardizing documentation so that future rare events contribute reliable evidence for adaptive coexistence.",
+      "doi": "10.1111/csp2.70491",
+      "authors": [
+        "Leandro Silveira",
+        "Marco  Aurélio Mendes Elias",
+        "Tiago Jácomo Silveira",
+        "Anah Tereza de Almeida Jácomo",
+        "Rafael Hoogesteijn",
+        "Ian  Figueiredo Navarezi",
+        "José Alexandre Felizola Diniz‐Filho",
+        "Fabrícia Reges Ferreira",
+        "Gediendson Ribeiro de Araújo",
+        "Thyara de Deco‐Souza"
+      ],
+      "year": 2026,
+      "journal": "Conservation Science and Practice",
+      "openalex_id": "W7247798752",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247798752",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/22 key interest terms (large)",
+      "tags": [],
+      "summary": "Attacks by large carnivores can have consequences for human safety, public perceptions, and wildlife management, yet their rarity and heterogeneous documentation limit conventional risk inference.",
+      "added": false
+    },
+    {
+      "title": "Exploring attitudinal cluster behaviour for EV-enabled actions during emergencies",
+      "abstract": "The increasing frequency of major disasters presents a critical challenge for energy resilience. While electric vehicles (EVs) offer potential resilience strategies, their usage during emergencies remains underexplored. This study examines the behavioural aspects of EV use during power outages in emergencies, including for back-up power and mobility (i.e., travel). Using a stated-behavioural intention survey of 1,366 residents in Canada, we employed exploratory factor analysis (EFA) and k -means clustering to segment the population by attitudinal drivers. We identified four personas: (1) Proactive and Engaged Individuals, who exhibit a high willingness to conduct EV-enabled actions and mobility; (2) Bystander Individuals, characterized by neutral attitudes toward EV usage and assistance to others; (3) Community-Oriented Individuals, who express pro-social behaviour, yet will not conduct EV-enabled actions and mobility; and (4) Mobility-First Individuals, who prioritize EV-enabled mobility. This study provides policymakers with a framework for tailoring resilience strategies to the diverse motivations of the public.",
+      "doi": "10.1016/j.trd.2026.105761",
+      "authors": [
+        "Mohamad Ali Khalil",
+        "Mohammad Hossein Babaei",
+        "Stephen D. Wong"
+      ],
+      "year": 2026,
+      "journal": "Transportation Research Part D Transport and Environment",
+      "openalex_id": "W7242645629",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242645629",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (drivers)",
+      "tags": [],
+      "summary": "The increasing frequency of major disasters presents a critical challenge for energy resilience. While electric vehicles (EVs) offer potential resilience strategies, their usage during emergencies remains underexplored.",
+      "added": false
+    },
+    {
+      "title": "Anthropogenic Tarim Oases expansion beyond hydroclimate constraints enabled prosperity of the Silk Roads",
+      "abstract": "Oases function as critical socio-ecological ecotopes sustaining the boom-and-bust dynamics of human civilizations in arid regions. Situated at the major crossroads of ancient trans-Eurasian exchange, the hyperarid Tarim Basin provides an ideal natural laboratory for exploring long-term climate–oasis–society co-evolution. However, the evolutionary history of the Tarim Oases and the relative roles of hydroclimatic and anthropogenic drivers remain poorly understood. Here, we reconstruct oasis dynamics over the past 15,000 years using 202 direct OSL/radiocarbon dates, identifying three phases of oasis expansion at 15,000–12,500, 9000–5500, and 3000–1000 BP. By integrating palaeoclimatic, archeological and historical data, we demonstrate that human activities have amplified oasis development despite constrained runoff since ~3000 BP, particularly through intensified irrigated agriculture and sociopolitical organization, triggering the expansion of artificial oases and forming favorable environmental conditions for the flourishing of the Silk Roads. Subsequent aridification and societal collapse likely contributed to oasis contraction after ~1000 BP.",
+      "doi": "10.1038/s41467-026-80011-y",
+      "authors": [
+        "Aijun Sun",
+        "Menghan Qiu",
+        "Hui Zhao",
+        "Bing Liu",
+        "Wensheng Zhang",
+        "Yuxin Zhang",
+        "Zhilin Shi",
+        "Peilun Liu",
+        "Yongxiu Lu",
+        "Shengqian Chen",
+        "Xingpeng Wang",
+        "Jianbao Liu",
+        "Guanghui Dong",
+        "Fahu Chen"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7242500908",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242500908",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Oases function as critical socio-ecological ecotopes sustaining the boom-and-bust dynamics of human civilizations in arid regions. Situated at the major crossroads of ancient trans-Eurasian exchange, the hyperarid Tarim Basin provides an ideal natural laboratory for exploring long-term climate–oasis–society co-evolutio…",
+      "added": false
+    },
+    {
+      "title": "Structural injustice in the distribution of knowledge: rising emissions and epistemic suppression in the IPCC",
+      "abstract": "A just response to climate change depends on well-functioning epistemic institutions, and failures of climate justice will often trace back to failures in the distribution of climate knowledge. Motivated by this concern, and the complexity of epistemic distribution in our world, this paper develops an account of structural injustice in the distribution of knowledge, capturing cases of distributive epistemic injustice which are neither the result of wrongful actions of agents nor unjust institutional policies. The paper then applies the account to rethink the ‘suppression problem’ in the IPCC, one of the main funnels by which climate expertise enters policy. The suppression problem refers to the IPCC’s systematic failure to convey crucial but sensitive findings, especially on climate mitigation, e.g., findings on the socioeconomic drivers of rising emissions. I argue, through a study of the carbon accounting controversy in IPCC AR5, against the standard analysis of suppression: namely, that epistemic suppression in the IPCC does not typically trace back to the wrongful actions of agents or to unjust epistemic policies, but rather belongs to the more complex ‘structural’ form of distributive epistemic injustice. The paper closes by sketching the implications of this conclusion for effective institutional reform.",
+      "doi": "10.1007/s13194-026-00804-2",
+      "authors": [
+        "Ahmad Elabbar"
+      ],
+      "year": 2026,
+      "journal": "European Journal for Philosophy of Science",
+      "openalex_id": "W7224994092",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7224994092",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (drivers)",
+      "tags": [],
+      "summary": "A just response to climate change depends on well-functioning epistemic institutions, and failures of climate justice will often trace back to failures in the distribution of climate knowledge.",
+      "added": false
+    },
+    {
+      "title": "Complexity-Informed Financial Regulation — Living Systems Textbooks, Volume 21",
+      "abstract": "Reimagining financial regulation with insights from complexity science. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references. Volume 21 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026), in 13 chapters. Each is also deposited on its own, with its own DOI, and linked to this record. Introduction: The Limits of Linearity in Finance (doi:10.5281/zenodo.24863967) Financial Systems as Complex Adaptive Systems (doi:10.5281/zenodo.24863987) Emergence and Self-Organization: Understanding Market Dynamics (doi:10.5281/zenodo.24863999) Feedback Loops and Nonlinearity: Drivers of Financial Instability (doi:10.5281/zenodo.24864009) Agent-Based Modeling: Simulating the Behavior of Financial Markets (doi:10.5281/zenodo.24864036) Network Theory: Mapping Interconnectedness and Systemic Risk (doi:10.5281/zenodo.24864052) Complexity Metrics for Financial Regulation: Beyond Traditional Indicators (doi:10.5281/zenodo.24864079) Adaptive Regulation: Responding to Evolving Market Landscapes (doi:10.5281/zenodo.24864103) The Role of Data and Technology in Complexity-Informed Regulation (doi:10.5281/zenodo.24864131) Ethical Considerations in Complex Systems Regulation (doi:10.5281/zenodo.24864155) Case Studies: Applying Complexity Thinking to Real-World Regulatory Challenges (doi:10.5281/zenodo.24864181) Towards a New Paradigm: Reimagining Financial Regulation for the 21st Century (doi:10.5281/zenodo.24864205) Conclusion: Embracing Uncertainty and Fostering Resilience (doi:10.5281/zenodo.24864225) Read about it at https://hautelumiere.life/complexity-informed-financial-regulation. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+      "doi": "10.5281/zenodo.24863964",
+      "authors": [
+        "Ammanuel Santa Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7244867193",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7244867193",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Reimagining financial regulation with insights from complexity science. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references.",
+      "added": false
+    },
+    {
+      "title": "Climate Change-Related Hazard Vulnerability Assessment: Town of Newton",
+      "abstract": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026. As of 2021, the MLUL requires municipalities to include a CCRHVA in the land use plan element of their Master Plans to incorporate the current and future climate change risks into municipal planning efforts. Each CCRHVA analyzes community exposure to heat, storms (extreme precipitation and wind), drought, flooding, and wildfire, as well as vulnerability of developable land, facilities and infrastructure, land uses, community assets, housing, and people. This hazard analysis was cross walked with each municipality’s Master Plan elements and other local plans such as Hazard Mitigation and Emergency Management to identify potential strategies to increase resilience. The CCRHVAs are intended to help municipalities identify land use and zoning approaches to increase resilience to climate change impacts.",
+      "doi": "10.7282/00000720",
+      "authors": [
+        "Miriam Salerno",
+        "Fatima Oliva",
+        "Vanessa D Tropiano",
+        "Pritpal Bamhrah",
+        "Shravani Kallur",
+        "Jonathan J DeLura",
+        "Lucas Marxen",
+        "New Jersey Climate Change Resource Center"
+      ],
+      "year": 2026,
+      "journal": "Rutgers University Community Repository (Rutgers University)",
+      "openalex_id": "W7242478110",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242478110",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026.",
+      "added": false
+    },
+    {
+      "title": "Climate Change-Related Hazard Vulnerability Assessment: City of Summit",
+      "abstract": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026. As of 2021, the MLUL requires municipalities to include a CCRHVA in the land use plan element of their Master Plans to incorporate the current and future climate change risks into municipal planning efforts. Each CCRHVA analyzes community exposure to heat, storms (extreme precipitation and wind), drought, flooding, and wildfire, as well as vulnerability of developable land, facilities and infrastructure, land uses, community assets, housing, and people. This hazard analysis was cross walked with each municipality’s Master Plan elements and other local plans such as Hazard Mitigation and Emergency Management to identify potential strategies to increase resilience. The CCRHVAs are intended to help municipalities identify land use and zoning approaches to increase resilience to climate change impacts.",
+      "doi": "10.7282/00000723",
+      "authors": [
+        "Miriam Salerno",
+        "Fatima Oliva",
+        "Vanessa D Tropiano",
+        "Pritpal Bamhrah",
+        "Shravani Kallur",
+        "Jonathan J DeLura",
+        "Lucas Marxen",
+        "New Jersey Climate Change Resource Center"
+      ],
+      "year": 2026,
+      "journal": "Rutgers University Community Repository (Rutgers University)",
+      "openalex_id": "W7242376399",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242376399",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026.",
+      "added": false
+    },
+    {
+      "title": "Intentions to participate in community water planning: Guiding climate adaptation in the rural Intermountain West",
+      "abstract": "Like many Intermountain West environments in the US, Wyoming’s water resources and climate are changing, producing higher risks of flood, drought, wildfire, and extreme heat. While only four out of ten of Wyoming’s residents agree that climate change is primarily human-caused, Wyoming residents overwhelmingly agree that Wyoming is susceptible to changing water resources and want to plan for changing water availability. This study applied the theory of planned behavior to explore Wyoming residents’ intentions to participate in community response planning to address water changes in their local areas. Using a representative survey of 500 Wyoming residents, results showed full support for the theory, such that residents’ attitudes, beliefs about social norms, and perceived behavioral control positively influenced their intentions to participate in community response plans. Other positive associations were being younger, being male, and communicating more often about water and climate. Political ideology and the belief that climate change is human caused were not significantly related to people’s intention to participate in community planning about water issues. This paper helps guide climate adaptation work in rural communities that face changing water availability due to climate change (e.g., flood, drought). It presents factors that are positively associated with willingness to engage in community planning about water by applying the TPB and by assessing communication habits as an extension variable to the TPB. We add to the literature in rural water planning in the Intermountain West by offering strategies to natural resource managers on how to increase interest in community planning about water among those who are more hesitant to participate.",
+      "doi": "10.1371/journal.pclm.0001097",
+      "authors": [
+        "Kristen D. Landreville",
+        "Caitlin Micaela Ryan",
+        "Corrine Nöel Knapp",
+        "Rebecca Witinok-Huber"
+      ],
+      "year": 2026,
+      "journal": "PLOS Climate",
+      "openalex_id": "W7242432546",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242432546",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Like many Intermountain West environments in the US, Wyoming’s water resources and climate are changing, producing higher risks of flood, drought, wildfire, and extreme heat.",
+      "added": false
+    },
+    {
+      "title": "The Beginning of the End? Second-Home Communities, Historic Vulnerability, and Resilience",
+      "abstract": "As second homes are often located in specific natural settings that are themselves more prone to natural hazards as well as climate change impacts, there is often a higher level of vulnerability, both in terms of the physical buildings as well as changes to the activities associated with time spent at the property. In order to address second-home owners’ relationship to risk and place as well as long-term second-home resilience, this chapter will present a longitudinal analysis of an illustrative case study, Fire Island, New York, USA, which will be used to illustrate how second-home communities and second-home destinations respond to repeated hazard impacts. This chapter provides a case study from which to look at historical disaster management in a second-home setting and the manner in which this has impacted second home community resilience through repeated hazard impacts and reconstruction efforts.",
+      "doi": "10.1007/978-3-032-40275-2_12",
+      "authors": [
+        "Bailey Ashton Adie"
+      ],
+      "year": 2026,
+      "journal": "Geographies of tourism and global change",
+      "openalex_id": "W7242614006",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242614006",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "As second homes are often located in specific natural settings that are themselves more prone to natural hazards as well as climate change impacts, there is often a higher level of vulnerability, both in terms of the physical buildings as well as changes to the activities associated with time spent at the property.",
+      "added": false
+    },
+    {
+      "title": "Advances and Challenges in Remote Sensing Burned Area Mapping: From Observation and Algorithms to Validation, Transferability, and Applications",
+      "abstract": "Satellite remote sensing has extended burned area mapping (BAM) from individual fires to long-term global records, yet greater mapping capability does not necessarily establish reliability across environments and applications. This systematic scoping review of 2561 reports examines technological advances and synthesizes evidence on validation, external transfer, and downstream consequences. Agreement in total burned area does not establish the accuracy of mapped burned footprints or burn dates. Finer spatial resolution and denser time series enhance spatial detail and temporal coverage, while improved algorithms can better discriminate burned surfaces and representative training data can broaden model applicability. However, algorithms cannot reliably recover information absent from observations. Only 68 (4.3%) of the 1573 reports in the joint synthesis of mapping targets and validation estimands explicitly tested external transfer. Most of the 1013 reports examined for downstream evidence used fire information as fixed inputs. Only one propagated empirically grounded burned-area uncertainty through Monte Carlo simulations, recalculated emissions, and quantified changes in emission uncertainty by varying the burned-area uncertainty parameter alone. BAM reliability should therefore be assessed in relation to mapping targets, test conditions, and intended uses, considering area bias in emissions accounting and spatial completeness and timeliness in fire management.",
+      "doi": "10.3390/rs18234219",
+      "authors": [
+        "Chunxiu Liu",
+        "明艳芳 Ming Yanfang",
+        "Shengwen Yu",
+        "Yong Chen",
+        "Huijuan Gao"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing",
+      "openalex_id": "W7221514050",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7221514050",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Satellite remote sensing has extended burned area mapping (BAM) from individual fires to long-term global records, yet greater mapping capability does not necessarily establish reliability across environments and applications.",
+      "added": false
+    },
+    {
+      "title": "Climate Change-Related Hazard Vulnerability Assessment: Maurice River Township",
+      "abstract": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026. As of 2021, the MLUL requires municipalities to include a CCRHVA in the land use plan element of their Master Plans to incorporate the current and future climate change risks into municipal planning efforts. Each CCRHVA analyzes community exposure to heat, storms (extreme precipitation and wind), drought, flooding, and wildfire, as well as vulnerability of developable land, facilities and infrastructure, land uses, community assets, housing, and people. This hazard analysis was cross walked with each municipality’s Master Plan elements and other local plans such as Hazard Mitigation and Emergency Management to identify potential strategies to increase resilience. The CCRHVAs are intended to help municipalities identify land use and zoning approaches to increase resilience to climate change impacts.",
+      "doi": "10.7282/00000719",
+      "authors": [
+        "Vanessa D Tropiano",
+        "Pritpal Bamhrah",
+        "Miriam Salerno",
+        "Fatima Oliva",
+        "Shravani Kallur",
+        "Jonathan J DeLura",
+        "Lucas Marxen",
+        "New Jersey Climate Change Resource Center"
+      ],
+      "year": 2026,
+      "journal": "Rutgers University Community Repository (Rutgers University)",
+      "openalex_id": "W7242420158",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242420158",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026.",
+      "added": false
+    },
+    {
+      "title": "Climate Change-Related Hazard Vulnerability Assessment: Little Egg Harbor Township",
+      "abstract": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026. As of 2021, the MLUL requires municipalities to include a CCRHVA in the land use plan element of their Master Plans to incorporate the current and future climate change risks into municipal planning efforts. Each CCRHVA analyzes community exposure to heat, storms (extreme precipitation and wind), drought, flooding, and wildfire, as well as vulnerability of developable land, facilities and infrastructure, land uses, community assets, housing, and people. This hazard analysis was cross walked with each municipality’s Master Plan elements and other local plans such as Hazard Mitigation and Emergency Management to identify potential strategies to increase resilience. The CCRHVAs are intended to help municipalities identify land use and zoning approaches to increase resilience to climate change impacts.",
+      "doi": "10.7282/00000718",
+      "authors": [
+        "Vanessa D Tropiano",
+        "Pritpal Bamhrah",
+        "Miriam Salerno",
+        "Fatima Oliva",
+        "Shravani Kallur",
+        "Jonathan J DeLura",
+        "Lucas Marxen",
+        "New Jersey Climate Change Resource Center"
+      ],
+      "year": 2026,
+      "journal": "Rutgers University Community Repository (Rutgers University)",
+      "openalex_id": "W7242445188",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242445188",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/22 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Rutgers worked with eight municipalities to develop Climate Change-Related Hazard Vulnerability Assessments (CCRHVA) in accordance with the New Jersey Municipal Land Use Law (MLUL) over an approximately 16-month period, from May 2025 to September 2026.",
+      "added": false
+    },
+    {
+      "title": "Assessing disturbance and forest recovery effects on streamflow in a snow-dominated British Columbia watershed using remote sensing derived model parameters",
+      "abstract": "Changes in forest structure due to stand-replacing disturbance can lead to shifts in hydrological processes that are dynamic as the forest regrows. Process-based hydrological models are valuable tools for understanding streamflow response to disturbance, yet few studies incorporate forest recovery, often due to a lack of data to parameterize these dynamics. Here, we integrated both airborne laser scanning (ALS)-derived canopy height, canopy cover, and leaf area index (LAI) and a time series of satellite-derived LAI to characterize post-disturbance forest recovery across two forested subregions in a snow-dominated catchment in Interior British Columbia, Canada. These data were used to derive forest parameters for a process-based hydrological model. We then simulated disturbance scenarios affecting 10–30% of the watershed above and below the median elevation. Simulated results showed that relative increases in mean annual flow, and 2-year and 20-year peak flows, were greater for disturbances at higher elevations and of larger extents. The model projected greater relative increases for more frequent peak flows, compared to more extreme events. Across scenarios, elevated peak flows persisted for over two decades, with initial recovery coinciding with rapid rates of forest regrowth. These findings highlight the importance of representing vegetation recovery dynamics in modelling hydrological alteration post-disturbance.",
+      "doi": "10.1080/07011784.2026.2768195",
+      "authors": [
+        "Brianne Boufford",
+        "Nicholas C. Coops",
+        "M. Chernos",
+        "Kim C. Green"
+      ],
+      "year": 2026,
+      "journal": "Canadian Water Resources Journal / Revue canadienne des ressources hydriques",
+      "openalex_id": "W7247697526",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247697526",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Changes in forest structure due to stand-replacing disturbance can lead to shifts in hydrological processes that are dynamic as the forest regrows. Process-based hydrological models are valuable tools for understanding streamflow response to disturbance, yet few studies incorporate forest recovery, often due to a lack…",
+      "added": false
+    },
+    {
+      "title": "Modeling Winter Snowpack Vapor Flux Using Standard Meteorological Observations",
+      "abstract": "Sublimation fluxes from seasonal snowpacks represent a substantial but poorly constrained component of the mountain water balance, in part because of the high spatial heterogeneity in microclimate. We applied a profile-based bulk aerodynamic method using Monin-Obukhov Similarity Theory (MOST) to estimate accumulation-season vapor flux across varying elevations, aspects, and vegetation. We evaluated model-predicted vapor fluxes against more than 3,000 independent estimates of sublimation inferred from total winter precipitation minus 1 April snow water equivalent, during a low (2022) and a high (2023) snow year. Daytime atmospheric conditions were unstable 62–83 % of daylight hours, with the humidity gradient leading to sublimation 98 % of the time. Predicted midwinter sublimation ranged from 36–54 mm in shaded environments (5–12 % of seasonal snowfall), 74–119 mm in open areas (10–25 %), and 85–136 mm at south-facing forest edges (11–29 %). Overall, model-predicted sublimation was 92 % of the inferred sublimation. The model overpredicted sublimation by an average of 16 ± 22 mm (P/O 1.3) in topographically shaded sites, consistent with colder air and snow surface temperatures that reduce the vapor pressure gradient between the atmosphere and snow surface. In contrast, the model underpredicted by an average of 22 ± 28 mm (P/O 0.8) in nontopographically shaded sites, where greater solar radiation warms the air and snow surface, increasing humidity gradients. Vegetation shading reduced vapor loss more effectively at nontopographically shaded sites and during dry years, when a larger fraction of the snowpack sublimated. This approach provides a computationally efficient, physically based framework for estimating spatially distributed vapor fluxes from standard meteorological observations, with direct applications to forest and water resource management under changing climate and vegetation conditions.",
+      "doi": "10.5194/egusphere-2026-4457",
+      "authors": [
+        "Baylee Olds",
+        "S. McKenzie Skiles",
+        "Paul D. Brooks"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7248770214",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248770214",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Sublimation fluxes from seasonal snowpacks represent a substantial but poorly constrained component of the mountain water balance, in part because of the high spatial heterogeneity in microclimate.",
+      "added": false
+    },
+    {
+      "title": "Second Homes and Multilocal Living: Theoretical Perspectives, Methodological Innovations and Empirical Insights",
+      "abstract": "This open access book explores 2nd home tourism & multilocal living through case studies across the world offering insights into this evolving phenomenon",
+      "doi": "10.1007/978-3-032-40275-2",
+      "authors": [
+        "Gijsbert Hoogendoorn",
+        "Andreas Bäck",
+        "Dieter K. Müller"
+      ],
+      "year": 2026,
+      "journal": "Geographies of tourism and global change",
+      "openalex_id": "W7242583260",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7242583260",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "This open access book explores 2nd home tourism & multilocal living through case studies across the world offering insights into this evolving phenomenon",
+      "added": false
+    },
+    {
+      "title": "Tüm Yönleriyle Baklagiller Grubu Sebzeler",
+      "abstract": "Not: Bu kitapta yer alan bölümlerin bilimsel içeriği, görüşleri, değerlendirmeleri ve kaynaklarının doğruluğuna ilişkin sorumluluk ilgili bölüm yazarlarına aittir. Her yazar, hazırladığı bölümün bilimsel doğruluğundan, özgünlüğünden ve akademik etik ilkelere uygunluğundan sorumludur. KAYNAKLAR",
+      "doi": "10.37609/akya.4473",
+      "authors": [
+        "Ahmet Balkaya",
+        "Gülay Beşirli",
+        "Şule Sarıçam",
+        "Yaprak Kantoglu",
+        "Güleda ÖKTEM",
+        "Sıtkı Ermiş",
+        "Burcu Tunçer",
+        "V. Gözen",
+        "Faika Yaralı Karakan",
+        "Nurten Lökoğlu"
+      ],
+      "year": 2026,
+      "journal": "Akademisyen Kitabevi eBooks",
+      "openalex_id": "W7247547669",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247547669",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Not: Bu kitapta yer alan bölümlerin bilimsel içeriği, görüşleri, değerlendirmeleri ve kaynaklarının doğruluğuna ilişkin sorumluluk ilgili bölüm yazarlarına aittir. Her yazar, hazırladığı bölümün bilimsel doğruluğundan, özgünlüğünden ve akademik etik ilkelere uygunluğundan sorumludur. KAYNAKLAR",
+      "added": false
+    },
+    {
+      "title": "The Psychological Foundations of Climate Solutions: From Individual Minds to Collective Climate Action",
+      "abstract": "Why do people support or resist climate solutions? And what actually moves societies from concern to action? This book brings together leading scholars in psychology to answer these urgent questions. Spanning cognition, emotion, values, misinformation, social norms, identity, culture, decision-making, and collective action, it offers the most comprehensive synthesis to date of the psychological forces shaping climate outcomes. Moving beyond abstract debates, the volume focuses explicitly on solutions: how to increase public support for effective policy, counter polarization and conspiracy beliefs, leverage social norms, mobilize social movements, and design interventions that bridge individual behaviors and systemic change. Each chapter combines rigorous scientific evidence with clear implications for practice, culminating in a policy-oriented summary for practitioners. Accessible yet authoritative, this work is an essential resource for anyone seeking a science-based roadmap to advancing effective and equitable climate action. This title is also available as open access on Cambridge Core.",
+      "doi": "10.1017/9781009691628",
+      "authors": [
+        "Elke U. Weber",
+        "Madalina Vlasceanu",
+        "Sander van der Linden",
+        "Jade Radke",
+        "Jiaying Zhao",
+        "Leaf Van Boven",
+        "Sarah Gonzalez Coffin",
+        "Tobias Brosch",
+        "Gisela Böhm",
+        "Daniel Västfjäll",
+        "Pedro Augusto Bertucci Lima",
+        "Judith Irene Maria de Groot",
+        "Elisa Tedaldi",
+        "Matthew H. Goldberg",
+        "Anthony Leiserowitz",
+        "Charles Adedayo Ogunbode",
+        "Thea Gregersen",
+        "Dylan de Gourville",
+        "Ullrich K. H. Ecker",
+        "Ricky Green",
+        "Mikey Biddlestone",
+        "Emily R. Spearing",
+        "John Cook",
+        "Karen M. Douglas",
+        "Matthew J. Hornsey",
+        "Gabriela Czarnek",
+        "Robin Bayes",
+        "James N. Druckman",
+        "Daniel C. Molden",
+        "Samantha N. Mertens",
+        "P. Wesley Schultz",
+        "Nathaniel Geiger",
+        "Gregg Sparkman",
+        "Sharon Yadin",
+        "Edward Maibach",
+        "Sara M. Constantino"
+      ],
+      "year": 2026,
+      "journal": "Cambridge University Press eBooks",
+      "openalex_id": "W7242646894",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242646894",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Why do people support or resist climate solutions? And what actually moves societies from concern to action? This book brings together leading scholars in psychology to answer these urgent questions.",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: RESPLAN (Municipality of Ruse)",
+      "abstract": "RESPLAN: ClimateREADY Ruse: Planning for Resilience and Sustainability. Deliverable reports of the RESPLAN project, implemented by Municipality of Ruse within the CLIMAAX Financial Support to Third Parties (FSTP) programme (1st open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the RESPLAN project.",
+      "doi": "10.5281/zenodo.24840112",
+      "authors": [
+        "Municipality of Ruse"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242604515",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242604515",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "RESPLAN: ClimateREADY Ruse: Planning for Resilience and Sustainability. Deliverable reports of the RESPLAN project, implemented by Municipality of Ruse within the CLIMAAX Financial Support to Third Parties (FSTP) programme (1st open call).",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: CRARS (Municipality of Svoge)",
+      "abstract": "CRARS: Climate Risks Assessment for Resilient Svoge. Deliverable reports of the CRARS project, implemented by Municipality of Svoge within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the CRARS project.",
+      "doi": "10.5281/zenodo.24839567",
+      "authors": [
+        "Municipality of Svoge"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242620253",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242620253",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "CRARS: Climate Risks Assessment for Resilient Svoge. Deliverable reports of the CRARS project, implemented by Municipality of Svoge within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: CLIMAAX4CIRA (Região de Aveiro Intermunicipal Community)",
+      "abstract": "CLIMAAX4CIRA: CLIMAAX for Aveiro Region: Planning for Future Resilience and Sustainability. Deliverable reports of the CLIMAAX4CIRA project, implemented by Região de Aveiro Intermunicipal Community within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the CLIMAAX4CIRA project.",
+      "doi": "10.5281/zenodo.24838937",
+      "authors": [
+        "Região de Aveiro Intermunicipal Community"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242606672",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242606672",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "CLIMAAX4CIRA: CLIMAAX for Aveiro Region: Planning for Future Resilience and Sustainability. Deliverable reports of the CLIMAAX4CIRA project, implemented by Região de Aveiro Intermunicipal Community within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: CLIMol (Region of Molise)",
+      "abstract": "CLIMol: Extended multi-risks analysis for forecasting, monitoring, mitigation and adaptation strategies in Molise. Deliverable reports of the CLIMol project, implemented by Region of Molise within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the CLIMol project.",
+      "doi": "10.5281/zenodo.24839297",
+      "authors": [
+        "Region of Molise"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242615366",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242615366",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "CLIMol: Extended multi-risks analysis for forecasting, monitoring, mitigation and adaptation strategies in Molise. Deliverable reports of the CLIMol project, implemented by Region of Molise within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: CLIMAAX_AT (Alto Tâmega e Barroso Intermunicipal Community)",
+      "abstract": "CLIMAAX_AT: Multi-risk Climate Assessment of the Alto Tâmega region to support decision-making on actions to adapt to climate change. Deliverable reports of the CLIMAAX_AT project, implemented by Alto Tâmega e Barroso Intermunicipal Community within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the CLIMAAX_AT project.",
+      "doi": "10.5281/zenodo.24838917",
+      "authors": [
+        "Alto Tâmega e Barroso Intermunicipal Community"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242649381",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242649381",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "CLIMAAX_AT: Multi-risk Climate Assessment of the Alto Tâmega region to support decision-making on actions to adapt to climate change. Deliverable reports of the CLIMAAX_AT project, implemented by Alto Tâmega e Barroso Intermunicipal Community within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd o…",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: CLIMAAX Tipperary (Tipperary County)",
+      "abstract": "CLIMAAX Tipperary: Multi-Risk Analysis and Climate Change Risk Management Plan for County Tipperary. Deliverable reports of the CLIMAAX Tipperary project, implemented by Tipperary County within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the CLIMAAX Tipperary project.",
+      "doi": "10.5281/zenodo.24838928",
+      "authors": [
+        "Tipperary County"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242600568",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242600568",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "CLIMAAX Tipperary: Multi-Risk Analysis and Climate Change Risk Management Plan for County Tipperary. Deliverable reports of the CLIMAAX Tipperary project, implemented by Tipperary County within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "Climate Apocalypse Adaptation: Frameworks, Technologies, Infrastructure, and Governance for Preserving Human Survivability and Societal Continuity Under Extreme Climate Disruption",
+      "abstract": "Climate Apocalypse Adaptation is a 29-page research report in the H Heuristics Polycrisis Resilience Series examining how human societies, economies, institutions, technologies, and critical infrastructure can prepare for, respond to, and adapt to extreme, non-linear, and cascading climate disruption scenarios that threaten civilizational stability and human survivability. Synthesizing Earth system tipping-point science (IPCC AR6/SREX, Global Tipping Points Report 2025, PNAS Climate Endgame), empirical human thermal survivability limits (identifying uncompensable heat stress at ~30.55 °C wet-bulb in humid environments and 26–28 °C for vulnerable populations), hardened infrastructure and islandable microgrid engineering, food and water autarky (controlled-environment agriculture, resilient foods, direct potable reuse), macroeconomic and adaptation-finance gap modeling (UNEP Adaptation Gap Report 2026), polycentric governance and managed retreat, and frontier planetary interventions, the report establishes a Five-Tier Defense-in-Depth Resilience Architecture phased across 2026–2035, 2035–2050, and 2050–2100. Published open access by H Heuristics on the Polycrisis Resilience Platform: https://polycrisisresilience.hheuristics.com/reports/climate-apocalypse-adaptation/.",
+      "doi": "10.5281/zenodo.24911111",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7247687548",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247687548",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Climate Apocalypse Adaptation is a 29-page research report in the H Heuristics Polycrisis Resilience Series examining how human societies, economies, institutions, technologies, and critical infrastructure can prepare for, respond to, and adapt to extreme, non-linear, and cascading climate disruption scenarios that thr…",
+      "added": false
+    },
+    {
+      "title": "The Impact of Climate Change on Wellbeing, the ‘Mon’, of the Bangladeshi Community In London, explored through PAR methodology",
+      "abstract": "Statistically, ethnic minorities, with a lower socioeconomic status, tend to live in places which often lack the proper adaptations for extreme heat and air pollution. This could apply to the Bangladeshi community in London, who also have transnational ties to Bangladesh, internationally recognised as one of the most climate-vulnerable countries in the world. For Bangladeshi communities in Bangladesh, climate change is not an abstract future threat but an ongoing experience of extreme weather causing heat strokes and destroying crops. All of which shapes security and the wellbeing, ‘Mon’ of the community (Ullah et al., 2025). As a social constructionist, insider researcher, language is important when working with the Bengali community. The Bengali community speaks Bangla, which has many terms to describe emotions, thoughts, and the processing of emotive material. A common word is ‘Mon ’, which is linked to ‘heart and mind’ and is used in many phrases. These phrases can describe climate distress felt through impacts on economic and social means. To address climate injustice, this study adopted a Participant as Researcher approach with Bengali communities in London to understand how climate change has affected their ‘Mon’ and their experience of it through their relationship with Bangladesh. Three community groups across London co-developed the design, research question, and future actions through a series of focus groups. I applied Reflexive Thematic Analysis to focus group transcripts. Four themes were agreed with participant co-researchers: Not prepared to deal with climate change, Addressing climate vulnerability with hope, Highlighting the connections between people and the environment and Religious environmental duties. This project discusses the nuanced challenges the Bangladeshi community faces from the working and living conditions, as well as the socioeconomic factors involved in managing climate change. Participants agreed on next steps that embodied collective action, benefited their community, and aimed to encourage a positive ‘Mon’. The community co-created a poster to share within their organisation, along with practical steps for liaising with other organisations to support the community in mitigating the climate crisis.",
+      "doi": "10.18745/uhra.herts.ac.uk.00027625",
+      "authors": [
+        "Raihana Aktar"
+      ],
+      "year": 2026,
+      "journal": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+      "openalex_id": "W7242322041",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242322041",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Statistically, ethnic minorities, with a lower socioeconomic status, tend to live in places which often lack the proper adaptations for extreme heat and air pollution.",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: MantoudiClimaAd (Municipality of Mantoudi - Limni - Agia Anna)",
+      "abstract": "MantoudiClimaAd: Climate Risk Assessment and Adaptation measures of Mantoudi-Limni-Agia Anna. Deliverable reports of the MantoudiClimaAd project, implemented by Municipality of Mantoudi - Limni - Agia Anna within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the MantoudiClimaAd project.",
+      "doi": "10.5281/zenodo.24839865",
+      "authors": [
+        "Municipality of Mantoudi - Limni - Agia Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242576421",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242576421",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "MantoudiClimaAd: Climate Risk Assessment and Adaptation measures of Mantoudi-Limni-Agia Anna. Deliverable reports of the MantoudiClimaAd project, implemented by Municipality of Mantoudi - Limni - Agia Anna within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "Agent-Based Modeling: Simulating Market Dynamics and Behavioral Effects · Risk Management in Complex Financial Systems, Chapter Four",
+      "abstract": "Bartholomew Butterwick III adjusted his monocle, squinting at the chaotic dance of numbers on his Bloomberg terminal. \"This market is behaving like a troupe of drunken flamingos – unpredictable and utterly delightful.\" Bartholomew wasn't your typical Wall Street tycoon. He preferred tweed to tailored suits, and his idea of a wild Friday night involved a spirited game of chess against his antique clock (it always won, the cheeky contraption). But Bartholomew was also brilliant. He possessed a mind that could unravel the most complex financial puzzles, seeing patterns where others saw only noise. Today's puzzle? The seemingly random fluctuations of the S&P 500. Traditional models, with their neat equations and assumptions about rational actors, were floundering. They simply couldn't capture the sudden spikes and dips, the herd mentality that sent prices soaring or plummeting on a whim. In this chapter: The Story · The Living-Systems Idea · The Math — Spelled Out · In the Markets · Operationalize It · The Luminous Lens · Reflection Prompts · References. Chapter Four of Risk Management in Complex Financial Systems, Volume 15 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026). The chapter is deposited on its own and as part of the book (doi:10.5281/zenodo.24863327). Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+      "doi": "10.5281/zenodo.24863712",
+      "authors": [
+        "Ammanuel Santa Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7244747968",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7244747968",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Bartholomew Butterwick III adjusted his monocle, squinting at the chaotic dance of numbers on his Bloomberg terminal. \"This market is behaving like a troupe of drunken flamingos – unpredictable and utterly delightful.\" Bartholomew wasn't your typical Wall Street tycoon.",
+      "added": false
+    },
+    {
+      "title": "The Fundamentals of Complex Adaptive Systems · Institutions as Living Systems, Chapter Two",
+      "abstract": "Picture this: You're elbow-deep in flour, trying to recreate Grandma Beatrice's legendary sourdough. It's a family recipe, passed down through generations, scribbled on a faded index card with cryptic instructions like \"a pinch of magic\" and \"knead until it sings.\" Now, you've followed the instructions religiously – or as religiously as one can follow instructions that involve judging dough by its \"song.\" But something's off. The dough is sticky, stubbornly refusing to form a smooth boule. It feels… lifeless. Frustrated, you call your Aunt Mildred, the family's sourdough queen. She listens patiently to your woes and chuckles softly. \"Honey,\" she says, \"that recipe isn't just about ingredients and measurements. It's about understanding the living system at play.\" She goes on to explain how sourdough is more than just a bread – it's an ecosystem teeming with wild yeasts and bacteria. In this chapter: The Story · The Living-Systems Idea · The Math — Spelled Out · In the Markets · Operationalize It · The Luminous Lens · Reflection Prompts · References. Chapter Two of Institutions as Living Systems, Volume 10 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026). The chapter is deposited on its own and as part of the book (doi:10.5281/zenodo.24862934). Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+      "doi": "10.5281/zenodo.24862964",
+      "authors": [
+        "Ammanuel Santa Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7243588030",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243588030",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "Picture this: You're elbow-deep in flour, trying to recreate Grandma Beatrice's legendary sourdough. It's a family recipe, passed down through generations, scribbled on a faded index card with cryptic instructions like \"a pinch of magic\" and \"knead until it sings.\" Now, you've followed the instructions religiously – or…",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: CLIVAS (Southwest Finland)",
+      "abstract": "CLIVAS: Climate change risk assessment and adaptation in Southwest Finland. Deliverable reports of the CLIVAS project, implemented by Southwest Finland within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment See the list of related works for more outputs from the CLIVAS project.",
+      "doi": "10.5281/zenodo.24839552",
+      "authors": [
+        "Southwest Finland"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242609437",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242609437",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "CLIVAS: Climate change risk assessment and adaptation in Southwest Finland. Deliverable reports of the CLIVAS project, implemented by Southwest Finland within the CLIMAAX Financial Support to Third Parties (FSTP) programme (2nd open call).",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX region deliverables: VC_Climaax (Municipality of Viana do Castelo)",
+      "abstract": "VC_Climaax: Viana do Castelo: Climate Action. Deliverable reports of the VC_Climaax project, implemented by Municipality of Viana do Castelo within the CLIMAAX Financial Support to Third Parties (FSTP) programme (1st open call). This record includes: Phase 1 – Climate risk assessment Phase 2 – Refined climate risk assessment Phase 3 – Climate risk management See the list of related works for more outputs from the VC_Climaax project.",
+      "doi": "10.5281/zenodo.24840281",
+      "authors": [
+        "Municipality of Viana do Castelo"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242612263",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242612263",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "VC_Climaax: Viana do Castelo: Climate Action. Deliverable reports of the VC_Climaax project, implemented by Municipality of Viana do Castelo within the CLIMAAX Financial Support to Third Parties (FSTP) programme (1st open call).",
+      "added": false
+    },
+    {
+      "title": "Strategic Recovery Frameworks for Enhancing Small Business Continuity in Disaster-Affected U.S. Regions",
+      "abstract": "This study explores strategic recovery frameworks to strengthen small business continuity in disaster-affected U.S. regions, where microenterprises face structural vulnerabilities and limited federal support. Using a mixed-methods design, the study integrates survey data, semi-structured interviews, and policy document analysis to evaluate preparedness, recovery barriers, and strategic framework gaps across diverse business contexts. Findings reveal that preparedness, particularly digital infrastructure and continuity planning, significantly accelerates recovery timelines. Businesses with these measures resumed operations 2.5 weeks faster on average. Interviews highlight systemic barriers in federal aid access, leadership stress, and the value of community networks. Policy analysis of FEMA and SBA frameworks exposes limited focus on small business needs. In response, a four-phase strategic recovery framework preparedness, response, mid-term recovery, and long-term resilience is proposed, grounded in resilience theory, systems thinking, and equity principles. The study underscores the urgent need for inclusive, localized planning that integrates digital tools, psychosocial support, and community-based ecosystems. These insights contribute to reimagining disaster recovery as a proactive, equity-driven strategy central to national economic resilience.",
+      "doi": "10.47772/ijriss.2026.1015ec0118",
+      "authors": [
+        "Ram Paudel",
+        "Mst Nafisa Maliat Linaz"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Research and Innovation in Social Science",
+      "openalex_id": "W7247745709",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247745709",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/22 key interest terms",
+      "tags": [],
+      "summary": "This study explores strategic recovery frameworks to strengthen small business continuity in disaster-affected U.S. regions, where microenterprises face structural vulnerabilities and limited federal support.",
+      "added": false
+    }
+  ]
+}
