@@ -1,6 +1,6 @@
 requests==2.34.2
 tenacity==9.2.1
-pyzotero==1.16.0
+pyzotero==1.18.0
 google-genai==2.34.0
 python-dotenv==1.2.4
 pydantic==2.14.2
