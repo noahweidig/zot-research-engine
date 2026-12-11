@@ -1,0 +1,878 @@
+{
+  "date": "2026-12-11",
+  "statistics": {
+    "fetched": 124,
+    "duplicates_removed": 88,
+    "evaluated": 36,
+    "added": 1,
+    "ignored": 35,
+    "average_score": 1.47
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "HistoWUI-US: Mapping the Wildland-Urban Interface across the conterminous United States at fine spatial granularity from 1985 to 2020",
+      "abstract": "Wildfire risk is increasingly shaped by the rapid transformation of human–environment interactions in the Wildland–Urban Interface (WUI). Yet, existing WUI maps are often static and do not capture how settlement expansion and land-cover change affect fire dynamics over time. This research develops a multi-decadal time series of fine-resolution gridded WUI maps (HistoWUI-US) that account for spatial and temporal variability in human–vegetation interactions at the local scale across most of the conterminous United States. By expanding the WUI representations to a series of layers with fine spatial (30 m) and temporal (5 years) resolution over more than three decades (1985–2020), this novel data product enables unprecedented analyses of changes in WUI classes over time. Such data analysis can help advance understanding of how potential wildfire exposure evolves in response to settlement growth, land-use change, and shifting climatic conditions. Ultimately, this data infrastructure can be used to derive new empirical evidence to support long-term fire risk monitoring, mitigation, and policy development.",
+      "doi": "10.1038/s41597-026-08983-6",
+      "authors": [
+        "YuyingRenCU",
+        "Stefan Leyk",
+        "Jennifer K. Balch",
+        "Virginia Iglesias",
+        "Aleksander Berg",
+        "Tsimur Davydzenka"
+      ],
+      "year": 2026,
+      "journal": "Scientific Data",
+      "openalex_id": "W7249718245",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249718245",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 97%: matched 10/18 key interest terms (interface, wildland, wildland urban, urban interface, urban)",
+      "tags": [
+        "wildland urban",
+        "urban interface"
+      ],
+      "summary": "Wildfire risk is increasingly shaped by the rapid transformation of human–environment interactions in the Wildland–Urban Interface (WUI). Yet, existing WUI maps are often static and do not capture how settlement expansion and land-cover change affect fire dynamics over time.",
+      "added": true
+    },
+    {
+      "title": "Three years after an extreme wildfire, ecosystem type outweighs fire severity in the recovery of soil functionality across Mediterranean forests",
+      "abstract": "High-severity wildfires are becoming more frequent across Mediterranean landscapes, threatening the recovery of soil functioning and ecosystem resilience. However, the relative importance of fire severity across different plant communities in shaping post-fire soil multifunctionality (SMF) remains poorly understood. We monitored the annual response of three key soil functions (carbon regulation, decomposition, and fertility) and SMF during the first three years after a large wildfire in northwestern Spain, under low- and high-severity fire conditions across four ecosystem types with contrasting post-fire regenerative strategies (holm oak, Pinus pinaster , Pinus sylvestris , and shrubland). These responses were assessed using linear mixed-effects models, related soil functions to vegetation structure and soil pH through Pearson correlations, and quantified medium-term resilience (third post-fire year) using a recovery-based index (iRL). Ecosystem type, rather than fire severity, was the main driver of individual soil functions and SMF. Temporal recovery trajectories differed markedly across ecosystems, with shrublands showing significant declines in SMF (slope = −0.033 per year), whereas tree-dominated ecosystems remained stable. Resprouter-dominated holm oak forests exhibited the most consistent resilience (SMF iRL ≈ 1 under both fire severity conditions), while pine forests showed lower and more variable recovery, particularly under high fire severity. Decomposition was the least resilient function across all ecosystems under high fire severity. Soil pH and vegetation cover were most strongly associated with post-fire soil functioning. Our results suggest that post-fire management and restoration strategies in Mediterranean fire-prone regions should account for the regenerative traits of the pre-existing plant community, particularly under the ongoing context of extreme wildfire events.",
+      "doi": "10.1016/j.foreco.2026.124475",
+      "authors": [
+        "David Beltrán-Marcos",
+        "José Manuel Fernández‐Guisuraga",
+        "Rayo Pinto",
+        "Elena Marcos",
+        "Iván Prieto",
+        "Leonor Calvo"
+      ],
+      "year": 2026,
+      "journal": "Forest Ecology and Management",
+      "openalex_id": "W7249362340",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249362340",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 27%: matched 4/18 key interest terms (wildfires, fire, large, wildfire)",
+      "tags": [
+        "wildfires",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "High-severity wildfires are becoming more frequent across Mediterranean landscapes, threatening the recovery of soil functioning and ecosystem resilience. However, the relative importance of fire severity across different plant communities in shaping post-fire soil multifunctionality (SMF) remains poorly understood.",
+      "added": false
+    },
+    {
+      "title": "Increased US tropical cyclone risk in the wake of a “super” El Niño event",
+      "abstract": "The El Niño-Southern Oscillation (ENSO) is among the most influential modes of climate variability on Earth, dramatically reshaping global weather patterns. It is therefore a driver of regional extremes and has been recognized as a key risk predictor for a wide range of natural hazards, from drought to wildfire to extreme rainfall. Considerable attention has been paid to the role El Niño plays in suppressing same-season North Atlantic hurricane activity, but relationships at longer lead times have been less studied despite substantial preparedness and planning implications. In June 2026, forecasts indicate a high likelihood of an exceptionally strong El Niño event by boreal autumn, offering a rare opportunity to deliver new insights regarding multiyear hurricane risk with near real-time relevance. Here, we report findings drawn from a tropical cyclone probabilistic event set conditioned by large ensemble climate model simulations (CESM2-LENS). We find that strong El Niño events more than double the baseline likelihood (+120%) of La Niña conditions in the subsequent year and are therefore a year-ahead indicator of increased United States hurricane risk. Based on June 2026 operational ENSO forecasts, we further find that US major hurricane landfall risk in 2027 may be considerably higher than baseline (+23%), following decreased risk in 2026 (-28%) owing to El Niño. These are actionable findings across both public and private sectors, which have expressed growing interest in physically grounded, multiyear risk estimates to inform timely decisions.",
+      "doi": "10.1073/pnas.2628740123",
+      "authors": [
+        "Nicolas Bruneau",
+        "Richard Dixon",
+        "Daniel L. Swain",
+        "Hannah L. Croad",
+        "Thomas Loridan"
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "openalex_id": "W7166843836",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7166843836",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 5/18 key interest terms (states, united states, large, united, wildfire)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "The El Niño-Southern Oscillation (ENSO) is among the most influential modes of climate variability on Earth, dramatically reshaping global weather patterns. It is therefore a driver of regional extremes and has been recognized as a key risk predictor for a wide range of natural hazards, from drought to wildfire to extr…",
+      "added": false
+    },
+    {
+      "title": "Thermal and chemical responses of sand-rich and clay-rich soils to simulated wildfire radiative heating",
+      "abstract": "Wildfires induce complex changes in soil thermal and chemical environments, influencing post-fire ecosystem recovery and soil functionality. This study evaluates the contrasting thermal and chemical responses of reconstituted sand-rich and clay-rich soils exposed to controlled radiative heat fluxes (8 and 50 kW/m²), representing transient and prolonged wildfire intensities. Results indicate that sand-rich soils exhibited faster heat penetration and higher maximum subsurface temperatures (e.g., 176.1 °C at 5 cm depth under 8 kW/m²). Conversely, clay-rich soils initially displayed a delayed thermal response due to their inherently lower effective thermal diffusivity, but eventually accumulated higher internal heat under prolonged, high-intensity exposure (50 kW/m²) due to subsurface heat trapping. Chemical analyses revealed a significant pH decline (down to 6.23) and a twofold EC increase with escalating heat flux, particularly in sand-rich soils, suggesting ionic redistribution and structural mineral degradation. Furthermore, scanning electron microscopy (SEM) confirmed texture-dependent morphological alterations, including pore collapse and particle fusion. These findings demonstrate that soil texture is a critical determinant modulating thermal transfer and post-fire chemical stability, providing a scientific basis for implementing texture-specific post-fire land management and secondary disaster mitigation.",
+      "doi": "10.1038/s41598-026-65323-9",
+      "authors": [
+        "Seonghyeok Bang",
+        "Chang-Hoon Bang"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7249562890",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249562890",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 3/18 key interest terms (wildfires, fire, wildfire)",
+      "tags": [
+        "wildfires",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Wildfires induce complex changes in soil thermal and chemical environments, influencing post-fire ecosystem recovery and soil functionality. This study evaluates the contrasting thermal and chemical responses of reconstituted sand-rich and clay-rich soils exposed to controlled radiative heat fluxes (8 and 50 kW/m²), re…",
+      "added": false
+    },
+    {
+      "title": "Wildfire Exposure Among Nursing Facilities",
+      "abstract": "Importance: Wildfires are among the fastest-growing types of natural disasters in the US, yet the risks facing nursing facility residents, a uniquely vulnerable population, remain poorly understood at the national level. Objective: To estimate wildfire hazard exposure among US nursing facilities and evaluate emergency preparedness. Design, Setting, and Participants: In this repeated cross-sectional study, the sample included all Centers for Medicare & Medicaid Services (CMS)-certified nursing facilities in the contiguous US from January 1, 2021, to December 31, 2023. Analysis was performed between September 2025 and September 2026. Exposure: The exposure spanned 3 domains: observed wildfire events, meteorology-based fire event risk (Fire Weather Index), and wildfire smoke-derived fine particulate matter (diameter ≤2.5 μm [PM2.5]). Main Outcomes and Measures: The primary outcome was the number and proportion of facilities and residents exposed to hazards. The secondary outcome was emergency preparedness deficiencies cited during CMS inspections and assessed using CMS deficiency data as a proxy for regulatory compliance. In facilities with elevated vs low fire event risk, logistic regression assessed the odds of having at least 1 deficiency and negative binomial regression assessed deficiency counts, with and without adjustment for facility-level factors. Results: Among 15 194 nursing facilities in 2021, 15 066 in 2022, and 14 855 in 2023 (1.1 to 1.2 million residents; mean [SD] of 107 [60] certified beds), 2 facilities were within active fire perimeters and up to 43 (0.3%) and 581 (3.8%) were within buffers of moderate and marginal likelihood of evacuation from active fires, respectively. Thousands of facilities during the study period (up to 1385 in 2023) were located in areas of very high and extreme fire risk, housing as many as 104 052 residents. Wildfire smoke exposure was nearly universal during observation, with up to 13 658 facilities (91.9%) experiencing at least 1 day exceeding the World Health Organization's PM2.5 threshold and 3725 (25.1%) experiencing 5 or more consecutive days above the threshold during the peak year (2023). After conditional adjustments, in all years but 2023, facilities in high- vs low-fire-risk areas had significantly higher odds of at least 1 emergency preparedness deficiency (adjusted odds ratios up to 1.61 [95% CI, 1.41-1.85]) and higher counts of deficiencies (adjusted rate ratios up to 1.73 [95% CI, 1.48-2.03]). Conclusions and Relevance: In this multiyear cross-sectional study, US nursing facilities and residents were widely exposed to wildfire-related hazards, including nearby fires, high risk of fires, and harmful fire-derived smoke. The findings suggest that facilities should prepare for increasing wildfire risks, with oversight and preparedness standards aligned to best protect the nation's 1.2 million nursing facility residents.",
+      "doi": "10.1001/jamanetworkopen.2026.45809",
+      "authors": [
+        "Anjuri Kakkar",
+        "Jay B. Lusk",
+        "Jesse Burkhardt",
+        "Huilin Huang",
+        "Isabella G Larsen",
+        "Aaron Reuben"
+      ],
+      "year": 2026,
+      "journal": "JAMA Network Open",
+      "openalex_id": "W7248800266",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248800266",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 3/18 key interest terms (wildfires, fire, wildfire)",
+      "tags": [
+        "wildfires",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Importance: Wildfires are among the fastest-growing types of natural disasters in the US, yet the risks facing nursing facility residents, a uniquely vulnerable population, remain poorly understood at the national level.",
+      "added": false
+    },
+    {
+      "title": "U.S. private forest owners’ interest in managing for carbon",
+      "abstract": "Private forest owners hold approximately 60% of the forested land in the United States (excluding Interior Alaska), and these forests have substantial potential to sequester and store carbon while also providing numerous ecological and social benefits. In 2025, we surveyed private forest owners in California, Georgia, Minnesota, and Pennsylvania to better understand landowners' interest in carbon-beneficial forest management practices and participation in carbon markets and programs, receiving 530 responses. We interpreted our findings using the COM-B framework to identify barriers and opportunities for behavior change. Most respondents expressed interest in engaging in a wide range of carbon-beneficial management practices, including wildlife habitat protection (77%), insect and disease management (74%), improved forest management (74%), planting trees (73%), and wildfire risk reduction (70%). Many respondents were interested in learning more about carbon-beneficial management for their forestland and receiving information about programs that would support carbon sequestration and storage on their forestland; however, only 1.4% of respondents had enrolled in a carbon program. The primary barriers to carbon program participation cited were limited familiarity with programs and markets, concerns about contract requirements, and low interest in carbon programs. Overall, our findings suggest that many private forest owners are already receptive to carbon-beneficial management, particularly when those practices also support their other ownership objectives. Existing state and federal programs that promote sustainable forest management may therefore deliver substantial climate benefits while aligning more closely with landowner motivations than current carbon market approaches. Expanding education, while developing more flexible carbon programs that better reflect landowners' management objectives, could substantially increase participation in forest carbon initiatives.",
+      "doi": "10.3389/ffgc.2026.1954692",
+      "authors": [
+        "Sarah M. Butler",
+        "Brett J. Butler",
+        "Puneet Dwivedi",
+        "Erin C. Kelly",
+        "Mike Kilgore",
+        "Melissa M. Kreye",
+        "Amanda Robillard"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Forests and Global Change",
+      "openalex_id": "W7247604624",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247604624",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 4/18 key interest terms (states, united states, united, wildfire)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Private forest owners hold approximately 60% of the forested land in the United States (excluding Interior Alaska), and these forests have substantial potential to sequester and store carbon while also providing numerous ecological and social benefits.",
+      "added": false
+    },
+    {
+      "title": "Global budgets of atmospheric primary and secondary organic aerosols constrained by full-volatility-range organic emissions",
+      "abstract": "Organic aerosol (OA) constitutes a major fraction of tropospheric submicron particulate matter, with primary (POA) and secondary (SOA) components exhibiting different physicochemical properties and health impacts. The POA and SOA budgets remain highly uncertain because of the lack of bottom-up, volatility-resolved primary organic emissions. Here, we develop a new OA simulation framework in GEOS-Chem based on the newly developed emission inventory for full-volatility-range organic compounds (FVOCs). The simulations substantially improve the model skill in reproducing the observed organic carbon, POA, and SOA concentrations in comprehensive global datasets from surface, shipborne, and airborne measurements. The reassessment of the global OA budget suggests greater POA and SOA burdens, owing to both the emission updates and the revised OA scheme, and potentially stronger and more widespread impacts of the OA components on air quality, health, and radiation than previous estimates. The simulated global SOA production is about 117 Tg in 2018, and 48 % of which is contributed by open biomass burning, suggesting a substantial but highly uncertain role of this source. The results also show large differences in burdens under different wet-deposition parameterizations. These findings suggest that measurement constraints on wildfire activity, local emission factors, and the deposition fluxes of POA and SOA are needed to further improve the OA simulations.",
+      "doi": "10.5194/acp-26-17631-2026",
+      "authors": [
+        "Ruqian Miao",
+        "Ruochong Xu",
+        "Shan Huang",
+        "Sihan Xiao",
+        "Hao Wang",
+        "Yan Cheng Zheng",
+        "Siyi Liu",
+        "Li J",
+        "Guannan Geng",
+        "Manish Shrivastava",
+        "Xu Dao",
+        "Claire Granier",
+        "Guy Pierre Brasseur",
+        "Vlassis A. Karydis",
+        "Alexandra P. Tsimpidi",
+        "Jianhui Jiang",
+        "Kaspar R. Daellenbach",
+        "Imad El Haddad",
+        "Andrê S. H. Prévôt",
+        "Qi Chen"
+      ],
+      "year": 2026,
+      "journal": "Atmospheric chemistry and physics",
+      "openalex_id": "W7165681514",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7165681514",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 3/18 key interest terms (burning, large, wildfire)",
+      "tags": [
+        "burning",
+        "wildfire"
+      ],
+      "summary": "Organic aerosol (OA) constitutes a major fraction of tropospheric submicron particulate matter, with primary (POA) and secondary (SOA) components exhibiting different physicochemical properties and health impacts.",
+      "added": false
+    },
+    {
+      "title": "Institutional Roles and Interagency Coordination in Disaster Response: A Systematic Review with a Stratified Analysis of Fire Studies",
+      "abstract": "Large disasters require institutions with different mandates to coordinate response. This systematic review maps reported roles and coordination mechanisms and examines their relevance to fire. Scopus and Web of Science searches identified 3975 exported records; 2323 were screened and 400 publications included after full-text assessment, including 25 fire-only and 45 mixed-hazard publications involving fire. An AI-assisted framework and thematic synthesis used 3445 institutional descriptions and 4523 barrier and enabler statements. Two authors independently reviewed the work and resolved discrepancies by consensus; 98 documented paired decisions had 91.8% initial agreement (Cohen’s κ=0.591). Resource shortfalls were reported in 75.7% of fire publications versus 68.8% of other publications; joint plans were credited in 67.1% versus 60.6%. Planning enablers and deficiencies co-occurred in 28 of 70 fire publications. The actor–function matrix describes distributed responsibilities; it does not establish competing command. Exploratory sensitivity analyses using retained appraisal items preserved broad patterns but did not validate effectiveness. Non-retrieval of 145 reports, incomplete historical coding records, and uncertain AI reproducibility limit inference. The findings support testing clearly allocated authority, rehearsed escalation, and arrangements for non-agency actors. Transfer to building or industrial fires requires hazard-specific operational evidence, and the proposed coordination arrangements require prospective outcome-based evaluation rather than being treated as validated determinants of successful response.",
+      "doi": "10.3390/fire9120556",
+      "authors": [
+        "Adrián Klapp Fritz",
+        "Nicolás Norambuena",
+        "José Luis Valín Rivera",
+        "Wanderley Ferreira de Amorim",
+        "Leticia Arancibia Martínez",
+        "Lorena Jorquera",
+        "Cristóbal Galleguillos Ketterer"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7248803534",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248803534",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/18 key interest terms (fire, large)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Large disasters require institutions with different mandates to coordinate response. This systematic review maps reported roles and coordination mechanisms and examines their relevance to fire.",
+      "added": false
+    },
+    {
+      "title": "Communicating links between extreme weather events and climate change: A scoping review",
+      "abstract": "Communication researchers and practitioners are increasingly investigating how to effectively communicate the links between climate change and extreme weather events. This scoping review synthesizes evidence from 79 publications on this topic, including 58 peer-reviewed publications and 21 non-peer reviewed publications. The most commonly recommended strategies include clear and simple messaging, using visualizations, making information concrete and personally relevant, and leveraging trusted messengers such as weathercasters. Existing research provides detailed insights into how visualization, wording, and framing influence understanding, as well as growing attention to communicating extreme event attribution. However, key gaps remain. Most studies have been conducted in the United States, Canada, and Western Europe, with limited evidence from other regions that are more vulnerable. Few studies examine behavioral outcomes, focus on decision-makers as target audiences, or test a broader range of messengers, such as first responders, health professionals, or individuals impacted by extreme weather events. Addressing these gaps is essential for improving communication that not only informs but drives action. We conclude with strategic planning questions to help maximize effectiveness when communicating about climate change and extreme weather.",
+      "doi": "10.1088/1748-9326/aecaec",
+      "authors": [
+        "Joshua Ettinger",
+        "Julia Coombs Fine",
+        "Yuan Yue",
+        "Nicholas Badullovich",
+        "Susan Joy Hassol",
+        "Jennifer R. Marlon",
+        "Matthew H. Goldberg",
+        "Bernadette Woods Placky",
+        "John Kotcher",
+        "Anthony Leiserowitz",
+        "Edward Wile Maibach"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Letters",
+      "openalex_id": "W7247612547",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247612547",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/18 key interest terms (states, united states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Communication researchers and practitioners are increasingly investigating how to effectively communicate the links between climate change and extreme weather events.",
+      "added": false
+    },
+    {
+      "title": "Response of streamflow and groundwater systems in Colorado River basin headwaters to projected climate change",
+      "abstract": "The Colorado River is an important source of water in the southwestern United States and northern Mexico, supplying the water needs of more than 40 million people. Drought conditions beginning in 2000 in the basin coupled with concerns arising from projected climate change have caused conflict among water users and raised concerns about maintaining water deliveries from a potentially diminishing water supply. Despite the demonstrated importance of groundwater contributions to streamflow in the Colorado River basin, published investigations of projected climate effects on upper Colorado River basin (UCOL) water resources that account for groundwater-surface water interactions are limited. In this investigation, projected climate data through 2099 from 20 global climate models (GCMs) are used to force newly developed surface-water and groundwater hydrologic models of the UCOL to determine possible effects on interconnected streamflow and groundwater systems in four hydrologically important UCOL headwater areas. Relative to the 1956–2005 historical period, temperature is projected to increase (1.6–3.3 °C) in UCOL headwater subregions, but so is precipitation (2.9–10.6%). Runoff efficiency (ratio of streamflow to precipitation) is projected to decrease and aridity (ratio of potential evapotranspiration to precipitation) is expected to increase in all four headwater subregions. The hydrologic response of streamflow and groundwater systems, however, differs among the subregions. No change or slight decreases in runoff, baseflow, and streamflow are projected in the Green and Yampa River headwater subregions through 2099, whereas the Colorado and Gunnison River headwater subregions project steady declines in surface and groundwater systems through the end of the century. Whether the headwater subregion hydrologic response is expected to be mostly stable or experience decrease relative to historical conditions appears to be related to projected increases in spring precipitation, which likely offsets the negative hydrologic effects of rising temperature in the Green and Yampa River headwater subregions. If projected increased precipitation fails to materialize, however, or is at the lower end of current projections, declining availability of water resources may be expected in all four UCOL subregions.",
+      "doi": "10.1371/journal.pwat.0000632",
+      "authors": [
+        "Fred D. Tillman",
+        "Melissa D. Masbruch",
+        "Jacob E. Knight",
+        "John A. Engott",
+        "Samuel F. Lopez",
+        "Matthew P. Miller",
+        "Patrick C. Longley",
+        "Casey J. R. Jones",
+        "Jesse E. Dickinson"
+      ],
+      "year": 2026,
+      "journal": "PLOS Water",
+      "openalex_id": "W7247588917",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247588917",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/18 key interest terms (states, united states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "The Colorado River is an important source of water in the southwestern United States and northern Mexico, supplying the water needs of more than 40 million people.",
+      "added": false
+    },
+    {
+      "title": "From Algorithms to Territories: A Systematic Review on Integrating Remote Sensing, Multimodal AI, and Cultural Knowledge for Watershed Water Quality Monitoring",
+      "abstract": "Estimating watershed water quality is difficult in tropical environments with persistent cloud cover, optically complex waters and fragmented data. This systematic review examines artificial intelligence (AI) approaches, including machine learning (ML) and deep learning (DL), their integration with remote sensing, and the incorporation of socioeconomic variables and local knowledge into watershed water quality monitoring. Scopus searches, last run in February 2026, covered 2012–2026. Eligible studies applied AI to water quality and environmental management; studies restricted to drinking water distribution or industrial wastewater treatment were excluded. A keyword co-occurrence analysis covered 321 publications, and a narrative synthesis included 64 studies. No formal risk-of-bias assessment was performed. Algorithmic performance depended on sensor properties, local bio-optical regimes and spatiotemporal validation, and heterogeneous datasets and validation schemes limited comparability and transferability. In the corpus, socioeconomic variables appeared mainly as land-use covariates and local knowledge was not used as a formal model input; because the search strings did not include local-knowledge or citizen-science terms, this finding applies to the AI–remote sensing literature captured. The principal contribution is a conceptual multimodal framework that integrates satellite observations, in situ measurements, socioeconomic covariates and local knowledge, with participatory validation and the FAIR and CARE principles. A screening of the corpus against three transferability criteria informs a staged roadmap for tropical coastal basins, exemplified by the Canal del Dique and the Ciénaga de la Virgen (Bolívar, Colombia). Both the framework and the roadmap still require empirical testing.",
+      "doi": "10.3390/w18233061",
+      "authors": [
+        "Yineth Viviana Camacho-De Angulo",
+        "Diana Ruiz",
+        "Yady Tatiana Solano‐Correa"
+      ],
+      "year": 2026,
+      "journal": "Water",
+      "openalex_id": "W7247756609",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247756609",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/18 key interest terms (regimes, occurrence)",
+      "tags": [],
+      "summary": "Estimating watershed water quality is difficult in tropical environments with persistent cloud cover, optically complex waters and fragmented data. This systematic review examines artificial intelligence (AI) approaches, including machine learning (ML) and deep learning (DL), their integration with remote sensing, and…",
+      "added": false
+    },
+    {
+      "title": "An integrated machine learning and geospatial framework for assessing climatic influences on overhead transmission line faults in South Africa",
+      "abstract": "Reliable electricity supply is essential for economic development and societal well-being. However, climate change is increasing the frequency and intensity of extreme weather events, posing significant challenges to the reliability of overhead transmission line (OHTL) infrastructure. While OHTLs have traditionally been designed to withstand frequent high-impact hazards, less attention has been given to rare but high-consequence events despite their potentially severe impacts. Furthermore, the influence of climatic conditions on OHTL faults remains insufficiently understood, limiting the development of effective risk assessment and mitigation strategies. This study identifies the dominant climatic drivers of OHTL faults using extreme climate indicators derived from downscaled Coupled Model Intercomparison Project Phase 6 (CMIP6) projections under the SSP5-8.5 scenario. Fault-occurrence models were developed using stepwise logistic regression and two machine learning techniques; Random Forest (RF) and Extreme Gradient Boosting (XGBoost). The machine-learning models consistently outperformed the statistical approach, with XGBoost achieving the highest predictive performance under historical climate conditions (AUC = 0.915). Among the evaluated models, RF demonstrated the most robust performance across both current and future climate scenarios, achieving AUC values of 0.856 and 0.863, respectively. The key predictors of fault occurrence were maximum temperature extremes, surface runoff, near-surface relative humidity, and maximum wind speed, indicating that both meteorological extremes and environmental conditions significantly influence transmission network reliability. These findings reveal an evolving climate-risk profile for OHTLs and underscore the need for resilient planning frameworks that account for both frequent and extreme climate hazards through proactive, risk-informed decision-making.",
+      "doi": "10.21203/rs.3.rs-11650097/v1",
+      "authors": [
+        "Tshisikhawe Mphaphuli",
+        "Abel Ramoelo",
+        "Philemon Tsele"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7248871794",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248871794",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/18 key interest terms (occurrence, drivers)",
+      "tags": [],
+      "summary": "Reliable electricity supply is essential for economic development and societal well-being. However, climate change is increasing the frequency and intensity of extreme weather events, posing significant challenges to the reliability of overhead transmission line (OHTL) infrastructure.",
+      "added": false
+    },
+    {
+      "title": "Over 100 billion seedlings needed for Europe-wide assisted migration",
+      "abstract": "Assisted migration is increasingly considered as an option for adapting forest ecosystems to climate change. If species projected to become unsuitable are replaced with climatically suitable alternatives and large-scale reforestation is undertaken, Europe would require more than 130 billion seedlings by the end of the century under a mild climate-change scenario and at least 178.2 billion under a more pessimistic one. The use of natural regeneration could reduce pressure on seedling production by approximately 33–37%, depending on the climate scenario and reforestation strategy. Reforestation strategies that prioritize broadleaf species would require 3–4% more seedlings compared with a conifer-preferred strategy. However, under a broadleaf-preferred approach, a substantially larger share of seedlings could be produced domestically, using species already present and provenances sourced within national borders, than under a conifer-preferred strategy. If implemented, assisted migration would depend on substantial cross-border movement of forest reproductive material within Europe, making facilitated transnational transfer essential for operational viability.",
+      "doi": "10.1038/s43247-026-04224-1",
+      "authors": [
+        "Albert Ciceu",
+        "Heino Konrad",
+        "Thibaud Chauvin",
+        "Debojyoti Chakraborty",
+        "Dalibor Ballian",
+        "Egbert Beuker",
+        "György Csóka",
+        "Bruno Fady",
+        "Katri Himanen",
+        "O. R. Hnatiuk",
+        "А. П. Іванюк",
+        "Jiří Korecký",
+        "Czesław Kozioł",
+        "Harri H. Mäkinen",
+        "Johan S. Svensson",
+        "Marjana Westergren",
+        "Silvio Schueler"
+      ],
+      "year": 2026,
+      "journal": "Communications Earth & Environment",
+      "openalex_id": "W7249861884",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249861884",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/18 key interest terms (species, large)",
+      "tags": [],
+      "summary": "Assisted migration is increasingly considered as an option for adapting forest ecosystems to climate change. If species projected to become unsuitable are replaced with climatically suitable alternatives and large-scale reforestation is undertaken, Europe would require more than 130 billion seedlings by the end of the…",
+      "added": false
+    },
+    {
+      "title": "From Wildfire Probability to Warning Decisions: A Calibrated and Robust Early-Warning Framework for Disaster Risk Reduction, with a California Application",
+      "abstract": "This study develops a transferable forecast-to-decision framework for wildfire early warning, demonstrated across all 58 California counties, that combines probabilistic wildfire prediction, probability calibration, consequence-based thresholds, and robust policy selection. Using 45,298 county-weeks from 2011–2025, a significant event is defined as a wildfire of at least 300 acres that occurs within the following seven days. Models are developed on 2011–2019 data, policies are selected using 2020–2021, and performance is evaluated out of sample over 2022–2025. The selected ridge-logistic model achieves a Brier score of 0.0160, AUROC of 0.8820, and PR-AUC of 0.1787. In the 2022–2025 out-of-sample evaluation, global cost-sensitive rules reduced mean decision loss by 18.3% at a false-negative-to-false-positive cost ratio of 10 and by 66.4% at a ratio of 50, relative to the fixed 0.50 threshold. At a ratio of 50, the housing-adaptive policy reduced mean decision loss by 69.4%. County-holdout tests show weaker transfer to previously unseen counties, so application beyond the development domain requires local validation and, where needed, recalibration. For disaster risk reduction, the framework provides a transparent route from hazard probabilities to impact-sensitive warning decisions while keeping hazard, exposure and decision preferences distinct.",
+      "doi": "10.21203/rs.3.rs-11640601/v1",
+      "authors": [
+        "Adedayo Samuel Ogunsanya",
+        "Feyi Ogunsanya"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7248878695",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248878695",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/18 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "This study develops a transferable forecast-to-decision framework for wildfire early warning, demonstrated across all 58 California counties, that combines probabilistic wildfire prediction, probability calibration, consequence-based thresholds, and robust policy selection.",
+      "added": false
+    },
+    {
+      "title": "Strategies to handle climatic shocks: implications for farm recovery and resilience in Swedish dairy farms",
+      "abstract": "The increasing frequency and severity of extreme climatic events pose significant challenges to European agriculture, highlighting the need to strengthen farm resilience and recovery capacity. This study examines the strategies adopted by 399 specialised Swedish dairy farmers in response to the 2018 drought, an unprecedented climatic event in recent northern European history, and the implications of these strategies for post-drought recovery and preparedness for future climate extremes. Using Multiple Indicators and Multiple Causes (MIMIC) modelling and mediation analysis, the study identifies five main response strategies: reducing herd size, adopting alternative feeding strategies, obtaining external financial support, mobilising internal financial resources, and making climate-smart investments. The findings further identify four forward-looking strategies to enhance resilience: diversifying feeding options, acquiring additional arable land, investing in water- and feed-saving technologies, and diversifying income sources and increasing insurance uptake. Among the response strategies examined, alternative feeding strategies and external financial support played the most influential roles in facilitating post-drought recovery. These findings highlight the importance of strengthening farmers’ access to alternative feed resources and external financial assistance during climatic shocks. They also underscore the need to promote climate-resilient feed crop production, improve access to agricultural land, and support investments in water- and feed-saving technologies. Such measures are essential to enhance the adaptive capacity and long-term resilience of the Swedish dairy sector and contribute to food security under increasing climatic uncertainty.",
+      "doi": "10.1007/s10668-026-08362-6",
+      "authors": [
+        "Enoch Owusu‐Sekyere",
+        "Mikaela Lindberg",
+        "Helena Hansson"
+      ],
+      "year": 2026,
+      "journal": "Environment Development and Sustainability",
+      "openalex_id": "W7242603819",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242603819",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/18 key interest terms (causes)",
+      "tags": [
+        "causes"
+      ],
+      "summary": "The increasing frequency and severity of extreme climatic events pose significant challenges to European agriculture, highlighting the need to strengthen farm resilience and recovery capacity.",
+      "added": false
+    },
+    {
+      "title": "Constructing International Real Estate Portfolios: Strategies for Risk Diversification and Investment Performance — A Structured Review of Strategies and Evidence",
+      "abstract": "International real estate investment offers access to property markets with different economic, sectoral and institutional drivers, but cross-border exposure also introduces currency, regulatory, liquidity, information and transaction-cost risks. This paper adopts a structured narrative review design, synthesising peer-reviewed studies and institutional publications relevant to international real estate portfolio diversification and performance. The review finds that diversification benefits are conditional: they depend on differences in underlying return drivers rather than the number of countries represented. Evidence comparing direct property markets across 16 OECD countries indicates that international diversification can outperform sector diversification in the sample examined, while research on global residential markets also reports risk-reduction benefits from international exposure. At the same time, currency movements can reduce or alter those gains, and evidence on listed and direct real estate indicates that investment vehicle and investment horizon matter. Asset selection, financing structure, market transparency and climate exposure further influence realised performance. The review addresses a gap in decision-oriented synthesis by connecting allocation, currency and financing decisions, due diligence and performance attribution in one portfolio-construction process. It develops an integrated framework for investors and fund managers and identifies implications for regulators, valuers and professional bodies. The framework is relevant to emerging and African markets, where currency convertibility, land-title security, market-data limitations and institutional capacity require explicit assessment. Because this is a narrative synthesis rather than a meta-analysis, the conclusions are interpretive and should not be read as pooled estimates of expected returns.",
+      "doi": "10.5281/zenodo.24869267",
+      "authors": [
+        "F. I. Emoh",
+        "H. C. Halim"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7243090995",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243090995",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/18 key interest terms (drivers)",
+      "tags": [],
+      "summary": "International real estate investment offers access to property markets with different economic, sectoral and institutional drivers, but cross-border exposure also introduces currency, regulatory, liquidity, information and transaction-cost risks.",
+      "added": false
+    },
+    {
+      "title": "Climate Adaptation Economics",
+      "abstract": "For more than three decades, climate economics has centered primarily on the economics of mitigation—evaluating carbon pricing, emissions abatement trajectories, and clean-energy transitions. While mitigation remains essential for limiting long-term global warming, escalating physical climate hazards—including extreme heat, intensifying floods, prolonged droughts, coastal storm surges, and compounding supply-chain disruptions—are already reshaping capital stocks, labor productivity, sovereign fiscal balances, and human development trajectories. Despite the macroeconomic scale of these impacts, the economic analysis of adaptation has historically remained fragmented across disaster risk management, agricultural economics, urban planning, insurance actuarial science, and project-level cost-benefit studies. This foundational research monograph formally establishes Climate Adaptation Economics as a distinct, rigorous, and unified sub-discipline of economic science. Developed by Hunter Hughes, Founder of H Heuristics (DOI: 10.5281/zenodo.24850740), Climate Adaptation Economics is defined as the study of how economic systems, institutions, industries, communities, and infrastructure can allocate resources, develop capabilities, and implement strategies to reduce climate-related vulnerability, strengthen resilience, and sustain economic and human development under changing climatic conditions. The field systematically examines the costs, benefits, investment requirements, economic incentives, development multipliers, and distributional consequences of climate adaptation. Across ten sections, the report constructs the discipline's conceptual taxonomy—distinguishing reactive (ex-post) from proactive (ex-ante) strategies, autonomous from planned adaptation, and systemic resilience from maladaptation—while formalizing dynamic adaptive capital optimization, Real Options valuation under deep uncertainty, and macroeconomic sovereign-risk transmission channels. Integrating empirical valuation through the Triple Dividend of Resilience, market-failure and insurance diagnostics, global adaptation finance architecture, five sectoral deep dives (infrastructure, agriculture, urban labor, water and coastal nature-based solutions, and health), distributional equity analysis, and the H Heuristics Ten-Point Research Agenda, this work provides the theoretical canons, standardized metrics, and institutional roadmap required to operationalize climate adaptation as a core pillar of twenty-first-century economic policy.",
+      "doi": "10.5281/zenodo.24850739",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7242632566",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242632566",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "For more than three decades, climate economics has centered primarily on the economics of mitigation—evaluating carbon pricing, emissions abatement trajectories, and clean-energy transitions.",
+      "added": false
+    },
+    {
+      "title": "Human Infrastructure in Community Resilience: Designing Toward Effective Resilience Technology Across Multiple Communities",
+      "abstract": "Social technologies are playing an increasing number of roles in helping communities prepare for, respond to, and recover after natural disasters and other major hazards, which has drawn new interest from CSCW scholars. In this work, we use design workshops and community-based participatory research to explore both existing and nascent disaster preparation and resilience in two Pacific Northwest communities: one in a neighborhood of an urban center, and one in a small coastal town. Through our engagements with community members involved in disaster preparation and resilience, we seek to better understand the roles, activities, and motivations of people who help to form the community’s social infrastructure for disaster resilience. In so doing, we provide needed nuance to the notion of “human infrastructure\" as it applies to community disaster preparation and resilience. Based on these insights, we derive key design implications for developing community-centered disaster resilience technologies, present work on a community resilience and resource-sharing mobile application, and set a course for future work in this area.",
+      "doi": "10.1145/3858350",
+      "authors": [
+        "Ridley Jones",
+        "Esther Jang",
+        "Lyra Chen",
+        "Jennifer R. Webster",
+        "Dong-Hoon Son",
+        "Daniel Benjamin Abramson",
+        "Kurtis Heimerl"
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the ACM on Human-Computer Interaction",
+      "openalex_id": "W7248794432",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248794432",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Social technologies are playing an increasing number of roles in helping communities prepare for, respond to, and recover after natural disasters and other major hazards, which has drawn new interest from CSCW scholars.",
+      "added": false
+    },
+    {
+      "title": "The geopolitics of climate change: Evaluating the impediments in the implementation of NDCs agenda and other global agreements to attaining lower emissions and sustainability agenda",
+      "abstract": "There is global consensus that climate change impacts, manifesting as increasing floods, droughts, heatwaves, and related epidemics pose one of the greatest threats to human survival, as identified by the United Nations. Despite notable progress in developing global and national agreements to address these impacts, a significant gap persists in the implementation of these frameworks aimed at limiting global warming to below 2°C. A typical case is the stalled progress of Nationally Determined Contributions (NDCs) under Paris Agreement, which often conflict with pressing national development goals such as poverty alleviation and healthcare improvement, especially in developing countries. Using a rapid appraisal of existing literature combined with a mixed-methods approach drawing primarily on semi-structured interviews alongside supporting quantitative data this paper offers a qualitative, interpretive examination of the underlying factors and processes hindering effective implementation of global climate agreements, rather than a quantitative or scenario-based analysis. The findings reveal that although international climate agreements are crucial in combating global warming, their realisation remains challenging due to structural weaknesses in global governance, limited technological capacity, unequal power relations, and trust complications in multilateral relations. The paper argues that achieving global climate targets requires strong, coordinated leadership and robust governance structures to enhance policy coherence, accountability, and institutional capacity. These issues are discussed within the framework of the Sustainable Development Goals (SDGs), particularly Goal 13 on Climate Action.",
+      "doi": "10.1016/j.envsci.2026.104557",
+      "authors": [
+        "Richard Kwame Adom",
+        "Paul Mukoki",
+        "Mulala Danny Simatele"
+      ],
+      "year": 2026,
+      "journal": "Environmental Science & Policy",
+      "openalex_id": "W7249576741",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249576741",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (united)",
+      "tags": [],
+      "summary": "There is global consensus that climate change impacts, manifesting as increasing floods, droughts, heatwaves, and related epidemics pose one of the greatest threats to human survival, as identified by the United Nations.",
+      "added": false
+    },
+    {
+      "title": "Long-Term Human Development Under Environmental Stress: Economic Adaptation Pathways for Reducing Exposure to Heat, Air Pollution, Water Insecurity, and Ecological Degradation",
+      "abstract": "Environmental conditions are no longer peripheral ecological externalities that developing economies can defer until higher per-capita incomes are reached; they are foundational determinants of labor productivity, public health, cognitive attainment, infrastructure longevity, and fiscal stability. Synthesizing empirical assessments through December 2026 from the ILO, World Bank, HEI/IHME, UNU-INWEH, UN DESA, IEA, WRI, UNEP, and IPBES, this H Heuristics report examines how four interconnected pressures—extreme heat, air pollution, water insecurity, and ecological degradation—shape human development trajectories through 2050. Across ten sections, five analytical figures, and structured adaptation matrices, the study formalizes a four-dimensional exposure-reduction framework and traces five macroeconomic transmission channels alongside non-linear stress-nexus feedback loops (heat-ozone/wildfire spikes, the heat-water-energy trilemma, deforestation-hydrology disruption, and household poverty-exposure traps). It documents how chronic environmental stress acts as a regressive tax on human capital, with developing nations absorbing 90%–95% of air-pollution deaths, 70% of heat-induced agricultural labor losses, eight-fold higher water insecurity in the poorest quintile, and up to 10% GDP contraction risk from partial ecosystem collapse by 2030. Reframing resilience through the Triple Dividend framework—avoided losses, induced private growth, and health/social co-benefits—the report demonstrates that adaptation investments generate over US$10.50 in total benefits per dollar (20%–27% annual returns). To close the US$305–$310 billion annual developing-country adaptation financing gap, it outlines a four-pillar economic, technological, green-gray infrastructural, and institutional architecture paired with a phased 2026–2050 implementation roadmap and national KPI dashboard.",
+      "doi": "10.5281/zenodo.24969928",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7248831227",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248831227",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Environmental conditions are no longer peripheral ecological externalities that developing economies can defer until higher per-capita incomes are reached; they are foundational determinants of labor productivity, public health, cognitive attainment, infrastructure longevity, and fiscal stability.",
+      "added": false
+    },
+    {
+      "title": "Tundra Greenness - Arctic Report Card 2026",
+      "abstract": "The Arctic’s 2026 growing season set a record for maximum tundra greenness, extending a run of near-record highs since 2020. Satellite records show long-term greening across much of the region, but browning persists in parts of Alaska and Siberia. Warmer summers often align with greater greenness. Shrub expansion reshapes snow, permafrost, climate, and wildlife habitat; fires, thaw, pests, and extreme events can drive browning.",
+      "doi": null,
+      "authors": [
+        "Gareth V. Frost",
+        "M.J. Macander",
+        "U. Bhatt",
+        "L.T. Berner",
+        "J.J. Assmann",
+        "Jarle Werner Bjerke",
+        "BRUCE C. FORBES",
+        "Hans Tømmervik"
+      ],
+      "year": 2026,
+      "journal": "NVA (Nasjonalt vitenarkiv)",
+      "openalex_id": "W7250146467",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250146467",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The Arctic’s 2026 growing season set a record for maximum tundra greenness, extending a run of near-record highs since 2020. Satellite records show long-term greening across much of the region, but browning persists in parts of Alaska and Siberia. Warmer summers often align with greater greenness.",
+      "added": false
+    },
+    {
+      "title": "COPPER OVER WATER Heavy-Metal Thermal Infrastructure for Artificial Intelligence",
+      "abstract": "As artificial intelligence computing campuses scale toward gigawatt-class power densities, conventional evaporative cooling towers consume hundreds of billions of litres of clean freshwater annually, placing computational infrastructure in direct competition with municipal water supplies, agriculture, and terrestrial watersheds. Copper Over Water proposes the Copper Thermal Aqueduct—a closed-loop, heavy-metal coastal thermal infrastructure linking land-based hyperscale data centres along steep continental margins to widely distributed, biofouling-resistant copper-nickel (CuNi 90/10 and 70/30) heat-exchange arrays anchored inside energetic deep-ocean currents at depths of 800 to 1,000 metres.",
+      "doi": "10.5281/zenodo.24967079",
+      "authors": [
+        "Michael James Arnold"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7248784272",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248784272",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "As artificial intelligence computing campuses scale toward gigawatt-class power densities, conventional evaporative cooling towers consume hundreds of billions of litres of clean freshwater annually, placing computational infrastructure in direct competition with municipal water supplies, agriculture, and terrestrial w…",
+      "added": false
+    },
+    {
+      "title": "A Global Analysis of Climate‐Driven Reversal Risks in Forests",
+      "abstract": "The integrity of forest‐based climate solutions and carbon credits requires persistent carbon storage, but climate change is increasing the risk of natural disturbances that release carbon back into the atmosphere. Using global satellite data, disturbance modeling, and machine learning, we provide the first spatially explicit and scenario‐based maps of the long‐term probability of carbon loss in global forests under different disturbance severities and climate scenarios. We find that North American conifer forests, tropical rainforests, and Asian (sub) tropical dry forests face the greatest risks, and that Eurasian temperate forests, African (sub) tropical dry forests face the lowest. Globally, the likelihood of reversals over 100 years is 31%42% across all scenarios. Our work helps to maximize the benefits of forest‐based climate solutions by informing more strategic project placement and more robust reversal‐risk compensation mechanisms, such as buffer pools, and highlights critical additional science to better understand and manage risks of these essential climate solutions.",
+      "doi": "10.1029/2026gl122632",
+      "authors": [
+        "Chao Wu",
+        "Michael L. Goulden",
+        "James T. Randerson",
+        "Anna T. Trugman",
+        "Jonathan  A. Wang",
+        "Linqing Yang",
+        "Nezha Acil",
+        "Susan C. Cook‐Patton",
+        "Danny Cullenward",
+        "Steven J. Davis",
+        "Christopher Alan Williams",
+        "William R. L. Anderegg"
+      ],
+      "year": 2026,
+      "journal": "Geophysical Research Letters",
+      "openalex_id": "W7165548087",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7165548087",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The integrity of forest‐based climate solutions and carbon credits requires persistent carbon storage, but climate change is increasing the risk of natural disturbances that release carbon back into the atmosphere.",
+      "added": false
+    },
+    {
+      "title": "Climate Apocalypse Resilience: Preserving Humanity's Developmental Trajectory, Essential Societal Functions, and Systemic Survivability Under Extreme Climate-Change Scenarios",
+      "abstract": "Climate Apocalypse Resilience (CAR) is a 31-page conceptual and empirical research monograph in the H Heuristics Polycrisis Resilience Series extending H Heuristics' Polycrisis Resilience architecture into a dedicated climate-tail-risk framework (2027–2100). Formally defined as the capacity of human, economic, institutional, technological, and infrastructural systems to withstand, adapt to, and recover from extreme climate-related disruptions while preserving essential societal functions, reducing human vulnerability, and maintaining long-term development potential, the report models coupled systemic failure across eight societal domains via 200,000-iteration Monte Carlo simulations, introduces the Climate Apocalypse Resilience Index (CARI) built on weakest-link geometric and harmonic aggregation, quantifies WACC compression (14% to 6%) and blended finance closure of the $310–$365B/yr developing-country adaptation gap, evaluates transboundary spillovers and global survivability-risk trajectories (1.45B people in the Severe tier today vs. ~4.0B under static-tier high warming and ~0.95B under the CAR Accelerated Clean Convergence Pathway), and outlines a three-horizon implementation roadmap (2027–2035, 2035–2060, 2060–2100). Published open access by H Heuristics on the Polycrisis Resilience Platform: https://polycrisisresilience.hheuristics.com/reports/climate-apocalypse-resilience/.",
+      "doi": "10.5281/zenodo.24911164",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7247626144",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247626144",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate Apocalypse Resilience (CAR) is a 31-page conceptual and empirical research monograph in the H Heuristics Polycrisis Resilience Series extending H Heuristics' Polycrisis Resilience architecture into a dedicated climate-tail-risk framework (2027–2100).",
+      "added": false
+    },
+    {
+      "title": "Risk Management in Complex Financial Systems — Living Systems Textbooks, Volume 15",
+      "abstract": "Developing risk management strategies for complex financial systems. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references. Volume 15 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026), in 13 chapters. Each is also deposited on its own, with its own DOI, and linked to this record. Introduction: Navigating the Labyrinth of Complexity (doi:10.5281/zenodo.24863332) Foundations of Risk: From Variance to Value at Risk (doi:10.5281/zenodo.24863371) Network Theory and Systemic Risk: Mapping Financial Interconnections (doi:10.5281/zenodo.24863411) Agent-Based Modeling: Simulating Market Dynamics and Behavioral Effects (doi:10.5281/zenodo.24863713) Stress Testing and Scenario Analysis: Preparing for the Unknown (doi:10.5281/zenodo.24863743) Risk Appetite and Tolerance: Aligning Strategies with Objectives (doi:10.5281/zenodo.24863759) Quantitative Techniques for Risk Measurement: From Historical Simulation to Machine Learning (doi:10.5281/zenodo.24863779) Regulatory Frameworks and Risk Management Practices: A Global Perspective (doi:10.5281/zenodo.24863794) Cybersecurity and Operational Risk: Safeguarding Financial Systems (doi:10.5281/zenodo.24863807) Climate Change and Sustainability Risks: Integrating ESG Considerations (doi:10.5281/zenodo.24863831) Emerging Technologies and the Future of Risk Management: Blockchain, AI, and Beyond (doi:10.5281/zenodo.24863856) Case Studies in Complex Risk Management: Lessons from Past Crises (doi:10.5281/zenodo.24863877) Building a Resilient Financial System: Best Practices and Emerging Trends (doi:10.5281/zenodo.24863899) Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+      "doi": "10.5281/zenodo.24863326",
+      "authors": [
+        "Ammanuel Santa Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7243885631",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243885631",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Developing risk management strategies for complex financial systems. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references.",
+      "added": false
+    },
+    {
+      "title": "Time-varying flood disaster risk analysis using dynamic cubic fuzzy soft sets: a case study of Pakistan 2022",
+      "abstract": "Flood response decisions are taken in stages, on loss figures that are provisional and of unequal relevance to each stage, yet most flood assessment models are static and return a single ranking. This paper develops a Dynamic Cubic Fuzzy Soft Set (DCFSS) framework in which every indicator carries a reported value and an uncertainty interval, and the active indicators and weights change with the disaster stage. Three weighted distances are defined and proved to be metrics. Distances to a worst-case and a no-loss reference give a stage severity index; uncertainty bands group regions into priority tiers; a stage-emphasis aggregate tracks the shift from impact to recovery. The framework is applied to National Disaster Management Authority data for the 2022 Pakistan floods: seven regions, seven loss indicators, three stages. Sindh is the first priority at every stage. Punjab ranks second for impact and relief needs (30% of injuries), whereas Balochistan rises from fourth to second for recovery (53% of livestock losses, 28% of the affected population); a static model shows only the latter order. At the impact stage Punjab, Khyber Pakhtunkhwa and Balochistan cannot be separated within a $$\\pm 10\\%$$ reporting tolerance and form one priority tier. Rankings are unchanged for tolerances of 0–30%, four normalisation rules and removal of the unaffected capital territory, and agree with SAW, TOPSIS and VIKOR at the relief and recovery stages (Spearman $$\\rho =1$$), differing only inside the impact-stage tier ($$\\rho \\ge 0.89$$). Data, code and a spreadsheet calculator are openly available on GitHub.",
+      "doi": "10.1007/s11069-026-08550-7",
+      "authors": [
+        "Fatima Razaq",
+        "Muhammad Haris Saeed",
+        "Muhammad Haris Saeed",
+        "Muhammad Salman Habib",
+        "Mehran Ullah"
+      ],
+      "year": 2026,
+      "journal": "Natural Hazards",
+      "openalex_id": "W7249744381",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249744381",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Flood response decisions are taken in stages, on loss figures that are provisional and of unequal relevance to each stage, yet most flood assessment models are static and return a single ranking.",
+      "added": false
+    },
+    {
+      "title": "Are Our Best Workdays Ahead of Us? Work, Workers, Organizations, and I-O Psychology in the Next Century",
+      "abstract": "Drawing on historical patterns and emerging trends, we adopt a generative approach to develop several scenarios for work, workers, and industrial-organizational (I-O) psychology in 2125. These scenarios are intended to raise questions (and perhaps eyebrows) and show how choices made today may shape work over the next century. Technology provides a common thread across four major themes: the return of scientific management, blurred boundaries between human and synthetic workers, climate-driven displacement, and new forms of worker exploitation. We also consider alternative scenarios involving worker control over data and technology, reduced dependence on paid work, and more participatory forms of human–AI collaboration. Across these possibilities, we examine how familiar I-O concepts may change alongside people and systems. We conclude by outlining implications for scientists, educators, practitioners, and policymakers and encouraging I-O psychology to treat research and practice as future-forming activities through which the field can help build more equitable and sustainable work systems in the years to come.",
+      "doi": "10.31234/9nan5",
+      "authors": [
+        "Andrea Bazzoli",
+        "Mindy Krischer Shoss"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7248777429",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248777429",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Drawing on historical patterns and emerging trends, we adopt a generative approach to develop several scenarios for work, workers, and industrial-organizational (I-O) psychology in 2125.",
+      "added": false
+    },
+    {
+      "title": "Fiscal Impacts of Natural Disasters, Financing Instruments and Country Experiences",
+      "abstract": "Natural disasters affect public revenues, expenditures and public debt, in addition to the economic losses they cause. The growing importance of disaster risks alongside climate change makes it necessary to address these impacts from a fiscal perspective and to examine the instruments that can be used to finance potential losses. This chapter examines the economic and fiscal consequences of disasters and explains financing instruments such as budget resources, fiscal reserves, insurance, reinsurance, contingent credit and catastrophe bonds, as well as the risk layering approach. It then compares the practices of Mexico, Colombia, Japan, Türkiye, the Philippines and India. The country cases show that the instruments used and the problems encountered vary from country to country. These problems include resources allocated to prevention activities remaining below those allocated to reconstruction, lengthy processes for accessing funds, limited insurance coverage and uncertainties in cost-sharing.",
+      "doi": "10.58830/ozgur.pub1675.c7313",
+      "authors": [
+        "Halil Kete",
+        "Yusuf Cengiz"
+      ],
+      "year": 2026,
+      "journal": "Özgür Yayınları eBooks",
+      "openalex_id": "W7247606730",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247606730",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Natural disasters affect public revenues, expenditures and public debt, in addition to the economic losses they cause. The growing importance of disaster risks alongside climate change makes it necessary to address these impacts from a fiscal perspective and to examine the instruments that can be used to finance potent…",
+      "added": false
+    },
+    {
+      "title": "Public Finance in the Age of Transformation: Taxation – Budgeting – Sustainability – Technology",
+      "abstract": "Climate change, natural disasters, economic uncertainty and rapid technological change are putting new pressures on public finance and call for a fresh look at both its theory and its practice. This edited volume brings together seven chapters that examine these pressures through four connected themes: taxation, budgeting, sustainability and technology. The first chapter analyses the economic and fiscal impacts of natural disasters, the instruments used to finance disaster risks and the experiences of six countries. The second turns to the limits of traditional budgeting under multiple crises and discusses resilience-oriented budgeting with reference to selected country practices. The third draws on green budgeting in European Union countries and proposes a phased model for Türkiye. The fourth compares public R&D budgets and patents for fossil fuels and renewable energy in G7 countries over the period 2000–2020. The fifth and sixth chapters deal with digitalisation and taxation: one examines the relationship between digital services taxes and customs tariffs in the context of international trade disputes, while the other discusses the use of artificial intelligence in tax administration with regard to taxpayer rights, tax compliance and administrative legitimacy. The final chapter examines hearings in Turkish administrative procedural law and their importance for the right to a fair trial. Combining conceptual discussion with country experiences and policy recommendations, the book is intended for researchers, students and practitioners interested in current debates in public finance.",
+      "doi": "10.58830/ozgur.pub1675",
+      "authors": [
+        "Halil Kete"
+      ],
+      "year": 2026,
+      "journal": "Özgür Yayınları eBooks",
+      "openalex_id": "W7247634258",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7247634258",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate change, natural disasters, economic uncertainty and rapid technological change are putting new pressures on public finance and call for a fresh look at both its theory and its practice.",
+      "added": false
+    },
+    {
+      "title": "Optimizing carbon capture, utilization and storage technology deployment in the iron and steel industry towards carbon neutrality: A case study of Beijing-Tianjin-Hebei region in China",
+      "abstract": "Aiming at the carbon neutrality target in the Beijing-Tianjin-Hebei region, this study focuses on the carbon capture, utilization and storage (CCUS) technology in the iron and steel industry (ISI). It proposes a CCUS technology layout method at the regional level. By integrating production data of 141 iron and steel plants, a Steel-CCUS model is constructed to evaluate emission reduction potential and costs. Considering factors such as CO 2 transport radius and storage types, nine scenarios are analyzed. In the business-as-usual (BAU) scenario, the model predicted a cumulative annual CO 2 reduction of 362.3 Mt, achieving a reduction rate of 71.6% at a cost ranging from 55.3 to 89.7 $/t, with 83 plants identified as suitable for retrofitting. The highest annual emission reduction potential under other scenarios can reach 439.8 Mt CO 2 . The resulted also showed that the deployment of next-generation CCUS technology can reduce average CO 2 abatement costs by 39–47%. The Tangshan-Bohai Bay Basin combination is a promising source-sink pair, which can be used as a priority project to explore issues such as CCUS pipeline network layout and clustering. The results of this work intended to provide a reference for the regional deployment of CCUS technology in high-carbon emission industries.",
+      "doi": "10.1016/j.egyr.2026.109447",
+      "authors": [
+        "Mao Xu",
+        "Yixiang Zhang",
+        "Xiao-Yu Li",
+        "Feiyin Wang",
+        "Shu-Fang Li",
+        "Qunyi Liu",
+        "Peng-Tao Wang"
+      ],
+      "year": 2026,
+      "journal": "Energy Reports",
+      "openalex_id": "W7248858157",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7248858157",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Aiming at the carbon neutrality target in the Beijing-Tianjin-Hebei region, this study focuses on the carbon capture, utilization and storage (CCUS) technology in the iron and steel industry (ISI). It proposes a CCUS technology layout method at the regional level.",
+      "added": false
+    },
+    {
+      "title": "Global Economic Governance as a Complex System — Living Systems Textbooks, Volume 31",
+      "abstract": "Analyzing global economic governance through the lens of complex systems theory. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references. Volume 31 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026), in 13 chapters. Each is also deposited on its own, with its own DOI, and linked to this record. Introduction: Global Economic Governance - Beyond Linearity (doi:10.5281/zenodo.24864788) Complex Systems Fundamentals: Emergence, Feedback, and Adaptation (doi:10.5281/zenodo.24864811) Mapping the Landscape: Actors, Institutions, and Interconnections in Global Economic Governance (doi:10.5281/zenodo.24864823) Financial Flows as Complex Networks: Analyzing Systemic Risk and Contagion (doi:10.5281/zenodo.24864850) The Dynamics of Policymaking: From Rational Choice to Adaptive Governance (doi:10.5281/zenodo.24864876) Regulating Innovation: The Challenge of Technological Disruption in a Complex World (doi:10.5281/zenodo.24864896) Sustainability and the Commons: Navigating Trade-offs in Global Economic Systems (doi:10.5281/zenodo.24864917) Global Inequality and Development: A Complex Systems Perspective (doi:10.5281/zenodo.24864942) Crisis as Catalyst: Learning and Adaptation in Global Economic Governance (doi:10.5281/zenodo.24864964) The Future of Global Economic Governance: Towards Resilient and Inclusive Systems (doi:10.5281/zenodo.24864979) Case Study: The 2008 Financial Crisis - A Complex Systems Analysis (doi:10.5281/zenodo.24865005) Simulating Global Economic Governance: Agent-Based Modeling and Policy Exploration (doi:10.5281/zenodo.24865023) Conclusion: Embracing Complexity for a More Sustainable Future (doi:10.5281/zenodo.24865048) Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+      "doi": "10.5281/zenodo.24864779",
+      "authors": [
+        "Ammanuel Santa Anna"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7244162966",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7244162966",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Analyzing global economic governance through the lens of complex systems theory. Every chapter keeps one spine: a story, the living-systems idea, the mathematics spelled out with a fully worked example, the same mathematics in the markets, a protocol to run, the Luminous lens, reflection prompts and references.",
+      "added": false
+    },
+    {
+      "title": "An epistemological look at how models shape resource futures: The case of biomass potential models",
+      "abstract": "This article aims to provide a critical epistemological examination of biomass potential models. It begins by outlining the steps through which models are constructed, run, and communicated. The article then discusses what it means to conduct a critical epistemological analysis of models: a formal examination of their underlying assumptions and relationship to reality. On this basis, the complexity of the systems underlying biomass potentials is reminded. This allows to show the inherent uncertainties involved in biomass potential models and that modelers continue to struggle in identifying the sources of uncertainty in biomass potential models. This gives rise to several epistemic and practical risks, notably as decision-makers would restructure entire economic systems on the basis of model outputs despite the actual unavailability of biomass resources, or even over-pressurize environmental and social systems to realize desirable biomass trajectories. The article highlights the risk that biomass potential models may exhibit self-undermining performativity, whereby the articulation of desirable yet uncertain trajectories shapes decision-making in ways that ultimately reduce the likelihood of those trajectories being realized. The article concludes by outlining avenues for biomass potential models, with particular emphasis on the importance of sustainability-oriented modeling, honesty, epistemic humility, and risk-informed communication vigilance.",
+      "doi": "10.1016/j.ecolecon.2026.109333",
+      "authors": [
+        "Clément Lasselin"
+      ],
+      "year": 2026,
+      "journal": "Ecological Economics",
+      "openalex_id": "W7246157664",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7246157664",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "This article aims to provide a critical epistemological examination of biomass potential models. It begins by outlining the steps through which models are constructed, run, and communicated.",
+      "added": false
+    },
+    {
+      "title": "Digital/4.0 Agriculture Towards the Sustainable Development Goals: From Applications to Policies",
+      "abstract": "The adoption of digital/4.0 technologies in agriculture offers significant potential for achieving the Sustainable Development Goals (SDGs). However, existing research tends to focus on specific technologies or a limited set of goals. It also frequently lacks a robust theoretical framework to guide effective policy development. This paper addresses these critical gaps by making three clear contributions. Firstly, it provides a systematic mapping of digital/4.0 technology applications across the entire spectrum of the 17 SDGs in agriculture. Secondly, it develops a novel analytical framework, integrating empirical evidence with socio-technical Information Systems (IS) perspectives and theories of innovation and sustainable development to analyse systemic barriers and trade-offs. Thirdly, it derives seven actionable policy pathways to steer innovation towards the 2030 Agenda based on this integrated framework. Reading the mapping across five thematic blocks reveals three conditions that consistently mediate between a technical advance and a development outcome: layered access, data governance and institutional capacity. The review confirms the significant contributions of technologies such as the Internet of Things, artificial intelligence and remote sensing to key goals including SDG 1 (no poverty), SDG 2 (zero hunger), SDG 12 (responsible consumption and production) and SDG 13 (climate action), driving both economic and human development. However, critical research and application gaps concerning the governance and equity dimensions of digitalisation were identified, particularly with regard to SDG 10 (reduced inequalities) and SDG 16 (peace, justice and strong institutions). The theoretical synthesis reveals the necessity of managing systemic trade-offs, such as those between productivity gains and labour displacement, and highlights the risks of exacerbating the digital divide and data extractivism. To realise the full potential of digital/4.0 agriculture, it is necessary to move beyond techno-optimism and adopt a more strategic, theoretically informed and context-sensitive approach to data governance and inclusive innovation. The key policy recommendations derived from our integrated analysis provide a clear roadmap for this transition, directing innovation towards a more sustainable, equitable and resilient future.",
+      "doi": null,
+      "authors": [
+        "Carlos Parra-López",
+        "Saker B en Abdallah",
+        "Hana Trollman",
+        "Guillermo Garcia‐Garcia",
+        "Abdo Hassoun",
+        "Tarek Ben Hassen",
+        "Sandeep Jagtap",
+        "Franco d a Silveira",
+        "Nilesh Nirmal",
+        "Carmen Carmona‐Torres"
+      ],
+      "year": 2027,
+      "journal": "AIS Electronic Library (AISeL)",
+      "openalex_id": "W7250171136",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250171136",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The adoption of digital/4.0 technologies in agriculture offers significant potential for achieving the Sustainable Development Goals (SDGs). However, existing research tends to focus on specific technologies or a limited set of goals.",
+      "added": false
+    },
+    {
+      "title": "Clean Finance Economics",
+      "abstract": "This foundational research report formally establishes Clean Finance Economics, an emerging branch of economics developed by Hunter Hughes, Founder of H Heuristics. Clean Finance Economics examines the role, allocation, distribution, and mobilization of financial resources in facilitating clean economic development, accelerating sustainable technological adoption, expanding access to clean infrastructure, and supporting the global transition toward more sustainable and economically convergent development pathways. Moving beyond conventional neoclassical assumptions of capital neutrality—and unifying fragmented insights from green finance, environmental economics, and development finance—this discipline advances a central structural thesis: finance is not merely a passive pool of capital for economic activity, but an active institutional mechanism that governs the direction, geographic distribution, and velocity of economic transformation. Drawing upon empirical evidence from the 2018–2026 global investment cycle—during which annual climate finance flows surpassed USD 2 trillion in 2024 and the broader sustainable finance market expanded toward USD 15 trillion by 2026, yet still faced an annual investment shortfall exceeding USD 4.2 trillion through 2030—this monograph constructs a rigorous theoretical and operational architecture for the field. It formalizes five foundational axioms, develops a micro-to-macro analytical model linking firm-level financing constraints and balance-sheet transmission to aggregate clean capital accumulation, and synthesizes four operational pillars: mitigation and adaptation capital, public-private catalytic institutions (green banks and community development financial institutions), firm and household credit-constraint relief, and balance-sheet reallocation. Finally, the report demonstrates how directed clean financial architecture can eliminate the developing-economy cost-of-capital penalty and operationalize H Heuristics' broader framework of Clean Economic Convergence, Clean Development Economics, and the Clean Transition.",
+      "doi": "10.5281/zenodo.24850929",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7243927579",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7243927579",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "This foundational research report formally establishes Clean Finance Economics, an emerging branch of economics developed by Hunter Hughes, Founder of H Heuristics.",
+      "added": false
+    },
+    {
+      "title": "OECD Economic Outlook, Volume 2026 Issue 2",
+      "abstract": "Global economic growth remains resilient but is contending with multiple and increasingly interconnected shocks. Ongoing supply constraints from conflict in the Middle East, rising long-term interest rates and the onset of a very strong El Niño are all buffeting parts of the global economy. At the same time, strong AI-related investment and trade are boosting growth. Against this backdrop, global GDP growth is projected to moderate in 2026, before an assumed easing of energy prices contributes to a gradual recovery through 2027 and 2028. However, risks are skewed to the downside, with a more prolonged conflict in the Middle East, a sharp repricing in financial markets, mounting cyber risks, or more extreme weather events, all potential factors that would weaken growth. On the upside, the productivity-enhancing benefits of AI could emerge more quickly than projected, and businesses could prove more adaptable to global shocks than assumed. The key priorities for policy are to preserve macroeconomic and financial stability and strengthen the prospects for broad-based and resilient growth. Central banks need to ensure inflation expectations remain well anchored, effective financial supervision is needed to contain emerging financial risks, and governments need to act decisively to establish a credible fiscal path to debt sustainability. Key medium term policy priorities are to address structural barriers to the effective and safe use of AI technologies, secure a lasting decline in trade tensions, and enhance energy security and resilience. This issue includes an assessment of the global economic situation, a chapter on the economic impacts and potential of AI technologies and a chapter summarising developments and providing projections for each individual country. Coverage is provided for all OECD Members as well as for selected partner economies.",
+      "doi": "10.1787/7d1b78b8-en",
+      "authors": [
+        "OECD"
+      ],
+      "year": 2026,
+      "journal": "OECD economic outlook",
+      "openalex_id": "W7240923994",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240923994",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Global economic growth remains resilient but is contending with multiple and increasingly interconnected shocks. Ongoing supply constraints from conflict in the Middle East, rising long-term interest rates and the onset of a very strong El Niño are all buffeting parts of the global economy.",
+      "added": false
+    },
+    {
+      "title": "Hacking Outer Space: A Cybershield Duty Through Due Regard",
+      "abstract": "While satellites have quietly become the backbone of modern life, they remain surprisingly vulnerable to cyberattacks that could trigger catastrophic disruptions. Yet, existing international legal frameworks remain ill-equipped to confront these cyber threats. Foundational treaties, crafted decades before cybersecurity emerged as a concern, fail to provide explicit protections, leaving satellite operators without clear standards and exposing orbital infrastructure to severe risks. Even recent national regulations and international initiatives have fallen short, suffering from fragmentation, jurisdictional limitations, or lack of binding authority and universal acceptance. This Article addresses these deficiencies by proposing the “CyberShield” duty: an affirmative obligation requiring all space actors to implement reasonable cybersecurity measures. The duty operates through a pragmatic two-stage evolution. First, it harmonizes existing fragmented national practices through soft law norm development, creating universal baselines without treaty negotiations. Second, by anchoring these practices in the Outer Space Treaty’s due regard principle, it supplies the missing opinio juris needed to transform an emerging state practice into binding customary international law. This evolutionary approach bridges the gap between today’s voluntary measures and tomorrow’s universal obligations, offering both near-term improvements and a pathway to enforceable protection of the orbital environment upon which billions depend.",
+      "doi": "10.25172/jalc.91.4.2",
+      "authors": [
+        "Alex S. Li"
+      ],
+      "year": 2026,
+      "journal": "Journal of Air Law and Commerce",
+      "openalex_id": "W4414285979",
+      "citation_count": 2,
+      "url": "https://openalex.org/W4414285979",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "While satellites have quietly become the backbone of modern life, they remain surprisingly vulnerable to cyberattacks that could trigger catastrophic disruptions. Yet, existing international legal frameworks remain ill-equipped to confront these cyber threats.",
+      "added": false
+    }
+  ]
+}
