@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-13",
+  "statistics": {
+    "fetched": 96,
+    "duplicates_removed": 86,
+    "evaluated": 10,
+    "added": 1,
+    "ignored": 9,
+    "average_score": 1.9
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Interactive effects of forest thinning, wildfire, and drought: ECOSTRESS land surface temperature changes in varying vegetation types",
+      "abstract": "Regional drought events are becoming more frequent, severe, and longer lasting, especially in the southwestern United States. Water-stressed trees display greater canopy temperatures, but different species might reach thermal thresholds at varying rates. This effect remains poorly understood. Our objectives were to quantify: (1) seasonal land surface temperature (LST) differences among different forest treatments, cover types, and historical wildfire burn severity, and (2) treatment-level changes during drought years relative to 2019, a pre-drought baseline year. These objectives evaluate increasingly common forest management treatments and how they affect land surface temperature. We examined NASA ECOSTRESS land surface temperature (LST) variability due to forest treatment, cover type, and a historical 1990 wildfire burn severity across a landscape in central Arizona. We analyzed seasonal patterns in ECOSTRESS LST in 2019–2024 and examined how spring season LST response to regional drought differs due to treatment, cover type, and burn severity as well as their interactions. We found that thinned forests exhibited significantly higher LST than non-thinned areas, with elevated temperatures persisting more than a decade after treatment. Overall, spring emerged as the most sensitive season, with treatment alone explaining nearly 20% of spring LST variance (versus ≈2–3% in winter). Regional drought years amplified contrasts among treatments and cover types. Furthermore, thinning had a significant interaction effect with cover type on LST. These findings highlight that thinning not only produces immediate thermal impacts but also induces long-term changes in surface energy balance. These results indicate that while thinning remains a critical tool for reducing wildfire fuels and improving drought resiliency, forest managers might consider its long-term warming effects and native species temperature tolerance.",
+      "doi": "10.1007/s10980-026-02504-x",
+      "authors": [
+        "Logan Ozment",
+        "Temuulen Tsagaan Sankey"
+      ],
+      "year": 2026,
+      "journal": "Landscape Ecology",
+      "openalex_id": "W7250729523",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250729523",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 43%: matched 5/14 key interest terms (united, united states, states, wildfire, species)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Regional drought events are becoming more frequent, severe, and longer lasting, especially in the southwestern United States. Water-stressed trees display greater canopy temperatures, but different species might reach thermal thresholds at varying rates. This effect remains poorly understood.",
+      "added": true
+    },
+    {
+      "title": "Wildfires and Open Burning Reshape Global Dioxin Emissions",
+      "abstract": "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/Fs) are among the most toxic persistent organic pollutants with emissions historically dominated by industrial and municipal combustion. However, anthropogenic regulation and climate change are increasing the overlooked contribution of uncontrollable wildfires and open burning. Here, we reveal a paradigm shift from regulated industry to climate-sensitive wildfires and governance-deficient open burning in global atmospheric dioxin emissions by integrating field measurement and predictive modelling. Emission factors for wildfires and open burning now exceed those of controlled industrial sources by 1–3 orders of magnitude. Although China’s Clean Air Action has reduced PCDD/F emissions by 2.5 kg TEQ since 2012, wildfire PCDD/F emission intensities in boreal and temperate forests increased by 25% in 2021 relative to 2012. By 2021, wildfires and open burning dominated emissions on 31% and 34% of global land, respectively, and together were the main atmospheric exposure source for 59% of the population. Under a 2°C warming scenario, wildfire contributions are projected to reach 43–73% of total emissions by 2100. These findings demonstrate that the atmospheric burden of dioxins is now affected more by climate-driven or unregulated fire regimes, providing implications for global environmental policy.",
+      "doi": "10.1093/nsr/nwag771",
+      "authors": [
+        "Xiwen Song",
+        "Di Wu",
+        "Jiaying Xu",
+        "Lili Yang",
+        "Haotian Zheng",
+        "Yi Su",
+        "Yanting Wang",
+        "Shuxiao Wang",
+        "Jianmin Chen",
+        "Minghui Zheng",
+        "Qing Li",
+        "Eddy Yongping Zeng"
+      ],
+      "year": 2026,
+      "journal": "National Science Review",
+      "openalex_id": "W7250358837",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250358837",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 54%: matched 6/14 key interest terms (wildfires, fire regimes, wildfire, regimes, burning); capped: no US geography terms",
+      "tags": [
+        "wildfires",
+        "fire regimes",
+        "wildfire",
+        "burning"
+      ],
+      "summary": "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/Fs) are among the most toxic persistent organic pollutants with emissions historically dominated by industrial and municipal combustion.",
+      "added": false
+    },
+    {
+      "title": "Have fire exclusion and land use shifted aboveground biomass outside historical ranges across a fire-prone forest region?",
+      "abstract": "A major question surrounding the management of fire-prone forests is whether a century of fire exclusion and other land use has increased or diminished carbon stores relative to historical levels. We sought to inform this question for interior mixed-conifer forests in Washington State, USA. We used state-and-transition simulation models to estimate the probable distribution of forest condition classes arising from historical natural disturbance regimes and compared the resulting landscape-wide aboveground live-tree biomass (hereafter ‘biomass’) to contemporary estimates. In the dry and moist forest types (representing ~ 2.2 million ha of eastern Washington forests), contemporary biomass is respectively estimated to be within 3% and 6% of the simulated historical median, suggesting there has been no substantial net change in landscape-wide biomass from its historical range. This parity between contemporary and historical biomass is attributable to a reduction in large-diameter trees (presumably due to logging and natural disturbances) balanced by an increase in density of small-diameter trees (presumably due to fire exclusion). We also demonstrate how smaller extents, which carry unique recent management or disturbance histories, can vary widely from median historical biomass levels even as the overall regional landscapes that smooth local variations remain near historical levels. At broad scales, these findings do not necessarily indicate a long-term or permanent parity between historical and current biomass levels. Instead, they highlight latitude to pursue an array of objectives, such as disturbance resilience, timber production, and/or biodiversity, while maintaining landscape live-tree carbon levels within historical ranges driven by active fire regimes. This near-term management flexibility to promote resilience via shifting biomass towards lower-density, larger trees – while maintaining tree biomass/carbon in a sustainable range congruent with historical and current landscape levels – will likely be pivotal as disturbance activity continues to accelerate under global change.",
+      "doi": "10.1088/1748-9326/aecd96",
+      "authors": [
+        "Joshua S. Halofsky",
+        "Derek J. Churchill",
+        "Dan Donato",
+        "Garrett W. Meigs",
+        "John R. Campbell"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Letters",
+      "openalex_id": "W7250367124",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250367124",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 31%: matched 4/14 key interest terms (large, fire regimes, regimes, fire)",
+      "tags": [
+        "fire regimes"
+      ],
+      "summary": "A major question surrounding the management of fire-prone forests is whether a century of fire exclusion and other land use has increased or diminished carbon stores relative to historical levels. We sought to inform this question for interior mixed-conifer forests in Washington State, USA.",
+      "added": false
+    },
+    {
+      "title": "Wind-Driven Upslope Fire Spread in Idealised Mediterranean Vegetation Mosaics",
+      "abstract": "Fuelbreaks are widely used to reduce vegetation continuity, yet fully cleared structures raise ecological, maintenance and social constraints. This preliminary study uses the three-dimensional multiphase physical model FireStar3D to simulate wind-driven upslope fire spread through continuous Mediterranean shrubland and periodic, idealised mosaics with 50% to 20% vegetation cover, in which cover, patch size and gap width vary together. Spread is characterised by the surface burnout front, an ignition-based crossing time and heat release. None of the tested mosaics slowed the fire: the nominal ignition-based crossing times over the 30 m comparison interval were 35–49% shorter than in continuous vegetation, mainly because less fuel had to burn and gaps were crossed rapidly. In a second simulation series with a different drying formulation and a longer pre-ignition flow-establishment period, the ignition-based crossing times of the three mosaics analysed were 21–24% shorter than in the corresponding reference, and two further diagnostics indicated earlier advance and fuel consumption. The sign of the spread-rate change over the first two patch rows differed between the series. As cover decreased, burning became fragmented, with patch rows igniting sequentially through flame contact; firebrands were not modelled. Byram’s relation applied to the mosaic fuel load suggests lower fireline intensities than in continuous vegetation. Each configuration had one realisation per simulation series. Reducing fuel cover does not necessarily slow fire spread, and mosaic treatments should be assessed using several criteria.",
+      "doi": "10.3390/atmos17121239",
+      "authors": [
+        "Sofiane Méradji",
+        "Thierry Marcelli",
+        "Jean Louis Rossi",
+        "François-Joseph Chatelon",
+        "Christian Pietri",
+        "Cédric Galusinski",
+        "THIBAULT SCHNEE",
+        "Marion Valenti"
+      ],
+      "year": 2026,
+      "journal": "Atmosphere",
+      "openalex_id": "W7250332120",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250332120",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 25%: matched 3/14 key interest terms (ignition, burning, fire)",
+      "tags": [
+        "ignition",
+        "burning",
+        "fire"
+      ],
+      "summary": "Fuelbreaks are widely used to reduce vegetation continuity, yet fully cleared structures raise ecological, maintenance and social constraints. This preliminary study uses the three-dimensional multiphase physical model FireStar3D to simulate wind-driven upslope fire spread through continuous Mediterranean shrubland and…",
+      "added": false
+    },
+    {
+      "title": "Climate Adaption Planning in Action: A Case Study of Two Threatened Australian Cockatoos",
+      "abstract": "Species‐specific management planning still often lacks explicit climate change adaptation strategies, despite the intensifying impacts, decades of research and policy interest. Climate change impacts are becoming more important, particularly for increasingly severe extreme events. Here, we showcase a method for generating adaptation plans for two threatened birds: the south‐eastern Glossy Black‐Cockatoo (Calyptorhynchus lathami lathami) and the Gang‐gang Cockatoo (Callocephalon fimbriatum). We ran structured expert elicitation workshops to predict the most likely impacts from climate change, in the context of existing threats. We asked experts to rank threats by their likely severity, for two periods (to 2039 and 2079) and then used another expert elicitation process to identify and rank management options over these periods. Using this information, we developed adaptation pathways for the most pressing conservation needs of the cockatoos, which focused on increasing food and nest tree availability, specifically preventing the loss of hollow‐bearing trees from fire and urbanisation. This process revealed the substantial uncertainty of future change facing both taxa, combined with incomplete knowledge of preferences for foraging and breeding hollows. However, experts agreed that uncertainty was not a sufficient reason for inaction—proactive, no‐regret climate‐smart management strategies are essential to conserve these species.",
+      "doi": "10.1111/emr.70077",
+      "authors": [
+        "April Elizabeth Reside",
+        "Rosie Cooney",
+        "Renee L. Brawata",
+        "Caitlin R. Rutherford",
+        "Courtney B. Melton",
+        "Daniella Teixeira",
+        "James E. M. Watson",
+        "Andrew M. Rogers"
+      ],
+      "year": 2026,
+      "journal": "Ecological Management & Restoration",
+      "openalex_id": "W7250708892",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250708892",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/14 key interest terms (species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Species‐specific management planning still often lacks explicit climate change adaptation strategies, despite the intensifying impacts, decades of research and policy interest. Climate change impacts are becoming more important, particularly for increasingly severe extreme events.",
+      "added": false
+    },
+    {
+      "title": "Assimilation of SMAP global freeze-thaw products to refine the CASA ecosystem model and improve understanding of the carbon cycle in northern high-latitude biomes",
+      "abstract": "The NASA Soil Moisture Active Passive (SMAP) mission has been collecting data on near-surface soil temperature and moisture conditions for over 10 years. The SMAP radiometer can also be used for identification of the surface soil’s freeze-thaw (FT) state, given its sensitivity at L-band (1.4 GHz) to soil permittivity and the phases of water. We evaluated the use of SMAP Level 3 FT state products for improving carbon and water flux predictions in the CASA (Carnegie-Ames-Stanford Approach) global ecosystem model. Mixed integer linear programming was used to identify the timing of annual thaw and freeze-up based on daily SMAP FT flags, given the frequent occurrence of (real or otherwise) transient FT signals. We then compared the updated thaw and freeze monthly timing to the current approach in CASA, which is based on coarse, gridded climate re-analysis data. CASA and SMAP FT state was validated against ground-based soil temperature networks, including SCAN and USCRN soil temperatures. Updated latent heat flux and net ecosystem exchange predictions from CASA were evaluated at eddy covariance tower sites. Results showed a modest improvement of controls on soil profile thermal and hydrologic flux predictions leading to subtle changes in CASA model growing season evapotranspiration (EET) and net ecosystem carbon (NEP) fluxes at both local and global scales. Both EET water and NEP carbon fluxes predicted over global biome extents with SMAP FT overrides showed a periodic damping down of net ecosystem carbon gains (i.e., less positive NEP values) in boreal forest, temperate and mixed broadleaf forests and temperate grasslands and shrublands, particularly during extreme drought years, due to earlier thaw and soil water use.",
+      "doi": "10.1080/07038992.2026.2771735",
+      "authors": [
+        "Christopher Potter",
+        "K. Arthur Endsley",
+        "Stephanie Pass"
+      ],
+      "year": 2026,
+      "journal": "Canadian Journal of Remote Sensing",
+      "openalex_id": "W7250718206",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250718206",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/14 key interest terms (occurrence)",
+      "tags": [],
+      "summary": "The NASA Soil Moisture Active Passive (SMAP) mission has been collecting data on near-surface soil temperature and moisture conditions for over 10 years. The SMAP radiometer can also be used for identification of the surface soil’s freeze-thaw (FT) state, given its sensitivity at L-band (1.4 GHz) to soil permittivity a…",
+      "added": false
+    },
+    {
+      "title": "Operationalising One Health through social-ecological systems thinking",
+      "abstract": "Emerging zoonotic diseases are one of the most severe health threats for humans today. The One Health Framework (OHF) is the most prominent approach for managing zoonotic diseases but has been criticised for its lack of systems thinking and inadequate accounting for external drivers. To address the underlying complexity driving emergent zoonotic diseases, we propose to augment the OHF through a social-ecological systems perspective. Drawing on key facets of Ostrom’s social-ecological systems framework, we propose an Integrated One Health Framework (IOHF), and show how it can be operationalised through a retrospective analysis of the 1998/1999 Nipah Virus (NiV) outbreak in Malaysia. Our analysis shows that the IOHF can be used to effectively trace the social-ecological transmission pathways underpinning the outbreak of a zoonotic disease. The IOHF could also contribute to tracking potential transmission pathways and identifying appropriate interventions in other social-ecological systems in light of future zoonotic disease outbreaks.",
+      "doi": "10.1371/journal.pstr.0000322",
+      "authors": [
+        "Melina Lange",
+        "Roman Isaac",
+        "Joern Fischer"
+      ],
+      "year": 2026,
+      "journal": "PLOS Sustainability and Transformation",
+      "openalex_id": "W7250330691",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250330691",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/14 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Emerging zoonotic diseases are one of the most severe health threats for humans today. The One Health Framework (OHF) is the most prominent approach for managing zoonotic diseases but has been criticised for its lack of systems thinking and inadequate accounting for external drivers.",
+      "added": false
+    },
+    {
+      "title": "Sentinel physicians for the environment: strengthening primary healthcare intelligence and action in the era of environmental polycrisis",
+      "abstract": "The environmental and health challenges of the twenty-first century differ fundamentally from those that shaped public health systems previously. Climate change, air pollution, emerging contaminants, biodiversity loss, antimicrobial resistance, infectious disease threats, social inequalities, misinformation, geopolitical instability, and constrained public resources increasingly interact across scales and sectors, generating complex patterns of risk. These overlapping pressures challenge traditional surveillance and healthcare systems to detect emerging threats early and translate evidence into timely preventive action. At the same time, Primary Healthcare (PHC) is experiencing renewed international attention as the most equitable and sustainable pathway towards Universal Health Coverage, health-system resilience, and community protection. Recent analyses have argued that PHC must be redesigned around core functions, including first contact, detecting illnesses and risks, providing high-quality care over time, and linking people with advanced care and social resources. Other contributions have highlighted the need to move beyond “primary care lite” models and invest in comprehensive, community-oriented systems capable of responding to demographic, environmental, technological, and political disruptions. This paper proposes Sentinel Physicians for the Environment as a framework through which PHC could strengthen its detection, prevention, and resilience functions, subject to evaluation of its feasibility and effectiveness. We define Sentinel Physicians for the Environment (SPE) as trusted primary healthcare professionals who systematically detect, interpret, and communicate health signals potentially associated with environmental and climate-related determinants, integrating clinical observation with knowledge of local environmental, social, and community contexts to support prevention, surveillance, research, and evidence-informed public health action. We propose that SPE should be understood as part of a distributed PHC intelligence and action infrastructure linking continuity of care, community knowledge, environmental information, and intersectoral action. Through their longitudinal relationships with patients and communities, SPE can support early detection, environmental health literacy, community engagement, evidence, and preventive action. Drawing upon experiences from Europe, Latin America, and other international professional exchanges, we discuss how this model can contribute to prevention, preparedness, environmental justice, and health-system sustainability. We further argue that strengthening environmental health competencies, leadership, and community-oriented practice among PHC professionals should become a strategic priority for health systems facing the environmental polycrisis under constrained resources.",
+      "doi": "10.3389/fenvs.2026.1942358",
+      "authors": [
+        "Paolo Lauriola",
+        "Lisa De Pasquale",
+        "Olivia Judith Brathwaite Dick",
+        "Ferran Campillo i López",
+        "Francisca Cimatti",
+        "Mayara Floss",
+        "Özden Gökdemir",
+        "Francesco Paolo Guastamacchia",
+        "Xavier Maldonado",
+        "Evelyn Segredo",
+        "Jaime Sepúlveda-Cisternas",
+        "Nermeen Ashour"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Environmental Science",
+      "openalex_id": "W7250327521",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250327521",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "The environmental and health challenges of the twenty-first century differ fundamentally from those that shaped public health systems previously. Climate change, air pollution, emerging contaminants, biodiversity loss, antimicrobial resistance, infectious disease threats, social inequalities, misinformation, geopolitic…",
+      "added": false
+    },
+    {
+      "title": "Rebel Environmental Governance in Conflict Zones: Insurgents and Disaster Risk Reduction in Colombia, Nepal, and the Philippines",
+      "abstract": "This is open access book focuses on one form of environmental stress with high societal impacts and often far-reaching political implications",
+      "doi": "10.1007/978-3-032-39361-6",
+      "authors": [
+        "Tobias Ide",
+        "Debendra Prasad Adhikari",
+        "Isabella Romero Ángel",
+        "Pablo Andres Ramos Baron",
+        "Dennis F. Quilala",
+        "Dahlia Simangan",
+        "Bishnu Raj Upreti"
+      ],
+      "year": 2026,
+      "journal": "Springer eBooks",
+      "openalex_id": "W7250737016",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250737016",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "This is open access book focuses on one form of environmental stress with high societal impacts and often far-reaching political implications",
+      "added": false
+    },
+    {
+      "title": "An evidence-chain framework for linking forestry big data to adaptive forest management: a review",
+      "abstract": "Climate change and multi-objective management needs have increased uncertainty in forest management, and how to transform forestry big data into an effective basis for management has become a key issue. This paper synthesizes 94 included reports published between 2007 and 2026 and proposes an eight-stage evidence chain framework covering problem identification, data governance, mechanism assessment, intelligent analysis, action selection, implementation and operations, outcome evaluation, and rule revision. Of the 94 reports, 35 documented technical validation, 31 operational use, 12 post-intervention outcome evaluation, and four feedback-driven changes to rules or practices. The framework specifies how to trace a management action from the approved plan through field implementation and outcome evaluation to a subsequent decision. It provides a reference for identifying evidence gaps and improving adaptive management processes, while its practical effect still requires further validation.",
+      "doi": "10.3389/ffgc.2026.1998257",
+      "authors": [
+        "Hongtao Zhang",
+        "Fangfang Yu",
+        "Hao Liang",
+        "Yujing Ye",
+        "Hui Wang"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Forests and Global Change",
+      "openalex_id": "W7250384353",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250384353",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "Climate change and multi-objective management needs have increased uncertainty in forest management, and how to transform forestry big data into an effective basis for management has become a key issue.",
+      "added": false
+    }
+  ]
+}
