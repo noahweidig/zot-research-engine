@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-15",
+  "statistics": {
+    "fetched": 78,
+    "duplicates_removed": 73,
+    "evaluated": 5,
+    "added": 2,
+    "ignored": 3,
+    "average_score": 2.6
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Few Fires, Most Acres: Ignition Source, Conditions and Policy Targeting in New Jersey's 2025 Wildfire Season",
+      "abstract": "New Jersey’s 2025 wildfire season burned 27,229 acres in 1,322 fires. Campfires caused 56% of that acreage but only 10% of the fires, which suggests that the way a fire starts predicts how big it gets. I tested that idea with the New Jersey Forest Fire Service’s 2025 report and with fire-level records for 2015–2025, and I asked whether state policies target the fires that matter. Nine major fires (0.7% of all fires) burned 97% of the acreage. Two campfire fires, Jones Road and Buckabear, supplied 99.2% of all campfire acreage; the other 135 campfire fires averaged under one acre each. The same pattern appears in the 2015–2025 records: 61 major fires (0.5% of 11,284 fires) burned 90% of the acreage, and a single campfire fire supplied at least 95% of campfire acreage in three of the eleven years. Campfires still burned more acres per fire than equipment fires after major fires were removed from both, but the difference is small. 2025 stood out for its total acreage, 3.6 times the 2015–2024 average, not for how concentrated it was. Four of the nine major fires in 2025 have no determined cause, and they burned 35% of the acreage. Four of nine major fires took more than five days to contain in 2025, compared with nine of 38 in 2019–2024, but these counts are too small to separate a real increase from chance. Prescribed burning reached only 16% of its goal. Ignition source alone explains little about fire size; most acreage came from a few fires that grew into major fires in a year with an active drought warning. Policy should prioritize preventing ignitions on high-risk days and stopping the rare fire early. Weather data and containment times for earlier years are still needed.",
+      "doi": "10.5281/zenodo.25109500",
+      "authors": [
+        "Anika Gupta"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7250727940",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250727940",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 88%: matched 6/9 key interest terms (ignition, wildfire, prescribed burning, prescribed, burning)",
+      "tags": [
+        "ignition",
+        "wildfire",
+        "prescribed burning"
+      ],
+      "summary": "New Jersey’s 2025 wildfire season burned 27,229 acres in 1,322 fires. Campfires caused 56% of that acreage but only 10% of the fires, which suggests that the way a fire starts predicts how big it gets.",
+      "added": true
+    },
+    {
+      "title": "Fire-enhanced soil water repellency in forests: Multifactorial controls and the dominant predictive role of soil organic carbon",
+      "abstract": "Soil water repellency (SWR) regulates water infiltration, runoff generation, and post-fire erosion risk. Water drop penetration time (WDPT) is one of the most widely used indicators for quantifying SWR. Against the background of a warming climate and increasing forest-fire activity, it is important to clarify whether and under what conditions forest fire enhances SWR. We compiled a literature database comprising 62 publications and 658 raw records, covering North America, Europe, Australia, and parts of Asia. A paired dataset containing 18 effect sizes from five studies in Mexico, China, the United States, and Australia was used to estimate differences in WDPT between burned and unburned soils. An expanded dataset containing 338 WDPT observations was used to identify predictors of WDPT across environmental and experimental settings. The paired dataset yielded a positive pooled effect on WDPT (Hedges’ g = 4.67), although this effect was not statistically significant under study-clustered CR2 inference ( p = 0.144). In the paired dataset, the moderate- and high-intensity subgroups had positive pooled estimates, but each was represented by few studies with uneven contributions of effect sizes. Subgroup estimates differed across climate zones, soil types, and post-fire sampling times, but sparse study coverage limited attribution of these differences to individual factors. Changes in bulk soil organic carbon (SOC) did not show a significant linear relationship with WDPT effect sizes, suggesting that fire-induced SWR cannot be explained by SOC quantity alone. Random forest regression identified SOC content as the leading predictor of log-transformed WDPT in the expanded dataset, followed by categorical attributes describing experiment type, soil type, soil texture class, and vegetation type. The expanded dataset showed predictive contributions from SOC and soil, vegetation, and experimental attributes, whereas the paired dataset provided limited evidence for separating environmental influences on fire effects. This synthesis distinguishes paired estimates of fire effects from predictors of WDPT levels across a broader observational dataset.",
+      "doi": "10.1016/j.geoderma.2026.118162",
+      "authors": [
+        "Aizhou He",
+        "Tianyang Li",
+        "Tao Luo",
+        "Rui Xia",
+        "Dengyu Zhang",
+        "Binghui He"
+      ],
+      "year": 2026,
+      "journal": "Geoderma",
+      "openalex_id": "W7250943265",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250943265",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 50%: matched 4/9 key interest terms (united states, united, states, fire)",
+      "tags": [
+        "united states",
+        "fire"
+      ],
+      "summary": "Soil water repellency (SWR) regulates water infiltration, runoff generation, and post-fire erosion risk. Water drop penetration time (WDPT) is one of the most widely used indicators for quantifying SWR.",
+      "added": true
+    },
+    {
+      "title": "Subseasonal predictability of weekly vapor pressure deficit during the southern Amazon fire season",
+      "abstract": "Fires set for agricultural use in the southern Amazon often escape during hot, dry weather, and fire managers need warnings several weeks ahead. Weekly burned area follows vapor pressure deficit (VPD) more closely than precipitation, both over the whole region and in each of its three subregions. We assess whether weekly VPD, which combines temperature and humidity, can be forecast at subseasonal leads during the August–October fire season, and where its skill comes from. ECMWF reforecasts for 2005–2023 predict VPD with higher correlation skill than precipitation at every lead from one to four weeks, and significantly exceed persistence. The mean squared skill score was not significant beyond week 2, indicating conditional forecast biases. The thermal and moisture components of VPD are found to contribute about equally to its variance and were forecast with similar skill, and their forecast errors tended to reinforce each other. This coupling is shown to be closely tied to deep convection and partly offset by the low-level meridional wind. Real-time forecasts of four extreme weeks were skillful up to four weeks ahead in two El Niño years, and two to three weeks ahead in the other two cases. These results provide evidence for the utility of subseasonal VPD outlooks in fire management.",
+      "doi": "10.31223/x5p81r",
+      "authors": [
+        "Yunqian Zhu",
+        "Andrew Robertson"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7250732529",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250732529",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 1/9 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Fires set for agricultural use in the southern Amazon often escape during hot, dry weather, and fire managers need warnings several weeks ahead. Weekly burned area follows vapor pressure deficit (VPD) more closely than precipitation, both over the whole region and in each of its three subregions.",
+      "added": false
+    },
+    {
+      "title": "Exploring the Role of Collaborative Leadership in Promoting Conservation Practices for Sustainable Agriculture among Conservation Leaders",
+      "abstract": "The agricultural sector is crucial in ensuring food security, supporting rural economies, and fostering overall economic development and sustainability. However, climate change presents significant challenges to agricultural production and environmental sustainability. Conservation leaders play an indispensable role in addressing these challenges by promoting sustainable agricultural practices. The central problem this study seeks to address is how conservation leaders can collaborate to promote conservation practices that navigate climate change challenges and drive long-term efforts for sustainable agriculture. This was done to examine the role of social factors in fostering collaboration among stakeholders involved in promoting conservation practices for sustainable agriculture. A qualitative phenomenological research design was used to explore the experiences and perspectives of conservation leaders who promote conservation practices in Virginia. Virginia was purposefully selected for its strong conservation initiatives, stakeholder collaboration, and partnership networks involving farmers, conservation agencies, researchers, and non-profit organizations. Using purposive maximum variation sampling, 21 conservation leaders were selected to provide diverse perspectives. Data were collected through semi-structured interviews and analyzed using a six-stage thematic analysis process involving data familiarization, coding, code group creation, theme evaluation, theme refinement, and report drafting. The study's findings revealed three key factors that shape collaborations for conservation initiatives: leadership practices, stakeholder motivations, and organizational network structures. Six leadership practices emerged: visioning, active listening, relationship-building, harnessing expertise, decision-making, and learning. Stakeholders' motivations for participating in conservation efforts were driven by connection, stewardship, trust, and incentivization. The study also revealed four network structures that facilitate collaboration: organizational support, communication, inclusivity, and influence. Findings indicate that effective collaboration emerges through the dynamic interaction of these factors. Importantly, the study finds that incentives, while effective at initiating participation, are insufficient to build trust, which must be developed through sustained relationships and inclusive engagement. This research contributes to knowledge by advancing a model of stakeholder collaboration that integrates leadership practices, motivation, and network structures. The findings provide practical insights for conservation leaders, policymakers, and organizations seeking to enhance collaboration and promote sustainable agricultural practices.",
+      "doi": null,
+      "authors": [
+        "Olamide Ahmed Olowoyo"
+      ],
+      "year": 2026,
+      "journal": "VTechWorks (Virginia Tech)",
+      "openalex_id": "W7251526186",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251526186",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "The agricultural sector is crucial in ensuring food security, supporting rural economies, and fostering overall economic development and sustainability. However, climate change presents significant challenges to agricultural production and environmental sustainability.",
+      "added": false
+    },
+    {
+      "title": "GLOBAL HEALTH GEOGRAPHY (Volume 8 )",
+      "abstract": "The eighth volume focuses on the methods needed to investigate geographical health processes systematically. Geographic information systems, spatial statistics, multilevel models, network analysis, digital health data, and composite indicators can provide valuable analytical tools when used with appropriate assumptions and safeguards. The volume emphasizes that sophisticated methods do not automatically produce reliable conclusions. Data quality, spatial resolution, missing observations, measurement error, model specification, and validation determine how findings should be interpreted. Particular attention is given to the operational definition and evaluation of proposed indices. Such measures must be transparent, reproducible, sensitive to reasonable analytical choices, and validated against appropriate evidence before they are used for high-stakes decisions. Volume VIII serves as the methodological counterpart to the conceptual and substantive discussions in the preceding volumes. It encourages researchers to treat measurement and validation as integral components of theoretical development rather than as final technical steps.",
+      "doi": "10.5281/zenodo.25123989",
+      "authors": [
+        "Majid Karimi Baghmaleki"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7250725437",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250725437",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "The eighth volume focuses on the methods needed to investigate geographical health processes systematically. Geographic information systems, spatial statistics, multilevel models, network analysis, digital health data, and composite indicators can provide valuable analytical tools when used with appropriate assumptions…",
+      "added": false
+    }
+  ]
+}
