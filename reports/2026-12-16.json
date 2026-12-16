@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-16",
+  "statistics": {
+    "fetched": 67,
+    "duplicates_removed": 60,
+    "evaluated": 7,
+    "added": 0,
+    "ignored": 7,
+    "average_score": 2.14
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Changing fire regimes and biodiversity conservation in Oceania",
+      "abstract": "Changing fire regimes are an increasing threat to biodiversity worldwide, driven by interacting changes in climate, land use, invasive species, and human fire management. This special issue brings together eight studies from Australia, Aotearoa New Zealand, New Caledonia, and Hawai‘i that examine contemporary challenges and practical approaches for biodiversity conservation in fire-prone environments in Oceania. The contributions span altered fire regimes, wildfire hazard, threatened species responses, plant ecology and restoration, prescribed fire, and expert elicitation. Collectively, they demonstrate that biodiversity can be threatened by both increasing fire activity and fire exclusion, with ecological responses dependent on species traits, ecosystem characteristics, and historical fire regimes. The studies also highlight important knowledge gaps, particularly for poorly studied taxa and regions, and demonstrate the value of experiments, monitoring, synthesis, and expert knowledge for informing management. Together, this collection underscores the need for locally appropriate, evidence-based fire management that anticipates changing fire regimes while balancing biodiversity conservation with broader management objectives.",
+      "doi": "10.1071/pc26126",
+      "authors": [
+        "Tim S. Doherty"
+      ],
+      "year": 2026,
+      "journal": "Pacific Conservation Biology",
+      "openalex_id": "W7251435304",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251435304",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 100%: matched 9/11 key interest terms (invasive species, regimes, fire regimes, prescribed, invasive); capped: no US geography terms",
+      "tags": [
+        "invasive species",
+        "fire regimes",
+        "prescribed"
+      ],
+      "summary": "Changing fire regimes are an increasing threat to biodiversity worldwide, driven by interacting changes in climate, land use, invasive species, and human fire management.",
+      "added": false
+    },
+    {
+      "title": "Stop, drop, and roll out the biocrust sods: restorative fuel breaks could potentially disrupt the dryland grass-fire cycle",
+      "abstract": "Biocrust degradation and the grass-fire cycle are paired challenges in many global drylands. Driven by a diverse set of disturbances including climate change and human land use, reductions in biocrust cover and changes to biocrust composition can decrease soil stability, dryland nutrient fixation, and alter patterns of water flow and infiltration. Biocrusts are also known to suppress the emergence and establishment of many invasive, non-native species, including the grasses implicated in the grass-fire cycle. As biocrust cover declines, these invasive grasses may be able to proliferate faster, reinforcing a positive feedback loop of larger, more frequent wildfires in dryland habitats not adapted to those stressors. In this study, we found that biocrust sods-portable biocrust restoration products made up of layers of a biodegradable weed barrier, natural burlap fabric, and biocrustinoculated soil-successfully established mature, high-coverage biocrusts while simultaneously reducing the abundance of invasive annual grasses in the Sonoran Desert. This created conspicuous gaps in the fine fuel matrix of an invaded, post-fire dryland, disrupting fuel continuity and creating open islands that might slow fire progression or enable firefighter access. Furthermore, the significantly higher level of late-successional biocrust cover on these patches, which often contributes more strongly to soil erosion resistance and nutrient accumulation than early-successional crust components, has the potential to kickstart broader-scale ecosystem recovery by stabilizing soils and fixing critical nutrients for at least two years. Biocrust sods thus represent an exciting innovation in dryland restoration, with the potential to address",
+      "doi": "10.1017/dry.2026.10066",
+      "authors": [
+        "Keven Griffen",
+        "Anita J. Antoninka",
+        "Elvy Barton",
+        "J. Weser",
+        "Darren Olney",
+        "Helen I. Rowe",
+        "Matthew A. Bowker"
+      ],
+      "year": 2026,
+      "journal": "Cambridge Prisms Drylands",
+      "openalex_id": "W7252095017",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252095017",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 37%: matched 4/11 key interest terms (invasive, species, wildfires, fire)",
+      "tags": [
+        "invasive",
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Biocrust degradation and the grass-fire cycle are paired challenges in many global drylands. Driven by a diverse set of disturbances including climate change and human land use, reductions in biocrust cover and changes to biocrust composition can decrease soil stability, dryland nutrient fixation, and alter patterns of…",
+      "added": false
+    },
+    {
+      "title": "Machine learning surface wind predictions improve fire weather forecasts in Southern California",
+      "abstract": "Many of Southern California’s most destructive wildfires have been fanned by downslope windstorms. Although numerical weather prediction models can forecast when these events will occur, they often fail to resolve localized extreme winds over mountain terrain. Here we present an extreme gradient boosting framework to improve wind speed and gust forecasts from a longstanding weather model at nearly 2000 weather station sites over Southern California. We find that gradient boosting reduces wind speed and gust biases by 65–70%, significantly improves forecasts of winds exceeding Red Flag Warning thresholds at the windiest locations, and improves forecasts of the Fosberg Fire Weather Index. A feature importance analysis further illustrates the utility of using mountain wave theory to guide the selection of model predictor variables. These results show the potential of machine learning to bolster operational wildfire preparedness by ameliorating a well-known limitation of traditional weather forecast models.",
+      "doi": "10.1038/s41612-026-01660-w",
+      "authors": [
+        "Callum F. Thompson",
+        "Charles Jones",
+        "David M. Siuta",
+        "Hannah Kim",
+        "Matthew K. Laffin",
+        "Tyler Pelle"
+      ],
+      "year": 2026,
+      "journal": "npj Climate and Atmospheric Science",
+      "openalex_id": "W7251697482",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251697482",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 29%: matched 3/11 key interest terms (wildfire, wildfires, fire)",
+      "tags": [
+        "wildfire",
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Many of Southern California’s most destructive wildfires have been fanned by downslope windstorms. Although numerical weather prediction models can forecast when these events will occur, they often fail to resolve localized extreme winds over mountain terrain.",
+      "added": false
+    },
+    {
+      "title": "Cyclone restructuring of an African savanna woodland",
+      "abstract": "Tropical and subtropical cyclones restructure woody ecosystems, felling and damaging large trees with long-term repercussions for tree demography and ecosystem service provision. These impacts are rarely studied in tropical woodlands and savannas, especially in Africa. Here we assess the impacts of Cyclone Idai (2019) on the woodlands of Gorongosa National Park, Mozambique using data from eight 1 ha permanent sample plots. Cyclone Idai significantly restructured the ecosystem, felling 2.5% of stems (8.7% of basal area) and severely damaging a further 2%. Larger trees were more susceptible to treefall, with >10% of large (>40 cm diameter) trees felled. Burkea, Combretum, Brachystegia and Julbernardia – dominant competitors in the tree landscape and providers of multiple ecosystem services – were the more commonly felled genera, with Burkea disproportionately susceptible. The impacts of Cyclone Idai were distinct from other disturbance processes affecting these woodlands (e.g. fire and elephants), with much higher top-kill rates of large trees than the frequent fires. The impact of the cyclone was more akin to the tree felling observed at high elephant densities, suggesting an important role for cyclones in maintaining an open grassy ecosystem in areas where elephants have been extirpated. Cyclone Idai is likely to lead to elevated mortality rates and reduced growth in fallen and wounded trees, but may increase tree growth in surviving healthy trees owing to reduced tree-tree competition. This work suggests that cyclones are an unappreciated determinant of savanna structure in southeastern Africa and will become an ever more important force in savanna ecology as the area impacted by cyclones expands poleward under climate change.",
+      "doi": "10.1017/s0266467426100807",
+      "authors": [
+        "Thomas Brade",
+        "Jone Fernando",
+        "Alcídio Vilanculos",
+        "Penelope J. Mograbi",
+        "Sam Bowers",
+        "Marc Stalmans",
+        "Casey M. Ryan"
+      ],
+      "year": 2026,
+      "journal": "Journal of Tropical Ecology",
+      "openalex_id": "W7251677418",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251677418",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 25%: matched 3/11 key interest terms (large, ecology, fire)",
+      "tags": [
+        "ecology",
+        "fire"
+      ],
+      "summary": "Tropical and subtropical cyclones restructure woody ecosystems, felling and damaging large trees with long-term repercussions for tree demography and ecosystem service provision. These impacts are rarely studied in tropical woodlands and savannas, especially in Africa.",
+      "added": false
+    },
+    {
+      "title": "Climate hazard impact research underrepresents vulnerable countries and cascading socioeconomic impacts",
+      "abstract": "Understanding how climate hazards such as floods, heat waves, and wildfires turn into disasters requires detailed socioeconomic impact data. While extensive research documents these impacts, the rapid growth of the literature hinders effective synthesis. Here, we present a global stocktake of scientific literature on the socioeconomic impacts of past climate hazards by systematically screening 11,176 open-access articles using natural language processing. We find significant regional biases in how impacts are documented: disasters in low-income countries must cause about 11 times more fatalities and affect 200 times more people to receive the same volume of scientific attention as those in high-income countries. When accounting for countries’ socioeconomic vulnerability to natural hazards, about 43% of countries in the Global South are under-represented, compared to only 7% in the Global North. Overall, the impacts of heat and cold waves receive disproportionately less attention than those of storms and floods. Also, at the global level, we find that indirect and cascading impacts-such as disruptions to communication systems, conflicts, and infectious diseases-receive less attention. These blind spots underscore the need for more inclusive and equitable research efforts that prioritize vulnerable regions to better understand and mitigate climate impacts.",
+      "doi": "10.1038/s43247-026-03949-3",
+      "authors": [
+        "Taís Maria Nunes Carvalho",
+        "Andreas Niekler",
+        "Christian Kuhlicke",
+        "Jakob Zscheischler",
+        "Mariana Madruga de Brito"
+      ],
+      "year": 2026,
+      "journal": "Communications Earth & Environment",
+      "openalex_id": "W4409403088",
+      "citation_count": 9,
+      "url": "https://openalex.org/W4409403088",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 1/11 key interest terms (wildfires)",
+      "tags": [
+        "wildfires"
+      ],
+      "summary": "Understanding how climate hazards such as floods, heat waves, and wildfires turn into disasters requires detailed socioeconomic impact data. While extensive research documents these impacts, the rapid growth of the literature hinders effective synthesis.",
+      "added": false
+    },
+    {
+      "title": "Region, Empire, and Landownership: Ethnicizing Rural Conflict in Habsburg Istria (1815–60s)",
+      "abstract": "This article investigates the nationalization process in Istria from the conclusion of the Napoleonic Wars to the post-1848 restoration, when this small rural peninsula in the northern Adriatic territory, divided today among Italy, Slovenia, and Croatia, formed a unified region under the rule of the Habsburg Empire. The Istrian case illustrates the strong interplay between state-building, transformations in rural society and economy, and the ethnicization of politics, reflecting broader patterns in Central Europe. From 1814, the Habsburg Empire sought to govern Istria through accommodation, adopting a strategy of noninterference with the dominant landowning elite, with origins stemming from Venetian times. Administrative reforms and modernization efforts during the 1830s and 1840s that threatened to disrupt the status quo within Istrian society fostered socioeconomic mobility among the rural population and clashed with the traditional elite interests. The imperial decrees of 1848 on de-feudalization and land liberalization further destabilized elite preeminence. From that point onward, the struggle over land assumed ethnocentric and nationalistic dimensions, fueling long-term conflicts that lasted until the end of the Second World War.",
+      "doi": "10.1017/nps.2026.10197",
+      "authors": [
+        "Francesco Toncich"
+      ],
+      "year": 2026,
+      "journal": "Nationalities Papers",
+      "openalex_id": "W7252163205",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252163205",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "tags": [],
+      "summary": "This article investigates the nationalization process in Istria from the conclusion of the Napoleonic Wars to the post-1848 restoration, when this small rural peninsula in the northern Adriatic territory, divided today among Italy, Slovenia, and Croatia, formed a unified region under the rule of the Habsburg Empire.",
+      "added": false
+    },
+    {
+      "title": "Optimal Sampling-based Scenario Reduction Framework for Regional Seismic Risk Modeling",
+      "abstract": "Regional seismic risk analysis requires many simulated scenarios combined with loss models that are often computationally expensive. This paper introduces a framework that substantially reduces the number of scenarios without introducing statistical bias into the loss estimate, unlike most recent studies which provide a deterministic set of scenarios by solving a mixed-integer optimization problem. The framework consists of two phases, importance sampling (IS) followed by stratified sampling (SS), each designed on the basis of a mathematical derivation of its optimality. In the first phase, an annealed adaptive importance sampling (AIS) algorithm generates initial damage maps across a wide range of exceedance probabilities. In the second phase, the final subset of damage maps is obtained by resampling the initial maps with a proxy-loss-based stratification. We show that this stratification bounds the COV of the estimator and yields the minimum number of scenarios required for a target accuracy; for example, 37 scenarios achieve a coefficient of variation (COV) of 10% over three orders of magnitude of exceedance probability. Applied to the road network of the San Francisco Bay Area with 6,732 bridges, the framework yields unbiased estimates of the travel time delay from 100 damage maps, with COVs of 17-30% at annual exceedance rates of 10^-2 to 10^-4 /yr, roughly half those of the state-of-the-art (SotA) sampling-based method, while requiring less computational resources. The number of damage maps required to achieve a COV below 40% over the same range of exceedance rates is also five times smaller than that of the SotA method (20 vs. 100). The framework also performs comparably to optimization-based selection (OPS): a typical realization of the proposed framework yields an average error of 13%, whereas the OPS-based sets yield 8.4-56%, depending on the objective function. Finally, the framework identifies representative rupture scenarios of the San Francisco Bay Area for each loss level, together with their weights, which can serve as what-if deterministic scenarios and best recover the loss curve.",
+      "doi": "10.31224/9078",
+      "authors": [
+        "Soung Eil Houng",
+        "Luis Ceferino"
+      ],
+      "year": 2026,
+      "journal": "Engineering Archive (engrXiv)",
+      "openalex_id": "W7251332120",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251332120",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "tags": [],
+      "summary": "Regional seismic risk analysis requires many simulated scenarios combined with loss models that are often computationally expensive. This paper introduces a framework that substantially reduces the number of scenarios without introducing statistical bias into the loss estimate, unlike most recent studies which provide…",
+      "added": false
+    }
+  ]
+}
