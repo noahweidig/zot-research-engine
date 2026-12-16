@@ -1,185 +1,1363 @@
 {
   "date": "2026-12-16",
   "statistics": {
-    "fetched": 67,
-    "duplicates_removed": 60,
-    "evaluated": 7,
-    "added": 0,
-    "ignored": 7,
-    "average_score": 2.14
+    "fetched": 134,
+    "duplicates_removed": 79,
+    "evaluated": 55,
+    "added": 1,
+    "ignored": 54,
+    "average_score": 1.49
   },
   "dry_run": false,
   "papers": [
     {
-      "title": "Changing fire regimes and biodiversity conservation in Oceania",
-      "abstract": "Changing fire regimes are an increasing threat to biodiversity worldwide, driven by interacting changes in climate, land use, invasive species, and human fire management. This special issue brings together eight studies from Australia, Aotearoa New Zealand, New Caledonia, and Hawai‘i that examine contemporary challenges and practical approaches for biodiversity conservation in fire-prone environments in Oceania. The contributions span altered fire regimes, wildfire hazard, threatened species responses, plant ecology and restoration, prescribed fire, and expert elicitation. Collectively, they demonstrate that biodiversity can be threatened by both increasing fire activity and fire exclusion, with ecological responses dependent on species traits, ecosystem characteristics, and historical fire regimes. The studies also highlight important knowledge gaps, particularly for poorly studied taxa and regions, and demonstrate the value of experiments, monitoring, synthesis, and expert knowledge for informing management. Together, this collection underscores the need for locally appropriate, evidence-based fire management that anticipates changing fire regimes while balancing biodiversity conservation with broader management objectives.",
-      "doi": "10.1071/pc26126",
+      "title": "Wildland Urban Interface of the United States - 50 states, District of Columbia, Puerto Rico, and other territories (5th Edition)",
+      "abstract": "The Wildland-Urban Interface (WUI) is the area where houses meet or intermingle with undeveloped wildland vegetation. This makes the WUI a focal area for human-environment conflicts such as wildland fires, habitat fragmentation, invasive species, and biodiversity decline. Using geographic information systems (GIS), we integrated U.S. Census data on housing with remotely sensed land cover data, following the Federal Register definition of WUI (Federal Register 66:751, 2001) to map the WUI for 50 states, District of Columbia, Puerto Rico, and other territories of the United States. These data are useful within GIS for mapping and analysis at national, state, and local levels. Data are available as geodatabases and separated based on location: a) conterminous United States (lower 48 states and District of Columbia, Alaska, and Hawaii (1990-2020); c) Puerto Rico (1990-2020); and c) outlying territories of the United States: American Samoa, Guam, Northern Mariana Islands, and U.S. Virgin Islands (2020 only).",
+      "doi": "10.2737/rds-2015-0012-5",
       "authors": [
-        "Tim S. Doherty"
+        "Volker Christian Radeloff",
+        "David P. Helmers",
+        "Miranda H. Mockrin",
+        "Amanda R. Carlson",
+        "Todd J. Hawbaker",
+        "Sebastián Martinuzzi"
       ],
       "year": 2026,
-      "journal": "Pacific Conservation Biology",
-      "openalex_id": "W7251435304",
+      "journal": "Forest Service Research Data Archive",
+      "openalex_id": "W7252412485",
       "citation_count": 0,
-      "url": "https://openalex.org/W7251435304",
+      "url": "https://openalex.org/W7252412485",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 92%: matched 11/21 key interest terms (urban interface, wildland urban, interface, wildland, united states)",
+      "tags": [
+        "urban interface",
+        "wildland urban",
+        "united states"
+      ],
+      "summary": "The Wildland-Urban Interface (WUI) is the area where houses meet or intermingle with undeveloped wildland vegetation. This makes the WUI a focal area for human-environment conflicts such as wildland fires, habitat fragmentation, invasive species, and biodiversity decline.",
+      "added": true
+    },
+    {
+      "title": "Elemental Tracers of Residential PFAS Contamination Following the 2025 Los Angeles Wildfires",
+      "abstract": "Per- and polyfluoroalkyl substances (PFAS) are widespread in urban environments, but effects of wildland-urban interface (WUI) fires on their distribution and mobility are poorly understood. Following the 2025 Los Angeles, USA wildfires, we detected up to 46 out of 57 targeted PFAS in residential areas. Some locations exceeded residential soil screening levels for a few legacy PFAS, but guidelines are not available for most analytes. PFAS enrichment in ash relative to soil from the same households was greater in the burned zones compared to unburned regions, suggesting accelerated precursor transformation in WUI fires. Summed PFAS concentrations in ash spanned 3 orders of magnitude due to variability in one \"ultrashort\" compound (trifluoroacetic acid: TFA). TFA comprised 69-85% of the summed PFAS and reached a peak of 19,000 ng/g in ash. Samples with the highest TFA concentrations had higher organic matter content (Spearman's ρ=0.62 to 0.71), indicating incomplete (lower temperature) combustion and potential thermolysis of diverse fluoropolymers in the urban environment. By contrast, samples enriched in refractory mineral elements had the lowest TFA concentrations, indicating high combustion temperatures (>600 °C) sufficient for partial mineralization (loss) to inorganic fluoride. This study shows WUI fires may transform or mobilize diverse PFAS present in urban environments.",
+      "doi": "10.1021/acs.est.6c10397",
+      "authors": [
+        "Yumin Zhu",
+        "Aryenne Ysabelle Rodrigo",
+        "Parham Azimi",
+        "Evan Routhier",
+        "Connor I. Olson",
+        "Zhiji Hu",
+        "Ethan J. Sontarp",
+        "Euna Kim",
+        "Zahra Keshavarz",
+        "Hannah Greenwald",
+        "Christopher I. Olivares",
+        "Joseph G. Allen",
+        "Colin P. Thackray",
+        "Elsie M. Sunderland"
+      ],
+      "year": 2026,
+      "journal": "Environmental Science & Technology",
+      "openalex_id": "W7252489382",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252489382",
       "source": "openalex",
       "score": 3,
-      "reason": "Lexical relevance 100%: matched 9/11 key interest terms (invasive species, regimes, fire regimes, prescribed, invasive); capped: no US geography terms",
+      "reason": "Lexical relevance 36%: matched 6/21 key interest terms (urban interface, wildland urban, interface, wildland, wildfires)",
       "tags": [
-        "invasive species",
-        "fire regimes",
-        "prescribed"
+        "urban interface",
+        "wildland urban",
+        "wildfires"
       ],
-      "summary": "Changing fire regimes are an increasing threat to biodiversity worldwide, driven by interacting changes in climate, land use, invasive species, and human fire management.",
+      "summary": "Per- and polyfluoroalkyl substances (PFAS) are widespread in urban environments, but effects of wildland-urban interface (WUI) fires on their distribution and mobility are poorly understood. Following the 2025 Los Angeles, USA wildfires, we detected up to 46 out of 57 targeted PFAS in residential areas.",
       "added": false
     },
     {
-      "title": "Stop, drop, and roll out the biocrust sods: restorative fuel breaks could potentially disrupt the dryland grass-fire cycle",
-      "abstract": "Biocrust degradation and the grass-fire cycle are paired challenges in many global drylands. Driven by a diverse set of disturbances including climate change and human land use, reductions in biocrust cover and changes to biocrust composition can decrease soil stability, dryland nutrient fixation, and alter patterns of water flow and infiltration. Biocrusts are also known to suppress the emergence and establishment of many invasive, non-native species, including the grasses implicated in the grass-fire cycle. As biocrust cover declines, these invasive grasses may be able to proliferate faster, reinforcing a positive feedback loop of larger, more frequent wildfires in dryland habitats not adapted to those stressors. In this study, we found that biocrust sods-portable biocrust restoration products made up of layers of a biodegradable weed barrier, natural burlap fabric, and biocrustinoculated soil-successfully established mature, high-coverage biocrusts while simultaneously reducing the abundance of invasive annual grasses in the Sonoran Desert. This created conspicuous gaps in the fine fuel matrix of an invaded, post-fire dryland, disrupting fuel continuity and creating open islands that might slow fire progression or enable firefighter access. Furthermore, the significantly higher level of late-successional biocrust cover on these patches, which often contributes more strongly to soil erosion resistance and nutrient accumulation than early-successional crust components, has the potential to kickstart broader-scale ecosystem recovery by stabilizing soils and fixing critical nutrients for at least two years. Biocrust sods thus represent an exciting innovation in dryland restoration, with the potential to address",
-      "doi": "10.1017/dry.2026.10066",
+      "title": "Effects of operational herbicide treatments on invasive Chinese tallow (Triadica sebifera) and associated plant community change after a decade in bottomland hardwood forests",
+      "abstract": "Invasive Chinese tallow ( Triadica sebifera [L.] Small) is a barrier to managing bottomland hardwood forests in the southeastern United States. Herbicide application is a cost-effective Forest Stand Improvement (FSI) method for controlling the spread and growth of this invader. Forest companies, state agencies, and NGOs are common practitioners in restoring these diminished forests. They normally use operational herbicide treatments at the stand level. However, the performance of such practices has yet to be evaluated. In this study, we assessed a decade of structural and compositional changes following operational herbicide treatments within a large mitigation bank in East Texas using paired tallow-dominated and native-dominated plots measured in 2012 and re-measured in 2022. Herbicide application consisted of a combination of basal and foliar imazapyr sprays for small seedlings and hack-and-squirt of imazapyr for large saplings, which was used consistently across 2012, 2013, 2014, and 2015 in different stands. We use the herbicide efficiency index (HEI), a biomass-based index combining abundance, height, and diameter, to evaluate herbicide efficiency. Stands treated in 2012, 2013, and 2015 had significantly higher HEI values than stands treated before 2009, whereas stands treated in 2014 did not differ from them. Stands that received herbicide treatments reduced their compositional dissimilarity in 2022, after seven to ten growing seasons. Seedling composition after herbicide treatment in 2022 was shaped primarily by canopy composition, rather than herbicide application efficiency. These findings indicate that operational herbicide programs can partially suppress tallow over a decade, and that overstory composition should be considered alongside herbicide treatment in restoration planning.",
+      "doi": "10.1038/s41598-026-83585-1",
       "authors": [
-        "Keven Griffen",
-        "Anita J. Antoninka",
-        "Elvy Barton",
-        "J. Weser",
-        "Darren Olney",
-        "Helen I. Rowe",
-        "Matthew A. Bowker"
+        "Nicklaus Langlois",
+        "Zhongqian Cheng",
+        "Connor Adams",
+        "Jeremy P. Stovall",
+        "Kathryn R. Kidd",
+        "Yuhui Weng",
+        "Jenny Rashall"
       ],
       "year": 2026,
-      "journal": "Cambridge Prisms Drylands",
-      "openalex_id": "W7252095017",
+      "journal": "Scientific Reports",
+      "openalex_id": "W7115568399",
       "citation_count": 0,
-      "url": "https://openalex.org/W7252095017",
+      "url": "https://openalex.org/W7115568399",
       "source": "openalex",
-      "score": 3,
-      "reason": "Lexical relevance 37%: matched 4/11 key interest terms (invasive, species, wildfires, fire)",
+      "score": 2,
+      "reason": "Lexical relevance 25%: matched 5/21 key interest terms (united states, united, states, large, invasive)",
       "tags": [
-        "invasive",
-        "wildfires",
-        "fire"
+        "united states",
+        "invasive"
       ],
-      "summary": "Biocrust degradation and the grass-fire cycle are paired challenges in many global drylands. Driven by a diverse set of disturbances including climate change and human land use, reductions in biocrust cover and changes to biocrust composition can decrease soil stability, dryland nutrient fixation, and alter patterns of…",
+      "summary": "Invasive Chinese tallow ( Triadica sebifera [L.] Small) is a barrier to managing bottomland hardwood forests in the southeastern United States. Herbicide application is a cost-effective Forest Stand Improvement (FSI) method for controlling the spread and growth of this invader.",
       "added": false
     },
     {
-      "title": "Machine learning surface wind predictions improve fire weather forecasts in Southern California",
-      "abstract": "Many of Southern California’s most destructive wildfires have been fanned by downslope windstorms. Although numerical weather prediction models can forecast when these events will occur, they often fail to resolve localized extreme winds over mountain terrain. Here we present an extreme gradient boosting framework to improve wind speed and gust forecasts from a longstanding weather model at nearly 2000 weather station sites over Southern California. We find that gradient boosting reduces wind speed and gust biases by 65–70%, significantly improves forecasts of winds exceeding Red Flag Warning thresholds at the windiest locations, and improves forecasts of the Fosberg Fire Weather Index. A feature importance analysis further illustrates the utility of using mountain wave theory to guide the selection of model predictor variables. These results show the potential of machine learning to bolster operational wildfire preparedness by ameliorating a well-known limitation of traditional weather forecast models.",
-      "doi": "10.1038/s41612-026-01660-w",
+      "title": "Disentangling the effects of propagule pressure and disturbance on invasive plant establishment and invasion rate in a dynamic aquatic ecosystem",
+      "abstract": "Understanding the mechanisms that govern invasion success is critical for early detection and effective management. Propagule pressure, the combined effects of number of introduction events and the size of these events, is a key driver of invasion success, but its interaction with environmental disturbance remains poorly understood under natural conditions. We conducted a factorial field experiment manipulating propagule number and size of the invasive aquatic plant Hydrilla verticillata in a dynamic riverine rock pool system which frequently floods. We tested whether propagule pressure enhances invasion success under undisturbed conditions and whether it protects established invasions against flooding. After one introduction, 63% of experimental pools had established populations of hydrilla. Prior to flooding, both propagule number and size had additive positive effects on hydrilla percent cover, consistent with theoretical predictions that increased propagule pressure promotes invasion performance. In contrast, neither affected the absolute (AIR) or relative invasion rate (RIR), indicating that population growth and invasion rate responded differently to propagule inputs. A natural flood disturbance inundated 95% of experimental pools causing widespread population decline, local extinction in most pools, and reduced cover, AIR, and RIR among pools with hydrilla populations post-flood. Following disturbance, treatment differences were erased, and post-flood invasion rate was constrained regardless of propagule pressure. However, pools receiving an additional introduction after flooding exhibited significantly greater re-establishment and cover, demonstrating that renewed propagule input can facilitate post-disturbance recovery. These results show that propagule pressure strongly promotes invasion success under stable conditions, but intense disturbance can override its effects, acting as a system-wide reset. Nonetheless, repeated introductions following disturbance can enhance persistence and recovery, highlighting the importance of propagule timing relative to disturbance. Our findings underscore the context-dependent nature of invasion drivers and demonstrate that effective invasive species management must prioritize upstream control and account for both disturbance regimes and ongoing propagule supply, particularly in dynamic environments.",
+      "doi": "10.1007/s10530-026-04002-2",
       "authors": [
-        "Callum F. Thompson",
-        "Charles Jones",
-        "David M. Siuta",
-        "Hannah Kim",
-        "Matthew K. Laffin",
-        "Tyler Pelle"
+        "Joshua Armstrong",
+        "Sara E. Kuebbing",
+        "Phoebe LaMountain",
+        "James R. Vonesh"
       ],
       "year": 2026,
-      "journal": "npj Climate and Atmospheric Science",
-      "openalex_id": "W7251697482",
+      "journal": "Biological Invasions",
+      "openalex_id": "W7252306538",
       "citation_count": 0,
-      "url": "https://openalex.org/W7251697482",
+      "url": "https://openalex.org/W7252306538",
       "source": "openalex",
-      "score": 3,
-      "reason": "Lexical relevance 29%: matched 3/11 key interest terms (wildfire, wildfires, fire)",
+      "score": 2,
+      "reason": "Lexical relevance 24%: matched 5/21 key interest terms (drivers, regimes, invasive species, invasive, species)",
+      "tags": [
+        "invasive species"
+      ],
+      "summary": "Understanding the mechanisms that govern invasion success is critical for early detection and effective management. Propagule pressure, the combined effects of number of introduction events and the size of these events, is a key driver of invasion success, but its interaction with environmental disturbance remains poor…",
+      "added": false
+    },
+    {
+      "title": "A framework for soil resilience: wildfire as an illustrative case",
+      "abstract": "As climate change alters disturbance regimes, soils may face new disturbances before key functions have recovered. In this perspective, we propose a framework for assessing soil resilience through changes in soil functional capacity. The framework links antecedent soil condition and disturbance characteristics to the initial loss of functional capacity and to three examples of recovery trajectories. During post-disturbance phase, individual functions may follow different trajectories, so deficits can persist in given functions even when others may be fully recovered. The framework accounts for disturbance recurrence while also considering potential interactions between simultaneous or successive disturbances, which may further increase soil vulnerability, amplify functional losses or delay recovery. Climate change-driven shifts in historical disturbance regimes may shorten return intervals or amplify disturbance impacts, increasing the likelihood that a new disturbance occurs before recovery is achieved and that functional deficits are carried from one event into the next. We illustrate the proposed framework using wildfires as a case study, and show how burn severity, pre-fire soil condition and fire history shape functional losses and subsequent recovery. We illustrate how a targeted set of soil functions susceptible to wildfire impacts can be monitored through soil properties linked to those functions. Pre-disturbance measurements establish the initial functional capacity, while repeated measurements at comparable reference sites help disentangle recovery from the effects of concurrent environmental changes. Together, these assessments can help identify which functions are recovering, which functional deficits may accumulate across successive disturbances, and where targeted restoration may be necessary.",
+      "doi": "10.5194/egusphere-2026-7656",
+      "authors": [
+        "Diana Catarina Simões Vieira",
+        "Carmen Sánchez-García",
+        "Juli G. Pausas",
+        "Jorge Mataix‐Solera",
+        "Arwyn Jones",
+        "Panos Panagos"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7251652652",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251652652",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 23%: matched 4/21 key interest terms (regimes, wildfire, wildfires, fire)",
       "tags": [
         "wildfire",
         "wildfires",
         "fire"
       ],
-      "summary": "Many of Southern California’s most destructive wildfires have been fanned by downslope windstorms. Although numerical weather prediction models can forecast when these events will occur, they often fail to resolve localized extreme winds over mountain terrain.",
+      "summary": "As climate change alters disturbance regimes, soils may face new disturbances before key functions have recovered. In this perspective, we propose a framework for assessing soil resilience through changes in soil functional capacity.",
       "added": false
     },
     {
-      "title": "Cyclone restructuring of an African savanna woodland",
-      "abstract": "Tropical and subtropical cyclones restructure woody ecosystems, felling and damaging large trees with long-term repercussions for tree demography and ecosystem service provision. These impacts are rarely studied in tropical woodlands and savannas, especially in Africa. Here we assess the impacts of Cyclone Idai (2019) on the woodlands of Gorongosa National Park, Mozambique using data from eight 1 ha permanent sample plots. Cyclone Idai significantly restructured the ecosystem, felling 2.5% of stems (8.7% of basal area) and severely damaging a further 2%. Larger trees were more susceptible to treefall, with >10% of large (>40 cm diameter) trees felled. Burkea, Combretum, Brachystegia and Julbernardia – dominant competitors in the tree landscape and providers of multiple ecosystem services – were the more commonly felled genera, with Burkea disproportionately susceptible. The impacts of Cyclone Idai were distinct from other disturbance processes affecting these woodlands (e.g. fire and elephants), with much higher top-kill rates of large trees than the frequent fires. The impact of the cyclone was more akin to the tree felling observed at high elephant densities, suggesting an important role for cyclones in maintaining an open grassy ecosystem in areas where elephants have been extirpated. Cyclone Idai is likely to lead to elevated mortality rates and reduced growth in fallen and wounded trees, but may increase tree growth in surviving healthy trees owing to reduced tree-tree competition. This work suggests that cyclones are an unappreciated determinant of savanna structure in southeastern Africa and will become an ever more important force in savanna ecology as the area impacted by cyclones expands poleward under climate change.",
-      "doi": "10.1017/s0266467426100807",
+      "title": "Human‐Driven Intensification of Fire Weather Conditions via Atmospheric Analogs for Three Recent European Wildfires in Reanalyses and Regional Climate Models",
+      "abstract": "Climate change is modifying weather patterns and influencing weather phenomena and extreme events such as heatwaves, droughts, and floods. This paper investigates whether climate change can also play a role in enhancing wildfires by focusing on three recent wildfires in Europe, which occurred in Sicily and Greece in 2023, France in 2022, and Sweden in 2018. We employ the concept of analogs to assess the influence of climate change on the atmospheric conditions underlying wildfire development monitored through the fire weather index (FWI), by comparing past and present atmospheric patterns similar to those that occurred during the wildfire, following the protocols defined for the rapid attribution framework ClimaMeter (climameter.org). Our analysis employs both reanalysis and high‐resolution regional climate models data to improve the robustness of attribution results and provide future projections. Results show that, under similar atmospheric circulation, FWI in Sicily, Greece, France, and Sweden has increased by 3.89, 4.67, 4.81, and 1.59, respectively, which can be attributed to anthropogenic climate change, with natural variability playing a contributing role. These attributable changes can also be identified in the model ensemble, which further projects increases in FWI of 2.98(6.45), 4.29(8.13), 2.82(7.58), and 0.62(1.45) for the four locations in the near(far) future. Conditioned on similar circulation patterns, these locations have seen and are projected to continue experiencing a larger likelihood of equally or more severe fire weather. This framework of analogs attribution using climate models can be potentially included in the pipeline in ClimaMeter to enhance the robustness of the attribution process.",
+      "doi": "10.1029/2026jd047171",
       "authors": [
-        "Thomas Brade",
-        "Jone Fernando",
-        "Alcídio Vilanculos",
-        "Penelope J. Mograbi",
-        "Sam Bowers",
-        "Marc Stalmans",
-        "Casey M. Ryan"
+        "Chen Lu",
+        "Rita Nogherotto",
+        "Tommaso Alberti",
+        "Gabriele Messori",
+        "Erika Coppola",
+        "Davide Faranda"
       ],
       "year": 2026,
-      "journal": "Journal of Tropical Ecology",
-      "openalex_id": "W7251677418",
-      "citation_count": 0,
-      "url": "https://openalex.org/W7251677418",
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "openalex_id": "W4406786735",
+      "citation_count": 1,
+      "url": "https://openalex.org/W4406786735",
       "source": "openalex",
-      "score": 3,
-      "reason": "Lexical relevance 25%: matched 3/11 key interest terms (large, ecology, fire)",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 3/21 key interest terms (wildfire, wildfires, fire)",
       "tags": [
-        "ecology",
+        "wildfire",
+        "wildfires",
         "fire"
       ],
-      "summary": "Tropical and subtropical cyclones restructure woody ecosystems, felling and damaging large trees with long-term repercussions for tree demography and ecosystem service provision. These impacts are rarely studied in tropical woodlands and savannas, especially in Africa.",
+      "summary": "Climate change is modifying weather patterns and influencing weather phenomena and extreme events such as heatwaves, droughts, and floods. This paper investigates whether climate change can also play a role in enhancing wildfires by focusing on three recent wildfires in Europe, which occurred in Sicily and Greece in 20…",
       "added": false
     },
     {
-      "title": "Climate hazard impact research underrepresents vulnerable countries and cascading socioeconomic impacts",
-      "abstract": "Understanding how climate hazards such as floods, heat waves, and wildfires turn into disasters requires detailed socioeconomic impact data. While extensive research documents these impacts, the rapid growth of the literature hinders effective synthesis. Here, we present a global stocktake of scientific literature on the socioeconomic impacts of past climate hazards by systematically screening 11,176 open-access articles using natural language processing. We find significant regional biases in how impacts are documented: disasters in low-income countries must cause about 11 times more fatalities and affect 200 times more people to receive the same volume of scientific attention as those in high-income countries. When accounting for countries’ socioeconomic vulnerability to natural hazards, about 43% of countries in the Global South are under-represented, compared to only 7% in the Global North. Overall, the impacts of heat and cold waves receive disproportionately less attention than those of storms and floods. Also, at the global level, we find that indirect and cascading impacts-such as disruptions to communication systems, conflicts, and infectious diseases-receive less attention. These blind spots underscore the need for more inclusive and equitable research efforts that prioritize vulnerable regions to better understand and mitigate climate impacts.",
-      "doi": "10.1038/s43247-026-03949-3",
+      "title": "Fire rotation periods and fire return intervals for major California vegetation types before Euroamerican settlement",
+      "abstract": "Human alteration of fire regimes is a major driver of ecosystem degradation in Mediterranean climate regions like California. In the Americas, reconstructing pre-Euroamerican settlement (“pre-EAS”) fire regime conditions provides a crucial baseline to evaluate spatiotemporal trends, guide modern ecological restoration, measure landscape resilience, and provide insight into the factors driving ecosystem dynamics. While humans can alter all components of the fire regime, changing fire frequency is particularly impactful because of its direct link to biomass consumption and accumulation. We carried out a compilation and organization of pre-EAS estimates of two fire regime components linked to fire frequency – fire return interval (FRI) and fire rotation period (FR) – for major fire regime types in California. Here, we plug our results into the Pre-EAS Fire Regime (“PFR”) framework of van de Water and Safford (2011) and expand the catalogue of PFR types from 28 to 44 to include herbaceous, riparian, desert, and serpentine ecosystems and permit extension of the results to the entire State. We provide estimates of central tendency and range for FRIs and FRs under conditions that reigned before significant Euroamerican settlement. For the original 28 PFRs, FRI data remained similar to the van de Water and Safford numbers, with the exception of a few high elevation or arid ecosystems. Our FR estimates represent the first attempt at a California-wide compilation; as with the FRI data, the most robust numbers are associated with widespread, woody plant-dominated PFRs found mostly east of the Sierra Nevada and Peninsular Range crests. Overall, we rank 57% of FR estimates as high or moderate confidence, compared to > 70% for our FRI estimates; low confidence ratings were mostly assigned to the newly added PFRs. Across our dataset, mean FR averages roughly 2.46 times longer than mean composite FRI, closely matching other independent assessments of this relationship. Our results provide a foundation for more robust and realistic assessment of long-term trends, investigation of mechanisms and potential remedies for ecological degradation driven by fire regime change, and recognition of ecological restoration needs on the ground.",
+      "doi": "10.21203/rs.3.rs-11950739/v1",
       "authors": [
-        "Taís Maria Nunes Carvalho",
-        "Andreas Niekler",
-        "Christian Kuhlicke",
-        "Jakob Zscheischler",
-        "Mariana Madruga de Brito"
+        "Hugh DeForest Safford",
+        "Rebecca Bewley Wayman",
+        "Andrea N. Duane"
       ],
       "year": 2026,
-      "journal": "Communications Earth & Environment",
-      "openalex_id": "W4409403088",
-      "citation_count": 9,
-      "url": "https://openalex.org/W4409403088",
+      "journal": "Research Square",
+      "openalex_id": "W7251955090",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251955090",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 20%: matched 3/21 key interest terms (fire regimes, regimes, fire)",
+      "tags": [
+        "fire regimes"
+      ],
+      "summary": "Human alteration of fire regimes is a major driver of ecosystem degradation in Mediterranean climate regions like California. In the Americas, reconstructing pre-Euroamerican settlement (“pre-EAS”) fire regime conditions provides a crucial baseline to evaluate spatiotemporal trends, guide modern ecological restoration,…",
+      "added": false
+    },
+    {
+      "title": "Foliar trait and spectroscopy data from the megadiverse Greater Cape Floristic Region",
+      "abstract": "The Greater Cape Floristic Region of South Africa is a megadiverse region threatened by climate change, human-driven habitat loss, and invasive species. Trait-based ecology offers a mechanistic approach to understand and predict how ecosystems function and respond to disturbance. Leveraging the interactions between plants and incoming solar radiation, remote sensing offers a way to measure foliar traits at landscape scales. We describe a large plant trait dataset collected across 448 locations with supporting foliar spectroscopy measurements, an aggregation of species life history data, and relevé survey data. A total of 151,656 chemical and structural trait values were measured across 1,327 species and over a dozen life history traits were collated from the literature for 2,213 species. These measurements are associated with 3,076 reflectance measurements in the visible to near infrared range (450–949 nm). Relevé surveys from over 1,600 plots allow for connecting community abundance to trait measurements.",
+      "doi": "10.1038/s41597-026-09008-y",
+      "authors": [
+        "Henry Frye",
+        "Matthew E. Aiello‐Lammens",
+        "Douglas Euston‐Brown",
+        "Cynthia S. Jones",
+        "Hayley Kilroy Mollmann",
+        "Cory Merow",
+        "Helga van der Merwe",
+        "Jasper A. Slingsby",
+        "Ross Turner",
+        "Adam Michael Wilson",
+        "John A. Silander Jr"
+      ],
+      "year": 2026,
+      "journal": "Scientific Data",
+      "openalex_id": "W7250216589",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250216589",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 5/21 key interest terms (ecology, invasive species, large, invasive, species)",
+      "tags": [
+        "ecology",
+        "invasive species"
+      ],
+      "summary": "The Greater Cape Floristic Region of South Africa is a megadiverse region threatened by climate change, human-driven habitat loss, and invasive species. Trait-based ecology offers a mechanistic approach to understand and predict how ecosystems function and respond to disturbance.",
+      "added": false
+    },
+    {
+      "title": "Effect of Management Regimes on Tree Species Composition, Distribution, and Conservation Status of Forests in Benue State, Nigeria",
+      "abstract": "Forests are essential for livelihoods and ecological stability. The sustainability of forests is increasingly threatened by unsustainable land use and ineffective forest governance. These have led to declines in species diversity and changes in natural species distribution. Despite these degradations, there is limited empirical evidence linking management regimes to changes in species composition and diversity. This study examines the impact of management on tree species diversity, distribution, and conservation in Benue State, Nigeria, for sustainable forest management. Six forest areas under three management regimes (community forest areas, forest reserves , and sacred groves) were studied. A systematic sampling method was adopted to lay out sample plots. Tree variables (diameter at base, middle, breast height, top, height, and wood core samples) were measured using Spiegel relaskop, girth tape, and increment borer. Significant differences were observed in species occurrence, diversity, and distribution, influenced by management regimes. Native tree species were predominant. A few species were classified as vulnerable (Afzelia africana, Prunus africana, and Tetrapleura tetraptera), endangered (Monotes kerstingii), and threatened (Hura crepitans) by the International Union for Conservation of Nature (IUCN). Species diversity was at a peak (0.93) in community forest areas and sacred groves (0.92). Community forest areas (6.01) and sacred groves (5.34) had higher species richness. The Malvaceae family was the most important in the community forest area management regime, with an family importance value index of 13.97%, and the highest basal area of 13.96 m2/ha. Verbenaceae was the most important family with the highest basal area of 14.81 m2/ha under FR. The Fabaceae had the highest family importance value index (11.98%) under sacred grove. The highest volume was from Meliaceae (8.49 m3/ha) and Bignoniaceae (7.60 m3/ha) under family importance value index and sacred grove, respectively. The differences in species diversity and distribution indicate varied ecological conditions and management effects. There is a need for conservation of species with low relative dominance classified as vulnerable/endangered. Cite this article as: Japheth, D. H., Onyekwelu, J. C., & Akindele, S. O. (2026). Effect of management regimes on tree species composition, distribution, and conservation status of forests in Benue State, Nigeria. Forestist, 76, 0057, doi:10.5152/forestist.2026.24057.",
+      "doi": "10.5152/forestist.2026.24057",
+      "authors": [
+        "Dau Henry Japheth",
+        "Jonathan Chukwujekwu Onyekwelu",
+        "Shadrach Olufemi Akindele"
+      ],
+      "year": 2026,
+      "journal": "Forestist",
+      "openalex_id": "W7250341328",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250341328",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/21 key interest terms (regimes, occurrence, species)",
+      "tags": [],
+      "summary": "Forests are essential for livelihoods and ecological stability. The sustainability of forests is increasingly threatened by unsustainable land use and ineffective forest governance. These have led to declines in species diversity and changes in natural species distribution.",
+      "added": false
+    },
+    {
+      "title": "Assessment of Fire Risk in Tugai Forests of Major Rivers in Central Asia",
+      "abstract": "Tugai forests along the Amu Darya, Syr Darya, and Zeravshanrivers constitute Central Asia’s largest riparian forest ecosystems, and increasing drought, climate change, and anthropogenic pressure are raising their wildfire vulnerability. However, a region-specific, spatially explicit fire-hazard assessment framework for these forests has been lacking. We developed and compared three pre-fire hazard mapping approaches—the Structural Fire Index (SFI), Fire Risk Index (FRI), and an enhanced Hybrid Fire Index (HFI)—built from six measurable variables (vegetation moisture, slope, aspect, elevation, distance from roads, and proximity to settlements) within a GIS-based weighted-overlay framework, and validated against VIIRS (Suomi NPP) active-fire hotspots (2020–2024) using ROC/AUC analysis. The SFI overestimated high-risk areas owing to its structural emphasis, whereas the FRI produced more conservative estimates. The HFI achieved the most balanced performance, with AUC values of 0.744 (Amu Darya), 0.732 (Syr Darya), and 0.738 (Zeravshan), outperforming the SFI (0.683–0.704) and FRI (0.682–0.695) across all three basins. Integrating structural, dynamic, and anthropogenic drivers within the HFI improves fire-hazard prediction accuracy for tugai forests and yields spatially explicit maps that can support fire-prevention planning by forest-management and emergency-response agencies across Central Asia.",
+      "doi": "10.3390/fire9120569",
+      "authors": [
+        "Kobiljon Fayziev",
+        "Bekhruz S. Khabibullaev",
+        "Khabibullo F. Shomurodov",
+        "Giuseppe Fenu"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7252266459",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252266459",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 3/21 key interest terms (drivers, wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Tugai forests along the Amu Darya, Syr Darya, and Zeravshanrivers constitute Central Asia’s largest riparian forest ecosystems, and increasing drought, climate change, and anthropogenic pressure are raising their wildfire vulnerability.",
+      "added": false
+    },
+    {
+      "title": "Urban green spaces as nature based solutions for biodiversity conservation and carbon sequestration in Sagar city, Central India",
+      "abstract": "Urban green spaces (UGSs) are increasingly recognized as nature-based solutions that simultaneously support biodiversity conservation and climate change mitigation. However, quantitative information on their biodiversity and carbon storage potential remains limited in many rapidly urbanizing Indian cities. Sagar City in Central India represents a rapidly expanding smart city where urban greening initiatives are reshaping vegetation composition and ecosystem functioning. This study assessed the floristic composition, vegetation structure, diversity, biomass, and carbon stock of major UGSs in Sagar City. A total of 132 plant species belonging to 100 genera and 41 families were recorded, with native species accounting for 68%, exotic naturalized species 25%, and invasive species 6.7% of the flora. Species richness was highest in parks (70 species) and lowest in university forests (29 species). At the city level, native, exotic naturalized, and invasive species contributed 71.38%, 18.82%, and 9.80% of total stem density, respectively, with Gliricidia sepium being the dominant invasive species. Total biomass ranged from 45.62 to 235.49 Mg/ha and total carbon stock from 22.81 to 117.75 Mg C/ha. Native, exotic naturalized, and invasive species contributed 73.35%, 13.14%, and 13.51% of total biomass, respectively, with invasive biomass particularly high in the university forest. Forested UGSs generally exhibited greater biomass and carbon storage than other UGS types. Carbon stock was strongly associated with stem density ( R = 0.75, p < 0.001) and basal area ( R = 0.99, p < 0.001), whereas species richness and diversity were not significantly related to carbon storage. Girth-class distributions indicated continued recruitment of native species across most UGSs, alongside substantial recruitment and establishment of invasive species in particular sites. These findings demonstrate that Sagar’s UGSs retain substantial native biodiversity and carbon storage capacity, while emphasizing the need for differentiated management that protects mature native trees, supports native recruitment, and monitors invasive species.",
+      "doi": "10.1007/s44327-026-00457-z",
+      "authors": [
+        "Pranab Kumar Pati",
+        "Niranjan Singh Rajput",
+        "Priya Kaushik",
+        "Mohammed Latif Khan",
+        "Pramod Kumar Khare"
+      ],
+      "year": 2026,
+      "journal": "Discover Cities",
+      "openalex_id": "W7252164996",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252164996",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 4/21 key interest terms (invasive species, urban, invasive, species)",
+      "tags": [
+        "invasive species",
+        "urban"
+      ],
+      "summary": "Urban green spaces (UGSs) are increasingly recognized as nature-based solutions that simultaneously support biodiversity conservation and climate change mitigation. However, quantitative information on their biodiversity and carbon storage potential remains limited in many rapidly urbanizing Indian cities.",
+      "added": false
+    },
+    {
+      "title": "Assessment of post-wildfire cascading geomorphic hazards using integrated optical and SAR interferometry",
+      "abstract": "Wildfires alter hillslope hydrology and surface properties, initiating cascading geomorphic processes that accelerate soil erosion, promote gully development, and increase the likelihood of shallow landslides and debris flows. These cascading hazards are expected to be exacerbated under climate change as wildfire frequency and extreme rainfall events continue to increase. Here, we develop an integrated framework using optical remote sensing and SAR interferometry to quantify post-wildfire soil erosion and identify potential cascading geomorphic hazard zones in the Gyeongpo-dong area of Gangneung, South Korea, following the April 2023 wildfire. Burn severity was characterized using Sentinel-2-derived differenced spectral indices (i.e., ΔNDVI, ΔNBR and ΔATBI), which delineated approximately 81.6–94.5 ha of moderate- to high-severity burned areas, with high-severity burns concentrated on steep hillslopes. Wildfire-induced changes in soil erosion were quantified using pre- and post-fire Revised Universal Soil Loss Equation (RUSLE) modeling, revealing a twofold increase in mean annual soil loss from 35.9 t ha − 1 yr − 1 before the wildfire to 70.8 t ha − 1 yr − 1 after the wildfire, with critical erosion hotspots concentrated in severely burned areas. Concurrently, to quantify ground displacement, we use multi-temporal Sentinel-1 data and the PSInSAR technique, revealing a shift in mean line-of-sight (LOS) velocity from − 0.06 mm/yr across the entire area to -0.85 mm/yr within the burned zones, indicating enhanced post-fire surface changes and geomorphic instability. A multi-objective genetic algorithm (MOGA) was subsequently used to integrate burn severity, wildfire-induced erosion change, slope gradient (> 5°), and PSInSAR-derived displacement velocity, showing hotspots of cascading geomorphic hazards where multiple destabilizing processes co-occur. To validate the model’s output, we used very high-resolution (VHR) post-fire aerial imagery and found notable spatial agreement with the predicted geomorphic hazard zones. The proposed multi-sensor framework provides a robust and transferable approach for early detection of post-fire geomorphic cascading hazards, supporting targeted mitigation, land rehabilitation, and sustainable management in fire-affected mountainous environments.",
+      "doi": "10.1007/s12665-026-13223-6",
+      "authors": [
+        "Seong-Wook Kim",
+        "Seung Hyuk Choi",
+        "Selvaraj Abitha",
+        "Chann Seng",
+        "SOKHENG HOUR",
+        "Seung Chan Lee",
+        "June Seo Lee",
+        "Moon‐Soo Song",
+        "Sang‐Guk Yum",
+        "Manik Das Adhikari"
+      ],
+      "year": 2026,
+      "journal": "Environmental Earth Sciences",
+      "openalex_id": "W7252403758",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252403758",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 3/21 key interest terms (wildfire, wildfires, fire)",
+      "tags": [
+        "wildfire",
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Wildfires alter hillslope hydrology and surface properties, initiating cascading geomorphic processes that accelerate soil erosion, promote gully development, and increase the likelihood of shallow landslides and debris flows.",
+      "added": false
+    },
+    {
+      "title": "Climate change amplifies peat-fire emissions of legacy industrial metals",
+      "abstract": "Northern peatlands are globally-important carbon sinks and regionally-important stores of potentially toxic metals 1-3. However, there is concern that climate change-mediated peat fires will enhance potentially toxic metal remobilization 4-6. Critically, low-temperature smouldering peat fires emit elevated particulate matter (PM 2.5), a key pathway for potentially toxic metal exposure linked to poor human health outcomes 7. Here we show that contemporary and projected climate change-driven northern peatland wildfires are a previously unquantified source of copper, lead, nickel, and zinc in PM 2.5. Northern peatlands contribute a meaningful proportion of global wildfire metal release with lead and zinc emissions largely controlled by Eurasian peat fires due to historical pollution patterns, while copper and nickel total emissions were more evenly distributed across northern peatlands. Projected warmer and drier climates will likely cause greater and deeper combustion into higher concentration near-surface metal contaminated peats that contain the majority of industrial pollution, suggesting up to a near-tripling of annual metal emissions by 2100 under severe climate change depending on the specific metal. Crucially, extreme fire years could emit nearly one-fifth of the estimated global forest fire zinc emissions from northern hemisphere peatlands. We highlight the need for peatland restoration and wildfire management of contaminated peatlands to mitigate the consequences of wildfire metal emissions and impacts to human health.",
+      "doi": "10.21203/rs.3.rs-11933743/v1",
+      "authors": [
+        "Colin P. R. McCarter",
+        "Owen F. Sutton",
+        "Paul Adrian Moore",
+        "Emma Shuttleworth",
+        "Gareth D. Clay",
+        "Kenneth A. Byrne",
+        "Adam Johnston",
+        "Thomas Mair",
+        "Richard E. Fewster",
+        "James Michael Waddington"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7252448455",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252448455",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 3/21 key interest terms (wildfire, wildfires, fire)",
+      "tags": [
+        "wildfire",
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Northern peatlands are globally-important carbon sinks and regionally-important stores of potentially toxic metals 1-3. However, there is concern that climate change-mediated peat fires will enhance potentially toxic metal remobilization 4-6.",
+      "added": false
+    },
+    {
+      "title": "Describing a newly discovered mammal (Eulipotyphla, Soricidae, Sorex) from Southwest Colorado",
+      "abstract": "A new shrew species, Sorex sp. nov., is described from mixed coniferous forests at mid-elevations (2,300–2,600 m) in the southern San Juan Mountains, CO, United States. Based on craniodental morphology, including distinct unicuspid sizes (e.g., 3rd unicuspid >4th unicuspid), this species is part of the speciose Sorex cinereus species group in North America and Siberia and group membership is confirmed with mitogenome and nuclear phylogenetic placement, illustrating that this shrew forms a well-supported monophyletic group divergent from other described species. Morphologically, Canonical Variates Analysis was able to correctly distinguish the new species from other western North American members of the clade (S. cinereus, S. haydeni, S. lyelli, S. preblei) most of the time using external morphology (78%) and uniformly using craniodental characteristics (100%). The new species is distinguished by its small body size (head-body length = 69–87 mm; weight = 1.1–3 g), short unicuspid row (1.46–2.08 mm), and small 4th unicuspid (basal area = 0. 09–0. 24 mm2; basal circumference = 1.14–2.18 mm). Only 9 individuals at 2 sites have been detected with a considerable trapping effort in the region over multiple years (>125,000 trap nights), thus low abundance of the species and small geographic range indicate a potential species of conservation concern.",
+      "doi": "10.1093/jmammal/gyag112",
+      "authors": [
+        "Christy M. McCain",
+        "Cameron Pittman",
+        "Jingchun Li",
+        "Ryan A. St Laurent"
+      ],
+      "year": 2026,
+      "journal": "Journal of Mammalogy",
+      "openalex_id": "W7252465831",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252465831",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 4/21 key interest terms (united states, united, states, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "A new shrew species, Sorex sp. nov., is described from mixed coniferous forests at mid-elevations (2,300–2,600 m) in the southern San Juan Mountains, CO, United States.",
+      "added": false
+    },
+    {
+      "title": "Relative contributions of climatic and biogeographic processes in governing density and multi‐scale distributional patterns across a trailing‐edge mainland",
+      "abstract": "Identifying the factors governing distribution and abundance of species is central to understanding biotic responses to contemporary climate change. Populations along latitudinal or elevational trailing edges (TE) of species' ranges often occur near their physiological thresholds, making such populations particularly vulnerable to extirpation amidst shifting abiotic conditions. However, the degree of population losses may also be shaped by biogeographic factors such as habitat‐patch size and degree of isolation. For instance, ecological theory and some empirical investigations suggest that large, well‐connected ‘mainland' populations should experience less‐extensive losses than more‐isolated ‘island' populations. Here, we evaluate the relative contributions of biogeographic and climatic variables on occurrence and population density of a montane mammal, the American pika Ochotona princeps, a well‐established model organism for studying metapopulation dynamics, the theory of island biogeography (TIB), and climate‐driven range shifts. Moreover, its sensitivity to climatic variability has led to its designation as a Species of Greatest Conservation Need in 8 of 10 U.S. states in which it occurs. We surveyed 570 habitat patches during 2016–2020 across the southern terminus of the Rocky Mountains, a region that functions as both a continental‐scale ‘mainland' and at the species' equatorward range limit, to test predictions from TIB and TE frameworks. Corroborating results regarding three specific predictions about distribution and occurrence – contextualized against other pika studies in mainlands or trailing edges – all suggested greater alignment with TE‐ than TIB‐based dynamics. Top‐ranked models of pika occurrence and density consistently included biologically relevant temperature and precipitation variables, reflecting strong direct and indirect climatic stressors consistent with TE dynamics. Biogeographic variables such as habitat (talus‐patch) size and isolation also appeared in all or many top‐ranked models, underscoring their continued role in shaping patch occupancy and pika abundance, respectively. Microclimatic and macroclimatic predictors had greatest mean model weight in analyses of pika occurrence and abundance, though the most‐predictive biogeographic variable had comparable (summed) variable weight to the most‐predictive climatic variable except in one microclimatic dataset (i.e. in 3 of 4 analyses). Although rarely evaluated simultaneously, TIB and TE range‐dynamic frameworks offer alternative predictions for species' responses to global change, and empirically evaluating these predictions can better guide conservation and management of climate‐sensitive and patchily distributed species.",
+      "doi": "10.1002/oik.12371",
+      "authors": [
+        "Erik A. Beever",
+        "Marie L. Westover",
+        "Adam B. Smith",
+        "Peter D. Billman",
+        "Francis D. Gerraty",
+        "Felisa A. Smith"
+      ],
+      "year": 2026,
+      "journal": "Oikos",
+      "openalex_id": "W7251802118",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251802118",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 4/21 key interest terms (occurrence, states, large, species)",
+      "tags": [],
+      "summary": "Identifying the factors governing distribution and abundance of species is central to understanding biotic responses to contemporary climate change. Populations along latitudinal or elevational trailing edges (TE) of species' ranges often occur near their physiological thresholds, making such populations particularly v…",
+      "added": false
+    },
+    {
+      "title": "Examining the Integration of Information Systems and Emerging Technologies into Effective Disaster Risk Management",
+      "abstract": "Understanding how different countries integrate technology into disaster risk management is of great importance for building more resilient and adaptive systems. This study examines the integration of Information Systems and next-generation technologies into disaster risk management across various countries. As the intensity and frequency of natural disasters increase due to urbanization and climate change, the importance of pre-disaster risk management has become progressively more critical. The research analyzes how Japan, South Korea, China, the United States, and several European countries utilize tools such as Geographic Information Systems, Remote Sensing, and Artificial Intelligence in their disaster risk management strategies. A total of 60 projects were evaluated in terms of technology use, public participation, and institutional collaboration. Through comparative analysis, best practices were identified and their potential adaptation to Turkey’s legal and administrative framework was assessed. The findings indicate that the United States, China, and Japan have achieved a high level of technological integration, whereas European countries tend to implement more limited but focused applications. Although progress has been observed in Turkey, key challenges remain, including feedback mechanisms, access to vulnerable groups, and the implementation of risk-based regulations.",
+      "doi": "10.32569/resilience.1719664",
+      "authors": [
+        "Elif Su Karaaslan",
+        "Hilmi Evren Erdin"
+      ],
+      "year": 2026,
+      "journal": "Resilience",
+      "openalex_id": "W7250727368",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250727368",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/21 key interest terms (united states, united, states)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Understanding how different countries integrate technology into disaster risk management is of great importance for building more resilient and adaptive systems. This study examines the integration of Information Systems and next-generation technologies into disaster risk management across various countries.",
+      "added": false
+    },
+    {
+      "title": "Externally Visible Indicators and Risk Factors Associated With Poor Health in an Urban Population of Indo‐Pacific Bottlenose Dolphins (Tursiops aduncus)",
+      "abstract": "Understanding the outcomes of health‐compromising events in free‐ranging cetaceans is essential for informing conservation and welfare interventions, yet most evidence is derived from stranded or deceased animals. We investigated externally visible health‐compromising events in an urban population of Indo‐Pacific bottlenose dolphins (Tursiops aduncus) inhabiting the Adelaide Dolphin Sanctuary, South Australia, between 2006 and 2026. Using long‐term government records, photo‐identification data and necropsy records, we characterized the prognostic value of visible indicators of ill health. A total of 98 health‐compromising events were documented, comprising 135 recorded health indicators. Nine indicator types were identified, with skin lesions (n = 29), poor body condition (n = 27), entanglements (n = 25), injuries (n = 14), abnormal behavior (n = 13), and vessel collisions (n = 9) occurring most frequently. The annual number of reported events increased over time, with a marked peak in 2015. Poor body condition and abnormal behavior occurred disproportionately in multi‐indicator events and were significantly associated with one another. Mixed‐effects logistic regression revealed no statistically significant predictors of mortality, likely reflecting limited sample sizes; however, biologically meaningful patterns were evident. Abnormal behavior, vessel collisions, and poor body condition were associated with increased odds of mortality, whereas skin lesions, injuries, and entanglements were associated with greater likelihood of survival. These findings suggest that readily observable indicators may provide valuable insights into health status and likely outcomes in wild dolphins. Long‐term, non‐invasive monitoring may therefore help identify individuals that warrant closer and more frequent observation and welfare assessment and improve understanding of health dynamics in urban dolphin populations. Integrating visual monitoring with pathological investigations will further strengthen conservation and welfare management of this species listed by the International Union for the Conservation as Near Threatened.",
+      "doi": "10.1111/mms.70331",
+      "authors": [
+        "Cristina Vicente‐Sánchez",
+        "Ikuko Tomo",
+        "Catherine M. Kemper",
+        "Guido J. Parra",
+        "Luciana M. Möller"
+      ],
+      "year": 2026,
+      "journal": "Marine Mammal Science",
+      "openalex_id": "W7252452075",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252452075",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/21 key interest terms (urban, invasive, species)",
+      "tags": [
+        "urban",
+        "invasive"
+      ],
+      "summary": "Understanding the outcomes of health‐compromising events in free‐ranging cetaceans is essential for informing conservation and welfare interventions, yet most evidence is derived from stranded or deceased animals.",
+      "added": false
+    },
+    {
+      "title": "A thresholding and corroborative validation framework for assessing forest damage and destruction during military conflict",
+      "abstract": "Quantifying the extent, severity, and causes of forest disturbance remains challenging, particularly in regions affected by armed conflict, where field observations are impractical. We develop and apply a satellite-based framework to map and attribute forest disturbance using Sentinel-2 imagery in south-eastern Ukraine during 2022–2025. We used locally calibrated thresholds of the Relative differenced Normalized Burn Ratio (RdNBR) to distinguish damaged forests. In the absence of reliable reference data, we used visual interpretation of complementary multi-temporal image composites to validate the automated delineation of damaged and destroyed forests and compared the results with non-war reference regions to separate war-related impacts from other disturbance sources. Based on net spectral change between the 2021 and 2025 growing-season composites, the analysis identified 7,295 km 2 of damaged forest and 1,499 km 2 of destroyed forest, corresponding to 41% and 8% of the total forest area in 2021, respectively. After correcting for background disturbance, excess forest damage associated with warfare was estimated at around 3,450 km 2 , including 1,400 km 2 of forest destruction. Forest disturbance was strongly concentrated near the frontline and was substantially greater in coniferous than in deciduous forests. Our results demonstrate that combining locally calibrated disturbance thresholds with background-fire correction provides a reproducible framework for quantifying conflict-related forest disturbance from satellite imagery. The approach offers a methodology for assessing forest disturbance in other regions affected by armed conflict and other large-scale disturbances.",
+      "doi": "10.1016/j.srs.2026.100564",
+      "authors": [
+        "Alexander Mkrtchian",
+        "Daniel Müller"
+      ],
+      "year": 2026,
+      "journal": "Science of Remote Sensing",
+      "openalex_id": "W7204483170",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7204483170",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/21 key interest terms (causes, fire, large)",
+      "tags": [
+        "causes",
+        "fire"
+      ],
+      "summary": "Quantifying the extent, severity, and causes of forest disturbance remains challenging, particularly in regions affected by armed conflict, where field observations are impractical.",
+      "added": false
+    },
+    {
+      "title": "Global invasion patterns and niche dynamics in the shrub genus Cotoneaster (Rosaceae)",
+      "abstract": "Woody plants introduced for use as ornamentals are disproportionately represented among the world's most widespread plant invaders, yet for most genera the global naturalised distribution, climatic range, and invasion drivers remain unassessed. The Asian shrub genus Cotoneaster (Rosaceae) exemplifies an invasion syndrome characterised by widespread horticultural use, bird-mediated seed dispersal, and thicket-forming growth, yet no global account of its invasion dynamics has been conducted. We evaluated global naturalisation across the genus Cotoneaster to: 1) map non-native distribution patterns across botanical countries; 2) model whether native range size and minimum residence time predict non-native range extent; 3) compare native and naturalised climatic niches; and 4) test whether native-range species distribution models (SDMs) accurately forecast global invasion risk. We also describe the primary introduction pathways and uses associated with Cotoneaster species outside their native range. Standardising 228,893 occurrence records from the Global Biodiversity Information Facility across 141 species, we fitted hurdle regression models and log-linear minimum residence time models. For widespread naturalised species, we conducted ordination-based niche comparisons, Multivariate Environmental Similarity Surface evaluations, and SDMs projected globally using climate predictors benchmarked against null models. Naturalisation is concentrated in temperate, oceanic and Mediterranean regions of Europe, North America and Australasia. Native range size (R² = 0.53) and residence time (R² = 0.25) predicted naturalisation probability and the number of regions invaded, although several prominent invaders (C. horizontalis, C. franchetii, C. divaricatus, C. coriaceus) spread more widely than predicted. Across six species, minimum winter temperature was largely conserved between ranges (0.0–12.1% novel), whereas precipitation was highly novel (59.6–95.8%). Native-range SDMs did not consistently outperform regional null baselines, possibly because models fitted to monsoonal native ranges treat summer drought as limiting and so underestimate suitability in winter-rainfall regions. Despite documented ecological impacts across five continents, no Cotoneaster taxon has been formally evaluated under standardized impact frameworks (e.g., EICAT), making empirical impact assessments an urgent priority across invaded ranges.",
+      "doi": "10.21203/rs.3.rs-11468167/v1",
+      "authors": [
+        "Luke J. Potgieter",
+        "Christiaan P. Gildenhuys",
+        "Mirijam Gaertner",
+        "David M. Richardson"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7250334568",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250334568",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 3/21 key interest terms (drivers, occurrence, species)",
+      "tags": [],
+      "summary": "Woody plants introduced for use as ornamentals are disproportionately represented among the world's most widespread plant invaders, yet for most genera the global naturalised distribution, climatic range, and invasion drivers remain unassessed.",
+      "added": false
+    },
+    {
+      "title": "Invitation to Biology",
+      "abstract": "This book walks through general biology in a single argument: each level of the living is explained by the mechanism of the level below and explains the pattern of the level above, and today every level can be measured, edited and predicted at once. It begins with molecules and the cell, because life uses no separate chemistry: ordinary atoms, ordinary water and selective membranes order reactions that sustain one another. It follows with energy and photosynthesis, the accounting that pays for that order: energy flows one way, matter cycles, and fixed carbon binds the cell to the biosphere. It enters heredity and chromosomes, conserving and shuffling through countable channels; DNA, regulation and biotechnology, the grammar of sequence, structure and function obliged to answer for who edits; and it reaches diversity and plants, each form a physical solution countable in water, light and carbon. It crosses to body and homeostasis, living as correcting deviations at a cost and within limits; to evolution in action, frequencies that change and are sequenced in real time; to ecology and the biosphere, energy, matter and limit with the human species inside the account; and to behavior and the human, the animal that knows itself a product of evolution without occupying its summit. It passes to viruses, microbes and symbiosis, the invisible as center and not as a case apart; and it closes in the present: biology, platform and AI, and what remains. Each chapter opens where the previous one closed, because no level is understood apart from the mechanism that sustains it and the pattern it produces. The ambition of this book is simple: that whoever reads, teaches, heals, cultivates, conserves or programs can distinguish which mechanism deserves to be believed, what data sustains it, and who has the right to correct it when the living answers back. That walk is read today with instruments that touch every level at once. The complete sequence of a human genome totals 3,055 million base pairs, with almost 200 million new bases, according to the Telomere-to-Telomere consortium in Science on 31-03-2022, and sequencing a genome fell from about 95 million dollars in 2001 to 525 dollars in 2022, according to NHGRI data, not counting analysis or interpretation: reading heredity stopped being a state project and became a service that is hired. That reading is already written onto the body, because on 8-12-2023 the FDA approved Casgevy, the first CRISPR/Cas9 therapy, and it is also reduced to its minimum, because the minimal cell JCVI-syn3.0 sustains itself with 473 genes, 149 of unknown function, announced on 24-03-2016, so editing and minimizing coexist with a part of the mechanism still unnamed. Prediction runs in parallel: the AlphaFold database passed 214 million predicted protein structures in 2024, according to EMBL-EBI, while GBIF held 3,511 million occurrence records as of 1-10-2025, and between the calculated protein and the recorded species it is decided what part of the living enters the account and what part stays outside. That account is collected above, in the biosphere, because in 2024 the planet marked 1.55 ± 0.13 °C above 1850–1900, according to WMO on 19-03-2025, and around one million species are threatened with extinction, according to the IPBES estimate of 6-05-2019. In Peru that tension has its own name: a megadiverse country with 19,147 flowering plant species and 7,590 endemics according to MINAM in May 2024, it lost 150,602 hectares of humid Amazon forest in 2024 according to MINAM/Geobosques, while households with internet reached 58.3% in the third quarter of 2024, with 21.7% in rural areas against 78.7% in Lima, according to INEI, so whoever inhabits the forest that is being lost is also whoever has least access to the platform that records it, predicts it and edits it. The last question is the one the whole argument prepares: if today the genome is read for hundreds of dollars, edited as medicine, the cell is minimized to 473 genes, the protein is predicted by the hundreds of millions and a million species await extinction under 1.55 °C, who edits, who conserves, with what data and what platform, and who corrects the editor when the machine proposes the sequence and the climate presents the bill. This book does not answer it with a slogan. It leaves it posed with the evidence of twelve chapters: in continuing to ask for the mechanism behind each pattern and for the voice of whoever inhabits it.",
+      "doi": "10.5281/zenodo.25144826",
+      "authors": [
+        "Juan Diego Vicente Gabancho"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7251412138",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251412138",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 3/21 key interest terms (ecology, occurrence, species)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "This book walks through general biology in a single argument: each level of the living is explained by the mechanism of the level below and explains the pattern of the level above, and today every level can be measured, edited and predicted at once.",
+      "added": false
+    },
+    {
+      "title": "Patterns of mammal diversity across urban bushland reserves in Brisbane, Australia",
+      "abstract": "Urbanisation is a major driver of biodiversity loss, fragmenting habitats and altering species assemblages. Brisbane, Australia’s most biologically diverse capital city, is undergoing rapid growth, placing pressure on its remnant bushland reserves. This study used PIR-triggered camera traps across six sampling locations within five bushland areas to assess mammal diversity, focusing on species richness, evenness, and community composition. In total, 400 independent mammal detections representing 15 mammal taxa were recorded. Diversity metrics, rank-abundance curves, and Sørensen similarity and Bray–Curtis dissimilarity indices revealed variation in mammal community structure among sampling locations. These findings highlight the ecological value of Brisbane’s urban bushland and the importance of retaining a network of habitat patches across the urban landscape. Camera trapping proved a useful approach for monitoring mammal diversity and informing conservation strategies in fragmented cityscapes.",
+      "doi": "10.1071/zo25041",
+      "authors": [
+        "Anna Ghani",
+        "Kate J. Dutton‐Regester"
+      ],
+      "year": 2026,
+      "journal": "Australian Journal of Zoology",
+      "openalex_id": "W7251413581",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251413581",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/21 key interest terms (urban, species)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Urbanisation is a major driver of biodiversity loss, fragmenting habitats and altering species assemblages. Brisbane, Australia’s most biologically diverse capital city, is undergoing rapid growth, placing pressure on its remnant bushland reserves.",
+      "added": false
+    },
+    {
+      "title": "Ecological Empire",
+      "abstract": "This book follows ecological empire in a single argument: the continents were separated for millions of years, the ship reconnected them, and ever since, moving living beings between worlds that did not touch has been a form of power that still orders the earth. It begins with broken Pangaea, because continental drift separated faunas, floras, and pathogens and prepared an asymmetry no conquest invented, although geology explains the difference and does not decide who builds the ship, who finances the expedition, who imposes forced labor, or who fences the land. It continues with Vikings, crusades, and the limits of advance, because medieval European expansion prospered where climate, crop, and livestock could follow it and went out where they could not, from Iceland to Greenland, and that early test shows that colonizing requires the biota to accompany, without climate sufficing to explain trade, politics, resistance, and cultural choice. It reaches wind, ship, and the reconnection of the world, because sail, navigation, gunpowder, horse, and state made contact permanent after 1492 and the route to Asia, and no human ecosystem was ever isolated again; reconnecting was not discovering an empty world, it was invading populated worlds with networks of their own. It crosses to disease and demographic collapse, because smallpox, measles, influenza, and other infections struck populations without prior exposure with catastrophic mortality in America and Oceania, aggravated by war, slavery, famine, and disorganization, and the pathogen was an unintentional ally and at times a tolerated instrument of conquest, never a clean accident apart from the violence that accompanied it. It moves to animals that conquer, because horse, cow, pig, goat, sheep, rat, and cat reproduced faster than the colonists and transformed pasture, forest, and soil, giving transport, meat, milk, leather, and military advantage, although their reproduction only became a land regime through fence, property, market, and extermination. It continues with plants, weeds, and disturbed soil, because wheat, sugarcane, coffee, grasses, and weeds occupied the opening that plow, livestock, and deforestation made, while potato, maize, tomato, and cassava transformed the Old World in the opposite direction, in an exchange unequal in power and not one-way in biology. It reaches the Neo-Europes, because in the temperate climates of America, Australia, and New Zealand Europeans and their biota came to dominate demographically and ecologically and the landscape began to resemble a transplanted Europe, made with Indigenous dispossession, African slavery in part of the continent, and local extinction: climate allowed, violence decided. It continues with tropics, plantation, and acclimatization, because where European demographic replacement did not occur, the plantation imposed sugarcane, coffee, cotton, and rubber with enslaved or forced labor, moving plants, insects, and diseases among tropics; the tropics were not a failure of expansion, they were extraction without a European majority. It goes on to biological explanation and responsibility, because germ, animal, and weed explain a decisive part of European success without absolving conquest, slavery, or extermination, and turning the outcome into the inevitable is another form of alibi. And it reaches exchange, resistance, and Indigenous adaptation, because Indigenous and African peoples adopted horse, livestock, crops, weapons, and writing, resisted, negotiated, and created new societies, with real agency exercised under a brutal asymmetry they did not choose. The last two chapters enter the present: ecological empire, invasion, and platform, and what remains. Each chapter opens where the previous one closed, because no species travels alone: it travels with a route, a price, and an institution that lets it pass or stops it. The ambition is simple: that whoever governs, trades, sows, raises livestock, buys a pet, sells a seed, or looks at a screen distinguish who moves living things, who charges for moving them, who pays the damage where they land, and who can close the route before the next species establishes itself. That question no longer belongs only to the centuries of sail. More than 37,000 alien species are established in the world and some 3,500 are harmful invaders, with an annual cost above 423 billion dollars in 2019 that has quadrupled every decade since 1970, according to the IPBES assessment of 2023, and that cost is paid in lost crops, water, health, infrastructure, and native species that do not return, while the profit from the transfer is collected elsewhere. Monitored wild vertebrate populations fell on average 73 percent between 1970 and 2020, according to WWF and the Zoological Society of London in 2024, an index of populations and not a census of species, and even so it marks the direction of a world where the wild retreats at the pace the domestic advances: farm mammals total some 0.1 gigatonnes of carbon against 0.06 for humans and 0.007 for wild mammals, according to Bar-On, Phillips, and Milo in PNAS in 2018, so that the livestock that once conquered prairies now weighs, in aggregate, more than the humanity that raises it and more than ten times all wild mammalian fauna. The climate that opens and closes habitats does not wait either: fossil carbon dioxide emissions were projected at a record 38.1 billion tonnes in 2025, according to Global Carbon Budget in November 2025, and atmospheric concentration reached 423.9 parts per million in 2024, according to the World Meteorological Organization in October 2025, with some 8,232 million people alive in 2025 according to the United Nations moving food, seeds, pets, timber, ballast water, and genes at industrial speed. Container, aircraft, pet and seed trade, tourism, platform selling the exotic organism in one click, and machine editing the genome and predicting invasion have taken the ship's place without abolishing its grammar: a continent supplies the species, a route reconnects it, a state regulates it or lets it pass, a market sells it, a people receives it and adapts, and the damage stays where the species lands if no one cuts the link in time. The last question is the one the whole argument prepares: if more than 37,000 alien species are already established, if invasive damage exceeds 423 billion dollars a year, if monitored wild fauna fell 73 percent in fifty years and livestock weighs more than we do, who moves living things, who charges, who pays for extinction, and who corrects trade, state, or platform when the next species has already landed. It does not answer with a slogan: it leaves the question standing on twelve chapters of evidence, asking after the route behind every transfer and the power that can close it.",
+      "doi": "10.5281/zenodo.25180255",
+      "authors": [
+        "Juan Diego Vicente Gabancho"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7251794511",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251794511",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 3/21 key interest terms (united, invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "This book follows ecological empire in a single argument: the continents were separated for millions of years, the ship reconnected them, and ever since, moving living beings between worlds that did not touch has been a form of power that still orders the earth.",
+      "added": false
+    },
+    {
+      "title": "Methods for Assessing and Monitoring Insect Diversity: From Traditional Sampling to DNA Metabarcoding and Artificial Intelligence",
+      "abstract": "Assessing insect diversity is essential for understanding ecosystem structure and functioning, environmental change and biodiversity loss, because insects contribute to pollination, decomposition, nutrient cycling, biological control, herbivory and food-web interactions. Traditional monitoring methods, such as direct observation, trapping, specimen collection and morphological identification, can be limited by the amount of sampling that is feasible, observer subjectivity, the availability of taxonomic expertise, cryptic species and the large number of specimens to be identified. This chapter reviews methods for assessing and monitoring insect diversity, from traditional field-based techniques to molecular and computational tools. It covers common sampling methods, specimen preservation, taxonomic identification, and the quantitative measurement of species richness, abundance, evenness and community composition, together with sampling effort, detection probability and standardisation. It then discusses DNA barcoding, environmental DNA (eDNA) and DNA metabarcoding, including sampling, DNA extraction, marker selection, sequencing, bioinformatics, taxonomic assignment, reference databases and the limitations of these approaches. Recent applications of artificial intelligence (AI) and machine learning are also covered, including computer vision, automated image-based identification, acoustic monitoring, smart traps, automated sensors and biodiversity prediction. Special attention is given to integrating morphological, molecular and AI-based approaches to improve taxonomic resolution, scalability, temporal coverage and monitoring efficiency. Applications in agricultural, forest, urban, grassland, wetland and other ecosystems are addressed, together with standardisation, reference-database availability, detection bias, data integration, computational requirements and validation. The chapter concludes that multimodal, scalable and long-term monitoring approaches are a key priority for the future assessment of insect biodiversity.",
+      "doi": "10.67465/mindradix.088.07",
+      "authors": [
+        "Krishan Kumar"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7249401843",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249401843",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 3/21 key interest terms (urban, large, species)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Assessing insect diversity is essential for understanding ecosystem structure and functioning, environmental change and biodiversity loss, because insects contribute to pollination, decomposition, nutrient cycling, biological control, herbivory and food-web interactions.",
+      "added": false
+    },
+    {
+      "title": "The current state and the potential future of native plant communities in the Prairie Pothole Region",
+      "abstract": "Native prairie grasslands are endangered worldwide, and the native prairie grasslands of the Prairie Pothole Region are no exception to this startling reality. These grasslands have been lost largely due to the expansion of agriculture, and now what remains is fragmented and ecologically disconnected. Moreover, the remaining tracts of native prairie grasslands have been invaded by a number of introduced and invasive species. We believe it is only a matter of time before additional species become dominant within the Prairie Pothole Region and alter the prairie and wetland plant communities even further. The current invasive species have displaced and/or eliminated many native plant species, because where found, often form near monocultures. If it is a goal to protect the native plant species of the Prairie Pothole Region, there is a need to halt the propagation and introduction of non-native species and explore and apply novel management that promotes native species proliferation.",
+      "doi": "10.3389/fevo.2026.1916351",
+      "authors": [
+        "Edward S. DeKeyser",
+        "Cami S. Dixon",
+        "Rakhi Palit",
+        "Lan Xu"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Ecology and Evolution",
+      "openalex_id": "W7250360225",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250360225",
       "source": "openalex",
       "score": 1,
-      "reason": "Lexical relevance 7%: matched 1/11 key interest terms (wildfires)",
+      "reason": "Lexical relevance 10%: matched 3/21 key interest terms (invasive species, invasive, species)",
+      "tags": [
+        "invasive species"
+      ],
+      "summary": "Native prairie grasslands are endangered worldwide, and the native prairie grasslands of the Prairie Pothole Region are no exception to this startling reality. These grasslands have been lost largely due to the expansion of agriculture, and now what remains is fragmented and ecologically disconnected.",
+      "added": false
+    },
+    {
+      "title": "Biodiversity threats in state-protected areas of Rio Grande do Sul, southern Brazil",
+      "abstract": "Protected areas (PAs) face various threats that compromise biodiversity conservation and their fundamental objectives. It is therefore becoming increasingly important to study the factors that may directly or indirectly affect the balance of protected ecosystems and their associated biodiversity. Identifying and assessing these threats is essential for conserving and maintaining the management category for which the protected area was created. This study evaluated 11 state-level PAs in the integral protection group in Rio Grande do Sul, analyzing 23 threats and their severity levels using the Protected Area Management Effectiveness (PAME) method. A higher percentage indicates lower threat risk or severity, whereas a lower percentage indicates higher threat levels, i.e., a warning of severity. Overall, the analysis revealed that the protected areas had a medium threat rating. However, this varied across the evaluated protected areas, resulting in different threat gradients. The PA with the highest number of threats was Jacuí Delta State Park (42.21%), while the PA with the lowest number of threats was Banhado dos Pachecos Wildlife Refuge (89.13%). The most serious and common threats to the protected areas were invasive species (49.62%), absence of or poor enforcement (54.55%), and hunting and management plans not reviewed for 10 years or more (57.20%). To improve their competencies, the state-protected areas evaluated in this study need to restructure and update their management plans, improve enforcement and monitoring, expand and train staff, and have a budget compatible with their objectives. This will enable them to assess weaknesses and threats that may arise and compromise the protected areas’ conservation role in the future. These actions are necessary to effectively conserve biodiversity and its ecological complexities.",
+      "doi": "10.3897/neotropical.21.e207877",
+      "authors": [
+        "Patrícia Bernardes Rodrigues Witt",
+        "Helder Henrique de Faria",
+        "Juliano Morales de Oliveira",
+        "Larissa Rosa de Oliveira",
+        "David da Motta Marques",
+        "Lúcia Ribeiro Rodrigues"
+      ],
+      "year": 2026,
+      "journal": "Neotropical Biology and Conservation",
+      "openalex_id": "W7252491778",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252491778",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 3/21 key interest terms (invasive species, invasive, species)",
+      "tags": [
+        "invasive species"
+      ],
+      "summary": "Protected areas (PAs) face various threats that compromise biodiversity conservation and their fundamental objectives. It is therefore becoming increasingly important to study the factors that may directly or indirectly affect the balance of protected ecosystems and their associated biodiversity.",
+      "added": false
+    },
+    {
+      "title": "Bison extirpation and recovery in Mexico: perspectives for large-scale rewilding and mitigating the extinction crisis",
+      "abstract": "Bison disappeared from Mexico at the end of the 19th century. However, because of its role as a keystone species in grassland ecosystems and as a cultural icon, the Mexican government and conservation institutions have prioritized its recovery. In 2009, the Janos Biosphere Reserve reintroduced 23 genetically pure individuals—an initiative that has proven highly successful. Currently, the population is about 726 individuals distributed across four conservation herds in Chihuahua, Sonora, and Coahuila. In this work, we assess bison distribution and abundance in Mexico, both historically and currently. Based on our experience and qualitative data, we also propose a scientific framework for developing a large-scale conservation plan that ensures the species’ long-term viability in the country. As part of this plan, we propose, for example, twenty-year aspirational policy targets of establishing conservation herds totaling up to 10,000 bison across 200,000 hectares in Mexico. The real extent of these and other targets from the plan would need to be determined by in-depth analysis. Ultimately, these and all other objectives must be evaluated using the best available quantitative evidence and incorporated in the Mexican bison conservation plan.",
+      "doi": "10.3389/fevo.2026.1952571",
+      "authors": [
+        "Gerardo Ceballos",
+        "Rurik List"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Ecology and Evolution",
+      "openalex_id": "W7252205327",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252205327",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 2/21 key interest terms (large, species)",
+      "tags": [],
+      "summary": "Bison disappeared from Mexico at the end of the 19th century. However, because of its role as a keystone species in grassland ecosystems and as a cultural icon, the Mexican government and conservation institutions have prioritized its recovery.",
+      "added": false
+    },
+    {
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "abstract": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across hazards and modelling paradigms and constrains the development of multimodal foundation models. Here, we introduce HazardX, a unified framework for multimodal foundation models in natural hazard monitoring and forecasting. Specifically, HazardX-Monitoring reviews representative monitoring datasets and methods and organizes heterogeneous spatial, spectral, temporal, and cross-sensor EO information within a common multimodal representation paradigm. HazardX-Forecasting reviews natural hazard forecasting datasets and modelling approaches and establishes a multimodal spatiotemporal formulation that integrates evolving hazard states and dynamic forcings with static environmental attributes. HazardX-Bench independently evaluates monitoring and forecasting capabilities across floods, landslides, and wildfires, benchmarking 20 methods on six monitoring datasets and 11 methods on four forecasting datasets. The results show that no single architecture or model scale is consistently optimal; performance instead depends on hazard characteristics, sensing configuration, temporal context, pretraining domain, and downstream adaptation. These findings motivate HazardX-Agent as a perspective on modular hazard intelligence, in which multimodal foundation models serve as reusable components for integrated monitoring, forecasting, and decision support. The HazardX community is publicly available at https://github.com/HydroPML/HazardX.",
+      "doi": null,
+      "authors": [
+        "Qingsong Xu",
+        "Yao Li",
+        "Jonathan Louis Bamber",
+        "Xiao Xiang Zhu"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7252495740",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252495740",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/21 key interest terms (wildfires, states)",
       "tags": [
         "wildfires"
       ],
-      "summary": "Understanding how climate hazards such as floods, heat waves, and wildfires turn into disasters requires detailed socioeconomic impact data. While extensive research documents these impacts, the rapid growth of the literature hinders effective synthesis.",
+      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction.",
       "added": false
     },
     {
-      "title": "Region, Empire, and Landownership: Ethnicizing Rural Conflict in Habsburg Istria (1815–60s)",
-      "abstract": "This article investigates the nationalization process in Istria from the conclusion of the Napoleonic Wars to the post-1848 restoration, when this small rural peninsula in the northern Adriatic territory, divided today among Italy, Slovenia, and Croatia, formed a unified region under the rule of the Habsburg Empire. The Istrian case illustrates the strong interplay between state-building, transformations in rural society and economy, and the ethnicization of politics, reflecting broader patterns in Central Europe. From 1814, the Habsburg Empire sought to govern Istria through accommodation, adopting a strategy of noninterference with the dominant landowning elite, with origins stemming from Venetian times. Administrative reforms and modernization efforts during the 1830s and 1840s that threatened to disrupt the status quo within Istrian society fostered socioeconomic mobility among the rural population and clashed with the traditional elite interests. The imperial decrees of 1848 on de-feudalization and land liberalization further destabilized elite preeminence. From that point onward, the struggle over land assumed ethnocentric and nationalistic dimensions, fueling long-term conflicts that lasted until the end of the Second World War.",
-      "doi": "10.1017/nps.2026.10197",
+      "title": "Principles of Geology",
+      "abstract": "This book treats geology whole in a single argument: it begins in its programme — to explain the Earth's past by the causes now in operation, with time to spare —, goes on through climate, running waters and deltas, tides and coasts, volcanoes and earthquakes, and arrives at species, their distribution and their extinction, at burial and corals, and from there to the calendar of the Tertiary rocks, the Pliocene, the Miocene and the Eocene, down to the Weald and the primary rocks, the reachable bottom of the record. Each chapter opens where the previous one closed, because the Earth is not a museum of catastrophes nor a succession of sealed epochs: it is a system remaking itself without cease, and its history is read in the processes that still move it. Actualism orders the whole journey: the same laws and the same causes, today as yesterday, an immense time to work with, and distrust of the terrestrial observer, who sees only the surface and an instant. The ambition is to think the Earth complete, from the river depositing its delta to the oldest rock, without invoking for the past forces the present does not know. That engine works today on a finite planet, some 4,540 million years old, that is cooling, and substantive uniformity does not hold: the plates move centimeters a year and their edges draw the map of volcanoes and earthquakes, the Chicxulub impact 66 million years ago extinguished three quarters of species with its own signature, and climate is moved by carbon dioxide, not by the redistribution of land and sea alone, as the coal forests already did when they cooled the planet by burying carbon. Species are historical lineages that are born, divide, and go extinct, ice is a major agent of coasts and valleys, and humanity is today the principal geomorphic agent, with dams cutting almost half the sediment rivers carry to the sea. On that stage actualism, time to spare, and the mechanisms of river, delta, and coast confirmed in their order of magnitude, together with a biogeography of provinces, barriers, and dispersal, still explain the record without invoked catastrophe or sealed epoch. Climate by carbon and feedbacks, volcanoes and earthquakes as plate edges, atolls by subsidence and not by crater, and an absolute calendar with the Paleocene, Oligocene, and Pleistocene order each mechanism as it operates. At the end of each chapter are the sources on which what is asserted rests. The last question is the one the whole argument prepares: whether a species that became a geological force can go on reading the record it is itself writing, when its work — sediment retained, coasts sunk, carbon returned to the air — already forms part of the history this book tells. This book does not answer it with a wish. It leaves it posed with the evidence of thirteen chapters: in the hands of those who inhabit the delta, the coast, and the climate to come.",
+      "doi": "10.5281/zenodo.25115015",
       "authors": [
-        "Francesco Toncich"
+        "Juan Diego Vicente Gabancho"
       ],
       "year": 2026,
-      "journal": "Nationalities Papers",
-      "openalex_id": "W7252163205",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7250721799",
       "citation_count": 0,
-      "url": "https://openalex.org/W7252163205",
+      "url": "https://openalex.org/W7250721799",
       "source": "openalex",
       "score": 1,
-      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
-      "tags": [],
-      "summary": "This article investigates the nationalization process in Istria from the conclusion of the Napoleonic Wars to the post-1848 restoration, when this small rural peninsula in the northern Adriatic territory, divided today among Italy, Slovenia, and Croatia, formed a unified region under the rule of the Habsburg Empire.",
+      "reason": "Lexical relevance 8%: matched 2/21 key interest terms (causes, species)",
+      "tags": [
+        "causes"
+      ],
+      "summary": "This book treats geology whole in a single argument: it begins in its programme — to explain the Earth's past by the causes now in operation, with time to spare —, goes on through climate, running waters and deltas, tides and coasts, volcanoes and earthquakes, and arrives at species, their distribution and their extinc…",
       "added": false
     },
     {
-      "title": "Optimal Sampling-based Scenario Reduction Framework for Regional Seismic Risk Modeling",
-      "abstract": "Regional seismic risk analysis requires many simulated scenarios combined with loss models that are often computationally expensive. This paper introduces a framework that substantially reduces the number of scenarios without introducing statistical bias into the loss estimate, unlike most recent studies which provide a deterministic set of scenarios by solving a mixed-integer optimization problem. The framework consists of two phases, importance sampling (IS) followed by stratified sampling (SS), each designed on the basis of a mathematical derivation of its optimality. In the first phase, an annealed adaptive importance sampling (AIS) algorithm generates initial damage maps across a wide range of exceedance probabilities. In the second phase, the final subset of damage maps is obtained by resampling the initial maps with a proxy-loss-based stratification. We show that this stratification bounds the COV of the estimator and yields the minimum number of scenarios required for a target accuracy; for example, 37 scenarios achieve a coefficient of variation (COV) of 10% over three orders of magnitude of exceedance probability. Applied to the road network of the San Francisco Bay Area with 6,732 bridges, the framework yields unbiased estimates of the travel time delay from 100 damage maps, with COVs of 17-30% at annual exceedance rates of 10^-2 to 10^-4 /yr, roughly half those of the state-of-the-art (SotA) sampling-based method, while requiring less computational resources. The number of damage maps required to achieve a COV below 40% over the same range of exceedance rates is also five times smaller than that of the SotA method (20 vs. 100). The framework also performs comparably to optimization-based selection (OPS): a typical realization of the proposed framework yields an average error of 13%, whereas the OPS-based sets yield 8.4-56%, depending on the objective function. Finally, the framework identifies representative rupture scenarios of the San Francisco Bay Area for each loss level, together with their weights, which can serve as what-if deterministic scenarios and best recover the loss curve.",
-      "doi": "10.31224/9078",
+      "title": "Environment associations and genetic diversity reveal vulnerability to global change for a widespread tree species at risk",
+      "abstract": "Predicting population genetic vulnerability to climate change requires quantifying genotype-environment relationships and assessments of the evolutionary potential populations may have to modify those relationships. These assessments often emphasize the relationship between standing genetic variation and above-ground climatic gradients to project genomic offset. However, integrating above- and below-ground genotype-environment associations with estimates of evolutionary potential may identify populations where environmental mismatch coincides with reduced adaptive capacity. Critically endangered black ash (Fraxinus nigra), a widespread, foundational wetland tree threatened by climate change and the invasive emerald ash borer, provides a model system to investigate how integration of population genomics with above- and below-ground environments can identify populations of conservation concern. We characterized genomic structure and population genetic diversity for black ash across its distribution using 76,195 SNPs from ddRADseq. We evaluated the contributions of above- and below-ground environmental gradients to genomic variation and used those relationships to project potential genomic offset under future climates. To identify priorities for regional species conservation, we developed a population genetic vulnerability index combining genetic diversity, inbreeding, effective population size, and genomic offset projections. Genomic structure followed a longitudinal gradient, with above- and below-ground environments influencing the distribution of genomic variation. Below-ground gradients increased the discrepancy between genomic composition projections, particularly in the species' northeastern range, indicating that inclusion of below-ground gradients can modify above-ground genomic turnover projections. Genomic offset was greatest in eastern populations, particularly in Nova Scotia and Newfoundland, where contemporary genomic composition was associated with moisture gradients and is projected to change. These populations also exhibited reduced genetic diversity, smaller effective population size, and increased inbreeding, suggesting reduced evolutionary potential. Overall, integrating population genetic metrics with genomic offset identified populations and regions where limited evolutionary potential coincided with mismatch to future environmental change, informing conservation action for a widespread species at risk.",
+      "doi": "10.64898/2026.12.10.772959",
       "authors": [
-        "Soung Eil Houng",
-        "Luis Ceferino"
+        "Kyra LoPiccolo",
+        "Lyne Touchette",
+        "Zane Cole Smith",
+        "Margaret E. Staton",
+        "Nathalie Isabel",
+        "Jill A. Hamilton"
       ],
       "year": 2026,
-      "journal": "Engineering Archive (engrXiv)",
-      "openalex_id": "W7251332120",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "openalex_id": "W7250742649",
       "citation_count": 0,
-      "url": "https://openalex.org/W7251332120",
+      "url": "https://openalex.org/W7250742649",
       "source": "openalex",
       "score": 1,
-      "reason": "Lexical relevance 0%: matched 0/11 key interest terms",
+      "reason": "Lexical relevance 7%: matched 2/21 key interest terms (invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Predicting population genetic vulnerability to climate change requires quantifying genotype-environment relationships and assessments of the evolutionary potential populations may have to modify those relationships.",
+      "added": false
+    },
+    {
+      "title": "Long-lasting coexistence of multiple asexual lineages alongside their sexual counterparts in a fungal plant pathogen",
+      "abstract": "Deciphering how asexual lineages emerge and persist within otherwise sexual populations is central for understanding the evolution of reproductive modes. In addition to contributing to the long-standing debate about the respective advantages of sexual vs. asexual reproduction, cases of coexistence of both forms also raise ecological questions regarding differences in life-history strategies. Here, we focus on the poplar rust fungus Melampsora larici-populina, a plant pathogen species with a complex life cycle and a previously documented case of coexistence of sexual and asexual lineages. We conduct a population genetic study on more than 2,000 individuals sampled over a 30-year period across France to further monitor the persistence of asexual lineages and determine if they form a monophyletic group. Clustering analysis identifies a group of multilocus lineages showing the genetic hallmarks of clonality, including a strongly negative F IS value with high variance among loci. This indirect evidence is supported by the repeated resampling of asexual lineages that persist clonally across years. Notably, there is substantial variability within the asexual group, with several genetically distinct multilocus lineages, some of which are entangled with sexual lineages in the phylogenetic tree. The asexual lineages exhibit varying levels of abundance and persistence. One lineage predominates: it has persisted for over 30 years and is more widespread. Asexual lineages co-occur locally with their sexual counterparts, but their prevalence increases southward in France, which is consistent with milder winters being more favourable for asexual overwintering. Together, these results reveal a dynamic and ecologically structured process of repeated switches toward asexual survival with some events of long-lasting persistence. We discuss the consequences of these multiple transitions to asexuality, both in terms of evolutionary ecology and for the management of plant pathogen populations.",
+      "doi": "10.24072/pcjournal.865",
+      "authors": [
+        "Ammar Abdalrahem",
+        "Axelle Andrieux",
+        "Ronan Becheler",
+        "Sébastien Duplessis",
+        "Pascal Frey",
+        "Benoît Marçais",
+        "Kadiatou Schiffer-Forsyth",
+        "Solenn Stoeckel",
+        "Fabien Halkett"
+      ],
+      "year": 2026,
+      "journal": "Peer Community Journal",
+      "openalex_id": "W4409087624",
+      "citation_count": 1,
+      "url": "https://openalex.org/W4409087624",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 2/21 key interest terms (ecology, species)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Deciphering how asexual lineages emerge and persist within otherwise sexual populations is central for understanding the evolution of reproductive modes. In addition to contributing to the long-standing debate about the respective advantages of sexual vs.",
+      "added": false
+    },
+    {
+      "title": "Criteria air pollutants based on air pollution tolerance and anticipated performance index",
+      "abstract": "This study evaluated the tolerance of five urban tree species ( Pinus eldarica Medw., Platanus orientalis L., Morus alba L., Robinia pseudoacacia L., and Fraxinus excelsior L.) to selected criteria air pollutants in Mashhad, Iran, using the Air Pollution Tolerance Index (APTI) and Anticipated Performance Index (API). Five sites, including four urban and one industryal area, were monitored over five months for SO₂, NO₂, CO, PM₂.₅, and PM₁₀ concentrations. Particulate matter, particularly PM₂.₅, exceeded the EPA standards (ranging from 21.76 to 47.40 μg/m³), posing a major environmental concern. Among biochemical parameters, M. alba showed the highest leaf pH and relative water content (RWC), resulting in the highest APTI, whereas F. excelsior had the lowest APTI value. Regression analysis showed a significant positive association between M. alba and APTI, while F. excelsior was negatively associated with APTI. PM₂.₅ had a significant negative effect on APTI, confirming its role in reducing physiological tolerance. In the API assessment, P. eldarica recorded the highest scores (75–81.3%) and was ranked “very good” to “excellent,” while R. pseudoacacia and F. excelsior were “not recommended.” No significant effect of air pollutant levels on API was found. Overall, all tree species were categorized as “sensitive” (APTI < 10), indicating limited resistance to air pollutants. The findings suggest that P. eldarica and M. alba are among the most promising species for urban greening and air quality improvement, whereas PM₂.₅ remains a critical factor impairing plant resistance in Mashhad’s polluted environment.",
+      "doi": "10.1016/j.nxsust.2026.100624",
+      "authors": [
+        "Ali Sheybani",
+        "Morvarid Boroumand Alipour",
+        "Maryam Sarkhosh",
+        "Jafar Nabati",
+        "Ali Asghar Najafpoor"
+      ],
+      "year": 2026,
+      "journal": "Next Sustainability",
+      "openalex_id": "W7250242106",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250242106",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 2/21 key interest terms (urban, species)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "This study evaluated the tolerance of five urban tree species ( Pinus eldarica Medw., Platanus orientalis L., Morus alba L., Robinia pseudoacacia L., and Fraxinus excelsior L.) to selected criteria air pollutants in Mashhad, Iran, using the Air Pollution Tolerance Index (APTI) and Anticipated Performance Index (API).",
+      "added": false
+    },
+    {
+      "title": "Yucatan Peninsula Ecosystem: Ecosystem services and tangible cultural heritage",
+      "abstract": "The objective was to carry out a review of the value of the ecosystem services of the Tropical Ecosystem of the Low Deciduous Forest (LDF) of the Yucatan Peninsula and its value as cultural heritage. A review of scientific articles was carried out in the main search engines and those that met the search criteria were used. Human activities have led to a high deterioration in the native vegetation of the Yucatan Peninsula, as a result of the lack of knowledge of the great benefits that it provides to its inhabitants. The LDF provides nutrients for livestock that produces animal protein for the population of the cities and in the same way the hunting of wild species is used in rural communities, on the other hand, large areas are deforested that are used for grain cultivation without knowing the consequences of this change in vegetation. There are tree species in the LDF that have been exploited for use in furniture making, construction or in the charcoal industry and the nutraceutical value of LDF species is not widely disseminated in traditional human medicine and ethnoveterinary medicine for the control of parasitic species that affect traditional livestock. The above must be done in a rational way to continue with the benefit of its ecosystem services and not change the dynamics in this ecosystem of soils, water that can even change air quality.",
+      "doi": "10.35429/h.2026.4.53.71",
+      "authors": [
+        "J.J. Vargas-Magaña",
+        "Javier Ventura-Cordero",
+        "Ciezarek Anna",
+        "Francisco Alejandro Méndez-Ortíz"
+      ],
+      "year": 2026,
+      "journal": "ECORFAN eBooks",
+      "openalex_id": "W7163062049",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7163062049",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 2/21 key interest terms (large, species)",
       "tags": [],
-      "summary": "Regional seismic risk analysis requires many simulated scenarios combined with loss models that are often computationally expensive. This paper introduces a framework that substantially reduces the number of scenarios without introducing statistical bias into the loss estimate, unlike most recent studies which provide…",
+      "summary": "The objective was to carry out a review of the value of the ecosystem services of the Tropical Ecosystem of the Low Deciduous Forest (LDF) of the Yucatan Peninsula and its value as cultural heritage.",
+      "added": false
+    },
+    {
+      "title": "Effective Alternative Residual Chemistries for Managing African Lovegrass (Eragrostis curvula (Schrad.) Nees)",
+      "abstract": "African lovegrass is a highly invasive, summer growing C 4 tussock grass, posing serious threats to agricultural and natural ecosystems in Australia. It strongly competes with native grasses and other desirable pasture species, affects pasture productivity, reduces stock carrying capacity, and degrades biodiversity in natural ecosystems. It is a perennial weed and very difficult to control. Heavy reliance on flupropanate has led to the evolution of African lovegrass biotypes resistant to this herbicide. Field experiments were established across sites in 2021 and 2022 to identify alternative residual herbicides to rotate with flupropanate. A diverse range of preemergence herbicides commonly used in crops were highly effective in controlling seedling emergence, such as pendimethalin, pyroxasulfone, S -metolachlor, dimethenamid-p, isoxazolidinone, isoxaflutole, imazethapyr, imazapyr, imazamox, and imazapic. However, imazapyr was the only alternative that provided a medium level of control on mature plants when compared with glyphosate alone treatment. Flupropanate was slow-acting, but it was effective on both mature plants and on new seedling emergence. Addition of an imidazolinone herbicide to a lower rate flupropanate (1119 g ai ha -1) improved control. The inclusion of these alternative chemistries will assist the control of African lovegrass and retard herbicide resistance evolution in this weed.",
+      "doi": "10.1017/wet.2026.10176",
+      "authors": [
+        "Hanwen Wu",
+        "Michael Hopwood",
+        "Adam Shephard",
+        "Md Asaduzzaman"
+      ],
+      "year": 2026,
+      "journal": "Weed Technology",
+      "openalex_id": "W7252467315",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252467315",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 2/21 key interest terms (invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "African lovegrass is a highly invasive, summer growing C 4 tussock grass, posing serious threats to agricultural and natural ecosystems in Australia. It strongly competes with native grasses and other desirable pasture species, affects pasture productivity, reduces stock carrying capacity, and degrades biodiversity in…",
+      "added": false
+    },
+    {
+      "title": "A technique for estimating detrital biomass generation and potential nutrient flux from aquatic herbicide application records suggests extensive impacts on water quality in Florida, USA",
+      "abstract": "Establishing robust methods for estimating indirect harms of aquatic herbicide treatment via decaying plant biomass could facilitate consideration of such harms during decision-making by aquatic habitat managers. We developed a procedure to convert aquatic herbicide application records into estimates of the areas of habitat treated, amounts of plant detritus generated, and potential efflux of total nitrogen (TN) and total phosphorus (TP). The procedure incorporated: 1) comprehensive herbicide use records from the Florida Fish and Wildlife Conservation Commission’s Invasive Plant Management Section (FWC IPMS) for the years 2014-2023, 2) dosage per area guidance from herbicide labels, 3) literature-derived biomass per area, %N, and %P values for the plant types treated, and 4) estimates of herbicide efficacy and impacts on non-target plant species. To bound the confidence of the estimates, scenarios were run with low, middle, and high-end estimates of each parameter. The middle scenario estimated that the 235 mt of active herbicide ingredients applied each year, on average, treated 19,596 ha of plant habitat, generated 241,558 mt dry mass of plant detritus, and potentially fluxed 4,890 mt of TN and 809 mt of TP into Florida’s waterways annually. Uncertainty in individual parameter estimates propagated throughout the model, such that low- and high-end scenario estimates of potential nutrient efflux differed by an order of magnitude. However, even the low-end estimates constituted ecologically significant fractions of nutrient budgets for impaired Florida waterbodies like Lake Okeechobee, suggesting that alternatives to herbicide use could help reconcile plant management and water quality protection goals. We recommend that models such as this be validated and refined to reduce uncertainty, then run routinely to vet the potential impacts of proposed herbicide treatments and alternatives.",
+      "doi": "10.1016/j.ecolind.2026.115970",
+      "authors": [
+        "Anthony Dues",
+        "Serge Thomas",
+        "James G. Douglass"
+      ],
+      "year": 2026,
+      "journal": "Ecological Indicators",
+      "openalex_id": "W7242629243",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242629243",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 2/21 key interest terms (invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Establishing robust methods for estimating indirect harms of aquatic herbicide treatment via decaying plant biomass could facilitate consideration of such harms during decision-making by aquatic habitat managers.",
+      "added": false
+    },
+    {
+      "title": "Distribution pattern of giant honey bees (Apis dorsata Fabricius) and influencing factors in Chae Son National Park, Lampang Province, Thailand",
+      "abstract": "The giant honey bee ( Apis dorsata Fabricius), the largest bee in the genus Apis , is widely distributed across Southeast Asia. It plays a pivotal role in plant pollination and produces honey of high nutritional and medicinal value. This study aimed to analyze the distribution of giant honey bees in Chae Son National Park, Lampang Province, Thailand. Occurrence data were obtained from three sources: SMART Patrol surveys, harvesting signs, and previous research projects. These data were analyzed using the Maximum Entropy model alongside environmental factors. After spatial filtering, 174 independent occurrence points were retained across the study area, and highly correlated environmental variables were removed. The model showed high reliability in predicting suitable habitats (area under the receiver operating characteristic curve = 0.89). The Maximum Training Sensitivity plus Specificity logistic threshold yielded the highest predictive accuracy (True Skill Statistic = 0.76) and identified 17.45% of the study area (792 km 2 ), or approximately 138 km 2 , as suitable habitat. Distance to park boundary, distance to water bodies, and conducive climatic conditions during extreme weather seasons are critical limiting factors influencing giant honey bee nesting site selection. In addition, we delineated approximately 55 km 2 , representing 40% of the suitable habitat, as a high-suitability core area where giant honey bee nests are strictly protected from human disturbance. These findings suggest that strict monitoring for giant honey bee collection should be enforced in the core area.",
+      "doi": "10.5141/jee.26.045",
+      "authors": [
+        "Kittidet Intharaksa",
+        "Wattanachai Tasen",
+        "Yongyut Trisurat",
+        "Nirunrut Pomoim",
+        "Tawan Chanprom",
+        "Chotiros Pongpramote"
+      ],
+      "year": 2026,
+      "journal": "Journal of Ecology and Environment",
+      "openalex_id": "W7250237492",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250237492",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/21 key interest terms (occurrence)",
+      "tags": [],
+      "summary": "The giant honey bee ( Apis dorsata Fabricius), the largest bee in the genus Apis , is widely distributed across Southeast Asia. It plays a pivotal role in plant pollination and produces honey of high nutritional and medicinal value.",
+      "added": false
+    },
+    {
+      "title": "On the Origin of Species",
+      "abstract": "This book tells how living beings change and how, in changing, they diversify until they populate the Earth with distinct forms related to one another. It begins where change is seen most quickly, under the human hand, and continues with variation in nature, the struggle for existence, and natural selection; it then passes through the difficulties of the theory, instinct, and hybridism; it descends into the geological record and the distribution of species across the planet; and it closes with the affinities that unite all organic beings. Each chapter opens where the previous one closed and hands the ground to the next, because the argument is a single one and is earned piece by piece. It is born of On the Origin of Species, the work Charles Darwin published in 1859 and kept revising through its sixth edition, of 1872. That book gathered into a single mechanism what animal breeding, voyages, fossils, and geography showed separately: species descend with modification from common ancestors, and natural selection is the chief engine of that divergence. Few books have so changed the image humanity holds of itself and of its place among other living beings. But the world kept measuring. The inheritance Darwin sought without finding it was revealed in genes and in DNA; alongside selection, drift was measured, the chance that also sorts variation; the continents turned out to move on plates; the fossil record yielded transitional forms that were missing in his time, and the Earth received an age of thousands of millions of years. A book that repeated the original just as it was would also teach what is no longer true. That is why this book retells it whole with today's knowledge: where new measurement changed the story, the story is told as it now is; where the argument still stands, it is told with the force that made it a classic. At the end of each chapter are the sources on which what is asserted rests. Life is not a catalogue of fixed forms nor a ladder toward any goal: it is a tree that branches, and each branch keeps in its structure the memory of those before it. Reading that tree is the business of the pages that follow.",
+      "doi": "10.5281/zenodo.25105558",
+      "authors": [
+        "Juan Diego Vicente Gabancho"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7250410795",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250410795",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "This book tells how living beings change and how, in changing, they diversify until they populate the Earth with distinct forms related to one another. It begins where change is seen most quickly, under the human hand, and continues with variation in nature, the struggle for existence, and natural selection; it then pa…",
+      "added": false
+    },
+    {
+      "title": "Projected contraction of the potential future distribution of sacred fir and its main bark beetle species under climate change",
+      "abstract": "Sacred fir forests are restricted to cool, humid mountain environments in central Mexico and are affected by the bark beetle species Scolytus mundus and Pseudohylesinus variegatus . We modeled the present and future environmental suitability of these species and assessed changes in climate extremes in El Parque Nacional El Chico, Hidalgo. Presence records were modeled with Maxent using WorldClim variables for 1970-2000. Future projections were generated with HadGEM3-GC31-LL under SSP5-8.5 for four periods between 2021 and 2100. Potential host-beetle coexistence was estimated from the spatial overlap of their thresholder suitability. In addition, 27 ETCCDI indices were calculated for the Mineral del Chico and Mineral del Monte weather stations. Climatic trends were statistically analyzed using the Mann-Kendall trend and the Theil-Sen slope for 1961-1990 and the extended 1961-2100 series generated with LARS-WG. Baseline suitability and host-beetle overlap were concentrated primarily along the Trans-Mexican Volcanic Belt. By 2081-2100, suitable area was projected to decline by 80.4% for Abies religiosa , 99.3% for S. mundus , and 96.5% for P. variegatus . Highly suitable conditions disappeared for the host and bark beetles. Climate indices indicated and increasingly consistent warming, characterized by more warmer days and nights, higher temperature extremes, and fewer frost days and cold conditions. Precipitation trends were spatially heterogeneous but suggested a greater contribution to intense rainfall events. These findings indicate increasing climatic pressure on sacred fir forests and a progressive reduction in the area potentially supporting host-beetle coexistence. Remaining overlapping zones should be prioritized for climatic, physiological, and phytosanitary monitoring.",
+      "doi": "10.1016/j.tfp.2026.101606",
+      "authors": [
+        "Pablo Martínez-Gil",
+        "José Luis Gallardo-Salazar",
+        "Antonio Villanueva‐Morales",
+        "David Cibrián-Tovar",
+        "Alejandro Ismael Monterroso-Rivas"
+      ],
+      "year": 2026,
+      "journal": "Trees Forests and People",
+      "openalex_id": "W7249559534",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7249559534",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Sacred fir forests are restricted to cool, humid mountain environments in central Mexico and are affected by the bark beetle species Scolytus mundus and Pseudohylesinus variegatus .",
+      "added": false
+    },
+    {
+      "title": "North American forest dieback simulated in response to mid-Holocene spring and summer drying",
+      "abstract": "Vegetation regulates the global carbon, water and energy cycles but its distribution and productivity responses to climate change are uncertain. Paleoclimate reconstructions provide observations of past vegetation-climate interactions helpful for assessing future change. Palynological datasets suggest that the mid-Holocene (10,000 to 4,000 years ago) was characterized by warmer summers than preindustrial times, resulting in drying across the North American Great Plains, forest decline and a more open, grass-dominated landscape. However, mechanistic forcing of this vegetation change is poorly understood. We present a paleoclimate simulation of the mid-Holocene timeslice (6,000 years ago) using the U.K. Earth System Model v1.1, which reproduces the main features of mid-Holocene climate identified in proxy records. Widespread retreat of forests across the Great Plains are simulated in response to differences in subtropical atmospheric circulation between mid-Holocene and preindustrial conditions that reduce moisture delivery to the mid-continent and increase moisture stress. On top of well-established summer drying, we report a large springtime moisture deficit driven by remote forcing of the zonal circulation. Despite universal decreases in energy production across plant types, drying in the Great Plains favors grassland expansion because of the removal of competition from trees for access to light. Thus, grasslands paradoxically expand most where moisture stress is greatest and trees are pushed closest to their physiological limits. Our results demonstrate the sensitive, nonlinear responses of ecosystems to hydroclimate change, improving our understanding of the potential impact future climate change will have on North American vegetation in a keystone region for food production.",
+      "doi": "10.1073/pnas.2616010123",
+      "authors": [
+        "Alfred Wilson",
+        "Peter Hopcroft",
+        "Charles J. R. Williams",
+        "Paul A. Wilson"
+      ],
+      "year": 2026,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "openalex_id": "W7237311634",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7237311634",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (large)",
+      "tags": [],
+      "summary": "Vegetation regulates the global carbon, water and energy cycles but its distribution and productivity responses to climate change are uncertain. Paleoclimate reconstructions provide observations of past vegetation-climate interactions helpful for assessing future change.",
+      "added": false
+    },
+    {
+      "title": "Assessing forest carbon sequestration potential using an environmental similarity-based neighborhood substitution method",
+      "abstract": "Forests are major global carbon sinks and play a critical role in climate mitigation. Accurately assessing their carbon sequestration potential is therefore essential for developing carbon-neutrality strategies. However, existing studies often rely on large-scale statistical analyses or static growth models and rarely quantify the gains that could be achieved through optimized forest management at operational scales. In this study, we proposed a neighborhood-based similarity substitution method for evaluating the theoretical forest net primary productivity (FNPP) potential of forests under optimized forest management practices (OFMP), and conducted an empirical study in Mengyin County by integrating multi-source data. The results indicate that Mengyin County has substantial productivity potential under OFMP, revealing a significant gap between actual and theoretical FNPP. Specifically, under current forest age conditions, OFMP could increase FNPP by 52% on average. When forest age dynamics are additionally considered, the enhancement potential increases to 67%. Decomposition analysis suggests that OFMP increases FNPP primarily by increasing forest net ecosystem productivity (FNEP) while reducing soil heterotrophic respiration (R H). These results indicate the potential for OFMP to enhance annual forest vegetation productivity and ecosystem carbon gain, while highlighting the importance of accounting for soil respiration and other ecosystem carbon processes when evaluating long-term carbon storage. The findings underscore the importance of leveraging county-scale nature-based solutions to maximize forest carbon sinks, providing both theoretical insights and practical frameworks for forest carbon management and sequestration enhancement.",
+      "doi": "10.3389/ffgc.2026.2050280",
+      "authors": [
+        "Zilong Qin",
+        "Huizhen Cui",
+        "Peng Xu",
+        "Xiao Niu",
+        "Yuan Yin",
+        "Yihan Zhu"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Forests and Global Change",
+      "openalex_id": "W7252185043",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252185043",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (large)",
+      "tags": [],
+      "summary": "Forests are major global carbon sinks and play a critical role in climate mitigation. Accurately assessing their carbon sequestration potential is therefore essential for developing carbon-neutrality strategies.",
+      "added": false
+    },
+    {
+      "title": "Processing EAGLE-I outage data to extract resilience events and metrics",
+      "abstract": "The EAGLE-I (Environment for Analysis of Geo-Located Energy Information) dataset records the number of customers without power in each U.S. county every 15 minutes since 2014. It is the broadest public source for studying how the power grid performs during extreme weather, but its raw data cannot be used directly to define and study resilience events. This paper presents a reproducible pipeline that turns raw EAGLE-I data into resilience events and event-level metrics. We document the problems in the data and their fixes, including format changes across years, invalid and duplicate records, and timing uncertainty. We propose a ranking metric that separates data collection gaps from genuine restorations, so that large events are not fragmented. We also identify two artifacts not reported in prior work, flatline periods and stuck periods, and give methods to detect them. Cleaned records are grouped into county events, and county events into multi-county events using both time and location. An Iowa example shows that these events match the footprint of storm reports, while time-only grouping merges unrelated outages across the state. Comparisons with detailed utility outage data and Energy Information Administration reports show that EAGLE-I reproduces the performance curves and customer hours of large events, but not the number of outages. The code and the processed dataset are publicly available.",
+      "doi": "10.48550/arxiv.2612.20298",
+      "authors": [
+        "Arslan Ahmad",
+        "Charlotte Wertz",
+        "Apsara Adhikari",
+        "Apoorva Narula",
+        "Suhyun Kim",
+        "Ian Dobson",
+        "Anamika Dubey",
+        "Feng Qiu",
+        "Yao Xie"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7252394764",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252394764",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (large)",
+      "tags": [],
+      "summary": "The EAGLE-I (Environment for Analysis of Geo-Located Energy Information) dataset records the number of customers without power in each U.S. county every 15 minutes since 2014.",
+      "added": false
+    },
+    {
+      "title": "From In Silico to In Vitro: Modelling a Direct Current Stimulation System for Motoneuron Cultures",
+      "abstract": "Trans-spinal direct current stimulation (tsDCS), a non-invasive neuromodulation technique delivered through low intensity direct currents, has been considered as a non-pharmacological treatment for motor disorders, such as amyotrophic lateral sclerosis (ALS). The effects of tsDCS on ALS are investigated at different scales, from in vivo animal models to human studies, but the mechanisms of action remain unclear. An isolated biophysical understanding of tsDCS effects at neuronal level can be investigated by applying DC stimulation (DCS) to human induced pluripotent stem cell (iPSC)-derived motoneurons (MNs) in an in vitro apparatus. As a targeted approach needs to be designed, computational finite element method (FEM) models combined with neuron-scale modelling support the optimization of the experimental protocol. This paper proposes a macro-to-micro scale computational framework to design an in vitro DCS system for iPSC-derived MN. FEM-based models of two systems were considered: (1) Petri dish-only apparatus (for estimation of culture medium electrical conductivity) and (2) Petri dish + microfluidic device. Experimental validation was conducted through DCS-induced voltage deflection measurements. The electric field (EF) calculated on the Petri dish + microfluidic device system model was imported into a multi-compartment model of cat MN. The macro-scale FEM model resulted in consistent EF predictions, with 17-37% relative difference from experimental values. In the neuronal model, polarity and amplitude-dependent changes in excitability are observed, with no direct axonal recruitment of MNs. We conclude that this in silico-in vitro approach predicts meaningful subthreshold modulation, supporting the use of in vitro approaches to investigate the effects of DCS.",
+      "doi": "10.64898/2026.12.08.771979",
+      "authors": [
+        "Leonor de Oliveira Pires",
+        "Marta Krūmiņa",
+        "Bartosz Wasicki",
+        "Liliana Brambilla",
+        "Chiara Flora Valori",
+        "Daniela Rossi",
+        "Marcin Bączyk",
+        "Sofia Rita Fernandes"
+      ],
+      "year": 2026,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "openalex_id": "W7250199764",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250199764",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/21 key interest terms (invasive)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Trans-spinal direct current stimulation (tsDCS), a non-invasive neuromodulation technique delivered through low intensity direct currents, has been considered as a non-pharmacological treatment for motor disorders, such as amyotrophic lateral sclerosis (ALS).",
+      "added": false
+    },
+    {
+      "title": "Hesperocyparis lusitanica (syn. Cupressus lusitanica): An Integrative and Evidence-Based Review of Ethnomedicinal Uses, Phytochemistry and Pharmacological Activities",
+      "abstract": "Found widely throughout Mexico, Central America, and tropical regions, Hesperocyparis lusitanica (also known as Cupressus lusitanica), also known as Mexican cypress, is a major medicinal conifer from the Cupressaceae family. In the past, this plant has been used to treat respiratory problems, inflammation, joint pain, and microbial infections and as an insect repellent. Along with other species inside the Hesperocyparis genus, this review summarizes the botanical features, traditional medical uses, chemical composition, and pharmacological activities of H. lusitanica. Research into its phytochemistry has shown the presence of monoterpenes, sesquiterpenes, flavonoids, phenolic compounds, and essential oils mostly rich in α-pinene, β-pinene, limonene, terpinen-4-ol, and caryophyllene. Among the recorded pharmacological effects are anti-inflammatory, antioxidant, antifungal, antibacterial, insecticidal, and cytotoxic actions. The study goes on to explore chemotaxonomic and ecological aspects linked with the genus. Even if the biological benefits seen are encouraging, more study on toxicity, underlying mechanisms, and clinical applications is required to properly assess its therapeutic potential and potential role in pharmaceutical use.",
+      "doi": "10.5530/pres.20270231",
+      "authors": [
+        "Prashant Thakur",
+        "Ashish Sarkar",
+        "Biswajit Dash",
+        "Pushpender Sharma",
+        "Arun Soni",
+        "Sandhya Suresh",
+        "Rekha Gupta",
+        "Ankusha Sharma",
+        "Aarti Thakur",
+        "Meenakshi Verma",
+        "Arijit Chaudhuri",
+        "Divya Sharma"
+      ],
+      "year": 2027,
+      "journal": "Pharmacognosy Research",
+      "openalex_id": "W7252429340",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252429340",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Found widely throughout Mexico, Central America, and tropical regions, Hesperocyparis lusitanica (also known as Cupressus lusitanica), also known as Mexican cypress, is a major medicinal conifer from the Cupressaceae family.",
+      "added": false
+    },
+    {
+      "title": "Environmental risk assessment of wild ungulates: a review of risks, impacts and management",
+      "abstract": "Wild ungulates inhabit diverse biomes and play crucial ecological roles, contributing to ecosystem dynamics and providing benefits to human society. However, their interactions with humans can also lead to conflicts, including vehicle collisions, disease transmission, and crop damage. Here, we conduct a narrative umbrella review (345 reviews) of the scientific literature by applying an environmental risk framework to evaluate these multifaceted risks, considering wild ungulates both as species exposed to hazards and as agents influencing hazards, exposure, and vulnerability. Our qualitative review reveals complex interactions among risk components and underscores the importance of defining values at stake to understand these dynamics. We propose integrating this framework into adaptive wildlife management and broader environmental decision-making processes. This approach facilitates balanced management strategies that acknowledge both the benefits and risks of wild ungulates, promoting coexistence and informed conservation efforts.",
+      "doi": "10.1139/er-2026-0021",
+      "authors": [
+        "Anders Mårell",
+        "Christophe Baltzinger",
+        "Nadège C. Bonnot",
+        "Vincent Bourret",
+        "Éric Guinard",
+        "Éric Rigolot",
+        "Christine Saint‐Andrieux",
+        "Hélène Verheyden"
+      ],
+      "year": 2026,
+      "journal": "Environmental Reviews",
+      "openalex_id": "W7221292950",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7221292950",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Wild ungulates inhabit diverse biomes and play crucial ecological roles, contributing to ecosystem dynamics and providing benefits to human society. However, their interactions with humans can also lead to conflicts, including vehicle collisions, disease transmission, and crop damage.",
+      "added": false
+    },
+    {
+      "title": "Integrated characterisation of Contortylenchus grandicolli (Nematoda: Allantonematidae) parasitising the bark beetle Ips grandicollis in south-eastern Australia",
+      "abstract": "Contortylenchus grandicolli (Massey, 1957) Rühm, 1960 is an endoparasitic nematode of the family Allantonematidae which parasitises the scolytine bark beetle Ips grandicollis. This species of nematode has been known from Australian populations of I. grandicollis since at least 1967. However, no Australian population of C. grandicolli has ever received a detailed morphological description, nor has molecular sequence data been produced for this nematode species. In the present study we provide an integrated morphological and molecular characterisation of C. grandicolli obtained from I. grandicollis collected from two localities in south-eastern Australia: Black Mountain, Australian Capital Territory, and Carabost State Forest, New South Wales. We find that our specimens are morphologically and morphometrically consistent with the type description for this species. We generated sequences of the mitochondrial COI gene, as well as the ribosomal 18S, ITS and 28S genes. Using a concatenated 18S + 28S dataset, we demonstrate that our specimens resolve with other species of Contortylenchus for which public sequence data are available.",
+      "doi": "10.1071/zo26036",
+      "authors": [
+        "Daniel Colgan Huston",
+        "Mike Hodda",
+        "James R. M. Bickerstaff"
+      ],
+      "year": 2026,
+      "journal": "Australian Journal of Zoology",
+      "openalex_id": "W7250255209",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250255209",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Contortylenchus grandicolli (Massey, 1957) Rühm, 1960 is an endoparasitic nematode of the family Allantonematidae which parasitises the scolytine bark beetle Ips grandicollis. This species of nematode has been known from Australian populations of I. grandicollis since at least 1967.",
+      "added": false
+    },
+    {
+      "title": "Indictment of the Human Race: Exploitation as Design",
+      "abstract": "Indictment of the Human Race: Exploitation as Design evaluates the human species against a proposed standard of ecological legitimacy - whether a species integrates into and renews biospheric cycles rather than rupturing them. Framed as a species-level argument rather than a call for reform, it contends that exploitation operates as a structural blueprint across philosophical traditions, political-economic systems, and ecological outcomes. Drawing on metaphysical and historical critiques alongside empirical ecological indicators - including resource throughput, rebound dynamics, atmospheric carbon dioxide, ocean heat, biogeochemical flows, and forest loss - the work examines how claims of \"progress\" and institutional justifications weigh against biospheric disruption. Scope of the Work • Core Argument & Structure: Forensic progression (Assertion -> Evidence -> Counterargument -> Rebuttal -> Conclusion) across philosophical, historical, political, and ecological chapters. • Key Themes: Ecological legitimacy, exploitation as a structural pattern, metaphysical and economic warrants, ideological opportunism, ecological overshoot, and counterarguments/stress tests. • Appendices & References: Glossary of terms, notes on sources, extended refutations, and bibliography. Suggested Metadata Reminders • Title: Indictment of the Human Race: Exploitation as Design • Author: Mohnish Shende (ORCID: 0009-0000-9466-3056; Independent Researcher, Nagpur, India) • Publication Date: September 2025",
+      "doi": "10.5281/zenodo.25064886",
+      "authors": [
+        "Mohnish Shende"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7250228750",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250228750",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Indictment of the Human Race: Exploitation as Design evaluates the human species against a proposed standard of ecological legitimacy - whether a species integrates into and renews biospheric cycles rather than rupturing them.",
+      "added": false
+    },
+    {
+      "title": "Experimental flowering order shapes priority effects in plant–pollinator interactions",
+      "abstract": "Climate change is disrupting life's seasonal rhythms, altering the timing of key phenophases and reshaping how communities assemble. Beyond shifting flowering times, climate change can modify the extent of floral overlap and the sequence in which species bloom, generating novel assemblages with uncertain consequences for plant–pollinator interactions. Here, we ask whether flowering order generates priority effects in plant–pollinator communities, much like germination order does in plant communities. We tested how flowering order influences bee foraging behaviour and plant reproductive success in two co‐flowering species, Hypochaeris radicata and Campanula rotundifolia, using a greenhouse experiment in which we manipulated the sequence of floral availability while allowing bees to forage repeatedly. We quantified changes in visit frequency, interspecific switches, handling time, and seed production. Our findings reveal priority effects in bee foraging that were strong enough to affect plant fitness: both species received more visits when flowering earlier than their co‐occurring counterpart, and seed production declined when species flowered later. Overall, our results show that flowering order is an underappreciated driver of plant–pollinator interactions, suggesting that climate‐driven phenological shifts could alter priority‐effect dynamics with broader implications for community assembly. Key questions remain: how will climate‐driven phenological shifts rearrange flowering sequences, and how will these priority effects emerge in more diverse communities in the wild? Our controlled experiment reveals strong flowering‐order effects, underscoring the need to evaluate how widespread and impactful such dynamics are under accelerating climate change.",
+      "doi": "10.1002/oik.12587",
+      "authors": [
+        "Agostina Torres",
+        "Wei-Ling Cherry Chen",
+        "Janneke Hille Ris Lambers",
+        "Susan M. Waters"
+      ],
+      "year": 2026,
+      "journal": "Oikos",
+      "openalex_id": "W7204593450",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7204593450",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Climate change is disrupting life's seasonal rhythms, altering the timing of key phenophases and reshaping how communities assemble. Beyond shifting flowering times, climate change can modify the extent of floral overlap and the sequence in which species bloom, generating novel assemblages with uncertain consequences f…",
+      "added": false
+    },
+    {
+      "title": "Rarely contradicted, often unresolved: how iNaturalist community identifications of Balearic ants compare with a photo-based expert reference",
+      "abstract": "Background Records from iNaturalist are widely used in biodiversity research, but their reliability for insects that are hard to identify from photographs is poorly known. For 300 ant observations from the Balearic Islands (Spain), the community result (the taxon reconstructed from each identification history) was compared with a blind, photo-only expert identification and classified as exact, coarser (consistent but at a lower taxonomic resolution), over-specific (a higher taxonomic resolution than the photographs support) or conflicting. Results Of 300 community results, 67.7% were exact, 25.0% coarser, 5.3% over-specific and 2.0% conflicting, and two of the six conflicts reflected a recent name change. Among the 168 Research Grade records, 88.1% were exact, 8.9% over-specific and 2.4% conflicting. Only 107 of them had a licence allowing export to the Global Biodiversity Information Facility, with a similar outcome profile. Over-specific names were concentrated in a few species complexes and genera that photographs cannot resolve. First identifications, usually by the observer, conflicted with the expert in 15.6% of cases, but only 2 of these 46 conflicts persisted, and most conflicting or over-specific identifications by later identifiers repeated a name already on the record. Almost all identifications of other users’ records (98%) came from people with no observations in the dataset. Automated suggestions made first identifications more precise without more conflicts. An exact result was associated with more identifiers, a species- or complex-level first identification and, after adjusting for the number of identifiers, a more recent upload. Two-thirds of the records reached their final taxon within a day of upload, but 6.4% took more than a year, and 63.5% had received no identification in the year before the download. Conclusions Against a single photo-based expert reference, iNaturalist ant records from this archipelago rarely contradicted the expert but often had a lower taxonomic resolution. The main risk for data users was species names that the photographs cannot support. Such Research Grade names are safer used at complex or genus level, and studies of identification accuracy should report conflicting, coarser and over-specific results separately rather than as a single accuracy figure.",
+      "doi": "10.1186/s41936-026-00681-4",
+      "authors": [
+        "Javier Arcos"
+      ],
+      "year": 2026,
+      "journal": "The Journal of Basic and Applied Zoology",
+      "openalex_id": "W7250373814",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250373814",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Background Records from iNaturalist are widely used in biodiversity research, but their reliability for insects that are hard to identify from photographs is poorly known.",
+      "added": false
+    },
+    {
+      "title": "A novel approach to develop community-specific metrics of terrestrial bird community condition",
+      "abstract": "The ability to assess and monitor the condition of ecological communities is increasingly important in the context of the goals of the Global Biodiversity Framework and the urgency of halting and reversing biodiversity decline. However, current approaches rely on vegetation attributes that are often poor proxies for the condition of fauna communities. We developed a system of multi-attribute condition metrics analogous to those commonly used for vegetation types, identifying community-specific benchmark values applicable to standard samples of bird data. We used a structured expert elicitation process involving 152 ornithological experts to develop community condition metrics for 21 terrestrial bird communities across Australia. For each bird community, experts estimated community condition for a sample of species lists and nominated which list attributes informed their valuation. We assessed consistency among experts using Krippendorff's alpha, then used Bayesian hierarchical models to relate candidate attributes (e.g. species richness, prevalence of different foraging guilds, and presence of key species groups) to expert-assigned condition scores. Finally, we refined the models through model selection and expert consultation to yield a set of metrics that provide a comparable, direct measure of condition relative to a ‘best on offer’ benchmark for most bird communities across Australia. The attributes driving condition differed substantially among communities, underscoring the value of developing community-specific metrics rather than generic ones. The resultant metrics represent a repeatable and standardised framework to assess bird community condition, drawing on existing national survey data and offering a foundation for ongoing monitoring, management, and environmental accounting.",
+      "doi": "10.32942/x2w68s",
+      "authors": [
+        "Hannah S. Fraser",
+        "Karlina Indraswari",
+        "Helen Mayfield",
+        "Courtney B. Melton",
+        "Jonathan Mills‐Anderson",
+        "Rodolfo O. Anderson",
+        "Rebecca L. Boulton",
+        "Sally L. Bryant",
+        "Michael F. Clarke",
+        "Sarah J. Comer",
+        "Robert Walker Davis",
+        "David Egan",
+        "Chrissy Elmer",
+        "Teresa J. Eyre",
+        "Hedley S. Grantham",
+        "Matthew Houston-Francis",
+        "Jacinta E. Humphrey",
+        "Peter Kyne",
+        "Nicholas Leseberg",
+        "Golo Maurer",
+        "William Mitchell",
+        "Hugh Philip Possingham",
+        "James Q. Radford",
+        "April Elizabeth Reside",
+        "Nicola Taws",
+        "Daniella Teixeira",
+        "Elise Verhoeven",
+        "Dale R Wright",
+        "Kerryn Herman",
+        "Martine Maron"
+      ],
+      "year": 2026,
+      "journal": "EcoEvoRxiv",
+      "openalex_id": "W7250267972",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250267972",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "The ability to assess and monitor the condition of ecological communities is increasingly important in the context of the goals of the Global Biodiversity Framework and the urgency of halting and reversing biodiversity decline.",
+      "added": false
+    },
+    {
+      "title": "Чекліст флори України. 19: родини Droseraceae (Nepenthales), Loranthaceae, Santalaceae (incl. Thesiaceae, Viscaceae) (Santalales, Angiosperms)",
+      "abstract": "Materials and methods: herbarium collections, literature data, field observations. Nomenclature: Hassler 1994–2026, Euro+Med Plant Base 2026, POWO 2026. Results: Data on the taxonomic composition and nomenclature of the families Droseraceae, Loranthaceae and Santalaceae of the flora of Ukraine are pre-sented. The family Droseraceae is represented by two genera – Aldrovanda (1 species) and Drosera (4 species). Aldrovanda vesiculosa occurs sporadically almost throughout the plain, most often in the floodplains of the Prypyat and Stokhid rivers, in the Polissya part across the Dnieper and its lower reaches, as well as in the Danube Delta. Drosera anglica is distributed in Polissya, Roztochchya, less frequently in the north of the Forest-Steppe; D. intermedia occurs mainly in the Right-Bank Polissya, less frequently in the Left-Bank, and very rarely in the northern part of the Forest-Steppe, mainly on the Right-Bank; D × obovata occurs in swamps together with the parent species; D. rotundifolia is primarily found in Polissya, much less often in the Carpathians, as well as in the northern part of the Forest-Steppe. The Loranthaceae family is represented by L. europaeus, which is distributed in Transcarpathia and the Western Forest-Steppe. The Santalaceae family is represented by three genera: Arceuthobium (1 species), Thesium (7 species and 2 subspecies, without a type) and Viscum (1 species and 3 subspecies). Arceuthobium oxycedri is widespread in Crimea. Thesium alpinum is recorded in the Carpathians; T. bavarum is known only from historical literature records; T. dollineri subsp. moesiacum – in the Left-Bank Steppe; T. dollineri subsp. simplex occurs in the Right-Bank Forest-Steppe, Right-Bank Steppe, and in Crimea; T. ebracteatum – in Polissya, Roztochchya, Forest-Steppe, and in the northern part of the Steppe; T. krymense – in the Crimean Mountains; T. linophyllon – in the Carpathians, in Polissya, Forest-Steppe, Steppe, and Crimea; T. procumbens – in the Left-Bank Polissya, Forest-Steppe, and in Crimea; T. ramosum – in the south of Polissya, Forest-Steppe, and in Steppe. The Viscum genus is represented by one species with three subspecies: V.album subsp. album – throughout Ukraine, in Crimea in the mountainous part,also in foothills; V. album subsp. abietis – in the Carpathians; V. album subsp.austriacum – in the Carpathians and the Right-Bank Forest-Steppe.",
+      "doi": "10.32999/ksu1990-553x/2026-22-3-1",
+      "authors": [
+        "М.М. Федорончук"
+      ],
+      "year": 2026,
+      "journal": "Chornomorski Botanical Journal",
+      "openalex_id": "W7252421827",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252421827",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Materials and methods: herbarium collections, literature data, field observations. Nomenclature: Hassler 1994–2026, Euro+Med Plant Base 2026, POWO 2026. Results: Data on the taxonomic composition and nomenclature of the families Droseraceae, Loranthaceae and Santalaceae of the flora of Ukraine are pre-sented.",
+      "added": false
+    },
+    {
+      "title": "Distinctive Features of Spermatogenesis and Current Evidence for Its Molecular Regulation in Hymenopteran Males",
+      "abstract": "Hymenopterans play vital roles in natural and agricultural ecosystems through their irreplaceable contributions to biodiversity, ecological balance, crop production, and biological control. They also serve as a unique model for studying diploid–haploid sex determination. Haploid males play an indispensable role in hymenopteran colonies, particularly in reproduction. As unique haploid individuals, hymenopteran males exhibit distinctive reproductive characteristics during spermatogenesis. In this study, we discuss the distinctive features of spermatogenesis in hymenopteran males and summarize two distinct haploid meiosis patterns (two successive divisions and one division process. The two successive divisions include two types of haploid meiosis I and three types of haploid meiosis II), along with species-specific characteristics of spermiogenesis and sperm maturation. In addition, diploid hymenopteran males also display spermatogenesis characteristics similar to those of haploid males. We further summarize the current evidence suggesting that endogenous hormones and candidate genes or proteins may be involved in the regulation of different stages of spermatogenesis in hymenopteran males. Based on the current research, we propose that in the future, more studies should integrate cytology, multiomics analyses, and functional validation to elucidate the molecular mechanisms underlying specialized spermatogenesis, revealing the conserved mechanisms and species-specific molecular adaptations of spermatogenesis across different hymenopteran males and a theoretical framework for a more comprehensive understanding of the reproductive biology of hymenopteran males.",
+      "doi": "10.3390/biology15242328",
+      "authors": [
+        "Yanan Zhu",
+        "Jiaxing Huang"
+      ],
+      "year": 2026,
+      "journal": "Biology",
+      "openalex_id": "W7250378024",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250378024",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Hymenopterans play vital roles in natural and agricultural ecosystems through their irreplaceable contributions to biodiversity, ecological balance, crop production, and biological control. They also serve as a unique model for studying diploid–haploid sex determination.",
+      "added": false
+    },
+    {
+      "title": "Temporal and spatial scales influence perceptions of ecological change: a conservation paleobiology perspective from Florida",
+      "abstract": "South Florida faces increasing challenges from urbanization, climate change, and sea level-rise, which complicate efforts to restore the ecosystem. This review examines coastal and marine records from the late Pleistocene through the Holocene of south Florida to evaluate how temporal and spatial scales influence perceptions of species stability and resilience in molluscan, coral, and mangrove taxa. Analyses conducted across broad spatial and temporal scales diminish the effects of local, short-term variations and provide a perception of stability and resilience within these three groups. In contrast, shorter-term, more geographically focused studies give the perception of instability and significant change. Across all temporal and spatial scales examined, the three taxonomic groups demonstrated relative compositional stability despite significant shifts in the coastal position of south Florida over the last approximately 120,000 years. The question is whether the taxa adapted or whether their environmental requirements remained relatively stable since the late Pleistocene. The assumption that ecological requirements remain stable through time is fundamental to taxonomic and ecological uniformitarianism, and it is critical to the application of conservation paleobiology to ecosystem restoration in south Florida. Integrating longer-term records of species responses to past environmental perturbations with data on twentieth century change can provide resource managers with valuable insights on species and ecosystem resilience. Such perspectives can strengthen confidence in the feasibility of restoration and can help inform strategies that take both long-term variability and recent anthropogenic impacts into account. Geohistorical data often represent the only available evidence of pre-anthropogenic conditions; therefore, the assumptions and uncertainties inherent in their interpretation and the application of uniformitarianism must be clearly communicated to resource managers.",
+      "doi": "10.1017/pab.2026.10113",
+      "authors": [
+        "G. Lynn Wingard",
+        "Bethany L. Stackhouse"
+      ],
+      "year": 2026,
+      "journal": "Paleobiology",
+      "openalex_id": "W7251754207",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7251754207",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "South Florida faces increasing challenges from urbanization, climate change, and sea level-rise, which complicate efforts to restore the ecosystem. This review examines coastal and marine records from the late Pleistocene through the Holocene of south Florida to evaluate how temporal and spatial scales influence percep…",
+      "added": false
+    },
+    {
+      "title": "Biting Back: Dogs as Agents of Black Resistance and White Supremacy in the Antebellum South",
+      "abstract": "In both academic literature and popular memory, depictions of the relationship between African Americans and dogs are dominated by themes of animosity and terror. The dominance of these themes is an understandable byproduct of the weaponization of dogs against enslaved African Americans, however, the emphasis on the terroristic role of dogs has overshadowed the meaningful ways in which dogs acted as both companions for the enslaved and vehicles for Black resistance. As companion animals, dogs offered enslaved African Americans comfort as well as assistance in practical tasks like hunting. As vehicles of resistance, dogs allowed African Americans to claim mastery and respectability within an institution that denied them autonomy. Enslaved African Americans and enslavers mutually understood that dog ownership imbued masters with social and physical power. Showing mastery, whether over animals or human beings, reflected power and masculinity, expressions reserved for whites and systematically denied to African Americans. In addition to these abstractions, control of dogs also allowed owners to physically manifest their will through the animals. Black ownership of dogs therefore posed a hazard to white power structures. The ability of African American men to showcase their mastery over a lesser species threatened a social hierarchy that functioned on the basis of exclusive white mastery. It also threatened the ability of slaveowners to effectively and fully control the enslaved, as the dogs of enslaved people at times intervened in the physical punishment of enslaved African Americans by overseers or masters. Therefore, the use of dogs to repress Black resistance proved critical in the maintenance of slavery. By deploying dogs to enforce the condition of slavery, whites assured themselves of their superior mastery relative to their Black counterparts.",
+      "doi": "10.18130/dt29-he79",
+      "authors": [
+        "Abby Lovett"
+      ],
+      "year": 2026,
+      "journal": "Libra",
+      "openalex_id": "W7250259706",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250259706",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "In both academic literature and popular memory, depictions of the relationship between African Americans and dogs are dominated by themes of animosity and terror.",
+      "added": false
+    },
+    {
+      "title": "Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch",
+      "abstract": "Acoustic communication relies critically on the receiver's ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensitivity in embryos. Recent research suggests that zebra finch embryos, despite being altricial, have functional hearing already in the egg to engage in parent-embryo acoustic communication and anthropogenic noise detection. However, their auditory sensitivity during early development remains unknown. Here, we measure auditory brainstem responses (ABRs) throughout early postnatal development. Zebra finch hatchlings are >54 dB less sensitive than adults to loud, broadband clicks. Click-evoked thresholds emerge 4-8 days after hatching and reach adult thresholds by day 10, whereas other click-response characteristics and responses to tone bursts mature by days 20-25. Auditory sensitivity thus develops progressively. Additionally, sound-induced egg vibrations remain far below detection thresholds of vibrotactile senses. Together, these data contradict the notion of acoustic perception in embryos and early parent-to-embryo communication in zebra finches. The striking timing coincidence between maturation of the peripheral auditory system and onset of song learning suggests that hearing functionality may gate the onset of vocal learning in zebra finches.",
+      "doi": "10.7554/elife.108826.3",
+      "authors": [
+        "Tommi Anttonen",
+        "Jakob Christensen‐Dalsgaard",
+        "Coen P. H. Elemans"
+      ],
+      "year": 2026,
+      "journal": "eLife",
+      "openalex_id": "W4396673157",
+      "citation_count": 4,
+      "url": "https://openalex.org/W4396673157",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "Acoustic communication relies critically on the receiver's ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensiti…",
+      "added": false
+    },
+    {
+      "title": "Engineering questions that fall through the cracks: An engineering inquiry framework for identifying hidden hazards",
+      "abstract": "Major industrial accidents persist despite advances in engineering standards, process safety, hazard analysis, accident investigation, and computation, and investments in safety systems, analysis, procedures, regulatory oversight, and lessons from previous failures. One important aspect of engineering practice is not consistently treated as an explicit function: systematically generating, screening, assigning, transferring, resolving, and closing the governing questions that direct analysis and decision‐making. A governing engineering question is one whose answer can materially influence safety, reliability, operability, maintainability, performance, cost, or project success. This paper proposes the engineering inquiry framework for technical discussion, evaluation, application, and development, not as a mature or validated methodology. It treats engineering analysis as recursive: significant answers generate further questions. Because branching can exceed available resources, engineering judgment must identify the questions most likely to govern the outcome. Representative questions and historical incidents illustrate how the framework can strengthen engineering judgment in design, analysis, peer review, hazard evaluation, troubleshooting, and modification. Its prospective contribution is to identify governing questions before failure, rather than primarily through accident investigation.",
+      "doi": "10.1002/prs.70094",
+      "authors": [
+        "Philip Myers"
+      ],
+      "year": 2026,
+      "journal": "Process Safety Progress",
+      "openalex_id": "W7201987865",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7201987865",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/21 key interest terms",
+      "tags": [],
+      "summary": "Major industrial accidents persist despite advances in engineering standards, process safety, hazard analysis, accident investigation, and computation, and investments in safety systems, analysis, procedures, regulatory oversight, and lessons from previous failures.",
+      "added": false
+    },
+    {
+      "title": "Sectoral Contributions to Atmospheric Mercury Deposition Over India: Sensitivity to Chemical Mechanisms",
+      "abstract": "India, the second‐largest global emitter of atmospheric mercury (Hg) and a signatory to the Minamata Convention, lacks a comprehensive assessment of anthropogenic Hg sources and their regional impacts. Atmospheric oxidation pathways remain a major source of uncertainty in simulating Hg deposition, yet their influence on source attribution is poorly quantified. Using the GEOS‐Chem model with two established chemical mechanisms, a multi‐oxidant and a bromine (Br) mechanism, we quantify the sensitivity of Hg concentrations, deposition, and sectoral contributions over India. Relative to the Br mechanism, the multi‐oxidant mechanism produces slightly lower gaseous elemental mercury (GEM) and higher reactive mercury (RM) concentrations, with lower wet deposition over the Western Ghats and Himalayan foothills but enhanced deposition over Central India (CI) and the Indo‐Gangetic Plain (IGP). Indian anthropogenic emissions contribute approximately 21% of GEM concentrations under both mechanisms, from industrial (10.7%–10.9%), power (6.4%–7.3%), and intentional use/small‐scale gold mining (3.1%–4.0%) sources. In contrast, their contribution to wet deposition is highly sensitive to the mechanism: 44.9% (multi‐oxidant) versus 21.5% (Br). However, sectoral patterns are consistent across mechanisms: power dominates anthropogenic wet deposition in most regions, particularly the IGP and CI, while industry dominates western and southern India. Anthropogenic emissions contribute 65%–73% of RM dry deposition, mainly from the power sector. Flue gas desulfurization substantially reduces deposition but only weakly affects GEM dry deposition. Emission‐reduction strategies should therefore prioritize the power and industrial sectors under either mechanism, alongside additional controls targeting GEM emissions. Better‐constrained oxidation chemistry is essential to quantify Hg deposition and emission‐control benefits.",
+      "doi": "10.1029/2025jd046252",
+      "authors": [
+        "Chakradhar Reddy Malasani",
+        "Ankit Patel",
+        "Basudev Swain",
+        "Yaswanth Pulipati",
+        "Rui Song",
+        "G. Pandithurai",
+        "Amit Sharma",
+        "Pengfei F. Liu",
+        "Sachin S. Gunthe"
+      ],
+      "year": 2026,
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "openalex_id": "W7250395442",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250395442",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/21 key interest terms",
+      "tags": [],
+      "summary": "India, the second‐largest global emitter of atmospheric mercury (Hg) and a signatory to the Minamata Convention, lacks a comprehensive assessment of anthropogenic Hg sources and their regional impacts.",
       "added": false
     }
   ]
