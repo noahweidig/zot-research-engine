@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-17",
+  "statistics": {
+    "fetched": 129,
+    "duplicates_removed": 109,
+    "evaluated": 20,
+    "added": 2,
+    "ignored": 18,
+    "average_score": 2.05
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Post‐fire abundance of Lewis's Woodpeckers is linked to large, sparse snags and contiguous high‐severity burn in Oregon, USA",
+      "abstract": "Although described as a ‘burn specialist’, Lewis's Woodpecker Melanerpes lewis has experienced a 48% range‐wide decline despite increasing fire activity between 1968 and 2020 in the western United States, raising questions about the species' adaptability to altered fire regimes in the region. We created N‐mixture models to estimate Lewis's Woodpecker relative abundance in Oregon's eastern Cascade Range and investigated how the species was associated with post‐fire habitat characteristics such as snag size, snag density and burn severity across four wildfires that varied in time since fire, size and severity. We also examined how the spatial configuration of burn severity at varying spatial scales was associated with Lewis's Woodpecker relative abundance. Abundance peaked at sample points with a lower snag density (13 snags/ha) than in other studies. Snag size and higher contiguity of patches burned at a high severity were positively associated with abundance, whereas live tree density and higher connectivity of areas with lower burn severities were negatively associated with abundance. Based on these results, management for Lewis's Woodpecker in this region should focus on maintaining large snags in areas that burned at a higher severity. The association of spatial configuration of burn severity with Lewis's Woodpecker distribution was not previously known, and this study highlights the importance of post‐fire habitat characteristics in conserving and managing populations of species specializing in burned habitats amidst changing fire regimes.",
+      "doi": "10.1111/ibi.70177",
+      "authors": [
+        "Brittany Welch",
+        "Ho Yi Wan",
+        "Jeffrey M. Kane",
+        "Kalysta Adkins",
+        "Frank A. Fogarty"
+      ],
+      "year": 2026,
+      "journal": "Ibis",
+      "openalex_id": "W7252608113",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252608113",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 60%: matched 9/16 key interest terms (regimes, fire regimes, large, wildfires, united states)",
+      "tags": [
+        "fire regimes",
+        "wildfires",
+        "united states"
+      ],
+      "summary": "Although described as a ‘burn specialist’, Lewis's Woodpecker Melanerpes lewis has experienced a 48% range‐wide decline despite increasing fire activity between 1968 and 2020 in the western United States, raising questions about the species' adaptability to altered fire regimes in the region.",
+      "added": true
+    },
+    {
+      "title": "A spatiotemporal probabilistic framework for matching lightning and wildfires",
+      "abstract": "Lightning-ignited wildfires play a major role in shaping fire regimes across many regions worldwide. Identifying the lightning events responsible for wildfire ignitions remains challenging due to uncertainties in both lightning and wildfire data. Here, we introduce the probability index (P m ), a probabilistic framework to match lightning and wildfire events. P m combines a spatial probability (P s ), integrating spatial uncertainty in lightning and wildfire ignition locations, and a temporal probability (P t ), based on holdover times (i.e., the time between lightning ignition and wildfire detection) of lightning-ignited wildfires. P m ranks lightning events by their likelihood of having ignited a wildfire. We applied P m to three different regions, Switzerland, Catalonia (Spain), and California and Nevada (USA), using diverse lightning detection networks and wildfire databases. Across all regions, P m selected probable lightning ignition sources largely consistent with traditional matching approaches, while offering key advantages: stronger theoretical grounding, greater flexibility in input data, reduced ambiguity in lightning selection, and increased sensitivity to underlying data improvements. Two rare, ground-truthed case studies in Switzerland and Spain further confirmed the ability of P m to identify the correct lightning event igniting a wildfire. Overall, P m provides a novel, robust, flexible, and extensible framework for identifying lightning ignition sources and supporting fire-cause inference.",
+      "doi": "10.1016/j.agrformet.2026.111681",
+      "authors": [
+        "José V. Moris",
+        "Hugh G.P. Hunt",
+        "Francisco Javier Perez-Invernon",
+        "Pedro Álvarez-Álvarez",
+        "Marco Conedera",
+        "Francisco J. Gordillo‐Vázquez",
+        "Jeff Lapierre",
+        "Gianni Boris Pezzatti",
+        "Nicolau Pineda",
+        "Yanan Zhu",
+        "Davide Ascoli",
+        "Sander Veraverbeke"
+      ],
+      "year": 2026,
+      "journal": "Agricultural and Forest Meteorology",
+      "openalex_id": "W7252397126",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252397126",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 42%: matched 6/16 key interest terms (ignition, regimes, fire regimes, wildfires, wildfire)",
+      "tags": [
+        "ignition",
+        "fire regimes",
+        "wildfires",
+        "wildfire"
+      ],
+      "summary": "Lightning-ignited wildfires play a major role in shaping fire regimes across many regions worldwide. Identifying the lightning events responsible for wildfire ignitions remains challenging due to uncertainties in both lightning and wildfire data.",
+      "added": true
+    },
+    {
+      "title": "Compositional changes of biomass burning aerosols during ageing in the Photochemical Large Aerosol Chamber (PHOTO-LAC)",
+      "abstract": "Wildfire events release vast amounts of gases and particulate matter (PM) containing polyaromatic compounds (PACs) including polycyclic aromatic hydrocarbons (PAHs) and their oxygenated derivatives (Oxy-PAHs). During the atmospheric transport of dense biomass burning (BB) plumes, photochemical oxidation and dark ageing alter the fresh plume composition significantly. In the Photochemical Large Aerosol Chamber (PHOTO-LAC), Siberian biomass-burning emissions from flaming and smouldering combustion were aged under alternating photochemical and dark conditions at concentrations representative of dense plumes. Particulate carbon and polycyclic aromatic compounds (PACs) were chemically speciated using targeted and untargeted analyses. With 27 g kg-1, smouldering BB generated higher fresh emissions of organic carbon (OC) than flaming (2.8 g kg-1), but less elemental carbon (EC; smouldering: 7.8 g kg-1; flaming: 21 g kg-1). During alternating photochemical and dark ageing, formation of secondary OC was observed for flaming, but decreasing OC for smouldering. PAHs and Oxy-PAHs in fresh emissions were substantially higher for smouldering and comparable within uncertainty for PAHs and Oxy-PAHs under each combustion condition (flaming: 21 mg kg-1 PAH and 17 mg kg-1 Oxy-PAH; smouldering: 430 mg kg-1 PAH and 230 mg kg-1 Oxy-PAH). Both PAHs and Oxy-PAHs declined predominantly during the first photochemical ageing, associated with changes in their molecular pattern and PAH diagnostic ratios, but remained constant during the following dark and second photochemical ageing. Finally, untargeted analysis of PACs revealed a large contribution of resin diterpenoids to BB emissions, particularly for smouldering. A new approach to determine the total resin content using thermal-optical carbon analysis photoionisation time-of-flight mass spectrometry (TOCA-PIMS) analysis of abietic acid was introduced, providing a marker for fresh BB emissions. Our exceptional laboratory-ageing experiments in the PHOTO-LAC provide insights into the changing composition of BB emissions at concentrations of dense plumes and alternating day- and nighttime chemistry with implications for the exposure of the population to transported wildfire emissions.",
+      "doi": "10.1039/d6em00402d",
+      "authors": [
+        "Abdulghani Ebtini",
+        "Hendryk Czech",
+        "Olga Popovicheva",
+        "Alexander S. Kozlov",
+        "Д. Г. Чернов",
+        "Martin Bauer",
+        "Vladimir P. Shmargunov",
+        "Marina Chichaeva",
+        "Christopher Paul Rüger",
+        "Ralf Zimmermann"
+      ],
+      "year": 2026,
+      "journal": "Environmental Science: Processes & Impacts",
+      "openalex_id": "W7225615662",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7225615662",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 31%: matched 3/16 key interest terms (burning, large, wildfire)",
+      "tags": [
+        "burning",
+        "wildfire"
+      ],
+      "summary": "Wildfire events release vast amounts of gases and particulate matter (PM) containing polyaromatic compounds (PACs) including polycyclic aromatic hydrocarbons (PAHs) and their oxygenated derivatives (Oxy-PAHs).",
+      "added": false
+    },
+    {
+      "title": "Examining Seedbank Potential Across Sites and Seasons to Guide Wetland Restoration at Sam Hole Bay, Georgia",
+      "abstract": "Wetlands have declined by 35% since 1970 despite providing water storage, flood management, and nutrient cycling. Much of this loss stems from drainage for agriculture and silviculture. We aimed to optimize restoration of the degraded Sam Hole Bay (SHB) Mitigation Bank wetland near the Savannah River in southeast Georgia, USA, by reconstructing its ecological and hydrological history using soil seed banks (SSB) and dendrochronology across three zones: remnant pine forest, open field, and drainage ditch. Two SSB trials were conducted, one in spring and one in fall following a prescribed burn. We hypothesized that SSB diversity and composition would differ by location and burn treatment, and that tree rings would enhance our understanding of disturbance history. Of 51 species found, nine were obligate wetland species, 25 were native, and two were invasive. Diversity differed among locations in spring, where the forest was lower than the field and ditch. Composition in the ditch differed from the forest and field in both seasons. Burning lowered Shannon diversity and slightly altered composition relative to the unburned (control) field samples. Dendrochronology analyses were largely inconclusive. These results suggest the ditch holds a distinct seed bank, including all nine obligate wetland species, and may serve as a wetland species refugium. We recommend preserving ditch soil as a seed source before infilling and reintroducing prescribed fire gradually with monitoring.",
+      "doi": null,
+      "authors": [
+        "Adamina Bilbrey"
+      ],
+      "year": 2026,
+      "journal": "DigitalCommons - Kennesaw State University (Kennesaw State University)",
+      "openalex_id": "W7252658213",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252658213",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 30%: matched 5/16 key interest terms (prescribed, invasive, burning, species, fire)",
+      "tags": [
+        "prescribed",
+        "invasive",
+        "burning",
+        "fire"
+      ],
+      "summary": "Wetlands have declined by 35% since 1970 despite providing water storage, flood management, and nutrient cycling. Much of this loss stems from drainage for agriculture and silviculture.",
+      "added": false
+    },
+    {
+      "title": "Nurse shrubs increase Pinus jeffreyi seedling survival in the first year after post-fire planting in the Eastern Sierra Nevada, USA",
+      "abstract": "Increasing wildfire severity along with rising temperatures and increasing aridity in the western United States is creating more difficult conditions for post-fire tree seedling regeneration. In the harsh post-fire environment, interactions between shrubs and tree seedlings may play an important role in tree survival. Focusing on the Sierra Nevada mountain range in the western US, where high-severity burned areas often develop high shrub cover, we asked how naturally occurring shrubs affect the success of post-fire tree plantings. While shrubs are generally seen as competitors with seedlings on the western, more mesic side of the range, it is possible that nurse shrubs can increase first-year tree seedling survival in the drier Eastern Sierra Nevada by increasing soil moisture and nutrients, decreasing soil temperatures, and providing physical protection from weather and herbivory. We experimentally tested the hypothesis that Ceanothus velutinus shrubs can act as nurse plants for Pinus jeffreyi seedlings in a post-fire environment by planting 479 Jeffrey pine seedlings in four sites within the Tamarack Fire perimeter in Markleeville, CA. Tree seedlings were planted in three groups: under a C. velutinus shrub, next to a shrub that was removed, and in an interspace with no shrubs. We also collected data on soil temperature, moisture, and nitrogen across treatments and sites. Overall, tree seedlings planted under shrubs had the highest one-year survival (76.2%) and height growth, with seedlings planted next to clipped shrubs also experiencing increased survival (59.4%) and growth compared with seedlings not planted near shrubs (47.2% survival). The environment under C. velutinus shrubs had overall higher soil nitrogen levels, lower soil temperatures, and less surrounding herbaceous vegetation, and tree seedlings under shrubs had less physical damage than those in the interspace or clipped groups. While relationships between shrubs and trees could change as seedlings age, we found strong evidence that Ceanothus shrubs functioned as nurse plants for first-year transplants of P. jeffreyi . Strategically planting seedlings under shrubs could be used to increase seedling survival in high severity burned areas that currently prove difficult to restore, potentially ensuring forest persistence after fire.",
+      "doi": "10.1016/j.foreco.2026.124477",
+      "authors": [
+        "Rosa Kirk-Davidoff",
+        "Elizabeth A. Leger",
+        "Alison K. Paulson",
+        "Alexandra K. Urza",
+        "Taylor Saunders",
+        "Stephanie G. Yelenik"
+      ],
+      "year": 2026,
+      "journal": "Forest Ecology and Management",
+      "openalex_id": "W7213467643",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7213467643",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 30%: matched 5/16 key interest terms (united states, united, states, wildfire, fire)",
+      "tags": [
+        "united states",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Increasing wildfire severity along with rising temperatures and increasing aridity in the western United States is creating more difficult conditions for post-fire tree seedling regeneration. In the harsh post-fire environment, interactions between shrubs and tree seedlings may play an important role in tree survival.",
+      "added": false
+    },
+    {
+      "title": "WILDFIRE IMPACTS ON VEGETATION STRUCTURE IN THE BRAZILIAN ATLANTIC FOREST 8 YEARS AFTER A FIRE",
+      "abstract": "Wildfires are a severe threat to biodiversity, especially in fire-sensitive ecosystems such as tropical rainforests. We assessed differences in vegetation structure between burned and unburned Brazilian Atlantic Forest fragments eight years after a wildfire. We expected higher tree mortality, a greater abundance of ferns, and reduced canopy cover in burned areas, reflecting limited forest recovery. Although the number and basal area of snags (standing dead trees) did not differ between areas, burned forests had fewer living trees, more snags per plot, and a greater number of fallen trees. Living trees in unburned areas exhibited larger basal areas, whereas snags were larger in burned areas. Canopy cover was lower and more variable in burned sites. In the understory, Neotropical bracken fern dominated burned forests, while herbaceous plants and palms were more frequent in unburned areas. The results indicate that fire impacts persist nearly a decade after disturbance, as evidenced by the higher abundance and basal area of standing and fallen dead individuals, confirming fire as a key agent of structural alteration in tropical forests. Additionally, the dominance of superdominant species and the low canopy cover may compromise natural regeneration. However, the remaining snags, as well as the living trees, in the burned forest may act as perches, facilitating seed rain. Concluding, our results indicate that natural regeneration is not sufficient, and active restoration strategies should be employed for the recovery of burned Neotropical rainforests.",
+      "doi": "10.4257/oeco.2026.3004.07",
+      "authors": [
+        "Graziele Silva Cruz",
+        "Leonardo Lima Alves",
+        "Gabriela Alves‐Ferreira",
+        "Felipe Micali Nuvoloni",
+        "Pavel Dodonov"
+      ],
+      "year": 2026,
+      "journal": "Oecologia Australis",
+      "openalex_id": "W7252433996",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252433996",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 4/16 key interest terms (wildfires, wildfire, species, fire)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfires are a severe threat to biodiversity, especially in fire-sensitive ecosystems such as tropical rainforests. We assessed differences in vegetation structure between burned and unburned Brazilian Atlantic Forest fragments eight years after a wildfire.",
+      "added": false
+    },
+    {
+      "title": "Species translocations as climate adaptation mechanisms: An evaluation of their performance and potential for species listed under the US Endangered Species Act",
+      "abstract": "As climate change accelerates, numerous species will face an increasing risk of extinction if they are unable to adapt in place or move elsewhere. Consequently, conservation translocations (hereafter, “translocations”), including both reintroductions within a species' historical range and new introductions to suitable habitat outside the historical range, may be important management strategies for such species. The United States (US) Endangered Species Act (ESA) provides regulatory mechanisms (e.g., “experimental populations”) to translocate listed species to further their conservation. We analyzed the use of translocations of ESA‐listed species in the US lower 48 states, evaluated their effectiveness, and compared their use to the species' climate vulnerability. Among species with sufficient data, translocations were generally successful. Translocations also played a role in the recovery of at least 23 formerly endangered or threatened species. All ESA‐listed species we examined were vulnerable to the effects of climate change. Among taxonomic groups, snails and arachnids were most in need of climate change‐related translocations, but vulnerability also varied within groups and by region. However, climate change has thus far rarely been considered as a factor in translocation decisions. We offer recommendations to improve translocation effectiveness for ESA‐listed species and ensure decisions adequately incorporate climate vulnerability.",
+      "doi": "10.1111/csp2.70493",
+      "authors": [
+        "Theodore C. Weber",
+        "Aimee Delach",
+        "David E. Jennings",
+        "Andrew Carter",
+        "Heather Harl",
+        "Laura A. Nunes"
+      ],
+      "year": 2026,
+      "journal": "Conservation Science and Practice",
+      "openalex_id": "W7160468302",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7160468302",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 25%: matched 4/16 key interest terms (united states, united, states, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "As climate change accelerates, numerous species will face an increasing risk of extinction if they are unable to adapt in place or move elsewhere. Consequently, conservation translocations (hereafter, “translocations”), including both reintroductions within a species' historical range and new introductions to suitable…",
+      "added": false
+    },
+    {
+      "title": "Factors Affecting Detection and Occupancy Probability of Venus Flytraps in Their Native Range",
+      "abstract": "The Venus flytrap (Dionaea muscipula; hereafter “flytrap”) is a carnivorous plant endemic to disturbance-dependent ecosystems in the Coastal Plain of North and South Carolina. The species is classified as state threatened or endangered across its entire native range, with habitat degradation and loss cited as primary threats to its populations. Although flytraps are anecdotally thought to prefer wetland edges within frequently burned pine savannas, data on the species’ ecology are sparse, precluding a meaningful understanding of its habitat needs and the development of effective conservation strategies. In this thesis, we examine the patterns of flytrap occurrence, detection, and occupancy at various spatial scales to gain a better understanding of flytrap habitats and offer insight into the conservation of this imperiled species. Multivariate logistic regression on remotely sensed landscape-scale covariates revealed that a variety of biotic and abiotic factors predicted the probability of flytrap occurrence, with hotspots occurring along the edges of deciduous wetlands, despite these making up only ~0.4% of the landscape. Then, detection and occupancy analyses built with field data predicted highest detection probability during flowering and highest occupancy associated with covariates describing nearby vegetation, elevation above sea level, and time since last fire. Collectively, this study provides the first rigorous examination of the factors influencing flytrap occurrence, detection, and occupancy in their native range. The results suggest that land managers in this region who aim to conserve flytraps should maintain mature longleaf pine savanna using a short fire-return interval (i.e., ~ 2 years), especially on sites adjacent to deciduous wetlands. Similarly, future surveys for flytraps should be predominantly focused on wetland-upland ecotones and take place during the short window of flytrap flowering from mid-May to mid-June.",
+      "doi": "10.13023/etd.2026.500",
+      "authors": [
+        "William Gibson"
+      ],
+      "year": 2026,
+      "journal": "UKnowledge (University of Kentucky)",
+      "openalex_id": "W7252469245",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252469245",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 24%: matched 4/16 key interest terms (ecology, occurrence, species, fire)",
+      "tags": [
+        "ecology",
+        "fire"
+      ],
+      "summary": "The Venus flytrap (Dionaea muscipula; hereafter “flytrap”) is a carnivorous plant endemic to disturbance-dependent ecosystems in the Coastal Plain of North and South Carolina.",
+      "added": false
+    },
+    {
+      "title": "Nondestructive Testing for Internal Wood Decay: A Bibliometric Analysis and Technical Review",
+      "abstract": "Effective forest management requires accurate assessment of tree stability and wood integrity, where internal decay is a primary structural concern. Non-destructive testing (NDT) methods offer a practical approach for evaluating internal defects without damaging woody stems. Since these methods vary in terms of physical principles, spatial resolution, and field applicability, a structured comparison is necessary to guide method selection across diagnostic scenarios. This study presents a bibliometric analysis (2004–2023) of 2836 peer-reviewed articles retrieved from the Web of Science Core Collection (WoS-CC), coupled with a qualitative technical review of mainstream NDT modalities. Quantitative scientometric mapping revealed pronounced geographical concentration, with the United States, China, and Germany serving as the primary research hubs, alongside a major thematic burst in machine learning integration from 2019 to 2023 that signals a transition from qualitative defect imaging toward predictive decay modeling. Complementing these bibliometric trends, our qualitative technical synthesis of physical principles, spatial resolution, and reported diagnostic performance, while acknowledging variations across tree species, defect types, and the lack of standardized cross-method meta-analyses, indicates that combining multi-sensor stress-wave/sonic tomography (for cross-sectional anomaly localization) with targeted resistance micro-drilling (for localized radial verification) provides a well-validated diagnostic workflow in temperate tree assessments. These findings establish a structured reference framework to advance multi-sensor data fusion and standardized tree health diagnostics.",
+      "doi": "10.3390/s26247913",
+      "authors": [
+        "Yongliang Du",
+        "Tayierjiang Aishan"
+      ],
+      "year": 2026,
+      "journal": "Sensors",
+      "openalex_id": "W7252461445",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252461445",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 4/16 key interest terms (united states, united, states, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Effective forest management requires accurate assessment of tree stability and wood integrity, where internal decay is a primary structural concern. Non-destructive testing (NDT) methods offer a practical approach for evaluating internal defects without damaging woody stems.",
+      "added": false
+    },
+    {
+      "title": "Integrated Simulation Framework for Evaluating Freight Corridor Resilience Under Wildfire Disruption",
+      "abstract": "Transport networks are increasingly vulnerable to climate-related hazards, with wildfires posing a significant threat to infrastructure and mobility, particularly in regions with dense forest coverage and high traffic volumes. Understanding how wildfires disrupt transportation systems is crucial for designing effective resilience strategies. However, existing planning tools often lack the capacity to simulate the dynamic interactions between fire behavior and traffic flow, limiting the ability of transport planners and logistics stakeholders to anticipate, mitigate, and adapt to disruptions. This study introduces an integrated simulation framework that couples FlamMap with SUMO to assess transport network resilience under wildfire-induced disruption. Applied to the Porto-Vigo corridor, a key freight and passenger route between Portugal and Spain, the tool evaluates the impact of wildfire on road closures, congestion, travel time, emissions, and overall network performance. Three wildfire resilience measures are assessed: firebreak construction, forest mass management, and an early warning digital system. The developed framework is applied to assess how wildfires affect network performance and to evaluate the effectiveness of these three resilience measures in maintaining mobility and logistic flows within the analyzed corridor. The analysis focuses on the disruption phase using operational traffic indicators, including average travel time, average speed, lost time, and CO 2 emissions for both light and heavy vehicles. Findings show that even partial network disruptions affect performance, particularly for freight traffic. Vegetation management effectively prevents fire spread and maintains baseline travel speeds, trip durations, and emission levels, while firebreaks and early warnings reduce travel delays and speed reductions compared with the unmitigated/unadapted to wildfire scenario. The framework’s open-source, modular design makes it transferable across regions and hazard types, supporting future applications that integrate real-world logistics data for more comprehensive cost-benefit assessments.",
+      "doi": "10.1007/s13753-026-00790-2",
+      "authors": [
+        "Fereshteh Jafari Shahdani",
+        "Raquel Ortega Hita",
+        "Son N. Dang",
+        "Gonzalo Durán Piñeiro",
+        "Jose Campos Matos",
+        "Higinio González Jorge"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Disaster Risk Science",
+      "openalex_id": "W7252625346",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252625346",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/16 key interest terms (wildfires, wildfire, fire)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Transport networks are increasingly vulnerable to climate-related hazards, with wildfires posing a significant threat to infrastructure and mobility, particularly in regions with dense forest coverage and high traffic volumes.",
+      "added": false
+    },
+    {
+      "title": "Determining wildfire inventory sufficiency for susceptibility modeling: A few-shot learning framework with environmental stratification in western Iran",
+      "abstract": "Reliable wildfire susceptibility modeling often depends on extensive historical fire inventories, yet such datasets are frequently incomplete or spatially biased. This study examines how inventory size influences predictive performance, resilience, spatial consistency, and interpretability using an operational few-shot learning framework, referring to reduced-inventory scenarios rather than formal few-shot learning architectures. Wildfire susceptibility in Lorestan Province, Iran, was modeled using random forest (RF), support vector machine (SVM), and extreme gradient boosting (XGB). The development inventory was progressively reduced across nine sampling levels (5–45%), with 30 repetitions per level. Environmental heterogeneity was addressed through principal component analysis, quantile-based stratification, and leave-one-stratum-out nested cross-validation. Model behavior was assessed using predictive performance, sampling stability, independent hold-out validation, spatial-map convergence, and SHAP-based interpretability. RF exhibited the greatest resilience, with AUC increasing from 0.936 at 5% sampling to 0.965 at 45%, retaining 97.0% of its maximum AUC under the most restricted inventory. XGB achieved the strongest overall balance on independent hold-out validation (AUC = 0.971, sensitivity = 0.997, specificity = 0.880, MCC = 0.907, and Brier Score = 0.032). Spatial correlations reached 0.963–0.973 among maps generated using 30–45% of the inventory, indicating high spatial convergence. Collectively, the results identified a study-specific empirical performance-saturation range of approximately 25–30% of the available inventory. SHAP analysis identified land use and NDVI as the most influential predictors, with highly consistent importance rankings across sampling levels (Kendall's W = 0.933). These findings demonstrate the potential of reduced-inventory modeling for data-efficient and interpretable wildfire susceptibility assessment.",
+      "doi": "10.1016/j.ecoinf.2026.104209",
+      "authors": [
+        "Abolfazl Jaafari",
+        "Samaneh Razavizadeh",
+        "Binh Thai Pham"
+      ],
+      "year": 2026,
+      "journal": "Ecological Informatics",
+      "openalex_id": "W7252412846",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252412846",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/16 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Reliable wildfire susceptibility modeling often depends on extensive historical fire inventories, yet such datasets are frequently incomplete or spatially biased.",
+      "added": false
+    },
+    {
+      "title": "Dynamics and main pathways of introduction of the alien fauna in New Caledonia: Insights for achieving Target 6 of the Kunming-Montreal Global Biodiversity Framework",
+      "abstract": "One of the targets set out by the Kunming-Montreal Global Biodiversity Framework (Target 6) is a 50% reduction in the introduction of invasive alien species (IAS) by 2030. Several questions remain regarding the way introduction and establishment are quantified and the best strategies for reducing these numbers. To help solve these issues, the dynamics of introduction of continental fauna (terrestrial and freshwater) in the New Caledonia archipelago between 1889 and 2014 were analyzed. This global biodiversity hotspot, characterized by high endemism and substantial economic activity, represents a good choice for this type of study due to its high number of alien species. The dataset comprised an exhaustive list of alien species (1,044 in total), of which 919 had information on the dates of first records, functional traits, and introduction pathways. Based on a generalized linear model, human population emerged as the main driver of introduction dynamics. The number of first records increased over time, from 2.9 per year in 1889 to 5.3 in 1969, followed by a marked acceleration, reaching 13.9 new records per year in 2014. Under a business-as-usual scenario, projections based on population growth indicate that introductions will continue to increase, reaching approximately 14.45 new records per year by 2030 and 15.03 species per year by 2050. By 2050, the total number of alien species will have increased by 57% compared with 2014. Nearly all introductions were unintentional (867 vs. 55) and occurred through the “transport-contaminant” pathway. The number of species introduced through this pathway increased over time, largely driven by “parasites on plants.” Analysis of functional traits further showed that “phytophagous/phyllophagous (biters and sap suckers)” were the main contributors to this trend. Finally, a metaNMDS analysis revealed patterns of association between taxonomic and functional diversity and introduction pathways. These findings suggest that introduction pathways play an important role in shaping alien species assemblages and that acting on these pathways may reduce future introductions of alien species and help achieve Target 6 of the Kunming-Montreal Global Biodiversity Framework.",
+      "doi": "10.3897/neobiota.110.180477",
+      "authors": [
+        "Hervé Jourdan",
+        "Marwan Cheikh Albassatneh",
+        "Olivier Gargominy",
+        "Maram Caesar",
+        "Philippe Grandcolas",
+        "Roseli Pellens"
+      ],
+      "year": 2026,
+      "journal": "NeoBiota",
+      "openalex_id": "W7252549146",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252549146",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/16 key interest terms (invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "One of the targets set out by the Kunming-Montreal Global Biodiversity Framework (Target 6) is a 50% reduction in the introduction of invasive alien species (IAS) by 2030. Several questions remain regarding the way introduction and establishment are quantified and the best strategies for reducing these numbers.",
+      "added": false
+    },
+    {
+      "title": "Beyond White Rot: A Trait-Based and Biosafety-Informed Framework for Fungal Species Selection in Construction Materials",
+      "abstract": "Mycelium-based composites, grown on agricultural and forestry residues, could help to decarbonise the building sector and make it more circular, but their adoption is limited less by what the field has not tried than by how it has reported what it has tried. To test this diagnosis, we assembled under PRISMA 2020 a corpus of 1366 individually characterised materials from 284 studies and audited the completeness of its reporting. Three white rot species account for 57% of all materials, yet a public culture collection accession is given in 7% of studies and a deposited sequence in 2.5%. Processing is described far more often than performance is measured: each processing parameter is declared for 71–95% of materials, whereas only density is measured in more than half, and one-third of the materials proposed for thermal insulation, acoustic absorption, or packaging do not report the property that defines that use. Devitalisation is declared for 78% of materials, with temperature and duration for 50%, but its biological efficacy was verified in a single case. Life-cycle assessments converge on electricity and pre-pressing as environmental hotspots, so the sustainability of these materials depends on how they are processed. We propose a trait-based and biosafety-informed selection framework built on three descriptor families, three sequential filters, and ten minimum reporting items to make future research comparable, reproducible, and safe for indoor use, a precondition for these materials to contribute to sustainable construction and to Sustainable Development Goals 11, 12, and 13.",
+      "doi": "10.3390/su182412857",
+      "authors": [
+        "Sara Diánez",
+        "M. Santos",
+        "Victoria Huertas"
+      ],
+      "year": 2026,
+      "journal": "Sustainability",
+      "openalex_id": "W7252477141",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252477141",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/16 key interest terms (species)",
+      "tags": [],
+      "summary": "Mycelium-based composites, grown on agricultural and forestry residues, could help to decarbonise the building sector and make it more circular, but their adoption is limited less by what the field has not tried than by how it has reported what it has tried.",
+      "added": false
+    },
+    {
+      "title": "Environmental accountability in the war against Ukraine: building a framework for liability and reparation",
+      "abstract": "Armed conflicts can cause extensive and long-lasting environmental damage, yet such harm remains difficult to document, attribute, and incorporate into legal accountability. Russia’s full-scale war against Ukraine has highlighted these challenges through large-scale impacts on water systems, agricultural landscapes, energy infrastructure and nuclear facilities. This study presents an interdisciplinary Scientific Evidence Framework for assessing wartime environmental damage by integrating legal analysis, Earth Observation, Geographic Information Systems, environmental assessment and complementary forensic approaches. The framework was applied to three contrasting case studies: the destruction of the Kakhovka Dam, conflict-induced degradation of agricultural landscapes, and military activities around the Zaporizhzhia Nuclear Power Plant. Original multi-temporal Sentinel-2 analyses were conducted for the Kakhovka Reservoir and agricultural landscapes in Kharkiv Oblast, complemented by published scientific evidence and institutional monitoring reports for the nuclear-facility case. The analysis shows that different forms of environmental harm produce distinct observable signatures and require different combinations of detection, attribution and validation methods. Multi-temporal Sentinel-2 observations document reservoir drainage and subsequent landscape transformation following the Kakhovka Dam destruction. Quantitative NDVI analysis of agricultural landscapes reveals a substantial reduction in field-level spatial heterogeneity following the 2022 hostilities, with evidence of partial recovery by 2026. The nuclear-facility case further demonstrates the importance of integrating scientific observations with specialised institutional monitoring evidence. In contrast, cumulative degradation and risk-oriented impacts require integration of geospatial observations with environmental assessment and independent corroborating evidence. The framework provides a transparent workflow linking military activity, environmental signatures, scientific evidence, validation, and evidentiary assessment. It provides a practical scientific basis for environmental damage assessment and subsequent legal evaluation under both individual criminal responsibility and State responsibility, including the assessment of claims for compensation and post-war ecological restoration.",
+      "doi": "10.3389/fenvs.2026.2017545",
+      "authors": [
+        "Walter Leal Filho",
+        "Uliana Semak",
+        "Mariia Fedoruk",
+        "Oleksandra Kunyk",
+        "Марія Руда",
+        "Nataliia Kysylytsia"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Environmental Science",
+      "openalex_id": "W7252577155",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252577155",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/16 key interest terms (large)",
+      "tags": [],
+      "summary": "Armed conflicts can cause extensive and long-lasting environmental damage, yet such harm remains difficult to document, attribute, and incorporate into legal accountability.",
+      "added": false
+    },
+    {
+      "title": "Neurodevelopmental dysregulation and neuronal fate reprogramming in glioma",
+      "abstract": "Glioblastoma (GBM) is the most aggressive primary malignant tumor of the adult central nervous system. Its marked heterogeneity, invasiveness, and resistance to therapy have limited progress in improving patient prognosis. Recent multi-omic studies have revealed that GBM cells retain neural progenitor-like features and exhibit substantial cell-state plasticity. Genetic and epigenetic alterations may reshape developmental signaling and chromatin regulation, thereby influencing which cell states GBM cells occupy and how they respond to differentiation cues. Experimental studies indicate that reactivating neuronal differentiation programs can induce some glioma cells to acquire neuron-like phenotypes, accompanied by reduced proliferation and attenuation of certain tumor-associated phenotypes, suggesting a potential differentiation-based therapeutic strategy. Using neurodevelopmental biology as a theoretical framework, this review comprehensively examines the intrinsic links between the normal neurodevelopmental continuum and differentiation arrest in glioma, with particular emphasis on the roles of neurodevelopmental transcription factors, developmental signaling pathways, and networks that inhibit differentiation in glioma cell fate determination. It further outlines neuronal fate reprogramming strategies involving ASCL1, NEUROG2, and NEUROD1 and discusses the potential therapeutic value of reactivating neurodevelopmental programs in glioma. It also considers mechanistic insights from MYT1/MYT1L studies in non-tumor systems that may inform neuronal identity maintenance during reprogramming.",
+      "doi": "10.3389/fcell.2026.2045839",
+      "authors": [
+        "Gengwei Zhang",
+        "Pingan Wei",
+        "Huinan Li",
+        "Rongliang Guo",
+        "Youming Wang",
+        "Ran Wang",
+        "Tao Li",
+        "Chao Liang",
+        "Bin Chen",
+        "Xin Li"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Cell and Developmental Biology",
+      "openalex_id": "W7252591446",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252591446",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/16 key interest terms (states)",
+      "tags": [],
+      "summary": "Glioblastoma (GBM) is the most aggressive primary malignant tumor of the adult central nervous system. Its marked heterogeneity, invasiveness, and resistance to therapy have limited progress in improving patient prognosis.",
+      "added": false
+    },
+    {
+      "title": "WEED DIVERSITY IN HIGHLAND AND LOWLAND OIL PALM PLANTATIONS OF PT INDOTRUBA TENGAH, CENTRAL KALIMANTAN, INDONESIA",
+      "abstract": "In oil palm plantations, weeds can reduce crop productivity. Correspondingly, this study examined weed diversity in oil palm plantations situated at different elevations (highlands and lowlands) within the Seruyan Estate, managed by PT Indotruba Tengah. An exploratory approach was employed, using observational methods without any intervention, focusing on naturally occurring weed species in five-yearold oil palm plantations. The Shannon-Wiener diversity index (H′) was used to analyse the research data. Weed identification was conducted through morphological characterisation and visual matching against existing literature. A total of 11 weed species were recorded in both highland and lowland areas. These species included Ageratum conyzoides, Asystasia gangetica, Emilia sonchifolia, Cyperus rotundus, Melastoma malabathricum, Mimosa pudica, Mikania micrantha, Imperata cylindrica, Clidemia hirta, Lantana camara and Chromolaena odorata. The total weed abundance was 135 individuals in the lowland areas and 156 individuals in the highland areas. The dominant weed species in the highlands was I. cylindrica, while C. rotundus was dominant in the lowlands. The diversity indices indicated moderate diversity, with H′ values of 2.30 and 2.32 in the highlands and lowlands, respectively. These results suggest that weed species diversity was slightly higher in the lowlands, although the difference between elevations was minimal.",
+      "doi": "10.21894/jopr.2026.0058",
+      "authors": [
+        "Shalahudin Nur Ayyubi"
+      ],
+      "year": 2026,
+      "journal": "Journal of Oil Palm Research",
+      "openalex_id": "W7252568653",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252568653",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/16 key interest terms (species)",
+      "tags": [],
+      "summary": "In oil palm plantations, weeds can reduce crop productivity. Correspondingly, this study examined weed diversity in oil palm plantations situated at different elevations (highlands and lowlands) within the Seruyan Estate, managed by PT Indotruba Tengah.",
+      "added": false
+    },
+    {
+      "title": "Mito y magia / Myth and Magic",
+      "abstract": "El mito no es un cuento que quedó atrás: es una máquina de ordenar el mundo que sigue funcionando cada vez que una semejanza parece actuar, un contacto parece contagiar o una prohibición separa lo que se puede tocar de lo que no. Este libro recorre ese mecanismo desde la magia simpática hasta el tabú, del rey que encarna el orden al dios que muere y vuelve con la estación, y del chivo que carga la culpa colectiva al fuego que promete purificar lo que la comunidad no sabe reparar. El recorrido sigue por el alma escondida fuera del cuerpo, por los ritos que el calendario impone aunque nadie recuerde su origen y por el mito como explicación primera de lo que duele, asombra o se repite. Después entra en el relevo entre magia, religión y ciencia, donde ninguna capa desaparece del todo, y en el símbolo que persiste en fiestas, pantallas, amuletos y marcas cuando la creencia literal ya no manda. Las fiestas de muertos y de fuego reúnen cada año a millones de personas, el patrimonio inmaterial se inscribe por centenares de elementos en más de un centenar de países y los mercados de astrología y bienestar espiritual mueven miles de millones. Si ya nadie necesita creer para que el rito funcione, ¿qué es exactamente lo que el mito sigue haciendo por nosotros? Myth is not a tale left behind: it is a machine for ordering the world that still works whenever a resemblance seems to act, a contact seems to infect, or a prohibition separates what may be touched from what may not. This book follows that mechanism from sympathetic magic to taboo, from the king who embodies order to the god who dies and returns with the season, and from the scapegoat who carries collective guilt to the fire that promises to purify what the community cannot repair. The journey continues through the soul hidden outside the body, the rites the calendar imposes even when nobody remembers their origin, and myth as a first explanation of what hurts, astonishes, or repeats. It then enters the relay between magic, religion, and science, where no layer disappears entirely, and the symbol that persists in festivals, screens, amulets, and brands when literal belief no longer rules. Festivals of the dead and of fire gather millions of people every year, intangible heritage is inscribed in hundreds of elements across more than a hundred countries, and the markets of astrology and spiritual wellness move billions. If nobody needs to believe for the rite to work, what exactly is myth still doing for us?",
+      "doi": "10.5281/zenodo.25262192",
+      "authors": [
+        "Juan Diego Vicente Gabancho"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7252462564",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252462564",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/16 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "El mito no es un cuento que quedó atrás: es una máquina de ordenar el mundo que sigue funcionando cada vez que una semejanza parece actuar, un contacto parece contagiar o una prohibición separa lo que se puede tocar de lo que no.",
+      "added": false
+    },
+    {
+      "title": "Variability, Dynamics, and Global Impacts of the El Niño–southern Oscillation (ENSO) in the Satellite Era (1979–2026)",
+      "abstract": "The El Niño–Southern Oscillation (ENSO) is the primary mode of interannual climate variability, arising from coupled ocean–atmosphere interactions in the tropical Pacific Ocean. This study investigates ENSO dynamics and historical variability during the satellite era (1979–2026) using established climate indices, including the Oceanic Niño Index (ONI), Niño 3.4 sea surface temperature (SST) anomalies, and the Multivariate ENSO Index (MEI). The analysis examines the temporal evolution, frequency, intensity, and spatial expression of El Niño and La Niña events. Major episodes are identified, including the extreme El Niño events of 1982–1983, 1997–1998, 2015–2016, and 2023–2024, alongside prolonged La Niña periods during 1988–1989, 1998–2001, 2010–2012, and 2020–2023. Results show that ENSO exhibits irregular oscillations with recurrence intervals of approximately 2–7 years, driven by complex interactions among trade winds, thermocline variability, sea surface temperature anomalies, and the Walker circulation. The study further highlights significant diversity in ENSO behaviour, including Eastern Pacific and Central Pacific (Modoki) events, which differ in spatial structure, duration, and magnitude. ENSO is also shown to exert strong global teleconnections, influencing temperature and precipitation patterns, tropical cyclone activity, droughts, floods, agriculture, and water resource availability worldwide. While ENSO is a naturally occurring climate phenomenon, its impacts are increasingly occurring within the context of anthropogenic climate warming, which may amplify the frequency and severity of associated extremes. These findings support improved seasonal forecasting, enhanced climate risk assessment, and more effective adaptation and disaster risk reduction planning.",
+      "doi": "10.37284/ajccrs.5.2.6614",
+      "authors": [
+        "SK Tirop",
+        "Clifford Omondi Okech",
+        "Silas Wamani ISA"
+      ],
+      "year": 2026,
+      "journal": "African Journal of Climate Change and Resource Sustainability",
+      "openalex_id": "W7252541902",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252541902",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "The El Niño–Southern Oscillation (ENSO) is the primary mode of interannual climate variability, arising from coupled ocean–atmosphere interactions in the tropical Pacific Ocean.",
+      "added": false
+    },
+    {
+      "title": "The world in 2027: ten issues that will mark the international agenda",
+      "abstract": "2027 is set to be a year of fragility. Economic, security, climate, social and resource fragility. The system is hanging by a thread, and geopolitical uncertainty leaves little room for complacency. Global conflicts are intensifying and multiplying; they converge and feed into one another, making them increasingly difficult to resolve. Two of the globalised world’s most vital maritime passageways – the Strait of Hormuz and Bab al-Mandab – will, for the time being, remain under simultaneous and sustained attack, while the war in Ukraine shows little sign of ending. The anxiety pervading the start of 2027 has three nodes: geopolitical fragility, persistent social discontent and a growing inability to respond to uncertainties. But the global demand for change, the political agency of young people and the urge to force a shake-up of power are also taking hold. Nevertheless, the far right may emerge as the big winner at the polls in 2027.",
+      "doi": "10.24241/notesint.2026/350/en",
+      "authors": [
+        "Carme Colomina",
+        "Inés Arco Escriche"
+      ],
+      "year": 2026,
+      "journal": "Notes Internacionals CIDOB",
+      "openalex_id": "W7252412154",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252412154",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "2027 is set to be a year of fragility. Economic, security, climate, social and resource fragility. The system is hanging by a thread, and geopolitical uncertainty leaves little room for complacency.",
+      "added": false
+    },
+    {
+      "title": "A gut-bladder axis primes bladder complement responses exploited by uropathogenic E. coli",
+      "abstract": "Approximately 50-60% of women will experience a urinary tract infection (UTI) in their lifetime, yet host determinants of susceptibility remain poorly defined. We show a microbiota-dependent gut-bladder axis regulates bladder complement expression and is hijacked by uropathogenic E. coli (UPEC) during UTI pathogenesis. Compared to germ-free (GF) mice, microbiota colonized animals exhibited increased UPEC burden, intracellular bacterial community (IBC) formation, and uroepithelial exfoliation during infection. Single-cell RNA sequencing, flow cytometry, and 3D-imaging in gnotobiotic mice, with bladder organoid studies identified complement C3 as a microbiota-induced bladder factor that promotes UPEC invasion and IBC formation. Human microbiotas, stratified by C3-inducing capacity, conferred differential susceptibility to UPEC infection when transplanted into GF mice, demonstrating that gut microbial composition determines bladder complement activity that can be exploited by bacteria in a distal organ.",
+      "doi": "10.64898/2026.12.10.772643",
+      "authors": [
+        "Benjamin S. Olson",
+        "Xinyang Qian",
+        "Yangqing Peng",
+        "Lan Zhang",
+        "Devina Puri",
+        "Drishya Iyer",
+        "Xianbin Tian",
+        "Seongmi K. Russell",
+        "Karen Dodson",
+        "Henry Louis Schreiber IV",
+        "Thomas J. Hannan",
+        "Xiaobo Wu",
+        "John P. Atkinson",
+        "Jiayin Wang",
+        "Gwendalyn J. Randolph",
+        "Andrew L. Kau",
+        "Ashlee M. Earl",
+        "Meng Wu",
+        "Scott J. Hultgren"
+      ],
+      "year": 2026,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "openalex_id": "W7252446601",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252446601",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "Approximately 50-60% of women will experience a urinary tract infection (UTI) in their lifetime, yet host determinants of susceptibility remain poorly defined. We show a microbiota-dependent gut-bladder axis regulates bladder complement expression and is hijacked by uropathogenic E. coli (UPEC) during UTI pathogenesis.",
+      "added": false
+    }
+  ]
+}
