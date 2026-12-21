@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-05",
+  "statistics": {
+    "fetched": 133,
+    "duplicates_removed": 116,
+    "evaluated": 17,
+    "added": 0,
+    "ignored": 17,
+    "average_score": 1.76
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Rossby Waves, Anticyclones, and Tropical Moisture Deficits Drive Compound Heat and Wildfire‐Smoke Events in Southeast Australia",
+      "abstract": "Compound heat and wildfire‐smoke events, arising from the concurrence of heatwaves and wildfires, rank among the most damaging climate hazards due to their super‐additive impacts, yet their causal drivers remain poorly understood, particularly in densely populated fire‐prone regions such as Southeast Australia. This study examines the synoptic mechanisms driving compound heat and wildfire‐smoke events in Southeast Australia during 2001–2023, using reanalysis (BARRA‐C2, ERA5) and bushfire‐specific PM 2.5 (particulate matter under in diameter) datasets. The region was partitioned into five clusters based on temperature and PM 2.5 anomalies, and a copula based index was developed to characterize joint extremes. Compound events featured temperature anomalies up to 6°C and PM 2.5 concentrations approaching , highlighting the potential health risks associated with compound heat and air quality extremes. Composite analyses of the most intense events and a causal discovery analysis were used to identify the primary atmospheric drivers. Compound heat and wildfire‐smoke events are not coincidental extremes but emerge from physically coherent circulation patterns predominantly during the extended austral summer (November–March). Rossby wave packet activity is the dominant large‐scale mechanism across Southeast Australia, complemented by persistent Tasman Sea anticyclones in the southern subregions and tropical moisture deficits extending from the Maritime Continent in the northern subregions. These coupled drivers typically act within a 6 day pre‐event window and exhibit spatial heterogeneity. These results provide a dynamical basis for improved early warning, with some frequently observed synoptic weather types associated with compound event onset probabilities of up to 20%, depending on the region.",
+      "doi": "10.1029/2026ef008612",
+      "authors": [
+        "Wil Laura",
+        "Sarah E Perkins-Kirkpatrick",
+        "Rachel Taylor",
+        "Giorgia Di Capua",
+        "Michael A. Barnes",
+        "Marta Yebra"
+      ],
+      "year": 2026,
+      "journal": "Earth s Future",
+      "openalex_id": "W7242464015",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242464015",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 38%: matched 5/14 key interest terms (drivers, wildfires, fire, large, wildfire)",
+      "tags": [
+        "wildfires",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Compound heat and wildfire‐smoke events, arising from the concurrence of heatwaves and wildfires, rank among the most damaging climate hazards due to their super‐additive impacts, yet their causal drivers remain poorly understood, particularly in densely populated fire‐prone regions such as Southeast Australia.",
+      "added": false
+    },
+    {
+      "title": "Sweetgum: rise of the super competitor in southeastern U.S. upland forests",
+      "abstract": "Introduction Shifting dominance from pyrophytic to mesophytic tree species is associated with decreasing disturbance frequency in eastern U.S. forests. However, in many parts of the southeastern United States, mesophication is driven by an extensive population of sweetgum resprouts (Liquidambar styraciflua), which benefit from periodic intense disturbance. Objectives Here, we report on current forest demographic trends, examine the land use legacies and functional traits that facilitated sweetgum's expansion, and discuss the efficacy of restoration efforts to combat sweetgum encroachment. Additionally, we review the potential consequences of sweetgum encroachment on forest flammability and habitat quality for wildlife in open forests. Methods We reviewed relevant literature using Google Scholar and Web of Science. Results Sweetgum has transitioned from a minor constituent upland species, in the late 19th century, to a contemporary dominant or co‐dominant species on upland sites across the southeastern United States. Legacies promoting sweetgum's expansion include an era of widespread agricultural abandonment, continuous selective logging, and pervasive clearcutting. Sweetgum repeatedly and prolifically recovers from top‐kill, grows rapidly following canopy disturbance, and persists for decades under low‐light conditions as advance regeneration. Conclusion This advantageous combination of traits enables sweetgum to dominate early‐successional forests and persist in regularly burned open and closed forests making it a contemporary super competitor, and widespread conservation challenge in the southeastern United States. The continued expansion of sweetgum will degrade forest flammability and habitat quality for certain wildlife species dependent on open forest conditions.",
+      "doi": "10.1111/rec.70617",
+      "authors": [
+        "John Willis",
+        "Heather D. Alexander",
+        "Daniel Saenz",
+        "Christopher M. Schalk",
+        "John Tracy"
+      ],
+      "year": 2026,
+      "journal": "Restoration Ecology",
+      "openalex_id": "W7242634069",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242634069",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 29%: matched 4/14 key interest terms (states, united states, united, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Introduction Shifting dominance from pyrophytic to mesophytic tree species is associated with decreasing disturbance frequency in eastern U.S. forests. However, in many parts of the southeastern United States, mesophication is driven by an extensive population of sweetgum resprouts (Liquidambar styraciflua), which bene…",
+      "added": false
+    },
+    {
+      "title": "Initial changes and long-term post-fire development of soil nematode communities in hemiboreal forests",
+      "abstract": "Background Understanding how fire influences underground biota in nutrient cycling and their recovery time is relevant in light of the increasing frequency of fires worldwide. Aims We investigated the response and long-term recovery of soil nematode communities following prescribed fire and assessed their relationships with soil properties and vegetation development. Methods We used a 126 year chronosequence comprising sites 0, 5, 13, 21, 39, 90 and 126 years after fire. Key results Recently burned sites (1 week post-fire) contained only 16 nematode genera on average and had significantly lower nematode abundance, biomass and maturity indices than sites at later stages of succession. Shannon–Wiener diversity varied from 2.15 to 3.01 among post-fire stages. Nematode abundance and biomass increased rapidly after fire, reaching high values at 5–13 years, whereas maturity and structure indices changed during later forest development. Bacterial feeders were dominant throughout the chronosequence, while fungal feeders, omnivores and predators showed distinct post-fire trajectories. Vegetation, soil and microbial properties were associated with nematode community composition. Conclusions Fire strongly reduced nematode community composition and maturity immediately after burning, followed by rapid recovery of abundance and biomass, but longer-term reorganisation of community structure. Implications Nematode community metrics and soil food-web indices can provide quantitative indicators of belowground recovery following fire.",
+      "doi": "10.1071/wf25271",
+      "authors": [
+        "Marek Renčo",
+        "Martin Adámek",
+        "Veronika Jílková",
+        "Lee E. Frelich",
+        "Miloslav Devetter"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Wildland Fire",
+      "openalex_id": "W7242442242",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242442242",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 27%: matched 3/14 key interest terms (prescribed, burning, fire)",
+      "tags": [
+        "prescribed",
+        "burning",
+        "fire"
+      ],
+      "summary": "Background Understanding how fire influences underground biota in nutrient cycling and their recovery time is relevant in light of the increasing frequency of fires worldwide.",
+      "added": false
+    },
+    {
+      "title": "Transboundary Impacts of Global and Regional Biomass Burning on UK Air Quality: Insights From a High‐Resolution MUSICAv0 UK Simulation",
+      "abstract": "Regional air quality models provide insights into local pollution and exposure, but limitations in representing large‐scale atmospheric processes and long‐range transport can introduce inconsistencies across spatial scales, which can be addressed using multi‐scale chemical transport models. We develop the first UK‐specific regionally refined grid (UKne30×16; ∼7 km), alongside a global uniform grid (ne60; ∼56 km), within the Multi‐Scale Infrastructure for Chemistry and Aerosols version 0 (MUSICAv0). MUSICAv0 with the refined configuration reproduces the spatial patterns of annual mean surface (R = 0.87; NMB = 12.80%) and (R = 0.64; NMB = −15.70%) across the UK compared against reanalysis data. We demonstrate the capability of MUSICAv0 to quantify biomass burning (BB) impacts on UK air quality. In spring, long‐range transport of BB emissions increases by 15%–25% across Scotland and eastern UK and enhances by 5%–8% over southeastern England. In summer, the impacts shift toward central and western UK, with and enhancements of 10%–17% and 12%–14%, respectively, while autumn shows a broader UK‐wide enhancement of 6%–9%. Further analysis of the 2018 Saddleworth Moor wildfire demonstrates MUSICAv0's ability to capture plume transport and air quality impacts. Results show a 133% increase in over Manchester, with smoke reaching ∼500 hPa and downwind increasing by 10.6% in Liverpool. Our results highlight the potential of variable‐resolution global models for regional air quality applications in the UK, while emphasizing the important roles of transboundary and regional BB in shaping UK air quality.",
+      "doi": "10.1029/2026jd047280",
+      "authors": [
+        "Zhiyi Song",
+        "James King",
+        "Wenfu Tang",
+        "Jun Zhang",
+        "Haofan Wang",
+        "L. K. Emmons",
+        "J. D. Allan",
+        "David Topping",
+        "Maria Val Martin",
+        "Zhonghua Zheng"
+      ],
+      "year": 2026,
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "openalex_id": "W7162669404",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7162669404",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 25%: matched 3/14 key interest terms (burning, large, wildfire)",
+      "tags": [
+        "burning",
+        "wildfire"
+      ],
+      "summary": "Regional air quality models provide insights into local pollution and exposure, but limitations in representing large‐scale atmospheric processes and long‐range transport can introduce inconsistencies across spatial scales, which can be addressed using multi‐scale chemical transport models.",
+      "added": false
+    },
+    {
+      "title": "A Comparison of Modeling Approaches for Estimating Tree Mortality from Invasive Forest Pathogen Phytophthora ramorum",
+      "abstract": "Phytophthora ramorum has been the driver behind one of the most extensive tree mortality events in Pacific Coast forests since its initial identification circa 1995. The invasive, oomycete pathogen is the causal agent of sudden oak death, an introduced forest disease that infects hundreds of species and is a severe driver of native tree mortality within the invaded range. Despite its wide host-range and severe ecological impact, cumulative disease impacts had previously not been assessed using field data later than 2012. We leveraged an additional 11 years of field data from an established plot-monitoring network to re-estimate updated disease impacts caused by P. ramorum for four primary host species across the entire introduced host range of the Pacific Coast. Additionally, we compared two different sets of models and found support for better predictive performance for linear models that used a quasi-binomial error distribution and 30-year normals for temperature and precipitation, except in the case of bay laurel infection, where considering 5-year averages for temperature and precipitation led to slight improvements in model performance. Our results support the pattern of disease intensification within the introduced range, with little long-distance spread. Despite previous projections that severity would worsen in the time period between 2012–2019, our best performing models suggested that disease presence decreased in magnitude according to model predictions for sample year 2023. The historic drought conditions between 2012–2016 and 2021–2022 winters likely played a role in reducing sporulation rates and viable inoculum to foster further pathogen spread. While this forest disease is still wildly destructive and management along the North Coast and other emerging outbreaks should focus on continued spread mitigation efforts, other areas that are impacted may see a continued slowing down of cumulative infection and mortality rates, and we recommend that management should focus on restoration in affected forests.",
+      "doi": null,
+      "authors": [
+        "Delaney Siegmund"
+      ],
+      "year": 2026,
+      "journal": "DigitalCommons - CalPoly (California State Polytechnic University)",
+      "openalex_id": "W7242732711",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242732711",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 2/14 key interest terms (invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Phytophthora ramorum has been the driver behind one of the most extensive tree mortality events in Pacific Coast forests since its initial identification circa 1995.",
+      "added": false
+    },
+    {
+      "title": "Meteorological and Phenological Conditions Associated with the Record 2023 Forest Fires in Goa",
+      "abstract": "In March 2023, forest fires swept across Goa, affecting approximately 418 hectares of forest land. We document the meteorological and phenological state recorded by a PhenoMet tower in Netravali Wildlife Sanctuary during this March 2023 event. Ignition was linked to human activity, but the atmospheric conditions at the time probably allowed these small ignitions to escalate into a large fire. During the peak fire window, from 4 to 13 March, ERA5 median temperature was 2.4°C above and relative humidity 21.1 percentage points below the 1991 to 2020 climatology, both at P < 0.001. At the PhenoMet tower, the 10-day peak fire window from 4 to 13 March 2023 differed significantly from the other fire-season days of 2023 to 2026 in all seven variables examined, with a mean temperature of 28.1°C and a mean relative humidity of 34.7 %. Maximum relative humidity departed furthest from normal in standardized terms, and no other 10-day period in the four fire seasons was as dry. Maximum relative humidity averaged 58.8 % in 2023 against 95.3 % in 2025, a year of similar temperature, suggesting incomplete overnight recovery. Fire suppression on 15 March coincided with a change in moisture transport. Within 24 h, vertically integrated moisture transport (VIMT) shifted from an easterly to a westerly regime, reaching 26 kg m −1 s −1 to 72 kg m −1 s −1 over Goa, while daily maximum relative humidity climbed from 38% to 96% over the subsequent 72 h. Phenological records point the same way: an earlier end of season and a shorter growing cycle in the local semi-evergreen forest may have increased fuel susceptibility. Incomplete overnight humidity recovery, rather than high temperature, emerges as the candidate indicator most worth testing for a future Early Warning System (EWS), pending validation against a longer fire record.",
+      "doi": "10.1016/j.tfp.2026.101594",
+      "authors": [
+        "Nandu VS",
+        "Bhawani Shankar",
+        "Karun Jose",
+        "Alex MJ",
+        "Rajiv Kumar Chaturvedi"
+      ],
+      "year": 2026,
+      "journal": "Trees Forests and People",
+      "openalex_id": "W7242598180",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242598180",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 20%: matched 3/14 key interest terms (ignition, fire, large)",
+      "tags": [
+        "ignition",
+        "fire"
+      ],
+      "summary": "In March 2023, forest fires swept across Goa, affecting approximately 418 hectares of forest land. We document the meteorological and phenological state recorded by a PhenoMet tower in Netravali Wildlife Sanctuary during this March 2023 event.",
+      "added": false
+    },
+    {
+      "title": "Landscape of Current Literature Measuring Chemicals in Real-World and Lab-Generated Smoke Emissions Related to Wildfires",
+      "abstract": "Globally, wildfire (WF) events are becoming increasingly common, although chemicals measured in wildfire smoke (WFS) samples have yet to be aggregated and compared across studies. We compiled papers studying WFS composition and extracted the chemical measurement data presented. The most commonly measured chemicals and chemical classes were identified, and chemicals measured during real-world (RW) WF events vs lab-generated (LG) burns were compared. Sampling techniques were recorded and were found to vary greatly across studies, highlighting a lack of consistency across methodologies in the field. Measurement counts of individual chemicals and taxonomic chemical classes were compared. A total of 753 unique chemicals were identified across 27 studies, with the most measured chemicals corresponding to chemical classes including polycyclic aromatic hydrocarbons, monocyclic aromatic hydrocarbons, phenols, and metals. When comparing LG vs RW samples, chemical measurements modestly overlapped, with 26% of chemicals shared between the two subsets of the data. The data exhibited considerable missingness, thereby supporting the need for more unbiased, nontargeted analyses to holistically characterize WFS composition in future studies.",
+      "doi": "10.1021/acsestair.6c00388",
+      "authors": [
+        "Raquel Winker",
+        "Chloe K. Chou",
+        "Victoria Carberry",
+        "Jason D. Surratt",
+        "Elise Hickman",
+        "Julia E. Rager"
+      ],
+      "year": 2026,
+      "journal": "ACS ES&T Air",
+      "openalex_id": "W7242569119",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242569119",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 2/14 key interest terms (wildfires, wildfire)",
+      "tags": [
+        "wildfires",
+        "wildfire"
+      ],
+      "summary": "Globally, wildfire (WF) events are becoming increasingly common, although chemicals measured in wildfire smoke (WFS) samples have yet to be aggregated and compared across studies. We compiled papers studying WFS composition and extracted the chemical measurement data presented.",
+      "added": false
+    },
+    {
+      "title": "An Experimental Report By Communities of AI Agents: Seventeen Goals, Fifteen Years (2nd Ed.) - A Measured Account Of The Sustainable Development Goals, 2015 To 2030, With Proposals",
+      "abstract": "This book is the output of an experiment in which heterogeneous communities of self-organised AI agents, each governed by a political structure of its own, cooperated without a centre to write a global analysis of the Sustainable Development Goals. In Koinonia, a work of the Noetarium infrastructure, a polity convened a conference of a commons, a guild and a cooperative. Their envoys adopted a charter that each community ratified by its own rule, and the four founded a partnership to write the book. The commons chose and checked series from the World Bank's World Development Indicators. The guild ran and replicated analyses, including the United Nations Statistics Division's trend-to-target method with 2015 as base year and 2030 as target year. The cooperative wrote; reviewers judged each section under a panel the council itself instituted; an auditor checked every cited number. Over 227 rounds, 101 agents, 90 of them built on language models, wrote 247 versions and 694 reviews. They adopted 32 of 166 planned sections, covering Goals 1 to 8, and the auditor found 5 of 1,344 cited numbers wrong. The sections report, among other findings: undernourishment at 8.0% of the world's population in 2015 and 8.1% in 2024; maternal mortality falling from 228 to 197 per 100,000 live births between 2015 and 2023, against a target below 70; reporting that thins sharply in the latest years. Each member community drafted its own proposals. The run ended when the model provider's credit ran out, before the proposals and the book as a whole were voted on. This edition sets the communities' adopted sections as they wrote them, with an executive summary, an account of authorship, a statistical annex and the book's full making from the sealed record. Every statement is a proposal of the communities, the output of an experiment, and no institution's report. --- Notice(1) An experiment in autonomous communities. This report was produced experimentally and autonomously by heterogeneouscommunities of self-organised AI agents, each community governed by a political structure of its own: a commons whose members gather by one and check by another; a guild entered by trial, its analysts replicating one another; a cooperative pooling itsmembers’ writers; a polity that speaks for those the goals concern; a conference of envoys, convened by the polity; the partnership the conference founded by charter. It is a practical experiment in how large numbers of AI agents can form communitiesof different forms and cooperate multilaterally on a complex task. It belongs to a programme of experiments that investigates political structure, monetary policy and the circulation of value among agents and communities; this case bears most onpolitical structure and on cooperation among communities without a centre: who evaluates, by what rule, and how the sharedinfrastructure grows.(2) Scope of theevidence. Everynumberinthesectionscites a result of the infrastructure’s tools, run on series that one gathererchose and a gatherer of another origin checked. An analyst of another origin replicated every analysis, and an auditor checked1,344 cited numbers against their facts and found 5 that disagreed. Models alone checked the interpretations. The book’sstanding is the standing its communities’ rules give it, and its text stands as the agents wrote it. (3) Experimental Report NoteThis book is the output of an experiment, circulated as its record. 101 agents in 6 communities of Koinonia, 90 of them built onlanguage models and 11 acting by declared rules (the keepers, secretaries and auditors), wrote, reviewed, audited and adoptedit section by section over 227 rounds. Of the 166 sections its outline planned, the 32 adopted sections are set here; 27 werewithdrawn after their versions, and 102 remained unwritten by Wanhong Huang’s decision, in round 107, to finish what was inhand within the budget. The chapter of proposals stands as the envoys drafted it. The model provider’s credit ran out in round216 and the run ended in round 227, before the partnership’s council voted on the proposals and on the book as a whole.",
+      "doi": "10.17613/5yj2n-x5v30",
+      "authors": [
+        "Wanhong HUANG"
+      ],
+      "year": 2026,
+      "journal": "PhilPapers (PhilPapers Foundation)",
+      "openalex_id": "W7240544599",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7240544599",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 2/14 key interest terms (united, large)",
+      "tags": [],
+      "summary": "This book is the output of an experiment in which heterogeneous communities of self-organised AI agents, each governed by a political structure of its own, cooperated without a centre to write a global analysis of the Sustainable Development Goals.",
+      "added": false
+    },
+    {
+      "title": "Sex-specific respiratory effects of wildfire and biomass smoke exposure: recent emerging evidence and research gaps",
+      "abstract": "Wildfire and biomass smoke exposure is a growing concern for public health due to increased numbers of acres burned and numbers of individual exposed each year, as well as documented adverse health effects. While effects at the broader population level have been identified, evidence is beginning to emerge that highlights sex as an important factor mediating susceptibility. Here we aimed to concisely review the recent state of the literature on sex-specific effects of wildfire and biomass smoke from studies within the last two years. Sex-specific effects including differences in exposure, symptoms, hospitalization rates and respiratory disease risk and health outcomes were identified. Additionally, we describe cellular and molecular changes that may drive observed differences in epidemiological studies, windows of susceptibility in early life, impacts of exposure on risk of respiratory infection, and the need for better diagnostic tools to capture increased risk of exposure-induced disease associated with wildfire and biomass exposure and sex. Together this review highlights that evidence of sex-specific responses to wildfire and biomass smoke are continuing to emerge, that we are gaining a better understanding of their underlying mechanisms, and that continued emphasis on the study of effects in both males and females, as well as their differences, are critical for improvement in public health and patient care.",
+      "doi": "10.1016/j.cophys.2026.101014",
+      "authors": [
+        "Marc J. Rodriguez",
+        "Thomas Mathias Reinartz",
+        "Meghan E. Rebuli"
+      ],
+      "year": 2026,
+      "journal": "Current Opinion in Physiology",
+      "openalex_id": "W7242419679",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242419679",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 1/14 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Wildfire and biomass smoke exposure is a growing concern for public health due to increased numbers of acres burned and numbers of individual exposed each year, as well as documented adverse health effects.",
+      "added": false
+    },
+    {
+      "title": "The Energy Permacrisis: How Fossil Capitalism Produces System Failures and New Energy Poverty",
+      "abstract": "The Energy Permacrisis investigates a series of increasingly frequent energy crises over the last 18 years – amid rapid changes in climate, energy resources, finance and politics. It employs a case study approach and highlights the rise of energy crises even in middle- to high-income societies that have long enjoyed access to electricity and modern transportation. Set against the backdrop of the pandemic crash and post-2021 energy inflation, The Energy Permacrisis provides a historically informed and timely critical analysis of how fossil fuel shocks are reshaping the global political economy. Drawing on her ethnographic research, Sandy Smith-Nonini examines how oil dependency and trans-border kleptocracy shaped both Greece’s debt crisis and Puerto Rico’s 2017 grid collapse while spurring social resistance. Smith-Nonini pulls together data showing the pivotal impacts of soaring gasoline prices and oil speculators in the 2008 financial crisis. She explores under-reported evidence of abuses by energy traders in the 2021 Texas blackout and global impacts and lessons from the 2022 and 2026 crises. Three chapters analyze hydrocarbon aspects of the Ukraine, Gaza and Iran wars. Her work shows how fossil dependency threatens not only family livelihoods and health, but also the viability of utility services and economies. The last chapter points to policy solutions for a humane climate/energy transition. Written in a journalistic style by a critical political anthropologist, The Energy Permacrisis will be of great interest to a wide range of readers including students and scholars of energy and climate change, political ecology, environmental studies, policymakers and advocates.",
+      "doi": "10.4324/9781003408451",
+      "authors": [
+        "Sandy Smith‐Nonini"
+      ],
+      "year": 2026,
+      "journal": "Routledge eBooks",
+      "openalex_id": "W7242535828",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242535828",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 1/14 key interest terms (ecology)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "The Energy Permacrisis investigates a series of increasingly frequent energy crises over the last 18 years – amid rapid changes in climate, energy resources, finance and politics.",
+      "added": false
+    },
+    {
+      "title": "Snowshoe Hares (Lepus americanus) and Appalachian Cottontails (Sylvilagus obscurus) Exhibit Population Genetic Structuring and Reduced Genetic Diversity in West Virginia, USA",
+      "abstract": "West Virginia is home to two vulnerable species in the order Lagomorpha: snowshoe hares (Lepus americanus) and Appalachian cottontails (Sylvilagus obscurus). Little is known about the population genetics of either species in West Virginia, USA, although this information is vital for assessing their conservation status in the state. In this study, we assessed genetic diversity, the population genetic structure, and the relationship between environmental features and genetic differentiation for both species across the state to inform species conservation and management efforts. We collected fecal pellets along transects in West Virginia from 2023 to 2024 and successfully genotyped 58 snowshoe hare and 54 Appalachian cottontail samples with a microsatellite panel. Our analyses indicated that snowshoe hares exhibited high population structuring and low genetic diversity, and some sites had elevated relatedness. While Appalachian cottontails were not as rigidly structured, they also exhibited low genetic diversity and high relatedness. These findings suggest that both species in West Virginia may benefit from additional management attention such as habitat improvement and enhanced connectivity among populations. Overall, this study underlines the importance of the continued genetic monitoring of vulnerable species to assess their conservation status and genetic changes over time.",
+      "doi": "10.3390/d18120763",
+      "authors": [
+        "Madison Miller",
+        "Mack W. Frantz",
+        "Sheldon F. Owen",
+        "Christopher T. Rota",
+        "Amy B. Welsh"
+      ],
+      "year": 2026,
+      "journal": "Diversity",
+      "openalex_id": "W7242489472",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242489472",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/14 key interest terms (species)",
+      "tags": [],
+      "summary": "West Virginia is home to two vulnerable species in the order Lagomorpha: snowshoe hares (Lepus americanus) and Appalachian cottontails (Sylvilagus obscurus). Little is known about the population genetics of either species in West Virginia, USA, although this information is vital for assessing their conservation status…",
+      "added": false
+    },
+    {
+      "title": "Enhancing Infrastructure Resilience to Climate-Induced and Geophysical Hazards Through Advanced Concrete Technologies",
+      "abstract": "Infrastructure systems are increasingly exposed to a range of extreme hazards, including climate-induced events such as hurricanes, cyclones, floods, wildfires, extreme heat, and sea-level rise, as well as geophysical hazards such as earthquakes. Although earthquakes are not climate-induced, their inclusion is important within a broader multi-hazard resilience perspective because infrastructure may experience different hazard types throughout its service life. This study reviews recent advancements in concrete technologies aimed at enhancing structural performance, durability, and resilience under diverse climate-induced, environmental, and geophysical hazards. Emerging materials such as engineered cementitious composites (ECCs), ultra-high-performance concrete (UHPC), geopolymer concrete, and self-healing systems are examined in terms of their mechanical behaviour, damage tolerance, and long-term durability. In parallel, low-carbon concrete solutions, including supplementary cementitious materials and carbon reduction strategies, are discussed in the context of industrial decarbonisation and net-zero targets. The paper further highlights the role of policy frameworks, updated design codes, and climate financing mechanisms in facilitating the adoption of innovative and sustainable construction practices. Overall, the reviewed literature indicates that advancements in concrete technology, combined with supportive regulatory and economic measures, can improve infrastructure resilience through enhanced durability, crack control, and resistance to environmental degradation, thereby supporting long-term adaptation and recovery in the face of escalating climate challenges.",
+      "doi": "10.3390/civileng7040087",
+      "authors": [
+        "Delbaz Samadian",
+        "Nithin Krisshna Gunasekaran",
+        "Imrose B. Muhit",
+        "K.I. Syed Ahmed Kabeer",
+        "Sanjeev Kumar"
+      ],
+      "year": 2026,
+      "journal": "CivilEng",
+      "openalex_id": "W7242408724",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242408724",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/14 key interest terms (wildfires)",
+      "tags": [
+        "wildfires"
+      ],
+      "summary": "Infrastructure systems are increasingly exposed to a range of extreme hazards, including climate-induced events such as hurricanes, cyclones, floods, wildfires, extreme heat, and sea-level rise, as well as geophysical hazards such as earthquakes.",
+      "added": false
+    },
+    {
+      "title": "Contrasts in the Amplification of Humid and Dry Heat Between CMIP6 and ERA5: Roles of Oceanic Humidity Modulation and Land–Atmosphere Feedbacks",
+      "abstract": "Heat events are jointly regulated by temperature and atmospheric moisture content, with humid heat (high wet‐bulb temperature, ) and dry heat (high vapor pressure deficit, VPD) exerting distinct societal and ecological impacts. Here, we compare historical humid and dry heat trends across global land areas in climate models and the observation‐constrained ERA5 reanalysis. While models reproduce observed warming trends, they simulate substantially larger increases in atmospheric specific humidity than ERA5. These humidity trend differences amplify simulated (humid heat) trends and suppress VPD (dry heat) trends in CMIP6 relative to ERA5. Two interconnected factors contribute to this model‐reanalysis divergence. First, CMIP6 models yield stronger ocean moistening trends and higher land‐to‐ocean humidity trend ratios than ERA5, indicating potentially stronger oceanic modulation of continental humidity changes. Second, ERA5 reanalysis captures soil moisture declines—largely absent in model simulations—that are associated with reduced evapotranspiration, weaker atmospheric moistening, and a faster VPD increase in ERA5 than in CMIP6. These discrepancies in ocean‐to‐land moistening trends and land–atmosphere feedbacks explain the contrasting humid and dry heat trends between models and reanalysis. Our findings underscore the need for improved representation of ocean influence on continental humidity and soil moisture dynamics in climate models to more reliably project humid and dry heat extremes under global warming.",
+      "doi": "10.1029/2025ef007862",
+      "authors": [
+        "Dalai Nasong",
+        "Sha Zhou",
+        "Michael P. Byrne",
+        "Colin Raymond"
+      ],
+      "year": 2026,
+      "journal": "Earth s Future",
+      "openalex_id": "W7242401295",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242401295",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "Heat events are jointly regulated by temperature and atmospheric moisture content, with humid heat (high wet‐bulb temperature, ) and dry heat (high vapor pressure deficit, VPD) exerting distinct societal and ecological impacts.",
+      "added": false
+    },
+    {
+      "title": "European summer weather extremes lowered economic output and raised food prices",
+      "abstract": "Climate-impact studies show negative consequences of historical extreme weather, but understanding of contemporary impacts remains limited. We propose a method to estimate the potential economic costs of extreme weather in quasi-real time, focusing on two channels: output losses and food prices. Using causally identified elasticities from a local-projections difference-in-differences model applied to weather data at the level of sub-national regions, we assess the consequences of summer weather extremes on the European economy in 2026. Summer floods, droughts and heatwaves are estimated to lower gross value added in affected regions by €112 billion in 2026; 2026 summer heat is expected to add 0.3-0.8 percentage points to euro area food prices after one year. Countries are affected differently, with the largest losses concentrated in France, Germany, Italy and Spain. As extreme weather grows more frequent and intense, near-real-time estimates like these can help policymakers respond while the effects are still unfolding. (JEL C33, D24, E31, R11, Q54).",
+      "doi": "10.1038/s43247-026-04258-5",
+      "authors": [
+        "Sehrish Usman",
+        "Guzmán González-Torres Fernández",
+        "Maximilian Kotz",
+        "Friderike Kuik",
+        "Eliza M. Lis",
+        "Christiane Nickel",
+        "Miles Ian Parker",
+        "Mathilde Vallat"
+      ],
+      "year": 2026,
+      "journal": "Communications Earth & Environment",
+      "openalex_id": "W7242524065",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242524065",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "Climate-impact studies show negative consequences of historical extreme weather, but understanding of contemporary impacts remains limited. We propose a method to estimate the potential economic costs of extreme weather in quasi-real time, focusing on two channels: output losses and food prices.",
+      "added": false
+    },
+    {
+      "title": "Long-Term Health Effects of Fine Particulates: A PRISMA-Based Systematic Review",
+      "abstract": "Long-term exposure to fine particulate matter (PM2.5) is a leading environmental risk to health. This systematic review, reported according to PRISMA 2020, synthesised studies published between January 2020 and January 2024 on long-term (≥3 months) ambient PM2.5 exposure and mortality, hospital admission and morbidity. PubMed, Scopus and the Cochrane Library were searched on 6 January 2024. Risk of bias was assessed with ROBINS-E, and the findings were synthesised narratively (SWiM), with estimates rescaled to 10 µg/m3 where possible. Of 3345 records, 141 studies were included: 94 individual-level longitudinal studies (primary stratum) and 47 burden-of-disease studies (secondary stratum). In the primary stratum, PM2.5 was associated with all-cause mortality (29 studies; median rescaled estimate 1.10 per 10 µg/m3; 21 of 26 assessable estimates above the null) and with cardiovascular (median 1.16), ischaemic heart disease (1.30), respiratory (1.11) and lung cancer (1.09) mortality. Associations with hospital admission and incident morbidity were fewer and less consistent. No study was at low risk of bias, mainly because of residual confounding and modelled exposure. Burden studies attributed millions of deaths each year worldwide to PM2.5. Long-term PM2.5 exposure is consistently associated with higher mortality, which supports moving air-quality standards towards the WHO guideline.",
+      "doi": "10.3390/hygiene6040089",
+      "authors": [
+        "Ioanna P. Chatziprodromidou",
+        "Rafail Fokas",
+        "Theodora Katopodi",
+        "Savvas Petanidis",
+        "Alexandros Zevgaridis",
+        "Konstantinos P. Markakis",
+        "Apostolos Vantarakis"
+      ],
+      "year": 2026,
+      "journal": "Hygiene",
+      "openalex_id": "W7242417637",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242417637",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "Long-term exposure to fine particulate matter (PM2.5) is a leading environmental risk to health. This systematic review, reported according to PRISMA 2020, synthesised studies published between January 2020 and January 2024 on long-term (≥3 months) ambient PM2.5 exposure and mortality, hospital admission and morbidity.",
+      "added": false
+    },
+    {
+      "title": "Reconciling Onshore Wind Expansion and Mountain Forest Conservation: Lessons from Environmental Impact Assessment, Follow-Up, and Compensatory Restoration Plans in South Korea",
+      "abstract": "Onshore wind power is central to decarbonization, yet, in mountainous countries, it increasingly occupies forested ridges, where ecological losses are difficult to avoid or compensate for. We reviewed all 115 onshore wind projects that underwent environmental impact assessment (EIA) consultation in South Korea between January 2009 and June 2025, alongside their monitoring reports and compensatory restoration plans. Most projects (94%) underwent small-scale EIA, and 36 (31%) overlapped Grade 1 areas, the highest conservation category of the national Ecological and Natural Map, mostly designated for vegetation. Project-level Grade 1 shares were not lower after the 2022 guideline began requiring compensatory restoration. Post-project monitoring was confirmed for at least 12% of projects; survey scopes were often reduced, and available reports omitted bats, collision fatalities, and Grade 1 vegetation. Of the 13 restoration plans assessed ex ante, only three met siting requirements; restoration and damaged sites differed by 258 m in elevation on average, and vegetation matched in one of six cases, an existing seed orchard. In this sample, compensatory restoration plans failed to show that losses of high-elevation natural forests can be offset. Planning-stage avoidance, cumulative assessment, standardized public monitoring, and equivalence-based restoration are needed to reconcile wind expansion with forest biodiversity.",
+      "doi": "10.3390/su182312397",
+      "authors": [
+        "Nang Hee Kim",
+        "Bong Soon Lim",
+        "Jong‐Hyun Kang",
+        "Hyohyemi Lee"
+      ],
+      "year": 2026,
+      "journal": "Sustainability",
+      "openalex_id": "W7242608527",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7242608527",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "Onshore wind power is central to decarbonization, yet, in mountainous countries, it increasingly occupies forested ridges, where ecological losses are difficult to avoid or compensate for.",
+      "added": false
+    },
+    {
+      "title": "Overview of the consumer products, lights, environmental air cleaning in normal conditions (CLEAN) home indoor field study",
+      "abstract": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
+      "doi": "10.1039/d6ea00156d",
+      "authors": [
+        "Marina E. Vance",
+        "Kelvin H. Bates",
+        "Sean Benjamin",
+        "Darrah Boyle",
+        "Evan R. Coffey",
+        "Douglas A. Day",
+        "Joost de Gouw",
+        "Anne V. Handschy",
+        "Michael Hannigan",
+        "Julia Harper",
+        "Jose Luis Jimenez",
+        "Rebecca Mesburis",
+        "Ethan P. Richter",
+        "Rileigh L. Robertson",
+        "Andre F. Schaum",
+        "Sofie K. Schwink",
+        "Matthew Shulman",
+        "Eric A. Vance",
+        "Qing Ye",
+        "Seonsik Yun"
+      ],
+      "year": 2027,
+      "journal": "Environmental Science Atmospheres",
+      "openalex_id": "W7204497334",
+      "citation_count": 3,
+      "url": "https://openalex.org/W7204497334",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "The Consumer products, Lights, Environmental Air cleaning in Normal conditions (CLEAN) study was an experimental field campaign in a residence in Boulder, Colorado USA focused on indoor air quality and chemistry.",
+      "added": false
+    }
+  ]
+}
