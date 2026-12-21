@@ -73,9 +73,6 @@ relevance:
 zotero:
   # "user" or "group". Must match your ZOTERO_LIBRARY_TYPE env var.
   library_type: "user"
-  # Name of the collection where new papers are filed. Created if missing.
-  # Set to "" to add papers to the library root with no collection.
-  inbox_collection: ""
 
 sources:
   # OpenAlex is the primary source and is always enabled.
