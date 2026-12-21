@@ -10,7 +10,7 @@ ones into a Zotero collection — every single day, with no manual effort. It
 searches [OpenAlex](https://openalex.org) (and optionally arXiv and Crossref)
 for papers published in the last few days, removes anything you have already
 seen or already have in your library, rates each remaining paper from 1 to 5,
-and adds the high scorers to a Zotero "AI Inbox" collection tagged and
+and adds the high scorers to your Zotero library tagged and
 summarized for quick triage.
 
 **Relevance scoring is free and offline.** Every candidate is scored by a
@@ -58,7 +58,7 @@ The entire setup takes under 20 minutes.
 
 5. **Trigger a manual run to test** — Actions tab → **Daily Literature Review**
    → **Run workflow**. Watch the run; when it finishes, a new report appears
-   under `reports/` and matching items appear in your Zotero "AI Inbox".
+   under `reports/` and matching items appear in your Zotero library.
 
 After that, the pipeline runs automatically every day at 08:00 UTC.
 
@@ -112,8 +112,6 @@ All behavior lives in `config.yaml`:
 
 **`zotero`**
 - `library_type` — `user` or `group` (must match `ZOTERO_LIBRARY_TYPE`).
-- `inbox_collection` — name of the collection new papers go into; created if
-  missing.
 
 **`sources`** — all optional sources are off by default and require no API key:
 - `enable_semantic_scholar` — fill in missing abstracts via DOI lookup (not a

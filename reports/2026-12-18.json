@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-18",
+  "statistics": {
+    "fetched": 123,
+    "duplicates_removed": 105,
+    "evaluated": 18,
+    "added": 0,
+    "ignored": 18,
+    "average_score": 1.67
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "A Web-Based Wildfire Severity Information Service Integrating Heterogeneous Geospatial Data: Case Studies of Three Large Wildfires in South Korea",
+      "abstract": "This study proposes a web-based wildfire severity information service that links heterogeneous geospatial data to maps and precomputed statistical summaries. Three large wildfires in South Korea – the 2022 Gangneung-Okgye, 2022 Uljin-Samcheok, and 2025 Uiseong wildfires – were selected as contrasting cases with different burned-area extents and geographic settings. Burn severity was assessed using the differenced normalized burn ratio (dNBR) derived from pre- and post-fire Sentinel-2 imagery. Vegetation, slope, and landform information based on the normalized topographic position index were harmonized to a common spatial reference and a 20 m grid, while preserving event identities and the valid analytical extent of each source. The integrated analysis covered 925.10 km2. Low-, moderate-, and high-severity areas accounted for 54.21%, 26.05%, and 17.74%, respectively. Coniferous forests represented approximately 55% of the vegetated area but approximately 88% of the high-severity area. Mean dNBR increased toward steep slopes before declining on very steep slopes. Ridges and upper slopes occupied 22.61% of the total area and 37.76% of the high-severity area. Welch’s one-way ANOVA and Games-Howell post hoc comparisons showed significant differences in mean dNBR among vegetation, slope, and landform classes (all p<0.001). Effect sizes were moderate for vegetation in the land-cover map (η2=0.109) and forest-type map (η2=0.114), moderate for landform (η2=0.071), and very small for slope (η2=0.006). A pooled ignition-day meteorological dataset comprising 4,089 500-m grid cells showed a daily mean air temperature of 14.37±2.14∘C, daily minimum relative humidity of 17.36±1.49%, and daily maximum vapor pressure deficit (VPD) of 2.259±0.295 kPa. The proposed service organizes these outputs into event overviews, vegetation and terrain views, and cross-event comparisons. Each map and summary is linked to its data source, analytical domain, and aggregation criteria. By separating geospatial analysis from information delivery, the service allows users to retrieve established results without requiring on-demand image processing or terrain recalculation. The main contribution is a service framework that organizes multi-event wildfire information for consistent exploration and interpretation of observed impacts. Operational implementation and service evaluation remain future work. Inferential statistics and ignition-day meteorological summaries are provided as precomputed contextual information. Because the 500 m weather grids were not matched to fire-arrival times or 20 m dNBR values, the meteorological results are interpreted descriptively rather than as evidence of a causal effect on burn severity.",
+      "doi": "10.13052/jwe1540-9589.2588",
+      "authors": [
+        "Kwan Jun Lee",
+        "Sun-jib Kim"
+      ],
+      "year": 2026,
+      "journal": "Journal of Web Engineering",
+      "openalex_id": "W7252742829",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252742829",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 56%: matched 6/18 key interest terms (ignition, large wildfires, wildfires, wildfire, fire); capped: no US geography terms",
+      "tags": [
+        "ignition",
+        "large wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "This study proposes a web-based wildfire severity information service that links heterogeneous geospatial data to maps and precomputed statistical summaries. Three large wildfires in South Korea – the 2022 Gangneung-Okgye, 2022 Uljin-Samcheok, and 2025 Uiseong wildfires – were selected as contrasting cases with differe…",
+      "added": false
+    },
+    {
+      "title": "Holocene wildfire disturbance across the boreal biome",
+      "abstract": "Wildfire regimes in boreal forests are rapidly changing in response to climate forcing, with larger, more severe fires occurring in recent fire seasons. Given that the observational record is relatively short, a systematic understanding of long-term trajectories of boreal fire activity is needed to constrain the natural variability of fire disturbance within the boreal forests, to assess how changes in climate influence boreal wildfire, and to provide context for understanding future fire regimes. Crucially, previous Holocene fire reconstructions were often constrained to regional scales by limited data availability and provided contrasting perspectives on the coherence of Holocene biomass burning trends. Consequently, the degree to which climate governed past fire activity across the boreal biome is poorly understood. In this study, a total of 238 charcoal records were compiled and harmonized to generate and compare regional trends of biomass burning and fire frequency between ecologically-informed boreal regions over the past c. 10,000 years. As a top-down control, fire-relevant climatic indices derived from the TraCE-21ka-II climate model experiment were used to explore climate-fire relationships. The results demonstrate commonalities in fire history between regions, but also highlight some pronounced differences. Millennial-scale trends of biomass burning and climate indices covary positively in most regions and intervals, though a few exceptions caution against assuming that climate alone is the dominant driver. For example, while central North America and Europe exhibit broadly comparable Holocene trajectories of biomass burning, contrasting trajectories are evident in eastern Siberia and western North America, despite similar long-term climatic conditions according to TraCE-21ka-II. This suggests that other factors, like differing postglacial vegetation dynamics and forest composition, have played an important role. It could, however, also reflect that the climate model used here does not adequately capture the climate history in all regions. Concurrently, fire history in eastern North America displays a higher degree of intra-regional heterogeneity, which is likely linked to environmental processes tracking the retreating Laurentide Ice Sheet and the associated dynamic paleogeography. Therefore, fire models forced only by common climate model data will likely fail to reproduce the proxy-based trajectories in these regions. While previous studies suggested various human impacts on Holocene fire regimes on local to regional scales, the broad-scale boreal fire histories presented here do not convey a clear human dimension. However, reported human activities were heterogeneous and, where applicable, likely exerted multi-directional impacts on fire regimes, potentially being concealed by broad subcontinental-scale approaches. Therefore, their evaluation necessitates a more targeted study design.",
+      "doi": "10.5194/egusphere-2026-7620",
+      "authors": [
+        "Ramesh Glückler",
+        "Kendrick J. Brown",
+        "Mitchell J. Power",
+        "Daniel Bampoh",
+        "Thomas Hickler",
+        "Richard S. Vachula",
+        "Pavel E. Tarasov",
+        "Angelica Feurdean",
+        "Anneli Poska",
+        "Petr Kuneš",
+        "Nickolas Lake",
+        "André Arsenault",
+        "Les C. Cwynar",
+        "Thomas Giesecke"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7252696378",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252696378",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 33%: matched 5/18 key interest terms (fire regimes, wildfire, regimes, burning, fire)",
+      "tags": [
+        "fire regimes",
+        "wildfire",
+        "burning"
+      ],
+      "summary": "Wildfire regimes in boreal forests are rapidly changing in response to climate forcing, with larger, more severe fires occurring in recent fire seasons. Given that the observational record is relatively short, a systematic understanding of long-term trajectories of boreal fire activity is needed to constrain the natura…",
+      "added": false
+    },
+    {
+      "title": "Impacts of invasive ungulates on ecosystems: a global systematic review and meta‐analysis",
+      "abstract": "Invasive species are key drivers of ecosystem change and biodiversity decline and extinction. Whereas the global impacts of invasive mammalian predators are relatively well documented, in comparison the impacts of large invasive mammalian herbivores and omnivores are poorly known. Here, we present the first global synthesis quantifying the range and extent of invasive ungulate impacts on ecosystems using a systematic review and meta-analysis. Of the 538 studies in our review, most were conducted in North America (30%) and Australia (17%), within temperate broadleaf and mixed forests (25%) and temperate coniferous forests (12%), and regularly focussed on Suidae (pigs, 26%) and Cervidae (deer, 26%). Herbivory (42%) was the most frequently studied impact, followed by soil disturbance (15%). Overall, our meta-analysis (71 studies) found that invasive ungulates negatively affect biotic ecosystem attributes. Geographically, islands were impacted by invasive ungulates almost twice as much than were mainland areas. Plant growth was the most strongly impacted biotic attribute, followed by animal species richness. Shrubs and graminoids were the most strongly negatively impacted plant life forms. Invasive ungulates decreased leaf litter cover and increased the amount of bare ground. Deer and horses had the strongest negative impact on biotic ecosystem attributes, whereas the direction of responses for cattle and pigs was variable. Large-scale manipulative experiments assessing the ecological impacts of invasive ungulates and better reporting of field data are required to advance knowledge and guide effective management. Our results demonstrate that to prevent or reduce further ecosystem degradation, active management (e.g. culling, exclusion fencing) of invasive ungulate species populations will often be necessary.",
+      "doi": "10.1002/brv.70224",
+      "authors": [
+        "Eilysh Thompson",
+        "David M. Forsyth",
+        "Don A. Driscoll",
+        "Susanna Venn",
+        "William L. Geary",
+        "Luke Daniel Emerson",
+        "Euan G. Ritchie"
+      ],
+      "year": 2026,
+      "journal": "Biological Reviews",
+      "openalex_id": "W7252694059",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252694059",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 31%: matched 5/18 key interest terms (drivers, invasive species, invasive, large, species)",
+      "tags": [
+        "invasive species"
+      ],
+      "summary": "Invasive species are key drivers of ecosystem change and biodiversity decline and extinction. Whereas the global impacts of invasive mammalian predators are relatively well documented, in comparison the impacts of large invasive mammalian herbivores and omnivores are poorly known.",
+      "added": false
+    },
+    {
+      "title": "Upland microhabitat use of Gopher Frogs (Rana [Lithobates] capito) in a fire-maintained longleaf pine forest",
+      "abstract": "Gopher Frogs (Rana [Lithobates] capito) are pond-breeding amphibians native to longleaf pine forests of the southeastern United States. These frogs rely on fire-maintained uplands with open canopy and complex ground cover outside of their breeding season, when they are often found in and around subterranean refugia. Understanding how Gopher Frogs use forest uplands is essential to their conservation but remains obscure. Here, we describe microhabitat use by Gopher Frogs tracked via radiotelemetry on the Conecuh National Forest in Alabama. We compared habitat type, soil type, ground cover, canopy cover, tree basal area, and NDVI values of points occupied by Gopher Frogs (n = 23) to points determined at random (n = 25), within the maximum observed migration distance from their breeding ponds. When compared to random points within the study area, locations occupied by Gopher Frogs were significantly more likely to occur in areas of upland longleaf pine (p = 0.002) with less canopy cover (p = 0.014) and different ground cover composition (less leaf litter: p = 0.007, more non-wiregrass vegetation: p = 0.015). This study adds additional knowledge about Gopher Frogs in forest systems of the southeastern United States, expanding information critical to conservation of this species.",
+      "doi": "10.1088/2515-7620/aecfeb",
+      "authors": [
+        "Krista M. Ruppert",
+        "Scott A. Rush"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Communications",
+      "openalex_id": "W4405370872",
+      "citation_count": 0,
+      "url": "https://openalex.org/W4405370872",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 29%: matched 5/18 key interest terms (united, united states, states, fire, species)",
+      "tags": [
+        "united states",
+        "fire"
+      ],
+      "summary": "Gopher Frogs (Rana [Lithobates] capito) are pond-breeding amphibians native to longleaf pine forests of the southeastern United States. These frogs rely on fire-maintained uplands with open canopy and complex ground cover outside of their breeding season, when they are often found in and around subterranean refugia.",
+      "added": false
+    },
+    {
+      "title": "Two decades of aerosol optical depth evolution from CAMS reanalysis",
+      "abstract": "Aerosol optical depth (AOD) is a key indicator for evaluating global climate change, and its long-term trends provide critical insights into the evolving climatic impact of atmospheric aerosols. In this study, we analyse the long-term (2003–2024) AOD record from the fourth-generation ECMWF Atmospheric Composition Reanalysis (EAC4) to investigate global and regional variability and long-term trends over the past two decades. EAC4 is evaluated against independent AERONET observations from 178 stations selected using strict data-availability criteria. The impact of satellite assimilation is explicitly quantified through comparison with a free-running control simulation (CTRL). EAC4 reproduces observed global AOD variability with high skill (R = 0.84, MAE = 0.07, RMSE = 0.13, RMB = 1.00, MFE = 46.06 %, FGE = 0.78 %, IOA = 0.91; > 1.6 million collocations) and shows strong agreement with AERONET-derived trends at stations exhibiting statistically significant changes (R = 0.89), correctly capturing the trend sign at 98.8 % of sites. Negative trends are generally well represented, while positive trends are more frequently underestimated. Trend analyses across 18 regions of interest reveal significant AOD declines over eastern China, North Africa, Central Europe, and the eastern United States, alongside persistent increases over South Asia and the Middle East. Decadal analyses identify pronounced transitions, including a reversal from increasing to decreasing trends over eastern China and shifts in several dust- and biomass-burning-dominated regions. Sliding-window trend diagnostics further highlight temporal variability and regime changes. By integrating long-term reanalysis data, independent validation, and component-resolved diagnostics, this study provides a consistent assessment of recent global AOD evolution.",
+      "doi": "10.5194/acp-26-18027-2026",
+      "authors": [
+        "Anna Moustaka",
+        "Antonis Gkikas",
+        "Stavros-Andreas Logothetis",
+        "Johannes Flemming",
+        "Samuel Rémy",
+        "Melanie Ades",
+        "Angela Benedetti",
+        "Kleareti Tourpali",
+        "Vassilis Amiridis",
+        "Stelios Kazadzis"
+      ],
+      "year": 2026,
+      "journal": "Atmospheric chemistry and physics",
+      "openalex_id": "W7134045552",
+      "citation_count": 4,
+      "url": "https://openalex.org/W7134045552",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 4/18 key interest terms (united, united states, burning, states)",
+      "tags": [
+        "united states",
+        "burning"
+      ],
+      "summary": "Aerosol optical depth (AOD) is a key indicator for evaluating global climate change, and its long-term trends provide critical insights into the evolving climatic impact of atmospheric aerosols.",
+      "added": false
+    },
+    {
+      "title": "A harmonized species-resolved dataset for estimating carbon storage by woody species under Mediterranean dryland urban forestry conditions",
+      "abstract": "Urban tree planting in water-limited Mediterranean cities is increasingly promoted for climate mitigation, cooling, and resilient green infrastructure, yet species selection often relies on general practice rather than locally grounded evidence linking carbon-storage potential with suitability for the built environment. Existing resources address the two separately: allometric compilations supply equations without planting guidance, species-selection databases describe planting constraints without carbon estimates, and ecosystem-service models assess inventories already established. In dryland cities, where heat and water scarcity limit how much vegetation can be maintained, both must be settled at once. We present a species-level dataset framework that integrates the two in a single standardized table, demonstrated for forty woody taxa relevant to urban and peri-urban planting in Cyprus. For each taxon an allometric equation, size input, root-to-shoot ratio and carbon fraction are combined in one calculation returning biomass, carbon stock and carbon dioxide equivalent storage. Each estimate carries a suitability class assigned by a transparent scoring rule with weighted criteria, thresholds and vetoes, and an evidence class recording whether the equation was fitted to the target species, a related species or a broader group. Uncertainty is propagated across the residual scatter of the equation, the choice of equation, the size input, the root-to-shoot ratio and the carbon fraction. The contribution is the table and the workflow behind it; the numerical estimates are specific to Cyprus and should not be read as reference values.",
+      "doi": "10.1016/j.cacint.2026.100564",
+      "authors": [
+        "Hiva Hashemi Rezvani",
+        "Paris A. Fokaides"
+      ],
+      "year": 2026,
+      "journal": "City and Environment Interactions",
+      "openalex_id": "W7250723471",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250723471",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 20%: matched 2/18 key interest terms (urban, species)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Urban tree planting in water-limited Mediterranean cities is increasingly promoted for climate mitigation, cooling, and resilient green infrastructure, yet species selection often relies on general practice rather than locally grounded evidence linking carbon-storage potential with suitability for the built environment…",
+      "added": false
+    },
+    {
+      "title": "Assessing the impact of anthropogenic activities and the effectiveness of protected zone status on the phytosociological and functional aspects of the Achanakmar-Amarkantak Biosphere Reserve, Madhya Pradesh, India",
+      "abstract": "The ongoing debate on the effectiveness of protected areas in biodiversity conservation suggests that more than 75% of global protected areas have either been ineffective or have not been implemented effectively. In the present article, we first reviewed the current debate on the efficacy and feasibility of protected areas for biodiversity conservation. Secondly, we used a portion of the Achanakmar-Amarkantak Biosphere Reserve to assess the reserve’s effectiveness by analyzing community structure and composition, aboveground biomass, and carbon stocks. The forest vegetation of all three selected sites is stratified (overstorey-ground floor) and dominated by trees, followed by herbs and shrubs. The core site has the highest species diversity (both richness and evenness), followed by the buffer and transition sites. Regarding taxonomic diversity, the highest genus-to-family ratio is observed for herbs in the transition site. The core and buffer sites had the highest tree and shrub diversity. However, the transition site has higher herb diversity than the buffer site. The herb vegetation of the area contained invasive species (e.g. Ageratum and Parthenium ), which spread deep into the forest. Despite Shorea robusta ‘s dominance in the region, its regeneration is low. Many permanent human settlements are present across all three zones of the reserve, along with their cattle populations. This exerts substantial human pressure. The total above-ground biomass and its carbon value are maximal for the buffer site, followed by the transition and core sites. The respective values for the buffer site are nearly double and approximately four times those for the core site. Natural factors (81%) are mainly responsible for biomass removal at the core site, while anthropogenic factors (82%) are responsible at the buffer and transition sites. Tree felling has been primarily responsible for the decline of Shorea robusta . The cattle population adversely affects herbs and small shrubs. Conclusively, the management regime has a positive impact on forest health. However, anthropogenic disturbances may pose a serious threat to the forest’s overall structure and functions.",
+      "doi": "10.1007/s44353-026-00119-6",
+      "authors": [
+        "Shivaji Chaudhry",
+        "Aprana Singh",
+        "Chintamani Tandiya",
+        "Naveen K. Sharma"
+      ],
+      "year": 2026,
+      "journal": "Discover Conservation",
+      "openalex_id": "W7252692147",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252692147",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 3/18 key interest terms (invasive species, invasive, species)",
+      "tags": [
+        "invasive species"
+      ],
+      "summary": "The ongoing debate on the effectiveness of protected areas in biodiversity conservation suggests that more than 75% of global protected areas have either been ineffective or have not been implemented effectively.",
+      "added": false
+    },
+    {
+      "title": "Anthropogenic forcing alters land–atmosphere coupling and the likelihood of compound drought–heatwave extremes",
+      "abstract": "The frequency of compound drought-heatwave events (CDHEs) has increased globally in recent decades, yet the extent to which anthropogenic forcing alters the land-atmosphere feedbacks linking drought and heat remains unclear. Here, rather than only describing anthropogenic changes in CDHE occurrence, we separately analyze changes in individual extremes and changes in soil moisture-temperature couplings, using the fraction of attributable risk and a non-stationary information-flow causality framework. We show that increases in CDHE likelihood cannot be explained by trends in heatwaves and soil moisture droughts alone, indicating a potential role for changes in land-atmosphere coupling. Significant strengthening of soil moisture-temperature feedbacks is detected across large regions, particularly in humid climates, highlighting increased vulnerability of water-abundant ecosystems. Using historical and natural-forcing climate model simulations, we show that beyond the well-documented anthropogenic increases in hot extremes, human forcings have also systematically modified the directional soil moisture–temperature interactions that contribute to hot–dry compounding. Specifically, we find that anthropogenic forcings significantly modulate coupling strength across most global land regions (56% and 60% of IPCC regions for the two coupling directions). Regions with the strongest anthropogenic increases in CDHE likelihood coincide with areas of intensified bidirectional coupling. These findings show that anthropogenic climate change amplifies compound hot–dry extremes not only by increasing the frequency of individual events, but also likely through changes to the land–atmosphere interactions that contribute to their onset, with important implications for understanding and predicting compound climate risks in a warming world.",
+      "doi": "10.21203/rs.3.rs-12035704/v1",
+      "authors": [
+        "Takumi Therville",
+        "Daniel Fiifi Tawia Hagan",
+        "Hossein Tabari"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7252610353",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252610353",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/18 key interest terms (occurrence, large)",
+      "tags": [],
+      "summary": "The frequency of compound drought-heatwave events (CDHEs) has increased globally in recent decades, yet the extent to which anthropogenic forcing alters the land-atmosphere feedbacks linking drought and heat remains unclear.",
+      "added": false
+    },
+    {
+      "title": "Mowing combined with elevated soil water content is conducive to reduce nitrogen reallocation during regrowth of a sedge in a subtropical floodplain wetland",
+      "abstract": "Reallocation of root nitrogen (N) plays a critical role in supporting plant regrowth in floodplain wetlands, where plants are frequently exposed to repeated defoliation due to herbivory. However, how the relative contributions of root N reallocation and soil N uptake to above‐ground regrowth vary with water availability and intensity of grazing remains poorly understood. Here, we quantified the relative contributions of root N reallocation and soil N uptake to above‐ground regrowth in the perennial sedge species Carex thunbergii under various regimes of mowing intensity and soil water content using a greenhouse experiment combined with a 15 N labelling technique. During spring regrowth, C. thunbergii relied predominately on root N reallocation rather than N uptake (78% vs. 22%), particularly under low soil water content in the absence of defoliation. On the contrary, moderate (MM) and heavy mowing (HM) treatments increased N uptake from the soil but reallocated less 15 N above‐ground, revealing a trade‐off between the two N acquisition pathways. The 15 N uptakes reached a maximum in the MM treatment (46%), whereas the contribution of root N reallocation decreased to its minimum (54%). The combined effects of defoliation and elevated soil water content shifted the plant acquisition of N from the uptake of the soil, likely driven by more acquisitive root traits than enhanced N reallocation. However, under the highest soil water content, in combination with heavy mowing, the contribution of root uptake was constrained, indicating that excessive water availability and severe defoliation may limit root N acquisition. Our findings demonstrate that root N reallocation is a key mechanism that supports post‐defoliation regrowth in floodplain wetlands and its contribution is strongly regulated by soil water status and grazing intensity. Read the free Plain Language Summary for this article on the Journal blog.",
+      "doi": "10.1111/1365-2435.70522",
+      "authors": [
+        "Boyuan Pang",
+        "Xinyue Li",
+        "Dafeng Hui",
+        "Chaohe Huangfu"
+      ],
+      "year": 2026,
+      "journal": "Functional Ecology",
+      "openalex_id": "W7252605449",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252605449",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/18 key interest terms (regimes, species)",
+      "tags": [],
+      "summary": "Reallocation of root nitrogen (N) plays a critical role in supporting plant regrowth in floodplain wetlands, where plants are frequently exposed to repeated defoliation due to herbivory.",
+      "added": false
+    },
+    {
+      "title": "The Highest Risks Facing Humanity in the 21st Century: A Systems-Level Empirical Assessment of Interconnected Threats, Polycrisis Exposure, and Clean Economic Convergence Pathways Through 2100",
+      "abstract": "The defining threats of the 21st century are not isolated, single-sector crises; they are tightly coupled systemic risks capable of compounding across borders and generations. Drawing on empirical baselines through 2025–2026 from the World Economic Forum, WMO, World Bank, IMF, UNCTAD, WHO, FAO, SIPRI, IEA, ITU, and UN DESA, this report synthesizes humanity's twelve highest systemic risk categories—including $111 trillion in global public debt, 7.9 million annual air-pollution deaths, $2.90 trillion in military spending across 49 conflict states, and a projected population peak near 10.3 billion in the mid-2080s. It contrasts near-term (2026–2028) and long-term (2026–2036 and 2100) risk horizons, formalizes polycrisis exposure through a four-part hazard-exposure-vulnerability-resilience framework, and articulates six priority research pillars and twelve applied investigation agendas. The analysis shows that most projected harm is modifiable: universal clean cooking (~\\$4 billion/yr), universal electricity (~\\$23 billion/yr), and closing the ~\\$500 billion/yr developing-country borrowing penalty are tractable levers that, combined with Clean Economic Convergence, can decouple human development from systemic hazard.",
+      "doi": "10.5281/zenodo.25309432",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7252563725",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252563725",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (states)",
+      "tags": [],
+      "summary": "The defining threats of the 21st century are not isolated, single-sector crises; they are tightly coupled systemic risks capable of compounding across borders and generations.",
+      "added": false
+    },
+    {
+      "title": "Dynamic evaluation and identification of weaknesses in forest ecological efficiency in Northeast China: a forest conservation policy target-oriented assessment",
+      "abstract": "Introduction With the continued implementation of forest conservation policies, conservation and restoration efforts have increasingly focused on simultaneously maintaining forest resources, improving forest quality, and enhancing ecological functions. However, whether increases in forest area are accompanied by improvements in ecological functions, whether annual relative advantages translate into long-term gains, and which aspects of regional conservation require the greatest improvement remain to be comprehensively assessed. Methods Based on multisource data from 43 counties in Northeast China from 2001 to 2025 and guided by forest conservation and restoration policy objectives, this study uses a slack-based measure (SBM) model incorporating undesirable outputs, the Global Malmquist–Luenberger (GML) index, and its decomposition to assess forest ecological efficiency and its dynamic changes. Relative slack measures are used to identify county-level areas for improvement, and a two-way fixed-effects model is employed to examine the associations of climate and fire disturbance with ecological efficiency changes. Results The results show that: (1) the spatial distributions of forest resource extent and advantages in ecological function per unit area do not fully overlap, and annual changes in forest area do not exhibit consistent positive associations with changes in mean net primary productivity (NPP) and mean leaf area index (LAI); (2) the average SBM score for the study area over the full period is 0.8484, while the cumulative GML index shows a net decline of approximately 4.77% relative to 2002, mainly reflected in the technical change (TC) component. Some counties remain efficient in every year but still experience a long-term decline in ecological efficiency; (3) the average relative slack in forest loss is 42.6%, making it the dimension with the largest relative gap in most counties. Together with varying degrees of insufficient NPP and LAI outputs, it forms distinct patterns of areas for improvement across counties; and (4) fire disturbance is negatively associated with the GML index in the current period and positively associated with it at a one-period lag, while annual changes in growing-season precipitation exhibit a significant negative linear association with the GML index. Discussion These findings provide a basis for identifying county-level forest conservation and restoration priorities and monitoring long-term ecological performance.",
+      "doi": "10.3389/ffgc.2026.2036305",
+      "authors": [
+        "Muren",
+        "Jiayi Liu",
+        "Jiaying Song",
+        "Kai Wang",
+        "Li Cao"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Forests and Global Change",
+      "openalex_id": "W7252742711",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252742711",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Introduction With the continued implementation of forest conservation policies, conservation and restoration efforts have increasingly focused on simultaneously maintaining forest resources, improving forest quality, and enhancing ecological functions.",
+      "added": false
+    },
+    {
+      "title": "Towards better black carbon emission estimates in Europe: assimilating observations with a Bayesian inversion framework",
+      "abstract": "There are large discrepancies between different black carbon (BC) bottom-up emission estimates. This affects our understanding of how BC affects population health and climate. Previous studies have presented top-down estimates in various domains but estimates in Europe for more than a few months are lacking. With the Lund University Modular Inversion Algorithm (LUMIA) and the FLEXible PARTicle dispersion model (FLEXPART), we calculate top-down estimates of anthropogenic BC emissions by assimilating surface observations from 24 background sites in Europe (15° W–35° E, 33–73° N) during 2021. To facilitate this, LUMIA is updated to constrain the top-down emissions to be positive. The results suggests that the bottom-up BC inventory on average underestimates emissions in the domain, given our assumptions regarding transport, background concentrations and mass absorption cross-section (MAC). Annually, the resulting top-down emissions are 394 ± 16 Gg of BC, 13 % higher than the bottom-up estimate of 349 ± 30 Gg used as a prior. The largest increases in emissions occur in Eastern parts of Europe during spring and summer, while emissions in Poland and Italy are reduced during winter and autumn. The posterior emissions are most sensitive to changes in MAC followed by changes in the observational network on the domain periphery. Validation against observations of elemental carbon at non-assimilated stations shows that the modelled BC concentrations from the posterior emissions generally fit independent observations better than the prior emissions.",
+      "doi": "10.5194/acp-26-18101-2026",
+      "authors": [
+        "August Thomasson",
+        "Pontus Roldin",
+        "Nick A. J. Schutgens",
+        "Babitha George",
+        "Hugo Denier van der Gon",
+        "Guillaume Monteil",
+        "Marko Scholze"
+      ],
+      "year": 2026,
+      "journal": "Atmospheric chemistry and physics",
+      "openalex_id": "W4412765171",
+      "citation_count": 1,
+      "url": "https://openalex.org/W4412765171",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "There are large discrepancies between different black carbon (BC) bottom-up emission estimates. This affects our understanding of how BC affects population health and climate. Previous studies have presented top-down estimates in various domains but estimates in Europe for more than a few months are lacking.",
+      "added": false
+    },
+    {
+      "title": "When do the benefits of hybridization outweigh the costs under conditions of global change?",
+      "abstract": "Global change is predicted to facilitate hybridization but whether the hybrid populations persist and shape biodiversity remains unknown. At the grey zone, before speciation is completed, hybridization is likely leading to simultaneous costs in the form of incompatibilities and benefits via increased genetic variation and novel adaptive allele combinations. Whether these benefits outweigh the costs depends on the environment, as hybrid fitness, and potential incompatibilities, can be context dependent. However, hybrid fitness is rarely investigated in environmental conditions that simulate global change. Further knowledge gaps exist in understanding whether adaptive plasticity of hybrids and novel behaviors they may display can facilitate or hinder their persistence under conditions of global change. Previous work has discussed the impact of global change on the erosion of species barriers and persistence of parental lineages, but here we draw attention to the hybrid populations themselves and selective pressures acting on them. We predict that benefits of increased genetic variation and novel adaptive allele combinations may outweigh the costs in scenarios where hybrid incompatibilities can be purged and the environment is sufficiently different from the parental environments. This could give hybrid populations an advantage due to their increased genetic diversity and plasticity to outcompete the parental species or establish in environments where the parental species cannot. Persistence of hybrid lineages over ecological and evolutionary time scales may help to preserve parental genetic diversity, especially in scenarios where parental species would go extinct.",
+      "doi": "10.1093/evolinnean/kzag035",
+      "authors": [
+        "Patrick Krapf",
+        "Thomas Blankers",
+        "Jonna Kulmuni"
+      ],
+      "year": 2026,
+      "journal": "Evolutionary Journal of the Linnean Society",
+      "openalex_id": "W7163063944",
+      "citation_count": 2,
+      "url": "https://openalex.org/W7163063944",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (species)",
+      "tags": [],
+      "summary": "Global change is predicted to facilitate hybridization but whether the hybrid populations persist and shape biodiversity remains unknown. At the grey zone, before speciation is completed, hybridization is likely leading to simultaneous costs in the form of incompatibilities and benefits via increased genetic variation…",
+      "added": false
+    },
+    {
+      "title": "Natural history, phenotypic variation, and distributions of newly documented freshwater mussels in Mediterranean California.",
+      "abstract": "Freshwater mussels in Mediterranean California face anthropogenic and natural stressors that distinguish them ecologically and geographically from populations elsewhere. We document the natural history and distribution of disjunct populations of the Western Ridged Mussel (Gonidea angulata; hereafter, Gonidea) and the California Floater (Anodonta californiensis/nuttalliana; hereafter, Anodonta) in Monterey County, California. We describe their phenotypes, potential host fishes, habitat associations, reproductive phenologies, and revise the historical distribution of Gonidea using historical literature and museum specimens. Gonidea was limited to a single stream, while Anodonta was more broadly distributed. Both species were strongly associated with native fish assemblages; reaches with perennial water and suitable substrates but few or no mussels were typically dominated by non-native fishes. Both exhibited laterally compressed shells with little sculpturing, an ecophenotype likely adapted for burrowing during seasonal drying and flashy winter floods. Potentially unique traits of Gonidea included uniramous exhalent aperture papillae, light orange conglutinates, and predominantly orange feet. Anodonta soft tissues resembled previous descriptions, however gravid females often had bright orange marsupia. Our review of Gonidea literature and museum specimens expanded the historical distribution to include 11 previously unreported level 8 sub-basin HydroBASINS (excluding our study area) and identified 3 new watersheds with uncertain records. The distinctive phenotypes and isolated distribution of this newly discovered Gonidea population highlight the need for further taxonomic investigation and emphasize its conservation value as what may be the last remaining population in the southern half of California.",
+      "doi": "10.32942/x26d91",
+      "authors": [
+        "Andrew J. Lawrence",
+        "Rebecca Bradley",
+        "Sarah J. Kupferberg",
+        "Jayne E. Hancock"
+      ],
+      "year": 2026,
+      "journal": "EcoEvoRxiv",
+      "openalex_id": "W7252690388",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252690388",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (species)",
+      "tags": [],
+      "summary": "Freshwater mussels in Mediterranean California face anthropogenic and natural stressors that distinguish them ecologically and geographically from populations elsewhere.",
+      "added": false
+    },
+    {
+      "title": "Collective Forest Management and Land Consolidation Approaches to Overcome Land Fragmentation in Europe",
+      "abstract": "Fragmented private forest ownership constrains sustainable forest management in Europe by increasing management costs, limiting economies of scale, contributing to land abandonment, and hindering coordinated landscape-scale interventions. This study reviews collective forest management and land consolidation approaches used to address these challenges in European contexts. A structured narrative review of 110 Scopus-indexed publications (2000–2025), combined with qualitative content analysis and a complementary analysis of European policy documents, mainly from Portugal and Spain, was conducted. Land consolidation was the most frequently represented topic (68 of 110 publications, 61.8%), followed by land ownership fragmentation (22, 20.0%), landowner perspectives (12, 10.9%), and collective management (8, 7.3%). Collective forest management and land consolidation address complementary dimensions of fragmentation: collective arrangements enable landowners to coordinate planning, management operations, technical support, and marketing while retaining individual ownership rights, whereas land consolidation reorganizes dispersed parcels, ownership boundaries, or management units to improve spatial coherence and management feasibility. The study proposes a conceptual framework linking fragmentation conditions, management challenges, policy responses, and enabling factors, and distinguishes three levels of collective management (individually coordinated, operationally coordinated, and fully integrated). The framework highlights the need for context-specific combinations of collective management and land restructuring instruments, supported by participatory governance and long-term policy commitment. The findings are particularly relevant for Southern European contexts, where private forest ownership and fragmentation are prevalent.",
+      "doi": "10.3390/f17121520",
+      "authors": [
+        "Jorge Cunha",
+        "Elena Górriz‐Mifsud",
+        "Alexandra S. Marques",
+        "Ana Marta‐Costa",
+        "José Guilherme Borges"
+      ],
+      "year": 2026,
+      "journal": "Forests",
+      "openalex_id": "W7252583562",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252583562",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Fragmented private forest ownership constrains sustainable forest management in Europe by increasing management costs, limiting economies of scale, contributing to land abandonment, and hindering coordinated landscape-scale interventions.",
+      "added": false
+    },
+    {
+      "title": "“A benign Lernaean Hydra”: tourism, the press, and the nation on display in Greece, 1945–1990",
+      "abstract": "Between 1945 and 1990, tourism gave the Greek press a durable public language for questions far larger than holidays: the capacity of the state, the uses of national territory, the distribution of economic benefit, and Greece’s place within a Western consumer order. Drawing on corpus-assisted discourse analysis of some 2,400 items from four Athenian titles, set against 1,424 American, British, and French articles, and treating newspapers as arenas of negotiation rather than mirrors of opinion, this article tracks that language across five conjunctures: reconstruction, the tourist take-off, the colonels’ dictatorship, the Metapolitefsi, and the PASOK decade. It makes three arguments. First, the critique of tourism was as old as the boom; anxieties about what visitors might alter arrived with the take-off of the late 1950s and formed a repertoire that each conjuncture revived. Philoxenia, the marketed national virtue of hospitality, was shadowed from the outset by fears of alloiosis—alteration, adulteration, denaturing—and, by the 1980s, of xenomania, the compulsive imitation of foreignness. Second, American, British, and French reporting followed distinct trajectories, layering consumerism, geopolitics, conservation, and philhellenism. Third, domestic and foreign discourses were joined by an asymmetric feedback loop; Greek journalists watched the foreign press watching Greece, while the foreign press rarely listened back—an imbalance of power over who defines a destination. Together, the presses reveal tourism as a continuing social argument over the character of contemporary Greece.",
+      "doi": "10.1093/jsh/shag067",
+      "authors": [
+        "E. Karamouzi",
+        "J. Ellison"
+      ],
+      "year": 2026,
+      "journal": "Journal of Social History",
+      "openalex_id": "W7237384160",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7237384160",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Between 1945 and 1990, tourism gave the Greek press a durable public language for questions far larger than holidays: the capacity of the state, the uses of national territory, the distribution of economic benefit, and Greece’s place within a Western consumer order.",
+      "added": false
+    },
+    {
+      "title": "A comprehensive TLS-based framework for cave ice monitoring under adverse surface conditions: application at Scărișoara Ice Cave, Romania",
+      "abstract": "Rapid degradation of cryospheric components requires reliable quantification of volumetric change, yet such monitoring in ice caves, a particularly complex morphological and climatic environment, remains methodologically challenging due to irregular geometry, limited accessibility, and increasingly dynamic ice-surface conditions. This study presents a comprehensive terrestrial laser scanning (TLS) data-processing framework including noise assessment, surface reconstruction, 3D volumetric change computation and error propagation as a transferable methodology for reliable monitoring of cave ice change even under adverse acquisition conditions, degrading measurement quality. The framework is demonstrated at Scărișoara Ice Cave (Romania) using three annual campaigns acquired with pulse-based and phase-shift scanners under conditions ranging from optimal dry and frozen surfaces to widespread meltwater presence. Scanner-specific noise assessment on different ice-surface types reveals pronounced range, intensity and incidence angle dependent errors, demanding an efficient filtering strategy that reduces point cloud dispersion. A hybrid Poisson–MeshFix reconstruction effectively fills meltwater-induced data gaps, reducing modelling error up to five times and preventing volume biases of up to ∼ 25 %. Multiresolution modelling tests show that 5 cm resolution provides an optimal balance between volumetric precision and computational efficiency with errors under 1 % compared to finer resolution models. Comparison of conventionally applied 2.5D change detection and 3D approach shows ∼ 20 % volumetric discrepancy, confirming that full 3D analysis is essential in such settings. The results reveal a cumulative ice volume change of −1521 ± 65 m 3 over the monitored period (−1.3 % of total volume), with heterogeneous spatial patterns controlled by cave morphology and drip-water distribution. Beyond Scărișoara, the framework is applicable wherever wet, semi-transparent or morphologically complex ice surfaces challenge standard TLS processing.",
+      "doi": "10.5194/tc-20-7557-2026",
+      "authors": [
+        "Jozef Šupinský",
+        "Aurel Perşoiu",
+        "Michaela Nováková",
+        "Michal Gallay",
+        "Ján Kaňuk"
+      ],
+      "year": 2026,
+      "journal": "The Cryosphere",
+      "openalex_id": "W7169514976",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7169514976",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Rapid degradation of cryospheric components requires reliable quantification of volumetric change, yet such monitoring in ice caves, a particularly complex morphological and climatic environment, remains methodologically challenging due to irregular geometry, limited accessibility, and increasingly dynamic ice-surface…",
+      "added": false
+    },
+    {
+      "title": "Africa’s Agenda 2063 climate policy yields air quality and health benefits beyond the continent",
+      "abstract": "Climate change and air pollution pose major challenges to sustainable development and public health, yet the broader global benefits of African climate policies remain poorly quantified. Here we use the global climate model and exposure-response functions to assess the worldwide health impacts of implementing sustainable development measures under Africa’s Agenda 2063 climate policies. Our simulations show widespread improvements in surface ozone and, to a lesser extent, fine particulate matter concentrations, although fine particulate matter responses are spatially heterogeneous. Reduced exposure is estimated to prevent 40,600 (95% uncertainty interval: 28,400-51,100) premature deaths outside Africa by the 2030 s and 91,800 (95% uncertainty interval: 61,700-115,200) by the 2060 s, with the largest benefits occurring in China and Europe. Ozone reductions account for 79.5% of avoided deaths by the 2060 s, highlighting the importance of intercontinental pollutant transport. These findings demonstrate that successful implementation of Africa’s sustainable development agenda would generate substantial health benefits both within and beyond Africa, underscoring the need for international collaboration in climate and air-quality policy.",
+      "doi": "10.1038/s43247-026-04306-0",
+      "authors": [
+        "Lin Li",
+        "Yuqiang Zhang",
+        "Zhuyi Wang",
+        "Zhaoqi Gao",
+        "Drew T. Shindell"
+      ],
+      "year": 2026,
+      "journal": "Communications Earth & Environment",
+      "openalex_id": "W7252626317",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252626317",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate change and air pollution pose major challenges to sustainable development and public health, yet the broader global benefits of African climate policies remain poorly quantified.",
+      "added": false
+    }
+  ]
+}
