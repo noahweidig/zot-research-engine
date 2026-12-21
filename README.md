@@ -113,7 +113,7 @@ All behavior lives in `config.yaml`:
 **`zotero`**
 - `library_type` — `user` or `group` (must match `ZOTERO_LIBRARY_TYPE`).
 - `inbox_collection` — name of the collection new papers go into; created if
-  missing.
+  missing. Set to `""` to add papers to the library root only.
 
 **`sources`** — all optional sources are off by default and require no API key:
 - `enable_semantic_scholar` — fill in missing abstracts via DOI lookup (not a
