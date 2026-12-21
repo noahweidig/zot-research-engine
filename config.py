@@ -58,7 +58,6 @@ class ZoteroConfig:
     """Zotero destination settings from the ``zotero`` block."""
 
     library_type: str
-    inbox_collection: str
 
 
 @dataclass(frozen=True)
@@ -227,7 +226,6 @@ def load_config(config_path: str | Path = DEFAULT_CONFIG_PATH) -> PipelineConfig
         ),
         zotero=ZoteroConfig(
             library_type=str(zotero_raw.get("library_type", "user")),
-            inbox_collection=str(zotero_raw.get("inbox_collection", "AI Inbox")),
         ),
         sources=SourcesConfig(
             enable_semantic_scholar=bool(sources_raw.get("enable_semantic_scholar", False)),

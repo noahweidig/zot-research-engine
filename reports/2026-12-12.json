@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-12",
+  "statistics": {
+    "fetched": 92,
+    "duplicates_removed": 84,
+    "evaluated": 8,
+    "added": 1,
+    "ignored": 7,
+    "average_score": 2.5
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Integrating Earth Observations into a Total Economic Value Framework to Evaluate Fire Treatments in Longleaf Pine Forest",
+      "abstract": "Longleaf pine forests in the southeast US are one of the most biodiverse ecosystems in North America and are adapted to frequent, low intensity fire regimes to maintain ecosystem function. The economic opportunities arising from healthy, fire-managed longleaf pine forests are diverse and include wood products, hunting leases, carbon credits, ecosystem conservation, and watershed services. In partnership with The Nature Conservancy, our objective was to quantify to what extent prescribed burning in southeastern longleaf pine forests supports ecosystem services and benefits landowners in economic terms. We simulated the Total Economic Value (TEV) of longleaf pine forests in central Alabama after burn treatment scenarios in four case study areas by integrating Earth observations (EO) into an established economic framework. The scalable geospatial and economic modeling aspects were integrated into a stakeholder focused decision support system. Simulation results showed that the case study with a prescribed burn treatment had the greatest mean TEV at $1.74 million, followed by no treatment, wildfire with prior prescribed burning, and lastly, wildfire without recorded prescribed burning at a $643,689 loss one year after the fire. The results highlight the potential economic advantages of longleaf pine forest management with prescribed fire, demonstrate how EO can be integrated into an economic framework, and provide an example of how these results may be communicated to landowners using a graphical user interface.",
+      "doi": "10.1088/2515-7620/aecd4b",
+      "authors": [
+        "Kaitlin Walker",
+        "Reetwika Basu",
+        "Timothy J. Mayer",
+        "Francisco Delgado Olivares",
+        "Meryl Kruskopf"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Communications",
+      "openalex_id": "W7250213845",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250213845",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 52%: matched 8/15 key interest terms (fire regimes, prescribed burning, regimes, interface, prescribed)",
+      "tags": [
+        "fire regimes",
+        "prescribed burning",
+        "interface"
+      ],
+      "summary": "Longleaf pine forests in the southeast US are one of the most biodiverse ecosystems in North America and are adapted to frequent, low intensity fire regimes to maintain ecosystem function.",
+      "added": true
+    },
+    {
+      "title": "Evaluating Forest Fire Prevention Policies in Public Administration: A Systematic Literature Review",
+      "abstract": "This study mapped evidence on the evaluation of forest fire prevention policies in public administration, focusing on policy effectiveness, evaluation approaches, enabling conditions, and research gaps. The systematic literature review followed PRISMA, searched OpenAlex, analyzed 30 articles published from 2022 to 2026, and synthesized findings thematically. Three themes dominated: policy outcomes and effectiveness, evaluation methods and indicators, and enabling conditions and collaborative capacity. Publications comprised 8 articles in 2022, 6 in 2023, 5 in 2024, 7 in 2025, and 4 in 2026; the 2026 count reflects publications available by the search date only. Quantitative approaches were most common (11 studies), followed by literature reviews or conceptual studies (9), qualitative studies (5), and mixed-methods studies (3). Findings indicate that prevention outcomes depend on intervention scale, location, and strategy: forest management reduced wildfire emissions or property-loss risk in some scenarios, but prescribed burning could increase total emissions. The evidence also points to potential trade-offs between ecological improvement and social impacts, while interagency coordination, community participation, and local knowledge support policy implementation. Diverse indicators and contexts, alongside limitations in methodological reporting, show that standardized evaluation criteria have yet to emerge. This review’s contribution is to synthesize biophysical outcomes and governance processes as complementary dimensions of policy evaluation. Future evaluations should therefore apply more consistent indicators and assess ecological and social impacts alongside collaborative capacity.",
+      "doi": "10.7777/jiemar.v7i6.768",
+      "authors": [
+        "Johar Mamuri",
+        "Suryoto Suryoto",
+        "Anggara Setya Saputra",
+        "Devit Bagus Indranika",
+        "Emiraldo Win Pazqara",
+        "Anisa Dwy Lestari",
+        "Rahayu Puspita Ningrum"
+      ],
+      "year": 2026,
+      "journal": "Journal  of Industrial  Engineering & Management Research",
+      "openalex_id": "W7250379517",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250379517",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 32%: matched 5/15 key interest terms (prescribed burning, prescribed, wildfire, burning, fire)",
+      "tags": [
+        "prescribed burning",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "This study mapped evidence on the evaluation of forest fire prevention policies in public administration, focusing on policy effectiveness, evaluation approaches, enabling conditions, and research gaps.",
+      "added": false
+    },
+    {
+      "title": "Frozen soils buffer belowground effects of pile burning in boreal forests",
+      "abstract": "Background Prescribed pile burning is widely used to dispose of concentrated woody fuels when dispersal or off-site transport is impractical. Although pile burning reduces fuel loads, prolonged combustion can transfer intense heat into soil and alter belowground carbon (C), nitrogen (N), and nutrient pools. Managers can influence these effects through burn timing, pile placement, and pile volume, but the relative importance of these factors remains poorly understood. These uncertainties may be especially consequential in boreal forests, where seasonal soil freezing and thick, moist soil organic layers (SOLs) can alter heat transfer and provide organic matter that may combust. At six fuel-reduction sites in Denali National Park and Preserve, Alaska, we examined 118 hand-built piles, including 59 instrumented for soil temperature during burning. Four days after ignition, we quantified SOL consumption and belowground C and N balance. At four sites, we also measured soil pH and plant-available nutrients during the first post-burn growing season. Results Burn season and SOL depth were more important than pile volume in determining belowground effects. Heating was confined to pile footprints and declined rapidly with depth. At 15 cm mineral-soil depth, fall burns over thawed soils produced 76% higher maximum temperatures and 82% longer exposure above 25 °C than spring burns over frozen soils. Greater SOL depth buffered sustained, moderate mineral-soil heating, whereas pile volume had limited effects on most responses. The same seasonal contrast extended to element balance: fall burns caused approximately 2.5 times more belowground C loss and nearly twice the N loss of spring burns. Model-predicted belowground C balance differed among piles, from net gain beneath piles with shallow pre-fire SOLs to net loss beneath piles with SOLs deeper than approximately 15 cm, while N was generally lost and losses increased with SOL depth. Despite these losses, burning increased soil pH and the availability of all measured nutrients. Conclusions Pile burning created intense but spatially discrete soil disturbance whose belowground effects depended primarily on soil thermal state at ignition and pre-fire SOL depth. Burn timing and pile placement across SOL gradients therefore provide managers with options for balancing mineral-soil protection, belowground C and N retention, and fuel-reduction objectives.",
+      "doi": "10.1186/s42408-026-00615-z",
+      "authors": [
+        "Matthew Behrens",
+        "Sarah E. Stehn",
+        "Xanthe J. Walker",
+        "Michelle C. Mack"
+      ],
+      "year": 2026,
+      "journal": "Fire Ecology",
+      "openalex_id": "W7250272350",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250272350",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 29%: matched 4/15 key interest terms (ignition, prescribed, burning, fire)",
+      "tags": [
+        "ignition",
+        "prescribed",
+        "burning",
+        "fire"
+      ],
+      "summary": "Background Prescribed pile burning is widely used to dispose of concentrated woody fuels when dispersal or off-site transport is impractical. Although pile burning reduces fuel loads, prolonged combustion can transfer intense heat into soil and alter belowground carbon (C), nitrogen (N), and nutrient pools.",
+      "added": false
+    },
+    {
+      "title": "Constructive Multi-Scale Resonance in Governance Dynamics: Phase-Matched Amplitude Amplification, Force Focusing, and Dialectical Value Reproduction",
+      "abstract": "Public institutions routinely confront large, nonlinear socio-ecological systems whose intrinsic rhythms operate across diurnal, seasonal, multi-year, and decadal horizons. Conventional administrative design frequently relies on brute fiscal expenditure or coercive regulatory commands applied on rigid calendar intervals that drift out of phase with ecological cycles and everyday civic life. Such out-of-phase actuation dissipates public resources into institutional friction, generates avoidable administrative exhaustion, and alternates between brittle over-control and sudden systemic overload. This monograph develops a unified mathematical, empirical, and institutional theory of constructive multi-scale resonance in governance dynamics. The central thesis establishes that modest, phase-matched, low-coercion humanist interventions synchronize constructively with living ecological, civic, and cultural oscillations to amplify coherent collective amplitude, focus finite institutional capacity onto persistent structural bottlenecks, and reproduce durable relational value. Grounded in a three-level ontological, relational, and manifestational discipline ($O, R, M$) governed by an explicit Epistemic Transfer Firewall that bars physicalist reduction of human dignity, the analytical core investigates five dynamical mechanisms. First, phase-matched forcing in nonlinear Duffing–Landau climate oscillators and coupled Kuramoto–Sakaguchi diurnal street networks proves that timing alignment dominates raw expenditure at identical fixed policy budgets: in-phase seasonal climate adaptation achieves a $5.79\\times$ coherent amplitude gain ($1.47$ versus $0.25$) over anti-phase intervention, while in-phase civic-commons docking for multi-cultural street circulation achieves a $5.64\\times$ co-creative value gain ($3.63$ versus $0.64$) over mistimed scheduling. Second, Floquet stability analysis and parametric Mathieu sweeps characterize both primary ($1:1$) harmonic focusing and parametric ($2:1$) institutional elasticity modulation, demonstrating how nonlinear Landau saturation paired with automatic phase-detuning brakes confines resonant gain inside an ecological and civic carrying corridor ($A_{\\max} = 1.45$). Third, stochastic resonance analysis of bistable poverty and institutional-inertia traps establishes an inverted-U response under weak sub-threshold policy forcing ($A_1 = 0.24 < A_c = 0.38$): zero-noise uniformity remains trapped in lock-in, whereas calibrated participatory heterogeneity ($\\sigma^* = 0.62$) reaches peak coherent signal-to-noise ratio ($\\text{SNR} = 0.819$) and $98\\%$ trap-escape probability. Fourth, a Constructive–Destructive Separation Theorem distinguishes three regimes: unbroken linear resonance escalates to destructive blow-up (peak $7.50$), overdamped bureaucratic suppression collapses vitality into stagnation (steady amplitude $0.11$), and Landau-saturated, veto-braked resonance sustains vibrant bounded activity (steady amplitude $1.20$). Fifth, a formal dialectical practical-wisdom model demonstrates how adaptive stewardship transmutes unexpected adverse perturbations into self-sustaining novel relational value modes ($V_{\\text{mix}}$), lifting post-shock durable value to $1.496$ compared with $0.930$ under suppression-only management (a $1.61\\times$ lift over suppression and $+49.6\\%$ above pre-shock baseline). Empirical calibration across zero-imputation public archives and micro-behavioral simulation anchors these dynamical mechanisms across four continents. For seasonal climate resonance, multi-decadal ERA5 reanalysis across $240$ neutral territories partitioned into eight United Nations Statistics Division regions reveals pronounced seasonal phase drift reaching $14.55\\text{ days}$ in Oceania excluding Australia and New Zealand, $5.58\\text{ days}$ in Eastern and South-Eastern Asia, and $4.43\\text{ days}$ in Sub-Saharan Africa, compared with $1.58\\text{ days}$ in Australia and New Zealand, explaining why static-calendar policies progressively detune; probabilistic flood exceedance curves for Freetown, Sierra Leone further expose a $1{,}105.5\\times$ loss surge between $10$-year and $500$-year return periods, delimiting the hard hydrological boundary where seasonal retention must lock in phase before catastrophic nonlinearity overwhelms civic buffers. For diurnal street and tourism circulation, cross-continental hourly pedestrian telemetry totaling $1.64\\text{ million}$ observations across Melbourne ($1{,}628{,}521$ observations, $102$ sensors) and New York City's Brooklyn Bridge ($16{,}057$ observations) confirms a near-universal human twenty-four-hour wave ($r = 0.9190$), while exposing a $+26.1\\%$ NYC weekend amplitude surge and a $-58.4\\%$ real precipitation damping shock ($718.99$ dry to $299.49$ run pedestrians per hour) that necessitates weather-triggered indoor commons re-routing. Paired with Melbourne's $2{,}827$-event civic calendar ($R = 0.48$), Eurostat eighteen-economy time-use surveys ($129\\text{-minute}$ mean care asymmetry, $0.906$ docking overlap), Eurostat seven-jurisdiction tourism waves highlighting supercritical Venice shear ($46.50$ nights per resident, $12.37\\times$ seasonal ratio), and an audit of $7{,}430$ multilateral policy reports showing $0.175\\%$ multi-scale dynamical coverage, these archives directly calibrate a live $240$-agent heterogeneous urban simulation. Under constant resource outlays and strict non-coercion, bounded constructive in-phase resonance elevates emergent micro-agent viability to $0.8557$ versus $0.2996$ under counter-phase surging (a $+185.6\\%$ endogenous lift) and $0.5611$ under phase-neutral scheduling. Because unrestrained synchronization carries grave authoritarian risks, the monograph embeds a five-layer ethical safeguard architecture culminating in an enforceable constitutional right of local communities, craft guilds, and minority groups to step out of phase ($\\text{Rev}^k > 0$), concluding with explicit falsification criteria and fallibilist epistemic humility.",
+      "doi": "10.17613/pj7rg-c7e59",
+      "authors": [
+        "Wanhong HUANG"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7250220952",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250220952",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 4/15 key interest terms (united, urban, large, regimes)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Public institutions routinely confront large, nonlinear socio-ecological systems whose intrinsic rhythms operate across diurnal, seasonal, multi-year, and decadal horizons.",
+      "added": false
+    },
+    {
+      "title": "Legacy landscapes and intra-annual growth plasticity shape resilience of Mediterranean pine forests",
+      "abstract": "Climate change is intensifying drought and heat stress in Mediterranean forests, where water availability strongly constrains tree growth and survival. However, how land-use legacies and disturbance history modulate forest responses to climate extremes remains poorly understood. We examined how radial growth and canopy greenness varied with fire history and the presence of abandoned dry-stone terraces in Pinus halepensis forests in Mallorca, western Mediterranean. We combined total ring width, basal area increment, earlywood and latewood width, latewood proportion, and intra-annual density fluctuations (IADFs) with Landsat-derived summer normalized difference vegetation index (NDVI) to assess climate sensitivity and resilience to drought and fire. Radial growth was positively associated with precipitation and moisture availability and negatively with maximum temperature and vapor pressure deficit. Over time, growth sensitivity to moisture expanded from spring to a broader part of the hydrological year, consistent with water limitation driven by climate change, greater stand competition, or both. Latewood growth and IADFs were particularly sensitive to late-summer and early-fall moisture availability. After accounting for ontogeny, latewood proportion showed a slight long-term decline. During droughts, canopy greenness showed higher resistance and faster recovery than radial growth, indicating a marked decoupling between canopy greenness and radial wood growth. After wildfires, greenness losses in burned plots were larger and longer-lasting than the growth reductions of surviving trees. Terraced stands showed lower latewood growth reductions after the 2000 drought and higher relative resilience of radial growth after the 2013 wildfire, although terrace effects were not consistent across all events. Resilience of Mediterranean pine forests reflects the combined influence of increasing hydroclimatic constraints, plasticity in intra-annual growth allocation, and historical land-use legacies. The rapid recovery of canopy greenness from drought may conceal persistent reductions in radial wood growth, while abandoned dry-stone terraces may buffer forest responses to severe drought and wildfire, although their effects are event dependent.",
+      "doi": "10.22541/authorea.15013781/v1",
+      "authors": [
+        "Alicia Azpeleta Tarancón",
+        "Emília Gutiérrez",
+        "Miquel Tomàs‐Burguera"
+      ],
+      "year": 2026,
+      "journal": "Authorea",
+      "openalex_id": "W7250338559",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250338559",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 3/15 key interest terms (wildfires, wildfire, fire)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Climate change is intensifying drought and heat stress in Mediterranean forests, where water availability strongly constrains tree growth and survival. However, how land-use legacies and disturbance history modulate forest responses to climate extremes remains poorly understood.",
+      "added": false
+    },
+    {
+      "title": "Editorial: Special Issue on Integrating AI and Remote Sensing for Monitoring and Mapping Fire Impacts on Agroforestry and Wildlife Systems",
+      "abstract": "The transition to more resilient agroforestry and wildland systems requires a fundamental change in how forest fires are perceived [1–3], monitored [4–6], and managed [7–12] [...]",
+      "doi": "10.3390/fire9120560",
+      "authors": [
+        "Tommaso Orusa",
+        "Samuele De Petris",
+        "Filippo Sarvia",
+        "Alessandro Farbo",
+        "Annalisa Viani"
+      ],
+      "year": 2026,
+      "journal": "Fire",
+      "openalex_id": "W7250272527",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250272527",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 2/15 key interest terms (wildland, fire)",
+      "tags": [
+        "wildland",
+        "fire"
+      ],
+      "summary": "The transition to more resilient agroforestry and wildland systems requires a fundamental change in how forest fires are perceived [1–3], monitored [4–6], and managed [7–12] [...]",
+      "added": false
+    },
+    {
+      "title": "Seasonal Detections of Muskox (Yutthéjëré; Ovibos moschatus) at the Southern Edge of Their Range",
+      "abstract": "Quantifying seasonal habitat use is essential for understanding shifting range dynamics of wildlife. Canada’s north is changing rapidly due to climate change and other anthropogenic disturbances, altering habitat availability, and the distribution and abundance of species. Whereas most species in the northern hemisphere are moving north with climate change, muskoxen (Yutthéjëré; Ovibos moschatus) on the mainland of the Northwest Territories (NWT) have been increasing in recent years and expanding their range south of the tree line into the boreal forest. My research aims to use camera traps to quantify seasonal muskox detections across a boreal-tundra transitional region on the East Arm of Great Slave Lake (Tu Nedhé), in Thaidene Nëné Indigenous Protected Area, NWT, Canada. I ask whether muskox detections vary spatially and temporally across habitats and investigate if muskox-habitat relationships are shaped by predation pressures, food needs, or for thermoregulation using a generalized linear mixed modelling approach. There were 706 independent detections of muskox in the summer and 61 independent detections in the winter. In the winter, muskox was detected most frequently in areas where tree cover was the majority land cover type, followed by shrub cover, water cover, and groundcover. In the summer, muskoxen were again detected most frequently in areas where tree cover was the majority land cover type, followed by shrub cover, water cover, and groundcover. Models of summer muskox detections in relation to land cover classes, terrain features, and co-occurring wolf and grizzly bears suggested that muskoxen were more likely to be detected in areas with more predators, less rugged terrain, and areas with lower shrub cover and higher tree cover. These results provide insight into the seasonality of muskox habitat use as they reoccupy regions below the tree line and demonstrate the importance of considering predators alongside bottom-up factors (e.g., land cover, terrain) when assessing habitat use of large ungulates, like muskox, in sub-Arctic and boreal systems.",
+      "doi": null,
+      "authors": [
+        "Christine N Dunbar",
+        "Woodworth, Brad K, PhD",
+        "Frances E. C. Stewart"
+      ],
+      "year": 2027,
+      "journal": "Scholars Commons (Wilfrid Laurier University)",
+      "openalex_id": "W7250439787",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250439787",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/15 key interest terms (species, large)",
+      "tags": [],
+      "summary": "Quantifying seasonal habitat use is essential for understanding shifting range dynamics of wildlife. Canada’s north is changing rapidly due to climate change and other anthropogenic disturbances, altering habitat availability, and the distribution and abundance of species.",
+      "added": false
+    },
+    {
+      "title": "Activity patterns of recovering grizzly bear populations in a human-dominated agricultural landscape in southwestern British Columbia",
+      "abstract": "As grizzly bears (Ursus arctos) recolonize historical habitats in southwestern British Columbia, Canada, their movements increasingly overlap with human-dominated landscapes, escalating the risk of human–bear conflict. In the Pemberton Valley, British Columbia, within Lil̓ 'wat Nation territory, retained forests and wetlands function as connectivity corridors for grizzly bear movement in a rural agricultural landscape. Understanding how these bears adjust their activity in interface spaces in response to human presence is critical for coexistence strategies. We used camera traps to monitor grizzly bear activity from May to November 2024 and analyzed detection rates spatially and temporally, and among demographic cohorts. We classified camera sites as ‘rural’ if they were located near buildings or agricultural areas, and as ‘peri-rural’ if they were situated in adjacent wilderness areas separated from human development by distance or landscape barriers. This classification was based on relative distance to anthropogenic features. Detection rates of grizzly bears were significantly higher at rural sites than at peri-rural sites. Family groups and subadults were more likely to be detected in rural areas than in peri-rural areas when compared with adults. Further, we found no evidence of increased nocturnality of grizzly bears at rural sites, providing no support for the hypothesis that bears shift their behavior temporally to avoid human presence. Our findings suggest that the Pemberton Meadows may be attracting grizzly bears via a human shield mechanism. When considered alongside cases of human–bear conflict and human-caused mortality, these patterns are consistent with attractive sinks, emphasizing the need for coexistence measures and habitat connectivity to support recovering populations.",
+      "doi": "10.2192/ursus-d-25-00016r1",
+      "authors": [
+        "Ally A. Truscott",
+        "Lana M. Ciarniello",
+        "Roy V. Rea"
+      ],
+      "year": 2026,
+      "journal": "Ursus",
+      "openalex_id": "W7250222365",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250222365",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/15 key interest terms (interface)",
+      "tags": [
+        "interface"
+      ],
+      "summary": "As grizzly bears (Ursus arctos) recolonize historical habitats in southwestern British Columbia, Canada, their movements increasingly overlap with human-dominated landscapes, escalating the risk of human–bear conflict.",
+      "added": false
+    }
+  ]
+}

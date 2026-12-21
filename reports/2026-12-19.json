@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-19",
+  "statistics": {
+    "fetched": 127,
+    "duplicates_removed": 114,
+    "evaluated": 13,
+    "added": 3,
+    "ignored": 10,
+    "average_score": 2.0
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Southern Great Plains Burning Index Data, 1980–2024",
+      "abstract": "These data support the study “Climate Warming Drives Geographic Expansion of Fire Danger Toward Humid Region.” They cover the Southern Great Plains of the United States in Kansas, Oklahoma and Texas. The study uses the annual 95th percentile of daily Burning Index values (BI95) to track changes in fire danger and assess exposure in the wildland–urban interface (WUI). BI_1980-2024.zip contains 315 NetCDF files, one per year for each of seven scenarios from 1980 through 2024. The variable bi contains daily Burning Index values on the native 1/8° NLDAS grid. Files follow the naming convention BI_<year>_<scenario>.nc. The factual scenario (dom) retains the observed meteorological trends. Five counterfactual scenarios remove the trend in air temperature (dom_detrendT), actual vapor pressure (dom_detrendM), wind speed (dom_detrendW), precipitation (dom_detrendP) or solar radiation (dom_detrendS). The seventh scenario (dom_detrendAll) removes all five trends together. SGP_spatial_inputs.zip contains three shapefiles with their companion files. The boundary folder defines the study area. The fire folder contains 2,448 wildfire ignition points from Monitoring Trends in Burn Severity (MTBS) for 1984–2024. The wui folder contains SILVIS Lab polygons with WUI classifications for 1990, 2000, 2010 and 2020.",
+      "doi": "10.5281/zenodo.25401289",
+      "authors": [
+        "Quan Zhang",
+        "Jia Yang",
+        "Hao Shi",
+        "Xiaohao Jiao",
+        "Chris Zou"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7252946047",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252946047",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 61%: matched 12/21 key interest terms (burning, wildland, interface, wildland urban, urban interface)",
+      "tags": [
+        "burning",
+        "wildland urban",
+        "urban interface"
+      ],
+      "summary": "These data support the study “Climate Warming Drives Geographic Expansion of Fire Danger Toward Humid Region.” They cover the Southern Great Plains of the United States in Kansas, Oklahoma and Texas.",
+      "added": true
+    },
+    {
+      "title": "Global Wildfire Drivers and Predictive Frameworks",
+      "abstract": "The negative impacts of wildfires, such as vegetation loss, carbon emissions, smoke exposure, and the destruction of real estate, entire neighborhoods, and human lives, need to be continuously monitored, quantified, and predicted. Fire-prone weather is intensifying under climate change, while droughts, deforestation, and forest degradation can disrupt natural barriers and enable wildfires even in typically wet ecosystems. Catastrophic wildfire events such as the 2019–20 Australian Black Summer, the 2021 Siberian wildfires, the 2023 Canadian wildfires, and the 2025 California wildfires have been driven by prolonged and/or intensified heatwaves and droughts, and increased fuel availability. Weather conditions, fuel availability, and ignition sources form the critical preconditions for wildfire occurrence. To consistently quantify these weather and fuel conditions, the Fire Weather Index (FWI) system is widely used as a global indicator of fire danger. Large-scale teleconnection climate modes (TCMs), such as the El Niño–Southern Oscillation, shape regional wildfire regimes by altering weather patterns and fuel conditions. Projected changes in these teleconnections under climate change may further complicate wildfire management and adaptation strategies, underscoring the need for more refined wildfire attribution and prediction frameworks. This thesis investigates the influence of weather and fuel precursors, large-scale TCMs, and the applicability of the fire weather index system (FWIS) in predicting global wildfire burned area (BA). The first study of this thesis integrates causal inference with time-lag analysis to systematically characterize the temporal dependencies of various wildfire precursors and quantify their relative dominance in predicting BA across diverse ecosystems. The results demonstrate that weather precursors are more dominant than fuel precursors, accounting for 73.3% of the regions where causal relationships with BA are detected, particularly in tropical rainforests, mid-latitudes, and eastern Siberian boreal forests. In contrast, fuel precursors exert stronger dominance in North American and Eurasian boreal forests and African and Australian savannahs. It is also clarified that weather precursors exhibit shorter time lags due to their high variability and direct influence on flammability, whereas fuel precursors show longer time lags associated with fuel buildup, which is governed by water supply and vegetation growth dynamics over preceding seasons. These findings identify regions where fuel management could effectively reduce wildfire risk and reveal that weather and fuel precursors provide complementary predictability across seasonal to interannual time scales. The second study of the thesis investigates the influence of large-scale TCMs on regional BA variability. A hot spot analysis is employed in line with regression and correlation methods to quantify how TCMs modulate BA through two distinct pathways: the immediate effects of weather and the delayed mediating effects of fuel conditions. Globally, BA shows significant predictability from a single TCM in 25.4% of vegetated regions, with Australia and eastern Siberia emerging as the most prominent hot spot regions among the ten regions identified. The analysis reveals that tropical oceans serve as the primary source of teleconnection-driven BA variability. A clear contrast is found that in dryland hot spots (e.g., Australia, the Horn of Africa, and the northern Middle East), the lagged mediation of fuel conditions on BA variability is the dominant factor, overriding the effects of immediate weather impacts. Conversely, in densely vegetated hot spots (e.g., northeastern South America and Southeast Asia), direct weather mediation of BA is the prevailing control. These results underscore the crucial role of fuel conditions in transmitting the delayed impacts of TCM-induced weather anomalies to BA. The findings emphasize the need to integrate fuel conditions into future teleconnection-based wildfire attribution and prediction frameworks. The third study of the thesis evaluates the global applicability of the FWIS, a widely used wildfire danger indicating system. Using historical BA data and Random Forest models calibrated with the key FWIS sub-indices, their BA predictability is systematically assessed across diverse vegetation types and climate zones over the last two decades. The FWIS demonstrates good performance in boreal forests and many tropical regions. Specifically, the buildup index (BUI) and the initial spread index (ISI) emerge as the dominant drivers in forested and grassland ecosystems, respectively. However, the analysis reveals that pronounced regional differences in fire regimes prevent FWIS alone from fully representing global fire dynamics. By incorporating additional weather variables and key fuel indicators, substantial improvements in BA predictability, particularly in fuel-limited regions, are demonstrated. These findings underscore the critical need for region-specific wildfire prediction frameworks. Such frameworks must integrate FWIS with supplementary weather and fuel metrics to effectively support fire risk assessment under changing climate conditions. Together, the three studies in this thesis provide a comprehensive understanding of the mechanisms governing global wildfire variability across weather, fuel, and large-scale TCMs. The first study demonstrates that weather and fuel precursors operate on different time scales and exert spatially heterogeneous control over BA. The second study shows that TCMs further shape regional wildfire regimes through both immediate weather impacts and delayed fuel-mediated pathways, underscoring the essential role of fuel availability in transmitting climate anomalies to fire activity. The third study evaluates the FWIS and highlights both its strengths and its limitations, showing that integrating FWIS with additional weather and fuel indicators greatly enhances predictive skill, particularly in fuel-limited ecosystems. Overall, this thesis advances wildfire science by combining weather, fuels, and climate teleconnections in wildfire prediction frameworks and highlights the need for region-specific approaches to wildfire risk assessment in a changing climate.",
+      "doi": "10.48565/bonndoc-1058",
+      "authors": [
+        "Yuquan Qu"
+      ],
+      "year": 2026,
+      "journal": "bonndoc (University of Bonn)",
+      "openalex_id": "W7252666006",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252666006",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 58%: matched 10/21 key interest terms (fire regimes, wildfire occurrence, occurrence, drivers, regimes)",
+      "tags": [
+        "fire regimes",
+        "wildfire occurrence"
+      ],
+      "summary": "The negative impacts of wildfires, such as vegetation loss, carbon emissions, smoke exposure, and the destruction of real estate, entire neighborhoods, and human lives, need to be continuously monitored, quantified, and predicted.",
+      "added": true
+    },
+    {
+      "title": "Living with fire: individual and collective responsibility in recovery and mitigation",
+      "abstract": "Background Wildfires in the wildland–urban interface are increasing in frequency and severity, challenging approaches to recovery and mitigation. Resilience is often framed as the capacity to “bounce back,” but this perspective can obscure the social, economic, and institutional conditions shaping who returns, adapts, or transforms in post-fire contexts. This study examines how residents in fire-affected communities perceive and engage with wildfire mitigation across individual and public lands. Methods We conducted semi-structured interviews and focus groups with 161 participants in five wildfire-affected communities in Washington, Oregon, and California. Using resilience trajectories of persistence, adaptation, transformation, and maladaptation, we analyzed how community capacities shape defensible space, prescribed fire, and fuels reduction. Results Participants widely supported wildfire mitigation practices, but faced constraints related to cost, labor, institutional fragmentation, and social dynamics. Persistence in continuing to employ pre-fire land management activities was common when social and economic barriers and low perceived future risk limited sustained action. Adapting mitigation practices to better meet the needs of residents emerged through peer networks, Firewise programs, and growing prescribed fire acceptance. A subset of participants articulated transformative perspectives in land management, suggesting comprehensive changes to land-use planning, insurance systems, and governance structures. Instances of maladaptive practices arose when interventions shifted wildfire risk or reinforced inequities. Conclusions Wildfire recovery unfolds simultaneously along multiple trajectories rather than unilaterally in a community. Effective wildfire mitigation strategies must move beyond individual responsibility to address community-wide structural constraints, support equitable capacity-building, and enable coordinated, cross-scale approaches.",
+      "doi": "10.1186/s42408-026-00614-0",
+      "authors": [
+        "Amanda M. Thiel",
+        "Nancy Hiner",
+        "Andres Schmidt",
+        "Lisa M. Ellsworth",
+        "Jenna H. Tilt"
+      ],
+      "year": 2026,
+      "journal": "Fire Ecology",
+      "openalex_id": "W7252726641",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252726641",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 43%: matched 9/21 key interest terms (wildland, interface, wildland urban, urban interface, wildfires)",
+      "tags": [
+        "wildland urban",
+        "urban interface",
+        "wildfires"
+      ],
+      "summary": "Background Wildfires in the wildland–urban interface are increasing in frequency and severity, challenging approaches to recovery and mitigation. Resilience is often framed as the capacity to “bounce back,” but this perspective can obscure the social, economic, and institutional conditions shaping who returns, adapts,…",
+      "added": true
+    },
+    {
+      "title": "Alayna George’s Honors Portfolio",
+      "abstract": "This portfolio offers a reflection on how I have developed as a student and a future educator throughout my time at Duquesne. It includes artifacts and reflections from international and domestic travel experiences as well as a revision of one of my first assignments from an Honors Essential Question course. My undergraduate career at Duquesne began with my intention of being a high school English teacher in the United States. As I graduate with degrees in Secondary Education and English, my passion for being a teacher has expanded into the realm of international education and exploring alternative approaches to teaching. I attended two volunteer trips to the national parks with the National Collegiate Honors Council through Duquesne’s Honors College, which prompted my desire to continue my education after completing my undergraduate degree. I also received a scholarship to attend a Holocaust study seminar in Poland through the Pittsburgh-based nonprofit organization Classrooms without Borders. Both of these opportunities have motivated me to teach outside of the United States and continue my education in the future, and the exposure I have gotten to unique educational experiences will continue to inform my development as a teacher and a learner.",
+      "doi": null,
+      "authors": [
+        "Alayna A George"
+      ],
+      "year": 2026,
+      "journal": "Duquesne Scholarship Collection (Duquesne University)",
+      "openalex_id": "W7252959933",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252959933",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/21 key interest terms (states, united states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "This portfolio offers a reflection on how I have developed as a student and a future educator throughout my time at Duquesne. It includes artifacts and reflections from international and domestic travel experiences as well as a revision of one of my first assignments from an Honors Essential Question course.",
+      "added": false
+    },
+    {
+      "title": "Individual variability in movement patterns, habitat use, and home ranges of the island-endemic Hawaiian Short-eared Owl",
+      "abstract": "The Pueo (Hawaiian Short-eared Owl; Asio flammeus sandwichensis) is a sub-species of Short-eared Owl endemic to the Hawaiian Archipelago and State listed as Endangered. Using information from > 3150 collected locations from five GPS-VHF tagged Pueo on the island of O‘ahu, we investigated individual diurnal, nocturnal, and crepuscular movement patterns of Pueo, and assessed habitat use and home range sizes. Pueo were followed for an average of 134 ± 66 days from April to December 2021. Our results suggest substantial individual variability in behavior. Some birds remained close to their capture sites while others moved relatively large distances post-breeding and post-fledgling, including a visit to a neighboring island. Pueo used natural habitats more often during the day, likely for roosting, while urban areas were mostly used at night, likely for hunting. The most used land-cover types by Pueo included scrub and kiawe woodlands, grasslands, wetlands, impervious surfaces and agricultural lands, suggesting more diverse use of habitat types for this island-endemic, compared to the broader nominate continental sub-species Asio flammeus flammeus, which is known as a grassland specialist. We present novel observations regarding key natural history traits, which have critical implications for the management and conservation of Pueo across the Hawaiian Islands, and for other island-endemic Short-eared Owl sub-species.",
+      "doi": "10.1038/s41598-026-72220-8",
+      "authors": [
+        "Marie-Sophie García-Heras",
+        "Olivia Wang",
+        "Chad J. Wilhite",
+        "Wade H. Naguwa",
+        "Joel E. Pagel",
+        "Melissa R. Price"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7252689128",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252689128",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 3/21 key interest terms (urban, species, large)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "The Pueo (Hawaiian Short-eared Owl; Asio flammeus sandwichensis) is a sub-species of Short-eared Owl endemic to the Hawaiian Archipelago and State listed as Endangered.",
+      "added": false
+    },
+    {
+      "title": "Speciation of organic aerosol highlights the diversity of sources and oxidation regimes in the New York region",
+      "abstract": "Measured volatile organic compounds and organic aerosol in greater New York City represent a broad range of biogenic and anthropogenic sources. Diverse oxidation schemes affect both the gas and particle phases in the region.",
+      "doi": "10.1039/d6ea00134c",
+      "authors": [
+        "Katelyn Richard",
+        "Emily Barnes Franklin",
+        "Rose K. Rossell",
+        "Michael P. Vermeuel",
+        "Trey A. Maddaleno",
+        "Soojin Lee",
+        "Rachel Greene",
+        "Roisin Commane",
+        "Dylan B. Millet",
+        "Delphine K. Farmer"
+      ],
+      "year": 2027,
+      "journal": "Environmental Science: Atmospheres",
+      "openalex_id": "W7250388005",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250388005",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 1/21 key interest terms (regimes)",
+      "tags": [],
+      "summary": "Measured volatile organic compounds and organic aerosol in greater New York City represent a broad range of biogenic and anthropogenic sources. Diverse oxidation schemes affect both the gas and particle phases in the region.",
+      "added": false
+    },
+    {
+      "title": "Control of Bush Encroachment in Southern African Rangelands: A Review With Emphasis on Namibia",
+      "abstract": "Bush encroachment is reshaping grass-dominated savannas and rangelands across Southern Africa, reducing herbaceous production and altering biodiversity, hydrology, soil processes, and rural livelihoods. Management evidence is dispersed across experiments, long-term monitoring studies, theses, technical guidance, and policy documents. This review synthesizes the effectiveness, limitations, and environmental trade-offs of mechanical, chemical, browsing, and fire-based control, with emphasis on Namibia and explicit comparison with evidence from other dryland regions. A structured literature search using scholarly and gray-literature search engines identified 58 management-relevant documents published between 2001 and July 2026 for the evidence register; additional foundational studies were used for context but were not counted as intervention evidence. Mechanical thinning provides rapid structural change and can support biomass value chains, but international evidence confirms that one-off removal seldom recreates a reference grassland and often requires aftercare. Targeted chemical treatment can improve mortality of resprouting plants, although persistence and nontarget effects require selective application and soil-specific safeguards. Browsing and prescribed fire can suppress regrowth where stocking, fuel, weather, and plant size are suitable, but outcomes are strongly context dependent. Across methods, rainfall, soil texture, soil organic carbon, topography, grazing pressure, and treatment stage influence recovery. Namibia therefore illustrates a wider rangeland-management principle: bush control is most defensible when selective removal is linked to explicit restoration objectives, planned aftercare, standardized monitoring, and adaptive management rather than judged only by hectares cleared or biomass removed.",
+      "doi": "10.1016/j.rama.2026.11.001",
+      "authors": [
+        "Johannes S. Munango",
+        "Vera De Cauwer"
+      ],
+      "year": 2026,
+      "journal": "Rangeland Ecology & Management",
+      "openalex_id": "W7252696732",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252696732",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 2/21 key interest terms (prescribed, fire)",
+      "tags": [
+        "prescribed",
+        "fire"
+      ],
+      "summary": "Bush encroachment is reshaping grass-dominated savannas and rangelands across Southern Africa, reducing herbaceous production and altering biodiversity, hydrology, soil processes, and rural livelihoods.",
+      "added": false
+    },
+    {
+      "title": "International Journal of Biodiversity and Conservation",
+      "abstract": "Regreening projects worldwide are under much pressure to provide quick results, and in such situations, it is tempting to use fast growing exotic species in place of native trees. This article cautions against such a strategy where short-term gains lead to long term costs that far outweigh benefits. While there are some advantages to using exotic species, they also incur costs. Choice of species should not just be based on carbon sequestration, speed of establishment and resilience, but other aspects need to be accounted for such as ecosystem services, biodiversity, fire risk, potential clearance cost and risk to agriculture.",
+      "doi": "10.5897/ijbc",
+      "authors": [],
+      "year": 2026,
+      "journal": "International Journal of Biodiversity and Conservation",
+      "openalex_id": "W4245779182",
+      "citation_count": 285,
+      "url": "https://openalex.org/W4245779182",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 2/21 key interest terms (species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Regreening projects worldwide are under much pressure to provide quick results, and in such situations, it is tempting to use fast growing exotic species in place of native trees. This article cautions against such a strategy where short-term gains lead to long term costs that far outweigh benefits.",
+      "added": false
+    },
+    {
+      "title": "Post-Fire Recovery Pathways: An Overview of Reviews on Management Interventions and Ecological Outcomes",
+      "abstract": "Post-fire restoration encompasses a wide range of management interventions whose ecological effects vary across treatments, response variables, and environmental contexts. This study provides an overview of the review literature on field-based post-fire restoration and management interventions, comparing reported ecological responses and identifying recurring patterns and evidence gaps, particularly relevant to rural areas. A systematic search of the Web of Science Core Collection was conducted using PRISMA 2020 as a reporting framework. Of 66 review records formally screened, 26 reviews published between 2006 and 2025 met the eligibility criteria. Reported ecological responses were synthesised at the review × intervention × ecological outcome-domain level as positive, adverse, or no detectable responses, while supporting sources were analysed separately to characterise overlap and traceability. The evidence base was concentrated in forest ecosystems and in North American and Mediterranean contexts. Mulching/surface-cover treatments and erosion-control structures were predominantly associated with positive responses for soil protection, erosion mitigation, and runoff control. Seeding exhibited more heterogeneous responses across ecological outcome domains, while salvage logging/post-fire harvesting was frequently associated with adverse responses related to soil condition, vegetation regeneration, and biodiversity. Burned-wood retention/deadwood management was predominantly associated with positive review-level responses across multiple ecological outcome domains, although an adverse vegetation-regeneration response was also identified. Managed grazing and other less frequently assessed interventions were represented by comparatively limited review evidence. Overall, intervention performance depended on the ecological response considered, implementation conditions, and restoration objectives, supporting the need to match post-fire interventions to specific ecological constraints and clearly defined recovery goals.",
+      "doi": "10.3390/land15122476",
+      "authors": [
+        "Leonardo Kipper Alves",
+        "Tiago Monteiro‐Henriques",
+        "Felícia Fonseca",
+        "Domingos Manuel Mendes Lopes"
+      ],
+      "year": 2026,
+      "journal": "Land",
+      "openalex_id": "W7252666030",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252666030",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/21 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Post-fire restoration encompasses a wide range of management interventions whose ecological effects vary across treatments, response variables, and environmental contexts.",
+      "added": false
+    },
+    {
+      "title": "Lightning-induced mass poultry mortality: A multidisciplinary forensic investigation of ground potential rise and lessons for agricultural disaster risk reduction",
+      "abstract": "Lightning represents a significant but under-recognised natural hazard in agricultural systems, particularly in regions of high thunderstorm activity. This study presents a multi-disciplinary forensic investigation of an extreme mass mortality event involving 6579 broiler breeder hens at a commercial poultry facility in South Africa. The event was characterised by simultaneous, selective mortality within a confined indoor environment, with hens predominantly affected while roosters remained unharmed, presenting a unique hazard scenario. By integrating lightning climatology, on-site structural assessment, grounding measurements, veterinary observations, and electrical hazard modelling, the study identifies lightning-induced ground potential rise (GPR) and associated step voltages as the most probable mechanism of death. Measured grounding resistances of over 200 Ω and high soil resistivity conditions facilitated extreme transient potential gradients, capable of generating lethal currents across the bodies of exposed poultry over large areas. Spatial correlation between mortality patterns and metallic feeder systems further supports the role of conductive pathways in amplifying electrical exposure. The findings highlight critical vulnerabilities in conventional lightning protection approaches, which often prioritise structural protection while neglecting biological exposure within livestock systems. This study demonstrates that inadequate earthing and lack of equipotential bonding can transform agricultural infrastructure into high-risk environments during lightning events. Given projected increases in lightning activity under climate change scenarios, the results have broader implications for disaster risk reduction, agricultural resilience, and infrastructure design in lightning-prone regions. The study provides actionable engineering recommendations and establishes a framework for integrating lightning risk assessment into livestock facility design and management.",
+      "doi": "10.1016/j.crm.2026.100925",
+      "authors": [
+        "Chandima Gomes",
+        "Ryan Blumenthal",
+        "Ken Nixon",
+        "Hugh G.P. Hunt",
+        "Shahn Bisschop",
+        "Olivia Hoffmann"
+      ],
+      "year": 2026,
+      "journal": "Climate Risk Management",
+      "openalex_id": "W7250331377",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250331377",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (large)",
+      "tags": [],
+      "summary": "Lightning represents a significant but under-recognised natural hazard in agricultural systems, particularly in regions of high thunderstorm activity. This study presents a multi-disciplinary forensic investigation of an extreme mass mortality event involving 6579 broiler breeder hens at a commercial poultry facility i…",
+      "added": false
+    },
+    {
+      "title": "Host‐Associated Structuring and Shifting Mitochondrial Lineage Patterns in Cerambyx spp. Populations Revealed by the First Molecular Survey in Portugal",
+      "abstract": "This study provides the first molecular assessment of Cerambyx species in Portugal and examines how host-tree species structures their ecological and genetic patterns within Mediterranean Quercus woodlands. A total of 143 adults were barcoded based on a 452-bp fragment of the mitochondrial cytochrome c oxidase subunit I gene, revealing two mitochondrial lineages (Cerambyx cerdo and Cerambyx welensii) and revealing 15 previously unreported haplotypes. The results showed both shifting mitochondrial lineage patterns and a strong host-associated structure: C. cerdo occurred predominantly in Quercus ilex, whereas C. welensii was strongly linked to Quercus suber. The odds of detecting C. cerdo were 8.4 times higher in holm oak than in cork oak. Spatial analyses of variance identified three genetic clusters, indicating fine‑scale lineage structuring within the Quercus mosaic. A marked sex ratio bias was detected exclusively in C. cerdo, with females strongly underrepresented. Sexual size dimorphism was pronounced: females were consistently larger than males, and C. welensii individuals were larger overall than C. cerdo. Comparisons with Spanish populations revealed significant differences among sex-species groups, suggesting broad‑scale spatial variation in body size across the Iberian Peninsula. Overall, the results indicate that host-tree identity is a major factor shaping Cerambyx spp. distribution, genetic diversity, and spatial structure at a local scale. By providing the first molecularly confirmed records of C. cerdo and C. welensii in Portugal, this study establishes a baseline for future insect monitoring and provides valuable information to support the conservation and management of Iberian oak ecosystems.",
+      "doi": "10.1111/1749-4877.70253",
+      "authors": [
+        "Miguel Ángel Hurtado-Preciado",
+        "Fernando Rei",
+        "Adriana Ripa",
+        "José Luis Fernández-García"
+      ],
+      "year": 2026,
+      "journal": "Integrative Zoology",
+      "openalex_id": "W7212031471",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7212031471",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/21 key interest terms (species)",
+      "tags": [],
+      "summary": "This study provides the first molecular assessment of Cerambyx species in Portugal and examines how host-tree species structures their ecological and genetic patterns within Mediterranean Quercus woodlands.",
+      "added": false
+    },
+    {
+      "title": "Assessing the Potential Impacts of the February 6, 2023 Earthquakes on Agricultural Production, Land Use, and Local Food Security: A Case Study of Yeşilyurt, Malatya, Türkiye",
+      "abstract": "Earthquakes not only cause infrastructure damage, economic losses, and loss of life, but also threaten agricultural activities and agricultural assets, which constitute one of the fundamental pillars of economic development in many countries. The aim of this review study was to evaluate the potential effects of the February 6, 2023 earthquakes on agricultural production, land use, and local food security in Yeşilyurt district of Malatya Province, Türkiye. In this study, post-earthquake land-use changes, losses in agricultural production, and vulnerabilities in local food supply were examined together with the legal dimensions of converting agricultural lands into zoning areas within the framework of the Soil Protection and Land Use Law No. 5403. One of the major issues that emerged in Yeşilyurt following the February 6, 2023 earthquakes was the allocation of productive agricultural lands for construction purposes, the relationship between earthquake-induced damage and ground characteristics, and the implications of these factors for agricultural activities. The relevant literature indicates that post-earthquake reconstruction processes should be evaluated not only from an engineering perspective but also in terms of soil resource conservation, sustainable agricultural production, and effective landuse planning. The reviewed evidence indicates that intensive construction on agricultural lands is not limited to crop losses alone; it also generates cascading impacts on labor availability, marketing channels, rural livelihoods, and food supply while simultaneously increasing the risk of loss of life and property during earthquakes. Accordingly, land-use decisions were identified as a critical structural factor that can influence and exacerbate disaster risks. Therefore, mitigating the impacts of earthquakes on the agricultural sector requires land to be used according to its capability classes, thereby strengthening agricultural resilience and facilitating more effective risk reduction strategies.",
+      "doi": null,
+      "authors": [
+        "Nesrin Yıldız",
+        "Orhan DENGİZ",
+        "Özgür TEMİZ",
+        "Ünal YILDIZ",
+        "Çağlar ÖZER"
+      ],
+      "year": 2026,
+      "journal": "WORLD WOMEN STUDIES JOURNAL",
+      "openalex_id": "W7252754004",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252754004",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/21 key interest terms",
+      "tags": [],
+      "summary": "Earthquakes not only cause infrastructure damage, economic losses, and loss of life, but also threaten agricultural activities and agricultural assets, which constitute one of the fundamental pillars of economic development in many countries.",
+      "added": false
+    },
+    {
+      "title": "Do not forget the animals: a One Health warning on modern building and manufacturing",
+      "abstract": "The present study offers a perspective on the impact of modern building, manufacturing, and technology mainly on biodiversity, but also on animal health, animal welfare, and sustainability. The importance of interdisciplinary collaboration and continuous impact monitoring is discussed, along with the proposal for a One Health Certification based on the interdependence of human, animal, and environmental health. Such an international certification would be issued to buildings, manufacturing, technologies, and products based on their effective contribution to each health dimension, providing a technological scale for One Health-friendly grading. In conclusion, without thoughtful consideration and responsible implementation, the current approach to sustainability risks creating a paradox in which the pursuit of environmental goals leads to the inadvertent loss of the wildlife humans aim to conserve.",
+      "doi": "10.3389/fanim.2026.1942454",
+      "authors": [
+        "Alexander Welker Biondo",
+        "Fabiano Montiani‐Ferreira",
+        "Louise Bach Kmetiuk",
+        "Wagner Antônio Chiba de Castro",
+        "Vanessa Negrini",
+        "Stefan Timm",
+        "Paulo César Maiorka",
+        "Joerg Hartung"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Animal Science",
+      "openalex_id": "W7252740453",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252740453",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/21 key interest terms",
+      "tags": [],
+      "summary": "The present study offers a perspective on the impact of modern building, manufacturing, and technology mainly on biodiversity, but also on animal health, animal welfare, and sustainability.",
+      "added": false
+    }
+  ]
+}
