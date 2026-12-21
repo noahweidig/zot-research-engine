@@ -53,7 +53,7 @@ def make_config(
         relevance=RelevanceConfig(
             min_score=min_score, interests=interests, geo_terms=geo_terms or []
         ),
-        zotero=ZoteroConfig(library_type="user", inbox_collection="AI Inbox"),
+        zotero=ZoteroConfig(library_type="user"),
         sources=SourcesConfig(
             enable_semantic_scholar=False,
             enable_arxiv=False,
