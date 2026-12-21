@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-21",
+  "statistics": {
+    "fetched": 130,
+    "duplicates_removed": 124,
+    "evaluated": 6,
+    "added": 1,
+    "ignored": 5,
+    "average_score": 2.17
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Catastrophe Risk Finance: Economic Mechanisms for Financing Catastrophic Losses Through Insurance, Reinsurance, Catastrophe Bonds, Sovereign Risk Pools, and Contingent Financing",
+      "abstract": "Catastrophes generate strongly correlated, fat-tailed losses that strike thousands or millions of balance sheets at once. Unlike idiosyncratic risks that obey the law of large numbers, they exhaust domestic savings, bankrupt undercapitalized insurers and push governments into costly post-disaster borrowing or austerity. This monograph defines Catastrophe Risk Finance as the field concerned with mobilizing, allocating, transferring and deploying financial resources to absorb catastrophic losses from natural disasters, climate hazards, pandemics, infrastructure failures and other systemic shocks. Swiss Re Institute sigma data put global natural-catastrophe economic losses at $318 billion in 2024 (57 percent uninsured; later revised to $338 billion) and $220 billion in 2025 (a record 49 percent insured). Catastrophe-bond issuance reached a record $25.9 billion in 2026 (Artemis), OECD countries insured only 32 percent of flood losses over 2000-2024, and CCRIF has paid out more than $483 million across 82 disbursements to 35 members. The 24-page report evaluates five risk-layering instruments: sovereign risk retention, contingent credit such as World Bank Cat DDOs, indemnity and parametric insurance, insurance-linked securities (catastrophe and resilience bonds), and regional sovereign risk pools (CCRIF, ARC, PCRIF, SEADRIF). Its nine sections cover the protection gap, peril dynamics, retention and contingent financing, insurance, reinsurance pricing cycles, ILS, pools and public-private partnerships, fiscal resilience, and instrument design for pandemic, cyber and grid risk, with comparative case studies of Jamaica, the Philippines, Lao PDR and the United States. It rests on 34 external references with no self-citations. Regional protection-gap, disbursement-speed and spread-cycle figures are synthesized conceptual benchmarks.",
+      "doi": "10.5281/zenodo.25426966",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253039798",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253039798",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 44%: matched 4/9 key interest terms (united, united states, large, states)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Catastrophes generate strongly correlated, fat-tailed losses that strike thousands or millions of balance sheets at once. Unlike idiosyncratic risks that obey the law of large numbers, they exhaust domestic savings, bankrupt undercapitalized insurers and push governments into costly post-disaster borrowing or austerity…",
+      "added": true
+    },
+    {
+      "title": "Multi-Indicator Assessment of Post-Fire Forest Recovery Using Satellite Remote Sensing: The 2017 Pedrógão Grande Fire, Portugal",
+      "abstract": "Restoration planning requires knowing how long forests take to recover after severe wildfires and which aspects of recovery open satellite data can capture. This study assesses ten years of recovery after the wildfire that started in Pedrógão Grande, central Portugal, on 17 June 2017. Burn severity was mapped with the Sentinel-2 differenced Normalized Burn Ratio (dNBR), and recovery was tracked annually from 2016 to 2026 in Google Earth Engine against unburned forest and shrubland to filter out dry and wet years. The fire burned 68% of the study area, and 72% of the burned land was of moderate-high or high severity. Against the control, the Normalized Difference Vegetation Index (NDVI) recovered within four to seven years, more slowly at higher severity, whereas the Normalized Burn Ratio (NBR) recovered within six years in all classes. GEDI lidar told a different story: two to six years after the fire, the most severely burned forest was 4.3 m lower than unburned forest, with almost twice the proportion of vegetation between 2 and 5 m. The main contribution is a recovery matrix that links vigour, composition, structure and risk to open indicators and states their limitations. The method is repeatable annually at negligible cost.",
+      "doi": "10.20944/preprints202612.2008.v1",
+      "authors": [
+        "João Antunes Rodrigues",
+        "Francisco Silva Pinto",
+        "João C. Gonçalves Reis",
+        "Achraf Chakri",
+        "Sergiy Lyubchyk",
+        "Svitlana Lyubchyk"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7252993913",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252993913",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 56%: matched 4/9 key interest terms (wildfire, fire, wildfires, states); capped: no US geography terms",
+      "tags": [
+        "wildfire",
+        "fire",
+        "wildfires"
+      ],
+      "summary": "Restoration planning requires knowing how long forests take to recover after severe wildfires and which aspects of recovery open satellite data can capture. This study assesses ten years of recovery after the wildfire that started in Pedrógão Grande, central Portugal, on 17 June 2017.",
+      "added": false
+    },
+    {
+      "title": "Alternative oil-tree species for biofuel feedstock and reforestation of rangelands in sub-tropical South America: what are the options?",
+      "abstract": "AbstractHistorically and currently, the main driving force promoting alternative oil crops is undeniably the increasing global demand for vegetable oil for numerous human needs, including energy sources. This is complemented by the support from government energy and bioeconomy policies promoting independence from fossil fuels. In this context, recent technological advances are also now significantly supporting alternative oil crops: new bioenergy technologies such as HVO (Hydrotreated Vegetable Oil) and SAF (Sustainable Aviation Fuel) expanded potential feedstocks beyond those viable with older processes. Globally, South America is the largest producer of vegetable oil from annual crops. However, subtropical South America is also ideally positioned to exploit oilseed tree species for biofuel production, including integration into silvopasture systems on existing rangelands and degraded lands. Using trees or perennial crops to produce oil has the potential to offer significant advantages: incorporation into reforestation projects and recovery of degraded lands, oil production without displacing food crops when established on rangelands, as well as improved biodiversity, diversification through byproduct valorization, reduction of agro-inputs, soil improvement and most importantly carbon sequestration. Here, we identify 22 taxa with potential as alternative oil crops, and outline the oil production potential, origin and history of introduction to South America, positive and negative agronomic traits and characteristics, relevant botanic and agronomic species information, and what is still needed to advance their domestication and agronomic development. This review provides an overview of key candidate species to inform future agronomic initiatives for perennial oil crops, in particular in the South American subtropics.",
+      "doi": "10.5281/zenodo.25402295",
+      "authors": [
+        "Francisco Agustin Vergara",
+        "Ricardo Vargas‐Carpintero",
+        "Diego Wassner",
+        "Suelen Alves Vianna",
+        "Annaliese S. Mason"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253008564",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253008564",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 1/9 key interest terms (species)",
+      "tags": [],
+      "summary": "AbstractHistorically and currently, the main driving force promoting alternative oil crops is undeniably the increasing global demand for vegetable oil for numerous human needs, including energy sources.",
+      "added": false
+    },
+    {
+      "title": "TropiRAD: a database of tropical and subtropical root characteristics across disturbance contexts",
+      "abstract": "Tropical ecosystems face natural disturbances varying in intensity and duration. Roots mediate plant and ecosystem responses through water and nutrient acquisition, carbon allocation and soil carbon inputs, yet how tropical root traits change after disturbance is poorly resolved, and the evidence is scattered across studies differing in methodology and scope. We developed Tropical Roots And Disturbance (TropiRAD), a database of tropical and subtropical root traits measured in the context of droughts, warming, flooding, fires, hurricanes and gap formation. Following Preferred Reporting Items for Systematic Reviews and Meta-Analyses standards, we searched five databases using a pre-registered protocol. From 5604 studies, 214 were selected after title, abstract and full-text screening. Data were extracted from text, tables and figures using the Fine-Root Ecology Database column structure. We also coded disturbance type, cause, intensity and recovery duration, plus plant, soil and climate data. Records span 23 countries and 165 root variables in eight categories, building on TropiRoot 1.0. Coverage is heterogeneous, from 89 source studies for drought to 11 for hurricanes; it spans seedlings to mature plants and pots to intact forest; and disturbance characterization is incomplete for some descriptors. TropiRAD can support synthesis of tropical root responses to disturbance and improve representation of belowground processes in vegetation models.",
+      "doi": "10.1111/nph.71854",
+      "authors": [
+        "Amanda L. Cordeiro",
+        "Daniela Francis Cusack",
+        "Katrina Liberman",
+        "Emily Reed",
+        "Michael McCormack",
+        "Teodora Nikitin",
+        "Christine M. Lucas",
+        "Amandine Germon",
+        "Elizabeth A. Agee",
+        "Daniela Yaffar",
+        "Kelly M. Andersen",
+        "Jennifer Sarah Powers"
+      ],
+      "year": 2026,
+      "journal": "New Phytologist",
+      "openalex_id": "W7253138880",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253138880",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 1/9 key interest terms (ecology)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Tropical ecosystems face natural disturbances varying in intensity and duration. Roots mediate plant and ecosystem responses through water and nutrient acquisition, carbon allocation and soil carbon inputs, yet how tropical root traits change after disturbance is poorly resolved, and the evidence is scattered across st…",
+      "added": false
+    },
+    {
+      "title": "Influence of climate and competition on activity patterns of an endangered shrew in California",
+      "abstract": "Activity patterns of animals are a function of numerous factors. We assessed the influence of select climatic variables and interspecific competition from two species of mice on the activity patterns of endangered Buena Vista Lake shrews (Sorex ornatus relictus; BVLS), a species endemic to the San Joaquin Valley of California. We analyzed data from 51 camera stations established at four study sites during 2016–2020. Activity patterns were based on 623 visits to the stations by BVLS. We found that BVLS activity was inversely related to ambient temperature. Relative humidity, daily precipitation and dew point temperature did not appear to affect activity. BVLS were active both nocturnally and diurnally. BVLS did not reduce activity at night when two potential competitors, North American deer mice (Peromyscus maniculatus) and western harvest mice (Reithrodontomys megalotis), were most active. One or both species of mouse were detected at every station where BVLS were detected, although BVLS were never observed at a camera station when either of the mice were present. BVLS may simply avoid the mice at specific locations, but the mice do not affect site occupancy by BVLS. Thus, certain climatic conditions apparently do affect BVLS activity but competition from deer mice and western harvest mice does not. Conducting surveys during cooler times of the year, such as winter and early spring, may increase detection probabilities for BVLS.",
+      "doi": "10.51492/cfwj.112.18",
+      "authors": [
+        "Monique Nuñez",
+        "Lucas K. Hall",
+        "Brian L. Cypher",
+        "Erin N. Tennant"
+      ],
+      "year": 2026,
+      "journal": "California Fish and Wildlife Journal",
+      "openalex_id": "W7253010947",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253010947",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 1/9 key interest terms (species)",
+      "tags": [],
+      "summary": "Activity patterns of animals are a function of numerous factors. We assessed the influence of select climatic variables and interspecific competition from two species of mice on the activity patterns of endangered Buena Vista Lake shrews (Sorex ornatus relictus; BVLS), a species endemic to the San Joaquin Valley of Cal…",
+      "added": false
+    },
+    {
+      "title": "Trade-offs in land use and the forest sector: evidence from a dynamically constrained survey in New England",
+      "abstract": "Demand for land and forest ecosystem services is rising in many regions worldwide, making their management increasingly complex. The allocation of finite resources inevitably leads to trade-offs between ecosystem services and between stakeholders. Addressing these complexities requires a holistic socio-ecological perspective. This exploratory study applies a dynamically constrained survey tool in which respondents make decisions on land use, harvesting intensity, and imports that underpin ecosystem service provision. Their choices form a coherent future configuration for land use and the forest-sector for the New England region in the U.S. The survey was completed by 64 forest-sector professionals in the region. They were classified into ecological, middle and socioeconomic groups using a value orientation index derived from a forced-ranking question. Kruskal-Wallis tests were used to assess whether respondents' preferred changes from current land-use and forest-sector conditions differed among respondent groups. Most respondents increased protected forest area, although considerably less so in the socioeconomic group (3 vs. 11–12 percentage points). The ecological group kept timber harvesting, lumber production and imports close to current levels, whereas the other groups increased harvesting (by 11–15%) and production and reduced imports. For total market volumes, these differences narrowed and were no longer significant, indicating that groups achieved similar market outcomes through different combinations of production and imports. The extent of protection, harvesting intensity and the role of imports thus emerged as trade-offs between stakeholders. The results illustrate how constrained surveys can reveal compensatory decisions and support participatory planning in regions with competing demands on forests.",
+      "doi": "10.1016/j.forpol.2026.103997",
+      "authors": [
+        "Atte Koskivaara",
+        "Peggi L. Clouston"
+      ],
+      "year": 2026,
+      "journal": "Forest Policy and Economics",
+      "openalex_id": "W7223236412",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7223236412",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "Demand for land and forest ecosystem services is rising in many regions worldwide, making their management increasingly complex. The allocation of finite resources inevitably leads to trade-offs between ecosystem services and between stakeholders.",
+      "added": false
+    }
+  ]
+}
