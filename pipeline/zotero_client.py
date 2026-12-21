@@ -47,6 +47,8 @@ class ZoteroClient:
         """
         if self._inbox_key:
             return self._inbox_key
+        if not self._inbox_name:
+            return None
         try:
             for coll in self._zot.collections():
                 if coll["data"]["name"] == self._inbox_name:
