@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-22",
+  "statistics": {
+    "fetched": 122,
+    "duplicates_removed": 110,
+    "evaluated": 12,
+    "added": 2,
+    "ignored": 10,
+    "average_score": 2.25
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Urban morphology and CO2 emission associations across contrasting urban contexts in China and the United States",
+      "abstract": "Whether urban morphology genuinely drives carbon emissions, or merely correlates with the demographic and economic forces it co-evolves with, remains unresolved, as does whether any morphological carbon effect can be reversed once built into the urban fabric. Using a 20-year (2000-2019) annual panel of 371 Chinese (CHN) and 49 United States (USA) urban administrative units, we compare fossil-fuel CO2 emissions with annual Local Climate Zone (LCZ) morphological ratios and combine two-way fixed-effects regression, directional LCZ-transition analysis, and a fixed-effects Kaya decomposition to isolate the morphological emission elasticity (MEE), defined as the vector of LCZ-share coefficients that describe conditional associations with log-transformed emissions relative to a reference category. Estimated built-morphology contributions are negative in both countries, but the ratios of absolute cumulative built-to-natural contributions differ approximately 37-fold (CHN, 2.4; USA, 88.7). In CHN, the estimated built-morphology contribution becomes less negative, from -4.36 tons C/km2/yr (2001-2012) to -0.649 after a 2013 structural break, as transition pathways shift from natural-to-built conversion to built-to-built change. In the USA, estimated built-morphology contributions remain stable across sub-periods (-1.05 tons C/km2/yr), and the affluence elasticity shifts from near-zero to significantly negative (-0.149) after adjusting for LCZ composition, indicating a morphology-conditioned GDP-emissions association. These findings identify urban form as a measurable, decomposable, and only partially reversible driver of urban carbon trajectories and show that its mitigation returns are regime-contingent, rather than the implicit universalism of compact-city and greening-for-carbon, which will yield substantially unequal returns across urbanization regimes.",
+      "doi": "10.1093/pnasnexus/pgag441",
+      "authors": [
+        "Chengwei Li",
+        "Bo Zhang",
+        "Richard B. Peiser",
+        "Ying Li",
+        "Qian Liu",
+        "Jiayifei Li",
+        "Xiaolei Geng",
+        "Li Tian",
+        "ChengHe Guan"
+      ],
+      "year": 2026,
+      "journal": "PNAS Nexus",
+      "openalex_id": "W7253862093",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253862093",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 62%: matched 5/14 key interest terms (united, united states, regimes, states, urban)",
+      "tags": [
+        "united states",
+        "urban"
+      ],
+      "summary": "Whether urban morphology genuinely drives carbon emissions, or merely correlates with the demographic and economic forces it co-evolves with, remains unresolved, as does whether any morphological carbon effect can be reversed once built into the urban fabric.",
+      "added": true
+    },
+    {
+      "title": "Rapid and accurate UAV-U-Net vegetation mapping for managing the annual grass–fire cycle in heterogeneous shrub–steppe",
+      "abstract": "High-resolution vegetation mapping across large, remote, and heterogeneous rangelands is both increasingly necessary and achievable. This need is especially urgent in the western United States, where land managers require better tools to detect and manage the proliferation of wildfire-promoting invasive annual grasses and the native species they displace or interact with. Annual grass invasion often develops as discrete patches before becoming continuous enough to alter fuel structure, so the most management-relevant maps show not only estimated vegetation cover, but also accurate spatial arrangement, size, and configuration of invaded and recovering patches. Spatially exhaustive vegetation maps derived from satellite imagery have helped provide a foundation to fill broad-scale vegetation information needs across large areas, yet they lack the spatial resolution, update frequency, or taxonomic detail needed to support decisions at management-treatment scales. Here, we demonstrate a workflow for rapid mapping of a perennial shrub–steppe landscape threatened by annual grass invasion. Unmanned aerial vehicle (UAV) imagery combined with U-Net, a convolutional neural network for image segmentation, produced a 0.25-m-resolution vegetation map across 345 ha of burned sagebrush steppe in only a few hours of combined flight, field, and computational processing time. Using targeted, polygon-based training labels collected in the field, the workflow achieved a mean intersection-over-union accuracy of 0.87 for identifying patches of invasive annual grasses, perennial bunchgrasses that may confer resistance to invasion, shrubs, and invasive annual forbs such as Russian thistle (Salsola tragus L.) that can complicate herbicide-based treatment. The resulting map provided the spatial detail, taxonomic specificity, and operational speed needed to identify invasion risk, guide treatment placement, evaluate treatment outcomes, and support efforts to disrupt the annual grass–fire cycle.",
+      "doi": "10.1017/inp.2026.10059",
+      "authors": [
+        "Chad R. Kluender",
+        "Ty W. Matthews",
+        "Matthew J. Germino"
+      ],
+      "year": 2026,
+      "journal": "Invasive Plant Science and Management",
+      "openalex_id": "W7253918844",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253918844",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 59%: matched 8/14 key interest terms (large, united, united states, wildfire, states)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "High-resolution vegetation mapping across large, remote, and heterogeneous rangelands is both increasingly necessary and achievable. This need is especially urgent in the western United States, where land managers require better tools to detect and manage the proliferation of wildfire-promoting invasive annual grasses…",
+      "added": true
+    },
+    {
+      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+      "abstract": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict the probability of first active-fire detection for each pixel and image patch on each forecast day. The daily hazard value combines local ignition risk with contributions from burning neighbors through a wind-oriented kernel that follows a weather forecast of the coming days. On held-out years of the Canadian FireMPC benchmark, our architecture achieves patch-level precision-recall AUCs of 0.659 for different future time steps, which outperform the baseline (0.575). Additionally, we expand the original benchmark dataset with observations from Europe and also show that our model achieves higher accuracy when adding GEFSv12 weather forecast data. FireWatch, as a single model, can provide cumulative fire-risk maps across varying forecast horizons while outperforming all FireMPC metrics. Code and data will be released.",
+      "doi": "10.48550/arxiv.2612.31316",
+      "authors": [
+        "Niklas C. Koser",
+        "Patryk Bartkowiak",
+        "Helge Wrede",
+        "Enrico Ronchi",
+        "Wojtek Pałubicki",
+        "S{ö}ren Pirk"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7253891268",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253891268",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 44%: matched 5/14 key interest terms (ignition, burning, wildfires, wildfire, fire); capped: no US geography terms",
+      "tags": [
+        "ignition",
+        "burning",
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task.",
+      "added": false
+    },
+    {
+      "title": "Urban Tree Pests and Pathogens: Drivers, Dynamics, and Implications for Urban Forest Health",
+      "abstract": "Urban areas are major entry points and establishment hubs for invasive tree pests and pathogens. Global trade, transport networks, tourism, and the movement of plants and wood products facilitate the introduction of non-native organisms, many of which first become established in cities before spreading to surrounding landscapes. Urban trees are often exposed to multiple environmental stressors that may increase their susceptibility to pests and pathogens. The consequences of new introductions can be severe, resulting in extensive tree decline, mortality, loss of ecosystem services, and substantial economic costs for municipalities and communities. While some introduced organisms remain relatively benign, others can become invasive, often benefiting from a lack of coevolved natural enemies, favorable environmental conditions, or the widespread availability of susceptible host species in uniform plantings. Urban tree pests and pathogens encompass a highly diverse range of organisms, including insects, nematodes, fungi, oomycetes, bacteria, and viruses, each with distinct modes of action, life histories, and impacts. This chapter examines the major drivers underlying pest and pathogen emergence in urban environments, explores the ecological and epidemiological processes that influence their establishment and spread, and discusses their implications for urban forest health, resilience, and management. Understanding these dynamics is essential for developing effective biosecurity strategies and safeguarding the ecological, social, and economic benefits provided by urban forests.",
+      "doi": "10.1007/978-3-032-43351-0_3",
+      "authors": [
+        "Kahraman İpekdal",
+        "Marta Bełka",
+        "Kathrin Blumenstein",
+        "Jovana D. Blagojević",
+        "Maria C. Boukouvala",
+        "Carmen Büttner",
+        "Tamara Corcobado",
+        "Tiia Drenkhan",
+        "Mounira Inas Drais",
+        "Nikoleta Eleftheriadou",
+        "Nickolas G. Kavallieratos",
+        "Yasin Korkmaz",
+        "Pablo Antonio Morales-Rodríguez",
+        "Funda Oskay",
+        "Carmen Romeralo",
+        "Artemis Rumbou",
+        "Milica Zlatković",
+        "Carmen Morales‐Rodríguez"
+      ],
+      "year": 2026,
+      "journal": "Springer eBooks",
+      "openalex_id": "W7253888679",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253888679",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 42%: matched 4/14 key interest terms (drivers, urban, invasive, species); capped: no US geography terms",
+      "tags": [
+        "urban",
+        "invasive"
+      ],
+      "summary": "Urban areas are major entry points and establishment hubs for invasive tree pests and pathogens. Global trade, transport networks, tourism, and the movement of plants and wood products facilitate the introduction of non-native organisms, many of which first become established in cities before spreading to surrounding l…",
+      "added": false
+    },
+    {
+      "title": "Fuel Treatment Effectiveness on Industrially Managed Coast Redwood Forests",
+      "abstract": "Redwood forests have adapted to fire over millennia, but wildfires have recently become larger and more severe. Managing industrial redwood forests for wildfire is increasingly important as past forest management, reduced fire frequency, and climate change have produced young stands with elevated fuel loads and greater vulnerability to high-severity wildfire. However, the effectiveness of current treatments remains largely unquantified on private timberlands. The goal of this research was to evaluate how common silvicultural operations affect fuel load. To measure changes in fuel load we collected pre-harvest and post-treatment measurements across a range of silvicultural prescriptions, harvesting systems, and site preparation types on Humboldt and Mendocino Redwood Company land in Northern California. Treatment performance was evaluated by assessing changes in total fuel load, fine and coarse woody fuels, and litter and duff levels. Change in fuel levels differed by treatment and fuel bed composition changed after treatments, indicating operational influences on fuels. Both the selection/ground-based/no site preparation and variable retention/ground-based/pile burn treatment combinations were associated with decreases in fuel load by 53%. Additionally, fine woody debris increased in multiple treatments where total fuel load decreased or stayed the same, while litter and duff decreased in some treatments where total fuel load had no change. Treatment combinations were not consistently associated with fuel loads below pre-harvest levels, suggesting that adjusting site preparation assignment may warrant consideration.",
+      "doi": "10.3390/f17121543",
+      "authors": [
+        "Julia Wine",
+        "John Duff Bailey"
+      ],
+      "year": 2026,
+      "journal": "Forests",
+      "openalex_id": "W7253828203",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253828203",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/14 key interest terms (wildfires, wildfire, fire)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Redwood forests have adapted to fire over millennia, but wildfires have recently become larger and more severe. Managing industrial redwood forests for wildfire is increasingly important as past forest management, reduced fire frequency, and climate change have produced young stands with elevated fuel loads and greater…",
+      "added": false
+    },
+    {
+      "title": "Site of Incommensurability with State Capture",
+      "abstract": "Contemplating the various scales on which Euro-modernity unleashes terror and repression, this essay examines sites that signal readiness for conviviality and resist the overdetermining arm of state capture. I map the historical contingencies that produced the Kenyan statecraft and demonstrate how the “figure of the Muslim” instantiates the coexistence of anti-Blackness and Islamophobia, elements that sustain the state’s violent regimes. Following the 2024 and 2025 anti-government protests in Kenya, I examine literary and visual elements that document how urban space initiates insurgent practices of struggle, play, and art, as well as the creation of spontaneous and improvisational tactics against the Kenyan government’s systematic intensification of globalized capitalism. I turn to Afro-diasporic cultural production as a vestibule that crystallizes the difficult yet necessary work towards liberation. I outline how theatre fosters a political sensibility that provides the state grounds to catalyze its technologies of violence against its citizenry, while also creating spaces that adjudicate an epistemology for insurgent living. I explore how Too Early for Birds, a theatrical narration of Kenya’s history, resonates with a conceptualization critical to mapping an anti-colonial critique against austerity and other developmentalist measures imposed by the Kenyan government. Having lived outside Kenya for many years, I engage in a mode of “being with” attentive to what Brent Edwards conceptualizes as a “practice of diaspora” that engenders transnational circuits of new and unexpected alliances shaped by correspondence and collaboration. I argue that diaspora as a method demands we pay attention to our immediate geographies as a necessary practice for engaging with global formations that entrap Black subjects in inescapable ways. In this way, diaspora attends to the specificities of our histories while refusing to be limited by national borders that determiningly fracture and divide our communities.",
+      "doi": null,
+      "authors": [
+        "Milka Njoroge"
+      ],
+      "year": 2026,
+      "journal": "Performance Matters",
+      "openalex_id": "W7253795169",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253795169",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/14 key interest terms (regimes, urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Contemplating the various scales on which Euro-modernity unleashes terror and repression, this essay examines sites that signal readiness for conviviality and resist the overdetermining arm of state capture.",
+      "added": false
+    },
+    {
+      "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+      "abstract": "The frequency and intensity of compound heatwave drought (CHD) extremes are increasing, yet the role of these compound extremes in driving fire activity remains less well quantified globally. Here, we investigate daily burned area during CHD, heatwave‐only, drought‐only, and non‐extreme days from 2001 to 2024 across global ecoregions. Relative daily burned area during the fire season was disproportionately higher during CHD than heatwave‐only (+40%), drought‐only (+70%), and non‐extreme (+187%) days across ecoregions. We find a significantly stronger response of burned area to CHD in forests than in non‐forests. Burned area during CHD increased approximately 4‐fold in forests during 2013–2024 compared to 2001–2012, while non‐forests did not show a significant change. The influence of CHD on fire activity is likely to grow as compound extremes become more frequent and intense under continued warming. CHD forecasts could complement existing fire‐weather and fuel‐moisture indicators in fire early‐warning systems, supporting proactive fire adaptation efforts.",
+      "doi": "10.1029/2026gl125286",
+      "authors": [
+        "Mukesh Kumar",
+        "John T. Abatzoglou",
+        "Dmitri A. Kalashnikov",
+        "Mojtaba Sadegh",
+        "Crystal A. Kolden"
+      ],
+      "year": 2026,
+      "journal": "Geophysical Research Letters",
+      "openalex_id": "W7253848901",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253848901",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 1/14 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "The frequency and intensity of compound heatwave drought (CHD) extremes are increasing, yet the role of these compound extremes in driving fire activity remains less well quantified globally.",
+      "added": false
+    },
+    {
+      "title": "MILITARY POWER IN ANTIQUITY AND THE MIDDLE AGES: A POLITICAL GEOGRAPHY ANALYSIS",
+      "abstract": "Military power has played a fundamental role in shaping political authority, territorial expansion, and geopolitical relations throughout history. Examined from a political geography perspective, this article analyses the evolution of military power from Antiquity through the Middle Ages and into the Early Modern period, highlighting its relationship with the political, social, economic, and technological development of human societies. Using a historical-comparative approach, the study examines the organisation, composition, and strategic functions of military forces across major political entities, including the Persian, Macedonian, Roman, Byzantine, and Ottoman empires, the African empires of Ghana, Mali, and Songhai, and the preColumbian Aztec and Inca states. The analysis identifies significant transformations in military organisation, from the disciplined professional armies and centralised structures of ancient empires to the more decentralised military systems of medieval Europe, as well as the distinct military traditions developed in other geographical and cultural contexts. It also highlights the growing influence of firearms and organised infantry on warfare and territorial power. The findings demonstrate that military power is not merely an instrument of warfare and conquest, but a dynamic expression of broader political, administrative, economic, and technological capacities that continuously shape geopolitical structures and the distribution of power across geographical space.",
+      "doi": "10.30892/auog.36206-948",
+      "authors": [
+        "Vasile MARA",
+        "Niţă Adrian-Florin",
+        "Attila Peteley",
+        "Daniela-Simona MARA",
+        "George-Bogdan Tofan",
+        "Judith Nyulas"
+      ],
+      "year": 2026,
+      "journal": "Analele Universităţii din Oradea, Seria Geografie",
+      "openalex_id": "W7253883348",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253883348",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/14 key interest terms (states)",
+      "tags": [],
+      "summary": "Military power has played a fundamental role in shaping political authority, territorial expansion, and geopolitical relations throughout history. Examined from a political geography perspective, this article analyses the evolution of military power from Antiquity through the Middle Ages and into the Early Modern perio…",
+      "added": false
+    },
+    {
+      "title": "Circulating CD5 and CD6 as Emerging Biomarkers of Immune Activation and Immune-Mediated Disorders",
+      "abstract": "Measuring soluble biomarkers in biological samples in a fast and non-invasive manner is essential for improving diagnosis and prognosis, stratifying risks and monitoring treatment response. Recent advances in high-throughput proteomics have accelerated the discovery of disease-associated protein signatures across autoimmune, infectious, cardiovascular, neurological and neoplastic disorders. In this context, the soluble forms of CD5 and CD6—two highly homologous lymphocyte specific receptors from the scavenger receptor cysteine-rich (SRCR) superfamily—have emerged as potential biomarkers of immune activation in a broad range of conditions. This review summarizes pre-clinical studies providing insights on their in vitro and in vivo biological properties, as well as clinical studies reporting quantitative changes in serum and other biological samples that are either positively or negatively associated with disease progression or prognosis across a broad range of pathological conditions involving immune activation or dysregulation (e.g., infectious, autoimmune, inflammatory, metabolic, and psychiatric diseases). Collectively, these findings suggest that soluble CD5 and CD6 have biological significance beyond receptor turnover and further support their roles as immune regulators of inflammatory processes, likely through the modulation of T- and B-cell activation and interactions with endogenous and exogenous ligands.",
+      "doi": "10.3390/biom16121856",
+      "authors": [
+        "Violeta Planells-Romeo",
+        "Lucía Aragón-Serrano",
+        "María Velasco‐de Andrés",
+        "Francisco Lozano"
+      ],
+      "year": 2026,
+      "journal": "Biomolecules",
+      "openalex_id": "W7253873554",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253873554",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/14 key interest terms (invasive)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Measuring soluble biomarkers in biological samples in a fast and non-invasive manner is essential for improving diagnosis and prognosis, stratifying risks and monitoring treatment response.",
+      "added": false
+    },
+    {
+      "title": "A chromosome-level reference genome and annotation for sundial lupine (Lupinus perennis)",
+      "abstract": "Sundial lupine (Lupinus perennis) is a perennial legume that is native to eastern North America, considered at risk in multiple jurisdictions, and is a food source for several at-risk butterflies. Genomic work with this species has been constrained by the absence of a contiguous, annotated reference genome. Here, we present a phased chromosome-level reference genome generated from PacBio HiFi and Omni-C sequencing. The primary annotated haplotype (haplotype 2) spans 805.55 Mb across 684 scaffolds, with contig N50 value of 3.19 and scaffold N50 value of 29.27 Mb. The alternate haplotype (haplotype 1) spans 785.72 Mb across 1,657 scaffolds, with corresponding contig and scaffold N50 values of 2.90 and 27.97 Mb. In each haplotype, 24 scaffolds longer than 10 Mb contain 84.79% and 86.32% of the respective assembly spans, consistent with the expected chromosome number of 2n = 48. Using the eukaryota_odb10 marker set, BUSCO recovered 98.43% and 98.04% complete marker groups in the primary and alternate haplotypes, respectively. Corresponding completeness estimates using fabales_odb12 were 90.9% and 90.7%. Genome annotation identified 36,220 protein coding genes using ab initio gene prediction, which was supported by RNA-seq from six tissue types and protein homology. Repetitive elements comprise 70.50% of the primary assembly. Combined chloroplast and mitochondrial matches cover 10.84 Mb and 34.78 Mb across primary and alternate haplotypes, found predominantly outside the largest 24 scaffolds. This reference genome supports studies of conservation genomics, adaptation, and genome evolution in the genus Lupinus.",
+      "doi": "10.64898/2026.12.14.773836",
+      "authors": [
+        "Cameron P. So",
+        "Anna L. Hargreaves",
+        "Daniel J. Schoen",
+        "Cooper Kimball-Rhines"
+      ],
+      "year": 2026,
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "openalex_id": "W7253262713",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253262713",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/14 key interest terms (species)",
+      "tags": [],
+      "summary": "Sundial lupine (Lupinus perennis) is a perennial legume that is native to eastern North America, considered at risk in multiple jurisdictions, and is a food source for several at-risk butterflies. Genomic work with this species has been constrained by the absence of a contiguous, annotated reference genome.",
+      "added": false
+    },
+    {
+      "title": "Is there a Mexican Transition Zone? Lessons from Honduras, El Salvador and elsewhere",
+      "abstract": "We argue that the Mexican Transition Zone (MTZ) is not a true transition. It is usually defined as the overlap between the Nearctic and Neotropical regions in Mexico and Central America. Instead, we propose that it reflects temporarily disjunct areas of geographic overlap, driven by a biotectonic marginal-plate-boundary mechanism, ranging from the US–Canada border to Uruguay and northern Argentina. We test this claim by analysing dung beetles (Scarabaeidae: Scarabaeinae) from Honduras and El Salvador, including their speciation ages, biogeographical origins, distributions and correlations with the Great American Biotic Interchange. We also assess Costa Rican dung beetle species-richness patterns along elevational and temperature gradients, examine proposed northern and southern limits of the MTZ using archetypal dung beetle distributions, and review recent global faunal and floral biogeographic regionalisations. None of these analyses recover any proposed MTZ variants. Our findings indicate that the original conceptual limits of the MTZ have often been misunderstood and misplaced. Overall, the proposed MTZ represents only part of an extensive intercontinental biotic overlap and does not define a true transition area; it likely reflects several asymmetrical, multiway pulses of biological interchange during different eras between distinct areas of North and South America. Therefore, the MTZ should not be treated as a discrete biogeographic transition zone but rather as a temporal artefact.",
+      "doi": "10.1071/sb26014",
+      "authors": [
+        "Bert Kohlmann",
+        "Ángel Solís"
+      ],
+      "year": 2026,
+      "journal": "Australian Systematic Botany",
+      "openalex_id": "W7252696578",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252696578",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/14 key interest terms (species)",
+      "tags": [],
+      "summary": "We argue that the Mexican Transition Zone (MTZ) is not a true transition. It is usually defined as the overlap between the Nearctic and Neotropical regions in Mexico and Central America.",
+      "added": false
+    },
+    {
+      "title": "Advances in soil-based carbon sequestration techniques: a review of strategies for enhancing terrestrial carbon sinks in agricultural landscapes",
+      "abstract": "Soil carbon management can improve agricultural resilience, but its mitigation value depends on comparability, persistence and net greenhouse gas effects. This systematic umbrella review evaluates quantitative syntheses published from 2015 to 2026. PubMed and PMC searches and supplementary citation checks identified 374 records. After deduplication, 360 records were screened and 27 retrieved syntheses were included. Interventions comprise conservation tillage, cover crops, diversified rotations, biochar, organic amendments, agroforestry and nutrient management. Comparisons retain reported depths, units, comparators and uncertainty. Sustained organic inputs and protective cover can increase SOC, although surface enrichment does not establish whole-profile accumulation. Mineral capacity, carbon fractions and continued management govern durability. Nitrous oxide, methane, material processing and displaced biomass uses can offset storage benefits. Deployment requires adequate water and nutrients, affordable monitoring and viable farmer returns. Long-term field observations, post-cessation monitoring and external validation of digital mapping remain priorities. Seventy-six unretrieved reports and single-workflow assessment limit the evidence base. No new pooled meta-analysis was performed. Locally adapted combinations are more defensible than universal practice rankings.",
+      "doi": "10.1080/24749508.2026.2776685",
+      "authors": [
+        "Abdul Bari Hejran",
+        "Khaidarov Saken",
+        "Virendra Kumar Yadav",
+        "Parwiz Niazi"
+      ],
+      "year": 2026,
+      "journal": "Geology Ecology and Landscapes",
+      "openalex_id": "W7253526864",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253526864",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/14 key interest terms",
+      "tags": [],
+      "summary": "Soil carbon management can improve agricultural resilience, but its mitigation value depends on comparability, persistence and net greenhouse gas effects. This systematic umbrella review evaluates quantitative syntheses published from 2015 to 2026.",
+      "added": false
+    }
+  ]
+}
