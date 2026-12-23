@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-23",
+  "statistics": {
+    "fetched": 86,
+    "duplicates_removed": 65,
+    "evaluated": 21,
+    "added": 0,
+    "ignored": 21,
+    "average_score": 1.48
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Integrating 3D Vegetation Reconstruction and Thermal Imaging to Guide Prophylactic Wildfire-Retardant Research and Deployment",
+      "abstract": "Recent catastrophic wildfires highlight the need for scalable land-management strategies that proactively protect communities and infrastructure at the wildland–urban interface. Prophylactic wildfire retardants offer a low-cost approach for creating protective barriers on private lands and expanding prescribed-burn windows before wildfire-prone seasons. We previously developed viscoelastic formulations based on cellulose and silica particles that improve ammonium phosphate retention and enable reuse of recycled fire retardants. Translating these materials into practice, however, requires practical guidance on application rates across vegetation morphologies, fuel types, and fuel loads. In this study, we present an interdisciplinary framework combining three-dimensional vegetation reconstruction with infrared thermography to evaluate fire retardant efficacy after prophylactic treatments. 3D Gaussian splatting generate scalable three-dimensional representations of vegetation, enabling quantification of fuel structure and treatment coverage. During combustion experiments, infrared thermography produces spatially and temporally resolved maps of fire intensity, heat propagation, and suppression. Integrating these datasets relates vegetation morphology, fuel characteristics, and retardant application rate to treatment performance. This framework supports morphology- and fuel-specific application guidelines rather than uniform treatment rates. By linking imaging technologies, material performance, and fire behavior, it reduces uncertainty in retardant deployment and supports data-informed management. Using smartphones and commercial thermal cameras, the approach provides a pathway to scale from benchtop fire retardancy characterization to pile burns and prescribed-burn research and operations.",
+      "doi": "10.22541/essoar.15014590/v1",
+      "authors": [
+        "Changxin Dong",
+        "Daniel Neamati",
+        "江昕璇",
+        "Grace Xingxin Gao",
+        "Xiangyuan Guo",
+        "Athena Kolli",
+        "Eric Andrew Appel"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7253845629",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253845629",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 49%: matched 9/20 key interest terms (interface, urban, urban interface, wildfires, wildland urban); capped: no US geography terms",
+      "tags": [
+        "urban interface",
+        "wildfires",
+        "wildland urban"
+      ],
+      "summary": "Recent catastrophic wildfires highlight the need for scalable land-management strategies that proactively protect communities and infrastructure at the wildland–urban interface.",
+      "added": false
+    },
+    {
+      "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+      "abstract": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts are typically read in isolation from the intensity a fire would reach once it starts. This research addresses these gaps by establishing a forecast-driven sub-daily framework that resolves ignition risk into four 6-hour windows and pairs it with a static ignition intensity surface. The framework integrates two predictive components. The detection component is an XGBoost model that uses day-ahead High-Resolution Rapid Refresh (HRRR) weather forecasts with terrain, fuel, human access and calendar features to rank cells by the likelihood of a first satellite fire detection in each window. The intensity component estimates the fire radiative power a cell would produce if ignited. A bivariate local spatial association analysis then links the two surfaces. The framework was applied to Texas using GOES first detections from 2022 to 2026. The results demonstrate that the sub-daily model catches more fires than a daily model at every flagged budget on the full Texas population, and that its risk surface moves within the day, with over half of the hexagons changing cluster class in at least one window. Mechanism analysis shows that landscape and human access carry the model's skill, while an hour-of-day prior carries its movement, and that the fires it misses most fall overnight and on forecast-lightning days. By separating where fires start from how hard they would burn and when, the framework supports decision-makers in pre-positioning crews, timing patrols and identifying where the forecast should be trusted or supplemented.",
+      "doi": null,
+      "authors": [
+        "Miguel Tobias Esparza",
+        "Ali Mostafavi"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7254015940",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254015940",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 3/20 key interest terms (ignition, wildfire, fire)",
+      "tags": [
+        "ignition",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day.",
+      "added": false
+    },
+    {
+      "title": "The Uncertainty Premium: Burn Unit-Scale Fire-Weather and Smoke Data from Distributed Sensor Networks to Inform Beneficial Fire Policy and Operations",
+      "abstract": "Prescribed fire and managed wildland fire are essential tools for restoring fire-adapted ecosystems and reducing hazardous fuels, yet a large share of planned treatments is never delivered or falls short of burn plan objectives. Our analysis of prescribed burn records collected by the California Air Resources Board over the past four years show that even among approved burns, roughly one-third of burn units were canceled or delayed before completion. These lost and deferred acres represent forgone ecological and community benefit, in addition to sunk planning and permitting costs. Through semi-structured interviews with stakeholders from fire and air agencies, prescribed burn associations, preserves, and state parks, we find that many cancellations trace to uncertainty—and the associated risk—about whether onsite weather and fuel conditions (relative humidity, wind, temperature, mixing height, and fuel moisture) will fall within prescription during the narrow 24-hour authorization window. During burn operations, fear of sudden wind shifts and gusts raises safety risks during holding and weather watch. To ensure the burn perimeter is secure during mop-up, patrol staff are retained around the clock for multiple days to observe holdover and reignition based on variable fire-weather conditions. Such uncertainties during different stages of the burn process cannot be resolved by sparse regulatory networks and remote sensing. We propose deploying distributed, temporary fire-effects and smoke networks, including our partnership developing the Stanford Smoke Sensor Mesh (SMesh) Network, that can be installed around burn units. Through field demonstrations with CAL FIRE, the Central Coast Prescribed Burn Association, and Pepperwood Preserve, we show how fine-scale, in-situ observations of smoke, near-surface air, and fire weather from such sensor networks can support the expansion of burn authorization windows, the allocation of resources before a burn, and firing tactics and smoke-drift mitigation during a burn. We expect that burn unit-scale information delivered in advance of authorization and go/no-go decisions can lower the uncertainty premium priced into the planning and operation of burns—and with it the acres, sunk costs, and missed opportunities currently lost to cancellations and delays.",
+      "doi": "10.22541/essoar.15014697/v1",
+      "authors": [
+        "Jessica Yu",
+        "Daniel Neamati",
+        "Christopher B. Field",
+        "Pete Mahowald",
+        "Michael D. Mastrandrea",
+        "John M. Pauly",
+        "Matthew Wang",
+        "Michael W. Wara"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7253846217",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7253846217",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 4/20 key interest terms (large, prescribed, wildland, fire)",
+      "tags": [
+        "prescribed",
+        "wildland",
+        "fire"
+      ],
+      "summary": "Prescribed fire and managed wildland fire are essential tools for restoring fire-adapted ecosystems and reducing hazardous fuels, yet a large share of planned treatments is never delivered or falls short of burn plan objectives.",
+      "added": false
+    },
+    {
+      "title": "Tendencias en el estudio de la regeneración natural en el contexto del manejo forestal",
+      "abstract": "Knowledge of natural regeneration processes is fundamental for designing, implementing and evaluating forest management programs. However, few studies address advances, trends and research gaps in forest management in these programs. To address this issue, we propose using a bibliometric analysis to identify temporal patterns in scientific production, dominant conceptual approaches and geographic trends in research. We performed a systematic search in the Scopus database using keywords such as forest management, natural regeneration and seeds. Using VOSviewer we conducted a co-occurrence analysis of author keywords and a multiple correspondence analysis of abstract information in R software. Our results revealed that during the 1970s, research focused on seed dispersal and seedling establishment. Since 2015, there has been a shift toward more integrated approaches, incorporating themes such as remote sensing, climate change, functional diversity and ecosystem resilience. The terms silviculture and climate change showed the highest number of connections in keyword networks. Thinning was identified as a relevant silvicultural practice for promoting natural regeneration. The United States and Canada produced most of the scientific literature. Overall, we observed an evolution toward integrated perspective. However, Latin American countries still need to develop research that supports forest management practices under climatic change scenarios.",
+      "doi": "10.29298/rmcf.v18i99.1633",
+      "authors": [
+        "Omar Santiago-Clemente",
+        "Leticia Bonilla Valencia",
+        "Angel Saul Cruz-Ramírez",
+        "Marisela Cristina Zamora-Martínez"
+      ],
+      "year": 2026,
+      "journal": "Revista mexicana de ciencias forestales",
+      "openalex_id": "W7253905143",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253905143",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 4/20 key interest terms (states, united, united states, occurrence)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Knowledge of natural regeneration processes is fundamental for designing, implementing and evaluating forest management programs. However, few studies address advances, trends and research gaps in forest management in these programs.",
+      "added": false
+    },
+    {
+      "title": "The Biodiversity Crisis: An Evaluation of the Drivers of Biodiversity Loss and Their Relative Importance",
+      "abstract": "Biodiversity loss is driven by five main direct pressures: land use and land cover change (LULCC), over-exploitation, pollution, invasive alien species, and climate change. Drawing on global assessments, meta-analyses, and long-term monitoring datasets, this policy brief evaluates how these drivers operate and compares their relative importance across terrestrial, freshwater, coastal, and open-ocean ecosystems. Across terrestrial and freshwater systems, LULCC remains the most consistently dominant driver through habitat loss, degradation, and fragmentation. In marine environments, over-exploitation frequently exerts the strongest pressure by removing biomass and altering trophic structure. Pollution is often decisive in freshwater catchments and semi-enclosed coastal zones, while invasive alien species account for a disproportionate share of extinctions on islands. Climate change is increasing in influence both directly, such as through mass coral bleaching, and indirectly by amplifying other pressures. Because relative rankings depend on the biodiversity indicator used and drivers commonly interact, conservation policy needs to address cumulative pressures rather than treating each threat in isolation.",
+      "doi": "10.5281/zenodo.25486469",
+      "authors": [
+        "Kin Lok Ng"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253888002",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253888002",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 3/20 key interest terms (invasive, drivers, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Biodiversity loss is driven by five main direct pressures: land use and land cover change (LULCC), over-exploitation, pollution, invasive alien species, and climate change.",
+      "added": false
+    },
+    {
+      "title": "A dynamic, satellite-driven model of litter mass in Australian forests",
+      "abstract": "Background Litter mass is a key component of fire behaviour simulation models in Australia. Assessments of wildfire risk across Australia require information on litter mass that is consistent across jurisdictions and has full national coverage. Aims To build a dynamic, satellite-driven, biophysical model of Australian forest litter mass and to assess how well it captures the observed variability in litter mass. Methods This model, called Twiggy, uses satellite imagery to approximate canopy leaf and twig fall rates. Decomposition rates and fire occurrence determine total litter mass. Model estimates are assessed against 225 published observations from forests across Australia. Key results Twiggy has an overall error of 0.42 kg m−2 (34%). Relative errors are lower for wet forest types compared to drier forests, and are lower for forests burnt more than 7 years ago compared to recently burnt forests. Conclusions Twiggy demonstrates that litter mass can be modelled nationally with good local accuracy. The model has numerous advantages over currently used modelling approaches. Further testing of the role of fire within Twiggy is warranted. Implications Twiggy represents a new approach to modelling litter mass. While national in scope, its biophysical approach allows for local, species-specific adaptations and calibrations.",
+      "doi": "10.1071/wf26250",
+      "authors": [
+        "Randall J. Donohue",
+        "Miguel G. Cruz"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Wildland Fire",
+      "openalex_id": "W7253812225",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253812225",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 15%: matched 4/20 key interest terms (occurrence, wildfire, species, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Background Litter mass is a key component of fire behaviour simulation models in Australia. Assessments of wildfire risk across Australia require information on litter mass that is consistent across jurisdictions and has full national coverage.",
+      "added": false
+    },
+    {
+      "title": "Areas of Endemism of Stick Insects (Insecta: Phasmatodea) in the Malagasy Subregion",
+      "abstract": "This article performs the first analysis of areas of endemism for Phasmatodea. We explored the endemic and characteristic fauna of stick insects for Malagasy subregion. It is an excellent model for endemism study due to the fact that all Malagasy species are endemic to this subregion and only include flightless females. Distributional data encompasses 774 occurrence records for 83 species. Areas of endemism were established using NDM/VNDM based on a grid size of 0.9° resulting in 10 primary areas. Those areas are the base of a regionalization scheme for Madagascar and associated islands. Six dominions are found. Dominions that are not subdivided are Comores, Mascarenes, Northern Madagascar and Southern Madagascar. Dominions with identifiable subdominions are Central Highlands (divided in Northern Central Highlands, Medial Central Highlands and Southern Central Highlands) and Eastern Madagascar (divided in Northeastern Madagascar, Medial Eastern Madagascar and Southeastern Madagascar). The results were compared with areas of endemism and regionalization hypotheses proposed in previous works for other taxa. The resulting patterns closely align with major climatic and ecological divisions of the region, suggesting that climate, topography and long‐term isolation have been key drivers of diversification. Because regional phasmids have high endemism and limited dispersal ability, they presumably provide a clear model taxon for understanding evolutionary radiation, vicariance and regional biodiversity structure. It is important to understand more about those taxa in a menaced but diverse environment.",
+      "doi": "10.1111/aen.70144",
+      "authors": [
+        "Daubian Santos",
+        "Victor Morais Ghirotto"
+      ],
+      "year": 2026,
+      "journal": "Austral Entomology",
+      "openalex_id": "W7253986221",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253986221",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 3/20 key interest terms (occurrence, drivers, species)",
+      "tags": [],
+      "summary": "This article performs the first analysis of areas of endemism for Phasmatodea. We explored the endemic and characteristic fauna of stick insects for Malagasy subregion.",
+      "added": false
+    },
+    {
+      "title": "Research-to-Operations Implementation and Evaluation of a Coupled Weather–Fire Forecasting System",
+      "abstract": "The objective of wildfire forecasting is to predict the unfolding of an event, not merely its eventual footprint. We implemented the CAWFE® coupled weather-fire modeling system in PyreCast and investigated scientific and practical issues arising in its transition from research simulations to operational forecasting. An automated workflow for user-specified ignitions employs four nested atmospheric domains, with horizontal grid spacings ranging from 10 km to 370 m. In a reference execution, 12 h were simulated in 106 min on a single processor. In the course of this work, simulations of the Wild Turkey Trail, Springs, and Old Trails fires illustrated the sensitivity of predicted fire behavior to meteorological initialization, the importance of distinguishing among sources of prediction error, and how errors in the timing and rate of fire growth can be obscured by good agreement in eventual fire extent. Hindcast comparisons of the 2020 Glass Fire illustrated how differences in forecast strategies and in the representation of observed fire activity complicate the interpretation of model intercomparisons. These investigations highlight the distinction between the physical capabilities of a model and its performance under operational constraints and show why agreement with a derived perimeter cannot by itself establish successful prediction. Before institutionalizing benchmarks, the community must establish the scientific validity of the comparisons on which they are based. Evaluation should establish what a model predicts successfully, where predictions fail, and why, so that it advances both our understanding of wildfire behavior and our ability to forecast it.",
+      "doi": "10.22541/essoar.15014612/v1",
+      "authors": [
+        "Janice L. Coen",
+        "Gary W. Johnson",
+        "Nicholas LaHaye",
+        "David S. Saah",
+        "Wilfrid Schroeder",
+        "Valentin Waeselynck"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7253852239",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253852239",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/20 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "The objective of wildfire forecasting is to predict the unfolding of an event, not merely its eventual footprint. We implemented the CAWFE® coupled weather-fire modeling system in PyreCast and investigated scientific and practical issues arising in its transition from research simulations to operational forecasting.",
+      "added": false
+    },
+    {
+      "title": "Experimental and analytical characterization of transient heat transfer in a flow-actuated hybrid water heater",
+      "abstract": "The thermal inertia of residential hot-water distribution networks causes users to discharge several liters of cold water before reaching a thermally comfortable shower temperature, resulting in the simultaneous waste of potable water and unnecessary energy consumption at the point of use. This work presents the design, fabrication, and experimental characterization of a compact point-of-use device that provides transient heating of the stagnant water column at the shower inlet, thereby eliminating cold-water discharge without requiring invasive modifications to the existing plumbing infrastructure. This transient heating capability was achieved by structurally modifying a conventional electric shower to incorporate an internal fluid retarder and a thermal feedback sensor. Specifically, the device integrates a flow-actuated silicone diaphragm that simultaneously triggers a nickel–chrome (Ni–Cr) resistive element and acts as the internal hydraulic delay, together with a thermostat cut-off mechanism set at approximately $$30^\\circ\\textrm{C}$$ that automatically de-energizes the heater upon detection of the hot-water front arriving from the central supply system. Laboratory experiments were conducted over volumetric flow rates ranging from 2.5 to $$10\\,\\textrm{L min}^{-1}$$ at an operating voltage of 220 V and a rated power of 3.9 kW. Thermocouple measurements at the inlet, outlet, and ambient positions confirmed a transient response time of 3–5 s, with outlet temperatures rising from a $$21^\\circ\\textrm{C}$$ baseline to approximately $$35^\\circ\\textrm{C}.$$ Infrared thermography recorded resistive-element surface temperatures of 75– $$90^\\circ\\textrm{C}$$ at a flow rate of $$4\\,\\textrm{L min}^{-1},$$ in close agreement with the analytically predicted value of $$87^\\circ\\textrm{C}$$ derived from the Gnielinski convection correlation, which yielded a mean convective heat transfer coefficient of $$1257\\,\\textrm{W m}^{-1}\\,\\textrm{K}^{-2}$$ and a surface heat flux of $$65.3\\,\\textrm{kW m}^{-2}.$$ The single-phase operating regime was confirmed by verifying that the heater surface temperature remained well below the local saturation temperature at the 2 bar operating pressure. Under representative residential usage conditions of three showers per day, the device avoids the discharge of approximately 1.8 m $${}^{3}$$ month $${}^{-1}$$ of potable water per household, which would otherwise be wasted while the user waits for hot water from the central heater. This water saving is obtained with an electrical consumption of approximately 29.3 kWh month $${}^{-1},$$ confined to the transient interval before the hot-water front arrives, which is 56% lower than that of a 5.5 kW conventional electric shower (56–68% for 5.5–7.5 kW units). In dwellings with an existing suitable electrical circuit, the simple payback period is approximately 5.5 months at current Mexican residential tariffs. These results demonstrate that a thermostat-controlled enhancement of existing electric shower technology is a practical pathway towards reducing potable water waste in residential buildings supplied by central water heaters.",
+      "doi": "10.1007/s44245-026-00453-y",
+      "authors": [
+        "Ana Gabriela Durán-Durán",
+        "Daniel Cahue-Díaz",
+        "J.C. Camacho-Arriaga",
+        "Nancy Martínez-Gutiérrez",
+        "Diego Peña-Ortega"
+      ],
+      "year": 2026,
+      "journal": "Discover Mechanical Engineering",
+      "openalex_id": "W7253811257",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253811257",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 2/20 key interest terms (causes, invasive)",
+      "tags": [
+        "causes",
+        "invasive"
+      ],
+      "summary": "The thermal inertia of residential hot-water distribution networks causes users to discharge several liters of cold water before reaching a thermally comfortable shower temperature, resulting in the simultaneous waste of potable water and unnecessary energy consumption at the point of use.",
+      "added": false
+    },
+    {
+      "title": "Total column of aerosol variability analysis in Skukuza (25.0° S, 31.6° E) using machine learning techniques over 26 years of observations: Examining the impact of the El Niño Southern Oscillation",
+      "abstract": "This study examines the biomass burning vertical distribution and aerosol loading in relation to the El Niño Southern Oscillation (ENSO) during a 26-year period, using an innovative machine learning method. The use of machine learning in the present work is twofold: i) to build a long aerosol optical depth (AOD) hybrid-dataset (1998-2024) by combining sunphotometer observations in Skukuza with statistical model predictions and ii) to identify the most relevant variables among those observed during the measurement campaigns. The analysis of the aerosol variability reveals that the three most significant variables are ENSO, the Fire Radiation Power (FRP) and the Black Carbon (BC). This corroborates the fact that biomass burning activity plays a key role in the variability of AOD in Skukuza. We highlighted that one significant factor that supports the influence of El Niño on the variability of the aerosols produced by biomass burning activity is the intensity of the La Niña episode that precedes it. In contrast, the impact of a La Niña episode on the variability of biomass burning aerosols is independent of the strength of the El Niño episode that precedes it. Our findings are consistent with work published during the SAFARI 92 and 2000 campaigns. We conclude that the machine learning method employed in this work enhanced the statistical model's understanding of how ENSO affects AOD variability when compared to previous studies using similar observations",
+      "doi": "10.5194/egusphere-2026-7350",
+      "authors": [
+        "Nelson Bègue",
+        "Thierry Alex Mara",
+        "Marion Ranaivombola",
+        "Tristan Millet",
+        "Stuart John Piketh",
+        "Venkataraman Sivakumar",
+        "Hassan Benchérif"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7208828881",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7208828881",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/20 key interest terms (burning, fire)",
+      "tags": [
+        "burning",
+        "fire"
+      ],
+      "summary": "This study examines the biomass burning vertical distribution and aerosol loading in relation to the El Niño Southern Oscillation (ENSO) during a 26-year period, using an innovative machine learning method.",
+      "added": false
+    },
+    {
+      "title": "Weed seed shattering phenology and intraspecific allometry: implications for harvest weed seed control",
+      "abstract": "Seed shattering determines the timing and magnitude of weed seed return to the soil seedbank. In weedy species, seed shattering remains an understudied trait despite its ecological and management significance for agroecosystems. While harvest weed seed control (HWSC) predominantly relies on the proportion of weed seeds retained at crop harvest, information regarding seed-shattering phenology and its ecological drivers remains limited in temperate cropping systems. The objectives of this study were to (1) characterize seed-shattering phenology of multiple weed species across major field crops to evaluate their potential suitability for HWSC, (2) assess the role of harvest timing to optimize HWSC efficacy, and (3) quantify intraspecific allometric relationships between individual plant biomass and seed retention. Field studies were conducted over three growing seasons (2021 to 2023) at a research site in the Northern Great Plains, evaluating seed-shattering phenology of wild oats (Avena fatua L.) in spring wheat (Triticum aestivum L.); jointed goatgrass (Aegilops cylindrica Host), cheatgrass (Bromus tectorum L.), and feral rye (Secale cereale L.) in winter wheat; and Powell amaranth (Amaranthus powellii S. Watson), redroot pigweed (Amaranthus retroflexus L.), kochia [Bassia scoparia (L.) A.J. Scott], common lambsquarters (Chenopodium album L.), barnyardgrass [Echinochloa crus-galli (L.) P. Beauv.], and green foxtail [Setaria viridis (L.) P. Beauv.] in corn (Zea mays L.) and soybean [Glycine max (L.) Merr.]. Seed retention of tested weed species ranged from 53.6% to 95% at the crop harvest, indicating potential suitability for HWSC, except for E. crus-galli, which retained less than 30% of seeds in corn and soybean. Delaying harvest by 40 growing degree days resulted in an additional 0.4% to 3.9% and 0.9% to 9.9% seed shattering in spring/winter wheat and corn/soybean, respectively. Positive allometric scaling (allometric coefficient b = 0.03 to 2.38, R 2 = 0.46 to 0.97) was observed between individual plant biomass and seed retention in most species, except for A. fatua. Overall, these findings highlight the ecological and management relevance of seed-shattering phenology and support further evaluation of HWSC as a component of integrated weed management.",
+      "doi": "10.1017/wsc.2026.10153",
+      "authors": [
+        "Het Samir Desai",
+        "Fabián D. Menalled",
+        "Lovreet Singh Shergill"
+      ],
+      "year": 2026,
+      "journal": "Weed Science",
+      "openalex_id": "W7254008697",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254008697",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 2/20 key interest terms (drivers, species)",
+      "tags": [],
+      "summary": "Seed shattering determines the timing and magnitude of weed seed return to the soil seedbank. In weedy species, seed shattering remains an understudied trait despite its ecological and management significance for agroecosystems.",
+      "added": false
+    },
+    {
+      "title": "Fungal traits and the performance of mycelium-based composites: a critical review of the evidence",
+      "abstract": "Mycelium-based composites (MBC), in which filamentous fungi colonise and bind lignocellulosic residues, are being developed as biodegradable alternatives to foams, insulation boards and packaging. Their properties are usually optimised through substrate and processing, while the fungus is treated as a binder. This review asks which fungal traits have been shown to change which MBC properties. The short answer is that the choice of fungus matters, but the trait responsible for a difference has rarely been identified. Within-study comparisons show that fungal effects are real but conditional and property-specific: species can differ significantly in tensile strength without detectable differences in compressive strength, species rankings can reverse between substrates, and density is associated with differences in thermal conductivity and stiffness but did not consistently track compressive strength. Few links rest on more than one MBC experiment that manipulated or measured the trait: growth and colonisation, network formation, the skin and joining by renewed growth. Hyphal-system complexity is not a reliable predictor of strength, classifications and names of the same species conflict, no direct MBC test of wall chemistry or hydrophobins was found, and only some proposed trade-offs have been demonstrated. The evidence comes from a documented structured search of Web of Science Core Collection (1355 records identified, 580 included, 56 prioritised full texts read), and each trait–property link is graded by material system, by whether the trait itself was manipulated or measured, and by an explicit confidence rule. We cover growth, network formation, hyphal systems, wall and surface traits, decay strategies, the mycelial skin, stress responses and variability, in relation to manufacturing and to mechanical, water, thermal, acoustic, fire and end-of-life behaviour. Because the useful phenotype depends on the application, we propose that strains be selected by traits measured in the intended composite and tested against the property the product requires, and we identify gaps in strain reporting, controlled multi-strain studies, single-hypha mechanics and phenotype–property models.",
+      "doi": "10.3389/ffunb.2026.2064264",
+      "authors": [
+        "Tiberius Balaeş",
+        "Cristina-Veronica Balaeș-Moldovan"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Fungal Biology",
+      "openalex_id": "W7253999521",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253999521",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 2/20 key interest terms (species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Mycelium-based composites (MBC), in which filamentous fungi colonise and bind lignocellulosic residues, are being developed as biodegradable alternatives to foams, insulation boards and packaging. Their properties are usually optimised through substrate and processing, while the fungus is treated as a binder.",
+      "added": false
+    },
+    {
+      "title": "Maintaining Planet Earth for All Living Beings: A Transdisciplinary Earth-System, Ecological, Technological, and Legal Framework for Planetary Stewardship",
+      "abstract": "Maintaining Planet Earth as a stable, resilient, and habitable biosphere for all living beings—human and non-human alike—requires simultaneously halting biophysical overshoot across interconnected Earth-system processes and dismantling the economic, legal, and infrastructural drivers of ecological collapse. Synthesizing observational, modeling, and policy evidence current through November 2026, this paper establishes that seven of the nine Planetary Boundaries are now transgressed, all seven exhibiting worsening trajectories, with Ocean Acidification crossing its precautionary threshold (surface aragonite saturation state falling to 2.84 in the 2025 assessment against a 2.86 boundary, with ocean pH declining further in 2026) alongside record atmospheric carbon dioxide (426.69 ppm at Mauna Loa in October 2026), record net anthropogenic radiative forcing (+3.10 W/m²), and a 73% average decline in monitored vertebrate wildlife population abundance between 1970 and 2022. Warm-water coral reefs have begun crossing their thermal tipping threshold (~1.2 °C) amid an unprecedented fourth global bleaching event exposing 84% of global reef area to bleaching-level heat stress, while the remaining carbon budget for a 50% chance of holding warming to 1.5 °C (130–170 GtCO₂ from January 2026) equates to only three to four years of current emissions. In response, this study formulates an operational Seven-Pillar Planetary Maintenance Architecture: (1) rapid decarbonization paired with 45% methane cuts by 2030, demand-side sufficiency, and ecologically safeguarded durable carbon dioxide removal; (2) rights-based 30×30 conservation networks, ecological corridors, trophic rewilding, High Seas (BBNJ) protection, and a precautionary deep-sea mining moratorium; (3) global food-system transformation anchored in the Planetary Health Diet, halving food waste, and rebalancing nitrogen and phosphorus cycles; (4) governing blue and green water as a unified hydrological common good; (5) reversing the decline in material circularity (currently 6.9%) through green chemistry and chemical-class regulation; (6) integrating One Health with open Earth-observation satellites, environmental DNA biomonitoring, and ecologically bounded artificial intelligence; and (7) reversing the 30:1 to 35:1 global financial misalignment against nature while operationalizing Planetary Commons law, the July 2025 International Court of Justice climate advisory opinion, and Rights of Nature guardianship. Cross-pillar trade-off analysis demonstrates that uncoordinated single-sector solutions—including land-intensive bioenergy with carbon capture, unregulated critical mineral mining, and water-intensive artificial intelligence expansion—can intensify biosphere degradation unless governed by strict multispecies ecological guardrails.",
+      "doi": "10.31223/x5hc2m",
+      "authors": [
+        "Samuelson G Godwin"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7252420138",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252420138",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/20 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Maintaining Planet Earth as a stable, resilient, and habitable biosphere for all living beings—human and non-human alike—requires simultaneously halting biophysical overshoot across interconnected Earth-system processes and dismantling the economic, legal, and infrastructural drivers of ecological collapse.",
+      "added": false
+    },
+    {
+      "title": "Sugarcane electricity generation as an adaptation to drought events",
+      "abstract": "Climate change is increasing the frequency and severity of drought events, posing significant challenges to electricity systems that rely on water availability. As the energy sector is central to both climate change mitigation and adaptation, diversifying electricity matrices towards resilient renewable sources has become a strategic priority. Brazil, despite having a comparatively clean electricity mix dominated by hydropower, remains vulnerable to drought-induced disruptions. At the same time, while diversification of the electricity matrix introduces greater system flexibility and resilience, climate change is intensifying pressures across all electricity sources, including renewables, which are affected by changes in water availability and rising temperatures. This research evaluates the sustainability and adaptive potential of sugarcane bagasse-based electricity generation in Brazil, with a focus on the Cerrado biome and the state of Goiás. A socio-ecological-technological systems perspective is adopted to examine the interactions between agricultural production, industrial electricity generation, water resources, and biodiversity. A comprehensive drought risk framework, aligned with the Intergovernmental Panel on Climate Change (IPCC) risk framework, is applied to assess hazard, exposure, and vulnerability across both agricultural and industrial subsystems. The framework is further combined with land-use and climate change scenarios to evaluate future risk dynamics and system resilience. The results demonstrate that sugarcane bagasse-based electricity generation can substantially contribute to the electricity grid during drought periods, effectively complementing hydropower generation. Scenario analyses indicate that significant increases in electricity supply can be achieved without further expansion of sugarcane cultivation, provided that existing mills improve conversion efficiency and reduce internal energy consumption. The analysis further shows that drought risk is driven less by hazard intensity alone and more by system vulnerability, particularly water management practices, technological efficiency, and institutional coordination across the value chain. Under future climate change scenarios, drought risk is projected to increase; however, targeted adaptation measures—such as improved irrigation strategies, enhanced industrial water efficiency, and technological upgrades in cogeneration systems—can markedly reduce vulnerability and increase electricity output. Additionally, the spatially explicit risk assessments identified priority regions where interventions yield the most significant reduction in overall risk. The analysis of historical land-use changes in the region reveals that sugarcane expansion in Goiás did not contribute to the initial loss and fragmentation of native vegetation. Rather, sugarcane has mainly expanded to agricultural and pasture areas. However, analysis of the state-of-the-art research on the impacts of sugarcane on biodiversity reveals that its expansion and implications for species conservation remain unclear and not comprehensively examined. Nevertheless, the literature review also indicated that, when appropriately managed, sugarcane-dominated landscapes can support functional connectivity between native vegetation fragments, partially mitigating biodiversity impacts. The sustainability of sugarcane bagasse-based electricity generation, therefore, depends on integrating energy planning with land-use regulation, water governance, and biodiversity conservation. Overall, this research demonstrates that sugarcane bagasse-based electricity generation represents a viable and resilient adaptation strategy for Brazil’s electricity matrix under increasing climate variability. By integrating drought risk analysis and land-use dynamics within a socio-ecological-technological framework, the dissertation provides a transdisciplinary framework to inform adaptive energy planning and policy development in water-constrained regions.",
+      "doi": "10.48565/bonndoc-1057",
+      "authors": [
+        "Veronica Jazmin Campos Zeballos"
+      ],
+      "year": 2026,
+      "journal": "bonndoc (University of Bonn)",
+      "openalex_id": "W7252619879",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252619879",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/20 key interest terms (species)",
+      "tags": [],
+      "summary": "Climate change is increasing the frequency and severity of drought events, posing significant challenges to electricity systems that rely on water availability. As the energy sector is central to both climate change mitigation and adaptation, diversifying electricity matrices towards resilient renewable sources has bec…",
+      "added": false
+    },
+    {
+      "title": "Green Status of Ecosystems: scientific foundations for measuring ecosystem recovery and conservation impact",
+      "abstract": "Tracking the recovery status of ecosystems is essential for understanding progress towards achieving national and global conservation targets, planning effective ecosystem-wide conservation strategies and incentivising conservation funding. The Green Status of Ecosystems (GSE) is a framework for evaluating recovery of ecosystem types across their full distribution. This framework advances current recovery assessment methods by scaling up from the site level to an aggregated measure of ecological integrity that accounts for all occurrences of any ecosystem type. The GSE framework: (i) quantifies the current recovery status of an ecosystem type as an integrated measure of extent and integrity, expressed as a Green Score and corresponding Ecosystem Recovery Category; and (ii) evaluates the impact of past conservation and restoration actions, and estimates the impact of future actions, on the ecosystem type, quantified as five Conservation Impact metrics (Conservation Legacy, Conservation Dependence, Conservation Gain, Conservation Shortfall and Recovery Potential). The GSE provides metrics that allow national and sub-national policy makers to develop strategic ecosystem-level policies, and that can be used for reporting and planning restoration. The GSE framework has been designed as the global standard for measuring ecosystem recovery for adoption by the International Union for Conservation of Nature (IUCN). It will complement the Red List of Ecosystems – the IUCN global standard for assessing the risk of ecosystem collapse – which together will provide a comprehensive picture of the status of ecosystems.",
+      "doi": "10.32942/x2pd9c",
+      "authors": [
+        "Jessica Walsh",
+        "Jessica A. Rowland",
+        "Molly K. Grace",
+        "Emily Nicholson",
+        "David A. Keith",
+        "José Rafael Ferrer-Paris",
+        "Hedley S. Grantham",
+        "Cara Nelson",
+        "Shane Orchard",
+        "Tina Parkhurst",
+        "Michael Sievers",
+        "Jadzia Livingston",
+        "Nicholas Carpenter",
+        "Javiera Olivares Rojas",
+        "Liette Vasseur",
+        "Thomas M. Brooks"
+      ],
+      "year": 2026,
+      "journal": "EcoEvoRxiv",
+      "openalex_id": "W7252710133",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252710133",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Tracking the recovery status of ecosystems is essential for understanding progress towards achieving national and global conservation targets, planning effective ecosystem-wide conservation strategies and incentivising conservation funding.",
+      "added": false
+    },
+    {
+      "title": "From environmental militarisation to sustainable recovery: a cross-sectoral environmental governance framework for SDG re-alignment in post-war Ukraine",
+      "abstract": "Russia’s full-scale military aggression against Ukraine has disrupted SDG progress across four interconnected environmental sectors—water resources, forest ecosystems, protected areas, and transport infrastructure—generating regulatory and institutional gaps that sector-specific management approaches alone cannot address. This Perspective applies a cross-sectoral analytical framework integrating the DPSIR model with environmental governance principles to map wartime impacts, assessed against the pre-war state of each sector, onto SDG 6, SDG 9, SDG 11, and SDG 15 targets, and to identify sector-appropriate regulatory response instruments. The central finding is that effective post-war SDG re-alignment requires coordinating sector-specific instruments—Environmental Impact Assessment and River Basin Management Plans for water, strategic environmental assessment and forest management plans for forests, Natura 2000 management plans for protected areas, and EIA and SEA for transport—within a unified analytical logic that systematically incorporates military resilience criteria currently absent from Ukrainian regulatory practice. Ukraine’s EU accession process provides the binding institutional framework for this transformation, translating SDG commitments into legally enforceable environmental obligations across all four sectors.",
+      "doi": "10.1088/2634-4505/aecd1c",
+      "authors": [
+        "А. Н. Некос",
+        "Tetiana Pokshevnytska"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research: Infrastructure and Sustainability",
+      "openalex_id": "W7250228792",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250228792",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Russia’s full-scale military aggression against Ukraine has disrupted SDG progress across four interconnected environmental sectors—water resources, forest ecosystems, protected areas, and transport infrastructure—generating regulatory and institutional gaps that sector-specific management approaches alone cannot addre…",
+      "added": false
+    },
+    {
+      "title": "A UNIQUE GEOSITE OF A LAVA SUBFOSSIL FOREST IN THE GALÁPAGOS",
+      "abstract": "The Galápagos archipelago is an extraordinary place known for its bio- and geodiversity, especially due to its extensive volcanic origin. Very frequently, a volcanic disaster or hazard may not only destroy parts of its environment, but it may also conserve parts of it. Hereby, in the northern caldera rim of the Sierra Negra volcano on Isabela Island, a remarkabl e discovery was made of a geosite, where lava flows with an age of some 3,000 years enabled the preservation of subfossil structures with more than 80 lava trees and tree moulds along 50 sites in a main area of some 2400 m2. Such structures develop when very liquid, low-viscosity basaltic pahoehoe lava flows surround the existing trees and while they burn them to the ground, they may crystallize by solidifying the basaltic pahoehoe flow, impregnating the outer texture of the trees, forming a lava tree, prior to draining down with the residual viscous to fluid basaltic lava flow. In case of tree molds, they form when lava does not drain away, while a cylindrical hollow remains in the ground. In the study area, after georeferencing all these structures, they have been subsequently described in detail. Lava trees and tree molds vary slightly in the diameter of these cylindrical structures, while they demonstrate considerable depths of 25 to 215 cm until reaching either the base or th eir root ball. Lava tree piles may reach above-ground altitudes of up to 60 cm. Based on our findings, lava trees and tree moulds appear in an area of approximately several dozen square meters between the caldera rim and a circumferential fissure. The altitude difference is about 17 m and the lava flow which covered most of the trees, has a thickness exceeding two meters, having a clear flowing direction downhill, meaning away from the caldera rim. The endemic flora which gave rise to lava trees and moulds were mainly candelabra cactus (Jasminocereus thouarsii var. sclerocarpus (Schum.) Anderson & Walk) and Scalesia (Scalesia cordata A. Stewart) in the development phase. These subfossils structures is a relevant discovery due to the enormous quantity of these features, being unique in the Galápagos.",
+      "doi": "10.30892/gtg.68417-1898",
+      "authors": [
+        "Theofilos Toulkeridis",
+        "Grace Tatiana Páez-Barrera",
+        "José Luis Muñoz",
+        "Guillermo E. ALVARADO"
+      ],
+      "year": 2026,
+      "journal": "GeoJournal of Tourism and Geosites",
+      "openalex_id": "W7221771155",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7221771155",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "The Galápagos archipelago is an extraordinary place known for its bio- and geodiversity, especially due to its extensive volcanic origin. Very frequently, a volcanic disaster or hazard may not only destroy parts of its environment, but it may also conserve parts of it.",
+      "added": false
+    },
+    {
+      "title": "Antibacterial properties of experimental UDMA/MAA-based dental resin formulations containing SiO2@Ag or QADM",
+      "abstract": "Objectives To develop experimental urethane dimethacrylate (UDMA)-based dental resins modified with silver-containing silica nanomaterial (SiO 2 @Ag) or quaternary ammonium dimethacrylate (QADM) and evaluate their antibacterial activity against Streptococcus mutans. Methods Experimental dental resins were prepared using a UDMA/MAA resin matrix containing SiO 2 filler and photoinitiators. SiO 2 @Ag or QADM was incorporated at concentrations of 0.5–2.0 wt%. A resin without an antibacterial agent served as the negative control and a commercial Z250 resin served as the positive control. Antibacterial activity was evaluated using agar diffusion and direct-contact assays. Results No inhibition zones were observed in the agar diffusion assay. In the direct-contact assay, the mean colony counts decreased with increasing QADM concentration. The calculated antibacterial rates for the QADM-modified resins were 85.79%, 90.26%, 94.21%, and 97.89% at 0.5, 1.0, 1.5 and 2.0 wt%, respectively. For SiO 2 @Ag, the corresponding rates were 93.79%, 98.08%, 91.87% and 88.04%, with the highest rate at 1.0 wt%. Conclusion Under the conditions of this in vitro study, SiO 2 @Ag- and QADM-modified UDMA-based resin composites demonstrated antibacterial activity against S. mutans. Their cytocompatibility varied depending on the antibacterial agent concentration and exposure time. Further investigations of their physicochemical, mechanical, and long-term biological properties are required before their potential clinical applications can be established.",
+      "doi": "10.3389/fmats.2026.1951706",
+      "authors": [
+        "Wuli Jitu",
+        "Lidao Bao",
+        "Suzi Guo",
+        "Tianqi Fan",
+        "Wenwen Liu",
+        "Yuan Wang"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Materials",
+      "openalex_id": "W7252624196",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252624196",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "Objectives To develop experimental urethane dimethacrylate (UDMA)-based dental resins modified with silver-containing silica nanomaterial (SiO 2 @Ag) or quaternary ammonium dimethacrylate (QADM) and evaluate their antibacterial activity against Streptococcus mutans.",
+      "added": false
+    },
+    {
+      "title": "‘They Spread Like Oil on a Blanket’: Mihšihkinaahkwa, Volney and the Politics of Population in America",
+      "abstract": "The concept of ‘population’ played many roles in history during the Age of Revolution. It was a concept with a transnational history, inflected by local politics. In Europe, it was linked to debates about human improvement, good governance, and emergent forms of social science and political economy. In the European colonial world, it was also linked to debates about the rights of settlers and original inhabitants, and the future forms of ‘civilization’. This article explores the stakes in debates about population for British American colonists, French Revolutionary philosophers, and leaders of the Miami nation in what is now Indiana. Focusing on an exchange in 1798 between Mihšihkinaahkwa (‘Little Turtle’), Akima of the Miami, and Constantin-François Volney, revolutionary, voyager and aspiring social scientist, the article analyses how, by the end of the eighteenth century, the concept of population had become vital for Indigenous Americans seeking to protect their people and future. In doing so, the article seeks to bring Indigenous perspectives on population into wider scholarly understandings of its history. It shows how population became a key tool of political reasoning and rhetoric for groups negotiating a complex terrain of conflicting interests and overlapping agendas.",
+      "doi": "10.1080/23801883.2026.2777321",
+      "authors": [
+        "Alexander J. Cook"
+      ],
+      "year": 2026,
+      "journal": "Global Intellectual History",
+      "openalex_id": "W7253900290",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253900290",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "The concept of ‘population’ played many roles in history during the Age of Revolution. It was a concept with a transnational history, inflected by local politics. In Europe, it was linked to debates about human improvement, good governance, and emergent forms of social science and political economy.",
+      "added": false
+    },
+    {
+      "title": "Multiscale Architecture of the Human Hippocampus in Health and Alzheimer’s Disease: From Circuits to Synapses, Cells and Models",
+      "abstract": "The hippocampal formation plays a crucial role in episodic memory and spatial navigation, and this region is affected in several neurological and psychiatric disorders, very prominently in Alzheimer’s disease (AD). Numerous studies have described the organization of the hippocampus in experimental animals, from its circuits to its synapses and cell types. However, much less is known about the human hippocampus, which differs from that of rodents in its cytoarchitecture, neuronal morphology, and synaptic density, and this is a major problem when it comes to interpreting the alterations that occur in disease. A major goal in neuroscience is, therefore, to study the human brain directly. In this chapter, the current knowledge of the human hippocampal formation is reviewed at five levels, in the order in which each became accessible: the entorhinal–hippocampal circuit, its physiology, its synaptic organization, its cell types, and the human experimental models used to study them. Anatomy and imaging defined the pathways, electrophysiology related them to function, volume electron microscopy measured the synapses, and single-nucleus transcriptomics identified the cell types lost first in AD. For each level, the normal organization is described first, followed by its alterations in AD. Finally, human models such as hippocampal organoids are discussed as a way to study these alterations experimentally. Integrating these levels may link synaptic and functional changes to defined cell populations within a known circuit.",
+      "doi": "10.5772/intechopen.1019248",
+      "authors": [
+        "Marta Montero‐Crespo"
+      ],
+      "year": 2026,
+      "journal": "IntechOpen eBooks",
+      "openalex_id": "W7252709312",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252709312",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "The hippocampal formation plays a crucial role in episodic memory and spatial navigation, and this region is affected in several neurological and psychiatric disorders, very prominently in Alzheimer’s disease (AD).",
+      "added": false
+    },
+    {
+      "title": "Spectres of Mars: Hauntology and Posthumanisation",
+      "abstract": "This article argues that human futures on Mars are inverted repetitions of the spectres of past visions of the red planet. These are not new futures, but hauntological ones. As human outer space ventures they join the process of posthumanisation, to become the ultimate ‘other’. American space agencies are engaged in the unfolding process of becoming posthuman selves on Mars. NASA has inserted Rovers as active agents to traverse its surface providing images and narratives; but human occupation is something else, it is ‘the delusive appearance of forces striving after change and progress while they are merely endeavouring to reach an old goal […] death’. Like the spectres haunting Europe in Jacques Derrida’s Spectres of Marx, it is a space for the projection of ideologies, traumas, and fears that ‘begin by coming back’. But NASA has its own ghosts, created when astronaut heroes became posthuman others, through technologies that rapidly disorganised. As NASA Rovers traverse the Mars surface, they are not strictly nonhuman entities. Perhaps this is the creation of another active agency in the process of posthumanisation, of ‘becoming human “otherwise”’, a step towards realising the fears of the past in the Martian other.",
+      "doi": "10.51865/jlsl.2026.11",
+      "authors": [
+        "Loraine Haywood"
+      ],
+      "year": 2026,
+      "journal": "Word and Text - A Journal of Literary Studies and Linguistics",
+      "openalex_id": "W7239404328",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7239404328",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/20 key interest terms",
+      "tags": [],
+      "summary": "This article argues that human futures on Mars are inverted repetitions of the spectres of past visions of the red planet. These are not new futures, but hauntological ones. As human outer space ventures they join the process of posthumanisation, to become the ultimate ‘other’.",
+      "added": false
+    }
+  ]
+}
