@@ -1,0 +1,1199 @@
+{
+  "date": "2026-12-24",
+  "statistics": {
+    "fetched": 125,
+    "duplicates_removed": 74,
+    "evaluated": 51,
+    "added": 0,
+    "ignored": 51,
+    "average_score": 1.35
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Assessing wildfire exposure in wildland-urban interface areas in central Portugal for different hazard scenarios",
+      "abstract": "Background Extreme wildfires increasingly threaten Wildland-Urban Interface (WUI) communities. This study assesses wildfire exposure across central Portugal’s WUI by integrating detailed mapping with dynamic fire behaviour modelling under progressively severe meteorological conditions. Methods We combined a residential building database with land use data to delineate WUI polygons, classify settlement density, and develop a WUI Index characterising settlement morphology. Wildfire spread was simulated using the Minimum Travel Time algorithm in FlamMap under four wind-speed scenarios (mean, 75th, 95th percentiles, and maximum) derived from ERA5-Land reanalysis (2012–2023). Exposure was estimated by combining highly valued assets with the proportion of critical burn probability area within each WUI polygon. Results Results show that WUI covers 11.5% of the study area yet contains 47.3% of residential buildings and 43.9% of the regional population. Critically, as wind intensity increased, critical burn probability areas expanded from 16.8% to 61.2% of the territory, extending into historically fire-limited areas and challenging conventional risk assessments based solely on past fire occurrence. While dense WUI concentrate most exposed buildings and population (83.5%), exposure increased more rapidly in scattered WUI under severe fire weather, highlighting the disproportionate exposure of dispersed settlements. Discussion These findings demonstrate the added value of integrating dynamic fire behaviour into WUI exposure assessments. The proposed framework supports risk-informed spatial planning and targeted mitigation strategies tailored to contrasting settlement configurations, contributing to more resilient communities under increasingly severe wildfire regimes that could be intensified by climate change.",
+      "doi": "10.3389/ffgc.2026.1994795",
+      "authors": [
+        "Bruno Barbosa",
+        "Sandra Oliveira",
+        "Mario R. Caetano",
+        "Jorge Rocha"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Forests and Global Change",
+      "openalex_id": "W7254192358",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254192358",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 93%: matched 10/18 key interest terms (urban interface, occurrence, wildland urban, interface, wildland); capped: no US geography terms",
+      "tags": [
+        "urban interface",
+        "wildland urban"
+      ],
+      "summary": "Background Extreme wildfires increasingly threaten Wildland-Urban Interface (WUI) communities. This study assesses wildfire exposure across central Portugal’s WUI by integrating detailed mapping with dynamic fire behaviour modelling under progressively severe meteorological conditions.",
+      "added": false
+    },
+    {
+      "title": "Smoke exposure and rural resilience: Perceptions, health impacts and adaptation in northern Idaho",
+      "abstract": "Wildfires are increasing in frequency, spatial extent, and seasonal duration across the western United States and more broadly across North America, contributing to recurrent wildfire smoke and degraded air quality. Rural communities may face heightened vulnerability due to prolonged exposure, limited access to health and emergency services, and fewer resources for protective action. However, little is known about how perceived changes in wildfire activity and air quality relate to self-reported health impacts and individual adaptation in rural communities. We aimed to examine the associations between perceived wildfire smoke exposure and changes in air quality, self-reported health and wellbeing impacts, and individual-level adaptive responses in rural northern Idaho communities. We analyzed cross-sectional survey data collected from residents of six rural communities in northern Idaho. The survey assessed perceptions of changes in wildfire frequency, spatial extent, fire-season duration, and poor-air-quality episodes, as well as self-reported health and wellbeing impacts, evacuation experience, and household adaptive responses. Descriptive analyses characterized perceived wildfire and air-quality changes, while regression analyses examined the factors associated with adaptive capacity and engagement in protective actions. The results indicated that most respondents perceived an increasing wildfire frequency (79%), expanding spatial extent (80%), and longer fire seasons (75%). Nearly half of respondents reported worsening air quality, with 61% perceiving longer periods of poor air quality. Perceived health and wellbeing impacts were common, with those reporting frequent or constant health effects exhibiting the highest engagement in adaptive actions. The adaptive capacity analysis showed that recent evacuation experience and frequent health impacts were the strongest predictors of adaptive capacity. Communities with long-term residents reported greater awareness of fire season changes but lower self-rated wellbeing impacts, suggesting experience-based adaptation. Overall, the findings indicate that perceived experiential exposure and impacts are important drivers of household-level adaptation. These results highlight the need for targeted public health interventions and locally tailored wildfire smoke mitigation strategies to strengthen resilience in wildfire-prone rural regions.",
+      "doi": "10.1088/2752-5309/aed248",
+      "authors": [
+        "Farirai Rusere",
+        "Scott B. Greeves",
+        "Madeleine F. Stanley",
+        "Sean Moon",
+        "Erich Seamon",
+        "Lilian Alessa",
+        "Andrew D Kliskey",
+        "Alistair M. S. Smith"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research: Health",
+      "openalex_id": "W7253978157",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253978157",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 34%: matched 7/18 key interest terms (wildfires, drivers, united states, united, states)",
+      "tags": [
+        "wildfires",
+        "united states"
+      ],
+      "summary": "Wildfires are increasing in frequency, spatial extent, and seasonal duration across the western United States and more broadly across North America, contributing to recurrent wildfire smoke and degraded air quality.",
+      "added": false
+    },
+    {
+      "title": "Changes in Soil Physical Properties and Compaction Across Successive Forest Rotations in the United States: A Systematic Review",
+      "abstract": "Soil physical properties play a critical role in sustaining long-term productivity and ecosystem function in managed forest systems, yet their dynamics across successive rotation cycles remain insufficiently synthesized. This systematic review evaluates changes in soil physical properties and compaction across successive forest rotations in the United States, drawing on evidence from long-term soil productivity studies, compaction experiments, skid trail research, residue management trials, and plantation systems. The reviewed evidence demonstrates that soil physical degradation is cumulative across rotations rather than a single-rotation disturbance effect. Key indicators, including bulk density, compaction, porosity, and infiltration capacity, consistently deteriorate following harvesting operations, with recovery to pre-disturbance conditions rarely achieved within standard rotation lengths. As a result, successive rotations often begin from progressively degraded soil conditions. Ground-based machinery traffic, particularly along skid trails, is identified as the primary driver of compaction, with effects intensified under wet soil conditions, fine-textured soils, and reduced organic matter inputs. Comparative evidence further shows that soil structural degradation is influenced by both management practices and site-specific conditions, with recovery processes varying across soil types and climatic regions. While biological and physical mechanisms can partially restore soil structure, these processes are often insufficient to offset cumulative degradation across rotation cycles. The findings highlight the need for a shift from single-rotation assessments toward multi-rotation management frameworks that prioritize long-term soil physical integrity. Preventive strategies, including controlled traffic systems, low-impact harvesting, residue retention, and adaptive operational timing, are essential for mitigating compaction and sustaining forest productivity. Addressing key research gaps, particularly the lack of multi-rotation field data and standardized monitoring approaches, will be critical for advancing sustainable forest management under increasing management intensity.",
+      "doi": "10.56355/ijfrr.2026.7.2.0023",
+      "authors": [
+        "Temitope Joseph Showunmi",
+        "Elvis Dwamena"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Frontline Research and Reviews",
+      "openalex_id": "W7253887384",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253887384",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 30%: matched 3/18 key interest terms (united states, united, states)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Soil physical properties play a critical role in sustaining long-term productivity and ecosystem function in managed forest systems, yet their dynamics across successive rotation cycles remain insufficiently synthesized.",
+      "added": false
+    },
+    {
+      "title": "Modeling post-fire fractional vegetation recovery in the Inland Northwest using time series and seasonality of multispectral satellite imagery",
+      "abstract": "Novel climate conditions and fire regimes are shifting post-fire vegetation dynamics, with consequences for ecological functioning. Burned areas may recover to the pre-fire vegetation structure and composition or follow a different vegetation trajectory (i.e., ecological transformation). Post-disturbance vegetation recovery across large areas may be assessed using time series of spectral metrics derived from satellite images. Spectral recovery integrates regrowth of multiple vegetation types, including trees, shrubs, and grasses, highlighting the need to field-validate metrics of spectral recovery. For moderate to severely burned areas, we constructed field-validated spatial models of percent cover of trees, shrubs, and grasses following fire with spectral trajectories and indices derived from Landsat time series and topographic data in the Blue Mountains in Washington and Oregon, USA. Field data was collected in 173 vegetation plots across 9 fires and plots were sampled 16–27 years post-fire. The random forest spatial models explained variability in fractional cover for trees (r 2 = 0.59; RMSE: 11.8), shrubs (r 2 = 0.50; RMSE: 16.8), and grasses (r 2 = 0.42; RMSE: 17.7). The accuracy of the spatial models was improved by separating spectral indices into different phenological windows and including spectral trajectories as shown by variable importance scores. Spatial models were used to produce spatial predictions across the 9 fires, and the output spatial datasets highlight high spatial variability in recovery of the different vegetation types. As fires burn more area and climate change produces novel post-fire vegetation growth conditions, our assessments may inform natural resource management planning and improve manager capacity to adapt burned landscapes to future conditions.",
+      "doi": "10.21203/rs.3.rs-12021620/v1",
+      "authors": [
+        "Madeline Franz",
+        "Robert A. Andrus",
+        "Joe V. Celebrezze",
+        "Michelle M. Steen-Adams",
+        "Arjan J. H. Meddens"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7253908184",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253908184",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 4/18 key interest terms (fire regimes, regimes, fire, large)",
+      "tags": [
+        "fire regimes"
+      ],
+      "summary": "Novel climate conditions and fire regimes are shifting post-fire vegetation dynamics, with consequences for ecological functioning. Burned areas may recover to the pre-fire vegetation structure and composition or follow a different vegetation trajectory (i.e., ecological transformation).",
+      "added": false
+    },
+    {
+      "title": "Regional variation in wind and relative humidity associated with large and destructive wildfires in California",
+      "abstract": "Background Strong winds and low relative humidity (RH) are associated with large and destructive wildfires, but regional variation is poorly quantified. Aims We assessed how fire weather relates to fire size and destructiveness across regions of California, USA. Methods Using high-resolution hourly modeled wind and RH data, we classified 8539 fires (1980–2019) across five climate divisions as wind-driven (dominant wind speed ≥10.75 m s−¹), low-RH (≤15%), compound (both), or neither. We examined fire size, seasonality and day–night patterns. For 2000–2018, we compared wind characteristics between destructive (≥1 mapped structure destroyed) and non-destructive fires. Key results Wind-driven conditions generally became more common with increasing fire size. Fires under compound conditions were significantly larger than those under neither condition in the North Coast, North Interior, and South Coast. Wind-driven fires occurred outside classic foehn seasons and locations, including in summer in the Sierra Nevada. The largest fires were more often wind-driven at night in the North Coast, Sierra Nevada, and South Coast, but by day in the North Interior. Winds were generally more directionally concentrated for destructive than non-destructive fires, although directions and speeds varied regionally. Conclusions Fire–weather relationships with size and destructiveness are region-specific. Implications Regionally tailored early warning and mitigation may benefit from incorporating local wind–RH dynamics.",
+      "doi": "10.1071/wf26080",
+      "authors": [
+        "Alexandra D. Syphard",
+        "Jon E. Keeley",
+        "Mike Gough",
+        "Daniel R. Cayan",
+        "David W. Pierce"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Wildland Fire",
+      "openalex_id": "W7253750207",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253750207",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 3/18 key interest terms (wildfires, fire, large)",
+      "tags": [
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Background Strong winds and low relative humidity (RH) are associated with large and destructive wildfires, but regional variation is poorly quantified. Aims We assessed how fire weather relates to fire size and destructiveness across regions of California, USA.",
+      "added": false
+    },
+    {
+      "title": "Ensemble-based global fire modeling as a tool to characterize extreme wildfire events",
+      "abstract": "Understanding the full range of possible extreme wildfire events is crucial for risk assessment and adaptation planning. While the historical record offers only one realization of climate, large ensemble simulations sample a broader range of physically plausible climate trajectories, enabling the assessment of rare but realistic extreme events beyond what the observational record alone can reveal. Here we drive the process-based dynamic vegetation-fire model LPJmL-SPITFIRE at the global scale with different climate inputs to produce three sets of simulations: a 40 member large ensemble (40 members × 36 years sample), a single member drawn from the same ensemble (36 years sample), and a reanalysis-driven simulation (36 years sample), with the latter two each representing only a single trajectory of the climate system. This design enables direct comparison of how these two single realizations (single member and reanalysis) versus large ensemble simulations sample the most extreme fire events. We demonstrate that the single realizations are not suited to study risks associated with the most extreme events in fire danger, burned area, and fire carbon emissions that would be possible under current climate conditions. As expected, the highest values in these runs are typically much lower than those of the large ensemble in most regions. The undersampling of extremes by single realizations is greater for fire impacts (burned area and carbon emissions) than for fire danger, which may reflect the role of fire-vegetation interactions in amplifying the signal of internal climate variability as it propagates through the model chain from fire danger to fire impacts. While large ensembles reveal more extreme possible events than those simulated with reanalysis and a single climate model ensemble member, they also enable a more robust analysis of the relationship between extreme fire danger and extreme impacts. In particular, the most extreme burned area and emissions do not always coincide with the most extreme fire danger, underscoring the role of non-climatic factors such as vegetation structure, fuel availability and ignitions, which can only be captured by a process-based fire model explicitly representing fire spread and fire-vegetation interactions. Specifically, years with global maximum impacts may occur in years with global fire danger 4.6 %–8.4 % lower than the maximum. The findings demonstrate that modeling a broader range of physically plausible wildfire events through large ensemble simulations can help identify the mechanisms leading to the most extreme and high-impact events.",
+      "doi": "10.5194/esd-17-1999-2026",
+      "authors": [
+        "Andreia F. S. Ribeiro",
+        "Maik Billing",
+        "Kirsten Thonicke",
+        "Werner von Bloh",
+        "Jakob Benjamin Wessel",
+        "Sabine Undorf",
+        "Matthias Forkel",
+        "Jakob Zscheischler"
+      ],
+      "year": 2026,
+      "journal": "Earth System Dynamics",
+      "openalex_id": "W7163715038",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7163715038",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 3/18 key interest terms (wildfire, fire, large)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Understanding the full range of possible extreme wildfire events is crucial for risk assessment and adaptation planning. While the historical record offers only one realization of climate, large ensemble simulations sample a broader range of physically plausible climate trajectories, enabling the assessment of rare but…",
+      "added": false
+    },
+    {
+      "title": "Smoke transport and potential impacts from all observed pyroCb events in North America during 2013–2023",
+      "abstract": "Pyrocumulonimbus (pyroCb) events provide an efficient pathway for wildfire smoke and combustion products to enter the Upper Troposphere and Lower Stratosphere (UTLS), where they are transported far from their source regions and perturb atmospheric composition, radiation, and dynamics. Although there are individual case studies, their cumulative transport behaviour over decadal time scales remains insufficiently characterized. Here, we investigate the short-, mid-, and long-range transport pathways, seasonal and regional variability, vertical structure, and transport-time characteristics of smoke from all observed North American pyroCbs during 2013–2023 using the Langley Trajectory Model, evaluated against satellite observations. Results show that smoke transport is influenced by source region, season, injection layer, and the evolving synoptic-scale circulation. Summer accounts for the majority of events, while Canadian pyroCbs occur more frequently than pyroCbs in the United States and dominate much of the UTLS and long-range trans-Atlantic transport. Canadian smoke is often transported along midlatitude pathways toward Europe, whereas U.S. pyroCbs more strongly contribute to lower-latitude short- and mid-range transport and to tropical transport pathways. Short- and mid-range tropospheric transport reveals persistent free- and upper-tropospheric downstream convergence regions, indicating areas where smoke may repeatedly influence clouds, radiation, and weather-relevant conditions. In contrast, UTLS and stratospheric transport pathways exhibit faster and longer-range transport, including recurrent midlatitude, tropical, and potential cross-hemispheric pathways. This study provides a decadal transport framework for interpreting how smoke injected by North American pyroCbs is subsequently redistributed. The results help connect pyroCb smoke with observed smoke signatures and atmospheric impacts, while also supporting future model evaluation and mission planning.",
+      "doi": "10.5194/acp-26-18301-2026",
+      "authors": [
+        "Rubel Chandra Das",
+        "Jean‐Paul Vernier",
+        "Amit Kumar Pandit",
+        "David A. Peterson",
+        "Michael D. Fromm",
+        "George P. Kablick III",
+        "Nicolas Dumelié",
+        "Lilian Joly",
+        "James A. Flaten"
+      ],
+      "year": 2026,
+      "journal": "Atmospheric chemistry and physics",
+      "openalex_id": "W7167500477",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7167500477",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 19%: matched 4/18 key interest terms (united states, united, states, wildfire)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Pyrocumulonimbus (pyroCb) events provide an efficient pathway for wildfire smoke and combustion products to enter the Upper Troposphere and Lower Stratosphere (UTLS), where they are transported far from their source regions and perturb atmospheric composition, radiation, and dynamics.",
+      "added": false
+    },
+    {
+      "title": "Insuring Residents at the Municipal Level: A Study of Rationale, Legal Authority and Budgetary Feasibility",
+      "abstract": "A household that faces a one-in-three-hundred yearly chance of a grave loss will, with probability 0.97, live ten years without seeing it; a town of eight thousand households sees such a loss about twenty-seven times a year. This paper asks at what level the insurance decision should be taken, and whether a town could insure its residents as an employer insures its staff: for the home, belongings, life and critical illness. The sample on which a town judges independent losses grows with its population, while for shared perils such as flood it soon stops growing. The decisive reason for common purchase is the fixed cost of turning available knowledge into a sound decision, which can exceed the benefit for each household and be trivial for all of them together. Individual collection adds a further failure: the poorest tenants lose cover they wanted when a small monthly payment is returned by the bank, so those least able to bear a loss are the least insured. The paper gives the condition under which common cover beats separate purchase, with weights for hardship, and shows that an opt-out pool with a single price is exposed to the departure of its best risks. Precedents from Korea, Saskatchewan, Switzerland, Australia and Scotland and a failed pilot in Isleton, California are compared. Ontario's existing statutory framework appears to provide a plausible basis for municipalities to purchase certain forms of group insurance for residents, subject to confirmation by municipal counsel and the regulator; the United States, England, Australia and New Zealand are considered more briefly. In baseline scenarios for four Ontario municipalities, $15,000 on the loss of a home by fire costs 0.7 to 1.4 per cent of the 2026 tax levy; with $25,000 on a death of working age the cost is 3.7 to 8.5 per cent, about $128 a year for each household. Commercial insurance, a municipal fund and a provincial programme are compared, and the implications for the insurance industry are calculated: each five per cent of households insured through their towns moves some US$11 billion of home premium a year. The paper closes with a model by-law, a model enabling provision, a pilot design and conditions of refutation. IIIR Series, Vol. 7, No. 15 (Insurance Studies and Risk Theory), Issue 1, Paper 1. Internal peer review. Copyright (C) 2027 The Authors. Keywordsmunicipal insurance; group insurance; rare events; catastrophic risk; adverse selection; default enrolment; property tax; local government law; place attachment; protection gap",
+      "doi": "10.5281/zenodo.25440541",
+      "authors": [
+        "Boris Kriger",
+        "Denys Halushko",
+        "Leonid Matvijenko"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253146813",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253146813",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 4/18 key interest terms (united states, united, states, fire)",
+      "tags": [
+        "united states",
+        "fire"
+      ],
+      "summary": "A household that faces a one-in-three-hundred yearly chance of a grave loss will, with probability 0.97, live ten years without seeing it; a town of eight thousand households sees such a loss about twenty-seven times a year.",
+      "added": false
+    },
+    {
+      "title": "Operational Weather Needs of Fire Professionals: A Baseline Assessment and Evaluation of NWS Products",
+      "abstract": "A national survey (n = 475) of U.S. wildland fire professionals addressed five primary objectives: assess fire weather information source usage, analyze shifting meteorological priorities leading up to and during a potential wildfire event, evaluate National Weather Service (NWS) product usefulness, quantify predictors of trust in Red Flag Warnings (RFW), and identify unmet weather information gaps. Results demonstrate that wind speed and relative humidity remain paramount forecast priorities across all event phases, while secondary needs shift from fuels during planning to wind direction during suppression. Although all NWS products and services received high overall usefulness ratings, over half of respondents report a lack of pre-issuance warning consultation or fuel-data sharing with the NWS. Drawing on these findings, we offer four recommendations to optimize decision support: maintaining high-certainty updates on core atmospheric variables, tailoring product formats to diverse partner operational roles, advancing warning co-production through shared fuel data, and bridging potential briefing gaps with local evacuation authorities. Ultimately, modernizing fire weather decision support requires shifting from passive reporting toward user-informed co-production to enhance inter-agency trust and agencies’ ability to operate safely and effectively.",
+      "doi": "10.31223/x5x53n",
+      "authors": [
+        "Stephanie Hoekstra",
+        "Benjamin J. Hatchett",
+        "Emily Wells"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7254013341",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254013341",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 18%: matched 3/18 key interest terms (wildland, wildfire, fire)",
+      "tags": [
+        "wildland",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "A national survey (n = 475) of U.S. wildland fire professionals addressed five primary objectives: assess fire weather information source usage, analyze shifting meteorological priorities leading up to and during a potential wildfire event, evaluate National Weather Service (NWS) product usefulness, quantify predictors…",
+      "added": false
+    },
+    {
+      "title": "BeaverWorld : designing and evaluating a place-based educational game inspired by Syilx Okanagan scholarship",
+      "abstract": "The Okanagan Valley of British Columbia faces intensifying wildfire and drought and has lost most of its low-elevation wetlands. For the Syilx Okanagan, on whose territory this work takes place, water is a living relative that people are responsible for protecting. This thesis presents BeaverWorld, a place-based educational game for high school classrooms. The player lives as a beaver and restores a burnt Okanagan wetland through four seasonal cycles of wildfire, flood, drought, and winter. First, the thesis traces the game’s design history. A first classroom prototype led to a redesign built around two dimensions: behavioural authenticity, in which the player performs the beaver’s real behaviours, and consequence realism, in which the landscape responds to them. Second, a content analysis and hierarchical clustering of 35 notable 3D animal-centred games showed that the field divides between games in which the player is the animal and games in which the world responds ecologically. Unlike all 35, BeaverWorld lets the player both embody the animal and change the landscape. Third, in a pre-post study, twelve undergraduate students each played the game in an individual session. They perceived both design dimensions, and their nature connectedness and empathy toward non-human life rose significantly, each with a large effect. In interviews, participants linked these changes to seeing the land respond to what they built, to hearing the animals speak for themselves, and to living as a beaver. These findings suggest that Indigenous scholarship can do more than supply a theme for an educational game: it can guide the design itself. The design it inspired fills a gap that existing games leave open, and players valued most the elements drawn most directly from it. The findings also show that a game can do more than engage. When players act as an animal whose work reshapes the land, and see that land respond, they can come to feel closer to nature and to other species. The next step is to evaluate BeaverWorld in high school classrooms.",
+      "doi": "10.14288/1.0459082",
+      "authors": [
+        "Tanhab Hossain Sarker"
+      ],
+      "year": 2026,
+      "journal": "Open Collections",
+      "openalex_id": "W7252825067",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252825067",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 3/18 key interest terms (species, wildfire, large)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "The Okanagan Valley of British Columbia faces intensifying wildfire and drought and has lost most of its low-elevation wetlands. For the Syilx Okanagan, on whose territory this work takes place, water is a living relative that people are responsible for protecting.",
+      "added": false
+    },
+    {
+      "title": "Forest thinning and wildfire do not increase surface-water diversions in California",
+      "abstract": "Climate-driven drought is intensifying water scarcity in semi-arid regions, whereas forest thinning is promoted to reduce wildfire risk while increasing water supply. Whether reduced evapotranspiration from forest thinning translates into increased surface-water diversions remains unclear in contexts where legal allocation and infrastructure constrain water use. Here we show that forest thinning and wildfire do not increase surface-water diversions across California’s watersheds from 2011 to 2024, using streamflow, evapotranspiration, and diversion records spanning two major droughts. During both droughts, diversions declined by 33–60% while watershed evapotranspiration remained within ±8% of non-drought levels. We identify a two-stage implementation gap. First, thinning is not associated with increased streamflow at the observed extent (≤ 15% of watershed area). Second, post-fire streamflow increases occur only during non-drought years, and wildfire is not positively associated with diversions. In over-allocated semi-arid watersheds, enhancing water security through nature-based solutions requires aligning hydrological responses with allocation governance and infrastructure.",
+      "doi": "10.1038/s41467-026-80391-1",
+      "authors": [
+        "Min Gon Chung",
+        "Michael L. Goulden",
+        "Han Guo",
+        "Mohammad Safeeq",
+        "Guotao Cui",
+        "Kayleigh Ward",
+        "Roger C. Bales"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7252718079",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252718079",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/18 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Climate-driven drought is intensifying water scarcity in semi-arid regions, whereas forest thinning is promoted to reduce wildfire risk while increasing water supply.",
+      "added": false
+    },
+    {
+      "title": "Urban Climate Science: Building the Knowledge Base for City Risk Assessments and Resilience",
+      "abstract": "Cities alter the climate system both within their boundaries and nearby through interactions with dark, built-up, and impervious land surfaces, energy generation, and dense networks of roads and automobiles. These processes that occur on urban scales are interacting with larger-scale climate change processes to exacerbate extreme events that impact city and metropolitan region dwellers. This Element assesses the latest research on urban heat and precipitation islands, compound extreme events, and indicators and monitoring, including the use of ground based observations, remote sensing, and citizen science in urban settings. It provides temperature and humid heat index, precipitation, and sea level rise observations and projections for the cities engaged in ARC3.3. The Element emphasizes the importance of co-generating urban climate risk information to form the best-available foundation for climate adaptation and mitigation actions in cities. This title is also available as open access on Cambridge Core.",
+      "doi": "10.1017/9781009766630",
+      "authors": [
+        "Daniel A. Bader",
+        "Rafiq Hamdi",
+        "Yeonjoo Kim",
+        "Maja Žuvela‐Aloise",
+        "Reginald Blake",
+        "Sorin Cheval",
+        "Robert Goler",
+        "Vivien Gornitz",
+        "Radley M. Horton",
+        "Sanketa Kadam",
+        "Hamid Norouzi",
+        "Nick Pelaccio",
+        "Cynthia Rosenzweig",
+        "William D. Solecki",
+        "Minal Pathak",
+        "Martha Barata",
+        "Aliyu Salisu Barau",
+        "Maria Dombrov"
+      ],
+      "year": 2026,
+      "journal": "Cambridge University Press eBooks",
+      "openalex_id": "W7254002121",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254002121",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 1/18 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Cities alter the climate system both within their boundaries and nearby through interactions with dark, built-up, and impervious land surfaces, energy generation, and dense networks of roads and automobiles.",
+      "added": false
+    },
+    {
+      "title": "Subseasonal forecasting of fire weather using recurrent neural networks",
+      "abstract": "Wildfire risk prediction beyond two weeks remains a persistent gap in operational forecasting. We present a long short-term memory (LSTM) network framework for forecasting the Build-Up Index (BUI), at one- to five-week lead times across 15 hexagonal regions (“hexels”) spanning Canada’s fire-prone landscapes. Models were trained on BUI anomalies, with climate teleconnection indices included as optional predictors, and skill was assessed on a held-out test period restricted to fire-season weeks. Forecast skill was benchmarked against persistence, climatology, and the extended-range forecast from the European Centre for Medium-Range Weather Forecasts (ECMWF). The model significantly outperformed persistence from two weeks onward; for climatology the model outperformed the majority of hexels at two week lead time, narrowing to a third of hexels in weeks four and five. Relative to ECMWF, which held a clear edge at one- and two-week leads, the model became competitive or superior by weeks four and five, indicating its utility at longer subseasonal horizons. The model also predicted elevated fire-weather periods well at short lead times, particularly in western and central regions. Teleconnections, most notably sea ice extent, provided modest additional skill in some regions. These results show that deep learning approaches can extend meaningful fire weather predictability beyond the short-term persistence regime, with particular potential to complement operational numerical weather prediction at longer subseasonal leads relevant to fire management.",
+      "doi": "10.1016/j.agrformet.2026.111678",
+      "authors": [
+        "J. Zerb",
+        "Karlee Zammit",
+        "Mike D. Flannigan",
+        "Piyush Jain"
+      ],
+      "year": 2026,
+      "journal": "Agricultural and Forest Meteorology",
+      "openalex_id": "W7254202199",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254202199",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/18 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfire risk prediction beyond two weeks remains a persistent gap in operational forecasting. We present a long short-term memory (LSTM) network framework for forecasting the Build-Up Index (BUI), at one- to five-week lead times across 15 hexagonal regions (“hexels”) spanning Canada’s fire-prone landscapes.",
+      "added": false
+    },
+    {
+      "title": "Climate and taxonomic drivers of global forest growth resilience synchrony",
+      "abstract": "Forest growth components, especially growth resilience and its synchrony, are important predictors of future forest productivity and carbon storage potential under climate warming, as they reflect how trees cope with and recover from climate stressors. However, the global spatiotemporal dynamics and main drivers of resilience synchrony remain unclear. To address this question, we analyze 2,233 global tree-ring records and evaluate potential drivers, including functional and hydraulic traits, stand features (age and density), growth variability, climate synchrony, and taxonomic and geographic factors. Resilience synchrony is 28.6% higher in arid than humid regions (0.464 ± 0.007 vs. 0.361 ± 0.004) and 55.1% higher among angiosperms than gymnosperms (weighted means of 0.028 and 0.018, respectively, p < 0.05). Since the 1950s, resilience synchrony increased in arid regions, particularly across North America and Asia (0.002 yr −1). Growth and climate variability contribute greatly to resilience synchrony. Higher resilience synchrony in xeric angiosperm forests may reflect synchronized responses to climate extremes, such as hotter droughts driven by elevated evaporative demand, whereas changes in gymnosperm resilience synchrony depend more on precipitation. Under future warming and aridification, increasing resilience synchrony may enhance spatially coherent growth responses to climate stress, with potential implications for forest productivity and carbon uptake.",
+      "doi": "10.1038/s41467-026-80420-z",
+      "authors": [
+        "Jitang Li",
+        "Antonio Gazol",
+        "Josep Peñuelas",
+        "Xiaoping Wang",
+        "Yuyang Xie",
+        "Jan Tumajer",
+        "Zhenhong Hu",
+        "J. Julio Camarero"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7253837784",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253837784",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 1/18 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Forest growth components, especially growth resilience and its synchrony, are important predictors of future forest productivity and carbon storage potential under climate warming, as they reflect how trees cope with and recover from climate stressors.",
+      "added": false
+    },
+    {
+      "title": "HAZE CRISIS COMMUNICATION BY THE REGIONAL GOVERNMENT OF PALANGKA RAYA CITY: A 2026 CASE STUDY",
+      "abstract": "Recurrent forest and land fires (karhutla) in Central Kalimantan pose severe environmental and public health threats, with 298 fire incidents burning 261.41 hectares in Palangka Raya City between June and August 2026 alone. This study examines how the Palangka Raya City Government implemented crisis communication to disseminate disaster information and public risk advisories during the 2026 haze crisis. Employing a qualitative case study design with a descriptive approach, primary data were collected through a direct interview with a disaster management officer at the Regional Disaster Management Agency (BPBD), complemented by secondary documentation from official government publications, BPBD Instagram posts, and mass media reports. Data were analyzed through reduction, presentation, and conclusion drawing, utilizing source triangulation to ensure validity. The findings reveal that crisis communication encompassed early dry season warnings, practical public safety and health advisories, including localized guidelines to reduce smoke infiltration in wooden houses, and dissemination across multiple channels via social media, public videotron displays, loudspeakers, and local government networks. Interagency coordination involved the BPBD, BMKG, Diskominfo, and the Health Service. However, communication effectiveness was constrained by extensive geographical coverage, remote fire locations, a lengthy bureaucratic span of control, and predominantly unidirectional digital messaging. Establishing integrated communication protocols down to the kelurahan level, developing interactive digital feedback channels, and strengthening community participation are imperative to improve haze risk mitigation and public preparedness.",
+      "doi": "10.62710/e8ghwk59",
+      "authors": [
+        "Lestari Lestari",
+        "Chitra Debora E",
+        "Dewita Kristina",
+        "Gusti Muhamad Agus I",
+        "Adithiya Wiradinatha Saputra",
+        "Rio Pratama"
+      ],
+      "year": 2026,
+      "journal": "CARONG: Jurnal Pendidikan, Sosial dan Humaniora",
+      "openalex_id": "W7254199978",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254199978",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 2/18 key interest terms (burning, fire)",
+      "tags": [
+        "burning",
+        "fire"
+      ],
+      "summary": "Recurrent forest and land fires (karhutla) in Central Kalimantan pose severe environmental and public health threats, with 298 fire incidents burning 261.41 hectares in Palangka Raya City between June and August 2026 alone.",
+      "added": false
+    },
+    {
+      "title": "Assessment of United Kingdom Universities’ Biodiversity Action Plans",
+      "abstract": "The art and science of managing the environment and its resources require skills and expertise amidst changing and challenging circumstances, often resulting in complex environmental scenarios. There has been substantial environmental degradation such as biodiversity loss in recent decades.",
+      "doi": "10.15126/thesis.902434",
+      "authors": [
+        "Obafemi McArthur Okusipe"
+      ],
+      "year": 2026,
+      "journal": "University of Surrey Open Research repository",
+      "openalex_id": "W7252912391",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252912391",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 1/18 key interest terms (united)",
+      "tags": [],
+      "summary": "The art and science of managing the environment and its resources require skills and expertise amidst changing and challenging circumstances, often resulting in complex environmental scenarios. There has been substantial environmental degradation such as biodiversity loss in recent decades.",
+      "added": false
+    },
+    {
+      "title": "Financing Europe's Sustainability - Transition Closing Investment Gaps and Strengthening Governance (ETC CE Report 7/2026)",
+      "abstract": "The transition towards a climate-neutral, and environmentally sustainable European economy requires substantial public and private investment, supported by effective financial instruments and governance mechanisms. The assessment of EU green investment needs, flows and gaps reveals large financing requirements, but also significant differences across estimates. European Commission modelling indicates annual investment needs ranging from approximately €660 billion for clean energy to over €1,5 trillion when transport is included. The I4CE/ECNO framework provides a consistent estimate of a €344 billion annual climate investment gap, while broader Commission-based benchmarks suggest €477–520 billion. Additional requirements concern adaptation, estimated by DG CLIMA at €69 billion annually, and environmental implementation, with an estimated €122 billion annual gap. Combining climate and non-climate environmental gaps suggests an indicative range of approximately €465–650 billion per year. Improving the comparability of estimates, avoiding double counting and strengthening investment monitoring are essential for credible financing strategies. ‘Transition finance’ complements conventional green finance by supporting the decarbonisation of carbon-intensive activities and broader structural transformations. Beyond technological change, it encompasses just transition objectives, territorial convergence and the reduction of socioeconomic inequalities that could undermine political support for sustainability. EU institutions, the OECD and the EIB increasingly recognise its importance, although definitions, eligibility criteria and operational approaches differ. Measurement remains underdeveloped, with no harmonised EU statistical series on transition finance flows. Existing evidence relies on climate-related public expenditure, EU transition instruments, EIB financing, ETS revenues and private financial instruments. More robust monitoring is needed to distinguish financial commitments, mobilised investments and actual environmental and socioeconomic outcomes. EU climate and energy planning instruments, particularly National Energy and Climate Plans (NECPs), have improved policy coordination through the Governance Regulation but remain insufficiently developed as investment governance tools. Information on investment needs, funding gaps and private-sector contributions is frequently incomplete or inconsistent across Member States. Strengthening NECPs requires more comparable financial information, closer integration with private transition plans, stronger results-based monitoring and greater coherence across governance levels. Ultimately, transforming existing planning instruments into credible, adaptive investment frameworks is essential to mobilise capital effectively and achieve European climate and environmental objectives.",
+      "doi": "10.5281/zenodo.25022618",
+      "authors": [
+        "Susanna Paleari",
+        "Anthony A. D’Amato",
+        "Giovanni Marin",
+        "Massimiliano Mazzanti",
+        "Andrea Pronti",
+        "Roberto Zoboli",
+        "Marinakis Pantelis"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253884327",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253884327",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 2/18 key interest terms (states, large)",
+      "tags": [],
+      "summary": "The transition towards a climate-neutral, and environmentally sustainable European economy requires substantial public and private investment, supported by effective financial instruments and governance mechanisms.",
+      "added": false
+    },
+    {
+      "title": "Toward robust fire detection : a benchmark study of data fusion approaches",
+      "abstract": "Fire detectors trained on red, green, and blue (RGB) imagery alone can degrade sharply in smoke and low-light conditions, where reliable detection matters most. Although infrared (IR) imaging provides complementary information, the relative effectiveness of different fusion strategies across fire detection scenarios remains insufficiently understood. This thesis introduces FireBench, a dataset combining newly collected fire data with two public datasets. Using FireBench, this study conducts a systematic benchmark of single-modality detectors and multi-modality detection models across early, intermediate, and late fusion strategies. The results suggest that RGB-based detection is suitable for daytime monitoring, while thermal-based detection offers advantages under low-light conditions. Multi-modality fusion performs particularly well in aerial scenarios while maintaining strong and consistent performance across the evaluated conditions. Advanced intermediate fusion architectures achieved strong and consistent performance across several evaluated scenarios, while the controlled baselines indicate that fusion location alone does not determine detection performance. These findings highlight the importance of both fusion design and scenario-specific evaluation for robust multi-modality fire detection.",
+      "doi": "10.14288/1.0459100",
+      "authors": [
+        "Shuo-Yen Tu"
+      ],
+      "year": 2026,
+      "journal": "Open Collections",
+      "openalex_id": "W7252911221",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252911221",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 1/18 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Fire detectors trained on red, green, and blue (RGB) imagery alone can degrade sharply in smoke and low-light conditions, where reliable detection matters most. Although infrared (IR) imaging provides complementary information, the relative effectiveness of different fusion strategies across fire detection scenarios re…",
+      "added": false
+    },
+    {
+      "title": "Vox Custodia towards Vox Cupio: A poetic inquiry of stewardship, fire, and death in music education",
+      "abstract": "This paper utilizes poetry inquiry to make sense of stewardship in music education. Drawing from poetic inquiry, this paper utilizes poetry to explore how music education could better steward itself through controlled burns, disruption, and death. Drawing from the work of Indigenous scholars Kimmerer (2013, 2024) and Lake and Christianson (2019), this paper calls on music education to apply fire as a disruption to the discipline as a means of renewal, resilience, and death towards a utopian future. Poetic inquiry calls this type of custodianship vox custodia (Prendergast, 2015), but this paper pushes that from one voice to another—vox cupio (wishing/dreaming) (Prendergast, 2020).",
+      "doi": null,
+      "authors": [
+        "Travis Gratteau-Zinnel"
+      ],
+      "year": 2026,
+      "journal": "OpenCommons at University of Connecticut (University of Connecticut)",
+      "openalex_id": "W7254241792",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254241792",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 1/18 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "This paper utilizes poetry inquiry to make sense of stewardship in music education. Drawing from poetic inquiry, this paper utilizes poetry to explore how music education could better steward itself through controlled burns, disruption, and death.",
+      "added": false
+    },
+    {
+      "title": "Leaf photosynthetic capacity and radial growth show no decline toward the northern range boundary of yellow birch",
+      "abstract": "Many temperate tree species are already failing to track their shifting climate envelopes, making it increasingly urgent to determine what constrains poleward expansion under continued warming. To disentangle the relative contributions of climate and local factors, we studied yellow birch ( Betula alleghaniensis Britt.) along a latitudinal gradient extending to its northern range boundary in western Quebec, Canada. We focussed on sapling and adult individuals to test whether limitation differs across life stages. We measured leaf photosynthetic capacity in both and complemented this with radial growth analysis in adults. Photosynthetic capacity showed no latitudinal decline for either life stage and no significant difference between saplings and adults. The sole significant predictor was present-day, local understory composition. Population-level climate-growth chronologies showed no consistent temperature or precipitation signal. No individual tree showed a significant climate-growth correlation, although sensitivity to winter precipitation decreased toward the northern range limit. Early basal area increment showed a temporal trend: more recently recruited trees grew 3.4 times faster during their first 30 years than the older cohort. Our results suggest no strong limitations to photosynthetic capacity or radial growth in established yellow birch individuals toward the northern range boundary. We hypothesise that recruitment processes may represent an important constraint on northward range expansion.",
+      "doi": "10.1016/j.foreco.2026.124523",
+      "authors": [
+        "Lukas van Riel",
+        "Marie‐Hélène Brice",
+        "Mathieu Bouchard",
+        "François Girard"
+      ],
+      "year": 2026,
+      "journal": "Forest Ecology and Management",
+      "openalex_id": "W7171695506",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7171695506",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/18 key interest terms (species)",
+      "tags": [],
+      "summary": "Many temperate tree species are already failing to track their shifting climate envelopes, making it increasingly urgent to determine what constrains poleward expansion under continued warming.",
+      "added": false
+    },
+    {
+      "title": "Towards a Safe, Just and Beautiful Future for All within Planetary Boundaries",
+      "abstract": "Humanity faces a convergence of unprecedented challenges, including armed conflict, social exclusion, economic instability, climate change, biodiversity loss and geopolitical fragmentation. These interconnected crises require evidence-based policy advice grounded in systemic, interdisciplinary and transdisciplinary approaches. Yet scientific knowledge remains fragmented across disciplines, public trust in science is under pressure, and political decision-making often prioritizes short-term concerns over long-term societal well-being. Scientific, technological and social innovation have been central drivers of human progress since the Industrial Revolution. During the period often referred to as the Great Acceleration, improvements in health, prosperity, mobility and communication transformed the lives of billions. At the same time, however, these achievements have been accompanied by rising inequalities and increasing pressures on Earth system processes, bringing humanity into the Anthropocene and close to, or beyond, several planetary boundaries. This article argues that a safe, just and beautiful future for all remains achievable through transformative and inclusive change. Such a transformation requires the convergence of social innovation, technological progress, institutional evolution and responsible governance, supported by the opportunities emerging from the digital revolution. A central priority is the development of socially guided science, technology and innovation roadmaps that can help societies understand and navigate both the opportunities and risks of disruptive change while advancing human well-being within planetary boundaries. This is about people, societies and values, and behaviours leading to a powerful transformation along with improving human capacity through the digital revolution and the integration of innovations into new systems and human activities. An essential priority should be to develop socially steered science, technology and innovation roadmaps to better understand the potential benefits and dangers of transformational change for the people and the planet.",
+      "doi": "10.1017/s1062798726100854",
+      "authors": [
+        "Nebojša Nakićenović"
+      ],
+      "year": 2026,
+      "journal": "European Review",
+      "openalex_id": "W7252723389",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252723389",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Humanity faces a convergence of unprecedented challenges, including armed conflict, social exclusion, economic instability, climate change, biodiversity loss and geopolitical fragmentation.",
+      "added": false
+    },
+    {
+      "title": "COMPASS Impact Attribution Framework",
+      "abstract": "This report provides guidelines on impact attribution in context of the goals of the COMPASS project: achieving a methodology of impact attribution suitable for modeling compound hazards, prospectively in an operational environment. It highlights which datasets, models and tools needed for such an impact attribution framework are already available and which still require further research effort beyond the scope of this project. It discusses construction of counterfactual socio-economic scenarios for impact attribution, which requires properly defining the impacts, drivers and reference periods of those scenarios. Then, appropriate datasets and models on exposure, vulnerability and other direct human forcings are needed. Finally, an automated process for updating input data and performing calculations needs to be devised for operationalization",
+      "doi": "10.5281/zenodo.24553301",
+      "authors": [
+        "Dominik Paprotny",
+        "Doris M. Vertegaal",
+        "Daniel F. Cotterill",
+        "Inga Sauer"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253941349",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253941349",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (drivers)",
+      "tags": [],
+      "summary": "This report provides guidelines on impact attribution in context of the goals of the COMPASS project: achieving a methodology of impact attribution suitable for modeling compound hazards, prospectively in an operational environment.",
+      "added": false
+    },
+    {
+      "title": "Report on the socioeconomic impact of the conservation scenarios (D4.2) HiQBioDiv",
+      "abstract": "This report presents an integrated spatial modelling framework for assessing the socioeconomic impacts of biodiversity conservation scenarios in Latvia. Using the functional land use model LandUP, it evaluates agricultural and forestry profit, employment, and net greenhouse gas emissions under alternative conservation regimes. The framework is applied to the proposed expansion of Latvia’s protected area network, supporting the assessment of trade-offs between biodiversity conservation, economic activities and climate change mitigation. The report constitutes deliverable D4.2 of the HiQBioDiv project (High-resolution Quantification of Biodiversity for Conservation and Management).",
+      "doi": "10.5281/zenodo.25536968",
+      "authors": [
+        "Kristine Bilande",
+        "Una Diana Veipane",
+        "Aleksejs Nipers"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253983948",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253983948",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (regimes)",
+      "tags": [],
+      "summary": "This report presents an integrated spatial modelling framework for assessing the socioeconomic impacts of biodiversity conservation scenarios in Latvia. Using the functional land use model LandUP, it evaluates agricultural and forestry profit, employment, and net greenhouse gas emissions under alternative conservation…",
+      "added": false
+    },
+    {
+      "title": "Water resilience beyond infrastructure: a literature review of regenerative water systems under climate change",
+      "abstract": "Climate change is destabilizing hydrological regimes and intensifying water scarcity, flooding, water-quality deterioration, and infrastructure failure, while exposing the limits of resilience strategies that focus primarily on protecting physical assets. This structured integrative review examines interdisciplinary evidence across water security, climate adaptation, nature-based solutions, infrastructure resilience, adaptive governance, environmental justice, low-carbon management, and digital water systems to develop a regenerative framework for climate-resilient water management. Evidence was identified through structured searches of Google Scholar and Crossref, backward citation tracing, and authoritative institutional sources. Findings indicate that infrastructure reliability remains essential but insufficient where interventions transfer risk, degrade ecological functions, increase carbon or financial burdens, constrain future adaptation, or reproduce social vulnerability. Regenerative water resilience rests on four interacting pillars: ecological regeneration, adaptive infrastructure, adaptive governance, and digital intelligence. Regenerative performance requires maintaining essential services while improving ecological functions, preserving adaptive options, distributing risks and benefits equitably, and enabling accountable institutional learning. The framework extends established water-management approaches by providing an evaluative basis for identifying synergies, trade-offs, lock-in, and maladaptation, thereby advancing water resilience toward ecological renewal, adaptive capacity, equitable governance, and long-term transformation under climatic nonstationarity.",
+      "doi": "10.2166/wcc.2026.547",
+      "authors": [
+        "Matthew Chidozie Ogwu",
+        "Sylvester Chibueze Izah",
+        "Aliu Olugbemiga Ojo",
+        "Esther Ugo Alum"
+      ],
+      "year": 2026,
+      "journal": "Journal of Water and Climate Change",
+      "openalex_id": "W7253036770",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253036770",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (regimes)",
+      "tags": [],
+      "summary": "Climate change is destabilizing hydrological regimes and intensifying water scarcity, flooding, water-quality deterioration, and infrastructure failure, while exposing the limits of resilience strategies that focus primarily on protecting physical assets.",
+      "added": false
+    },
+    {
+      "title": "Damage Projection and Risk Assessment Using the Inverse Poisson Functional",
+      "abstract": "Natural-hazard and anthropogenic damages are increasingly concentrated, irregular, and difficult to characterize with standard timing models, creating challenges for hazard-risk assessment and probabilistic damage projection. We develop a two-stage observational framework centered on the empirical damage cloud, defined from historical EM-DAT loss records and used as the descriptive baseline. Stage 1 constructs the cloud as a statistical representation of observed damages using explicit summary parameters. Stage 2 uses a Monte Carlo projection engine to generate forward damage trajectories from the cloud, with percentile paths summarizing uncertainty. The framework incorporates timing and tail-selection structure to characterize overdispersion and recurrence behavior without imposing causality. Results show that damage distributions are highly heterogeneous, with higher-damage regimes exhibiting stronger overdispersion and more pronounced tail behavior. The resulting projection paths provide a descriptive continuation of the historical damage structure. The framework is ex post and does not imply causation, but it offers a reproducible tool for interpreting hazard-related damage dynamics, quantifying tail risk, and exploring future damage trajectories under the observed distributional structure.",
+      "doi": "10.22541/essoar.15014613/v1",
+      "authors": [
+        "Daniel S. Zachary"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7253856255",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253856255",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (regimes)",
+      "tags": [],
+      "summary": "Natural-hazard and anthropogenic damages are increasingly concentrated, irregular, and difficult to characterize with standard timing models, creating challenges for hazard-risk assessment and probabilistic damage projection.",
+      "added": false
+    },
+    {
+      "title": "Advancing global decarbonization through bilateral channels",
+      "abstract": "International decarbonization efforts are not on track to prevent catastrophic climate change, and action lags behind Paris Agreement commitments. This has renewed attention to alternative pathways for advancing global climate action. Beyond climate clubs, bilateral mechanisms have emerged as a promising complement, exemplified by the European Union’s Carbon Border Adjustment Mechanism. Yet bilateral tools extend beyond carbon tariffs. This article reviews political science and economics scholarship to identify key bilateral channels—ranging from trade and investment agreements to standards and financial instruments—that can incentivize decarbonization in follower states and firms. We assess the scope conditions under which these mechanisms are most effective, drawing on evidence across climate and broader environmental issue areas. By mapping the range of available bilateral instruments and evaluating their empirical foundations, we aim to expand the toolkit for climate leaders seeking to promote decarbonization in an era of weakened multilateral cooperation.",
+      "doi": "10.1007/s10584-026-04356-5",
+      "authors": [
+        "Ishana Ratan",
+        "Paula Prakash",
+        "Jonas Meckling",
+        "Karsten Neuhoff"
+      ],
+      "year": 2026,
+      "journal": "Climatic Change",
+      "openalex_id": "W7253823886",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253823886",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/18 key interest terms (states)",
+      "tags": [],
+      "summary": "International decarbonization efforts are not on track to prevent catastrophic climate change, and action lags behind Paris Agreement commitments. This has renewed attention to alternative pathways for advancing global climate action.",
+      "added": false
+    },
+    {
+      "title": "From Prediction to Prevention: A Review of AI Application in Mitigating Climate-Induced Disasters and Humanitarian Crises",
+      "abstract": "Climate change is an escalating threat to human security, health, livelihoods, and humanitarian stability. This study examines how artificial intelligence (AI) and related predictive tools can support a shift from disaster prediction toward prevention. It combines a structured review of academic and institutional evidence with a comparative analysis of four cases: AI-enabled flood forecasting, machine-learning-based child-malnutrition forecasting, a community-focused early-warning system, and satellite-based active-fire monitoring. The analysis distinguishes technical model performance from operational actionability and documented humanitarian outcomes. Findings show that AI can improve forecasting and risk identification in defined tasks: GraphCast outperformed a leading operational weather-forecasting system on 90% of 1,380 verification targets, while a Kenyan child-malnutrition model reported a mean AUC of 0.86 against a 0.73 baseline at a six-month horizon. However, the reviewed cases do not provide a common set of attributable measures for reductions in mortality, displacement, or livelihood losses. The study argues that predictive information contributes to prevention only when connected to accessible warnings, accountable institutions, anticipatory finance, local knowledge, and timely action. It offers a prevention-oriented framework while acknowledging the limits of heterogeneous case evidence.",
+      "doi": "10.32368/fjss.20260653",
+      "authors": [
+        "Nosherwan Rehman"
+      ],
+      "year": 2026,
+      "journal": "Forman Journal of Social Sciences",
+      "openalex_id": "W7253844200",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253844200",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Climate change is an escalating threat to human security, health, livelihoods, and humanitarian stability. This study examines how artificial intelligence (AI) and related predictive tools can support a shift from disaster prediction toward prevention.",
+      "added": false
+    },
+    {
+      "title": "Assessing climate change damages and private adaptation investments using Computational General Equilibrium models",
+      "abstract": "Climate change constitutes one of humanity's defining challenges for the 21st century. Transitioning to a net-zero economy alone will not guarantee the physical integrity and economic prosperity of millions around the globe, as increasingly frequent and severe climate-induced hazards are already causing major economic and social disruption. Adapting to the changing climate in an economically sustainable manner therefore becomes critical. Yet, unlike mitigation, adaptation does not converge towards a common goal: it is an inherently local phenomenon, with regions, businesses and individual citizens facing varying degrees of risk. Macroeconomic assessments of adaptation have almost exclusively focused on large, public-sector infrastructure projects, while the economy-wide impact of private sector adaptation remains unknown. This dissertation addresses this gap by explicitly introducing private adaptation expenditures in a macroeconomic modelling framework, across three paper-based chapters. Firstly, an economic damage quantification framework is developed within EU-EMS, a multi-regional, multi-sectoral computational general equilibrium (CGE) model of the European economy, originally designed for regional policy analysis at the PBL Netherlands Environmental Assessment Agency. By combining regional flood impact datasets with sector-specific capital stock data, the model is extended with a capital depletion impact channel, capturing the cascading effects of sea-level rise across NUTS2 regions and economic sectors. The results show that country-level assessments mask more significant regional losses, with climate-induced shocks showing the potential to rearrange regional economies through uneven sectoral impacts. Secondly, a descriptive analysis of private adaptation expenditures in Europe is presented at the national level, drawing from thousands of public and private databases. The analysis unveils consistent disparities in adaptation intensity across sectors, with significant GDP contributors like manufacturing spending relatively little compared to their share in national income. A panel regression analysis further shows that private adaptation investments grow in parallel to public adaptation, highlighting the role of government as a potential facilitator. Thirdly, the CGE model is expanded to include private adaptation investments, with sectors in each region accumulating adaptation-specific capital stocks. The economic impacts of river floods in European regions are then assessed net of private adaptation. The results show that private adaptation is particularly desirable in Eastern European regions, which experience significant gains in GDP and sectoral output. This use of real transaction data within a multi-regional, multi-sectoral model is methodologically novel and policy relevant, as it identifies the subnational regions and sectors where adaptation investments yield the greatest returns. Regional policymakers could use these insights to target the financial resources earmarked for adaptation towards the areas and economic activities where they are most effective. Finally, the dissertation discusses its scientific contribution and puts forward five future research pathways, including non-flooding impact channels and climate-induced inequalities. Policy implications for decision-makers in Europe and beyond are outlined, highlighting the relationships between climate impacts, private adaptation and regional economic development.",
+      "doi": null,
+      "authors": [
+        "I. Cortés Arbués"
+      ],
+      "year": 2026,
+      "journal": "Research Repository (Delft University of Technology)",
+      "openalex_id": "W7254226462",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254226462",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "Climate change constitutes one of humanity's defining challenges for the 21st century. Transitioning to a net-zero economy alone will not guarantee the physical integrity and economic prosperity of millions around the globe, as increasingly frequent and severe climate-induced hazards are already causing major economic…",
+      "added": false
+    },
+    {
+      "title": "AI Driven Climate Finance: Transforming Sustainable Investment Decisions, Climate Risk Assessment and Global Financial Markets",
+      "abstract": "Climate change has become a material financial variable with direct implications for asset valuation, credit quality, insurance pricing, portfolio allocation, and the cost of capital. Its effects are uneven across sectors, regions, and asset classes, creating significant challenges for investors, financial institutions, regulators, and standard setters. At the same time, artificial intelligence has evolved from a specialised tool in quantitative finance into a broader analytical infrastructure capable of processing text, interpreting satellite imagery, modelling weather systems, and screening large investment portfolios. This paper examines the intersection of artificial intelligence and climate finance through a structured narrative review of peer-reviewed research, supervisory publications, institutional reports, disclosure standards, and open datasets. It addresses three central questions: how AI is influencing sustainable investment decisions; how it is reshaping climate-related financial risk assessment; and what implications its adoption may have for the stability, efficiency, and fairness of global financial markets. ESG measurement remains contested, many AI systems are difficult to audit, and the environmental footprint of AI infrastructure is increasing. In addition, the concentration of climate data, cloud computing, and model development among a small number of providers creates new forms of systemic dependence. The paper concludes that AI can improve climate finance only if it is embedded within robust governance frameworks. Investors and supervisors should prioritise traceability, model validation, transparency, data diversity, proportionality, and disclosure of the energy and carbon intensity of AI systems used in sustainability analytics.",
+      "doi": "10.70528/ijlrp.v7.i12.2540",
+      "authors": [
+        "Mukesh Kumar Kumawat"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Leading Research Publication",
+      "openalex_id": "W7252671012",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252671012",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "Climate change has become a material financial variable with direct implications for asset valuation, credit quality, insurance pricing, portfolio allocation, and the cost of capital.",
+      "added": false
+    },
+    {
+      "title": "Counterintuitive climate futures: a participatory method for exploring societal responses when mitigation and climate impacts diverge",
+      "abstract": "Climate change scenarios typically link levels of mitigation effort to corresponding climate impacts, implicitly assuming broadly consistent relationships between emissions pathways and societal outcomes. However, large uncertainties in climate sensitivity, internal variability, and regional responses mean that similar emissions trajectories may produce markedly different regional climate outcomes, including outcomes that run counter to the expectation that stronger mitigation will be met with correspondingly lower impacts. The societal implications of such counterintuitive futures remain largely unexplored, limiting anticipatory capacity in climate science and decision making. Here, we introduce and apply a participatory futures method designed to develop and analyze counterintuitive climate futures in which mitigation effort and regional climate outcomes are misaligned, specifically (i) limited mitigation with limited climate impacts and (ii) substantial mitigation with substantial climate impacts. Through transdisciplinary workshops involving climate and sustainability science researchers and practitioners, participants generated eleven narrative scenarios, which we systematically analyzed to identify recurring themes, assumptions, and emergent research questions. Scenarios of limited mitigation with limited impacts were dominated by governance fragmentation, regulatory capture and contested control of water and public land, while in scenarios of substantial mitigation with substantial impacts the most consequential developments followed from expectation failure, in particular the erosion of public trust in climate science and public rejection of decarbonization. The resulting scenarios demonstrate how counterintuitive climate outcomes can destabilize assumed links between mitigation pathways and societal responses, with several of the scenarios depicting societies that shift between emissions trajectories as a consequence. These futures expose assumptions in how conventional scenario frameworks pair socioeconomic narratives with climate outcomes, and identify overlooked risks and opportunities for adaptation and governance. We show that structured exploration of surprising climate futures can expand the scope of climate inquiry, generate novel scientific hypotheses, and inform climate-related planning under uncertainty.",
+      "doi": "10.1088/2752-5295/aed246",
+      "authors": [
+        "Patrick Keys",
+        "Manjana Milkoreit",
+        "Michele‐Lee Moore",
+        "Lynn Badia",
+        "Rebecca A. Bolinger",
+        "Clint P. Carney",
+        "James Wilson Hurrell",
+        "Bryce M O'Tierney",
+        "Rekha Warrier"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research: Climate",
+      "openalex_id": "W7253993292",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253993292",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "Climate change scenarios typically link levels of mitigation effort to corresponding climate impacts, implicitly assuming broadly consistent relationships between emissions pathways and societal outcomes.",
+      "added": false
+    },
+    {
+      "title": "Climate-induced relocation decision model for multiple vulnerability groups",
+      "abstract": "As climate change intensifies, extreme weather and environmental degradation are displacing large numbers of people, and planned relocation is increasingly seen as a necessary form of adaptation. However, this is a complex problem that involves multiple population groups, with diverse socio-economic and cultural backgrounds, that would be relocated over long planning horizons. To address these challenges, this study develops a multi-period, multi-commodity optimization model for long-term climate-induced relocation. The model represents displaced populations at the household level, with vulnerability set by household type, and it allocates limited destination capacity across origins and over time, subject to destination preferences and to the queues that form when capacity falls short of need. Its central feature is the separate tracking of the vulnerability groups. Considering that the most vulnerable form a minority dispersed across the displaced population, distinguishing them in the allocation process can significantly protect them. A case study shows that this raises their protected share substantially. The model illustrates what tracking the groups separately can add to relocation modeling.",
+      "doi": "10.1016/j.crm.2026.100930",
+      "authors": [
+        "Deniz Emre",
+        "Kash Barker",
+        "Andrés D. González"
+      ],
+      "year": 2026,
+      "journal": "Climate Risk Management",
+      "openalex_id": "W7252893266",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252893266",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "As climate change intensifies, extreme weather and environmental degradation are displacing large numbers of people, and planned relocation is increasingly seen as a necessary form of adaptation.",
+      "added": false
+    },
+    {
+      "title": "Using LLM-Assisted Social Media Data Analysis for Evaluating Public Disaster Risk and Action Awareness Under Disaster Early Warnings",
+      "abstract": "Effective integration between early warning dissemination and public response is essential for adapting to future climate risks. However, the public agencies responsible for issuing warnings often lack a timely understanding of how the public perceives and reacts to warning messages, leading to a disconnection between information release and behavioral reactions. This study uses large language model (LLM)-assisted social media text analysis to examine the evolution of public’s disaster risk and action awareness under disaster early warnings. A case study was conducted on Super Typhoon Doksuri, which affected a large area of China in 2023. Three affected regions—Xiamen, Hangzhou, and Baoding Cities—and Mentougou District of Beijing Municipality, were selected for analysis. An LLM-assisted labeling pipeline was employed to measure the risk or action awareness from social media posts. A multi-model voting mechanism and manual validation were used to ensure the reliability and validity of the measurements. The results show that public risk awareness in the southern coastal areas—Xiamen and Hangzhou—increased significantly after the dissemination of the early warning messages, while a significant increase in action awareness was observed only in Xiamen. However, these effects were limited in the northern inland areas—Baoding and Mentougou District, revealing apparent disparities in the responses to early warning messages. The study demonstrates that an LLM-assisted social media analysis can provide near-real-time monitoring and decision support for disaster risk communication. A better integration between early warning dissemination and emergency response can be achieved by identifying the spatial and temporal variations in public behavioral responses.",
+      "doi": "10.1007/s13753-026-00795-x",
+      "authors": [
+        "Xiaoyu Li",
+        "Xue Lin",
+        "Wenbo Jin",
+        "Yudong Fang"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Disaster Risk Science",
+      "openalex_id": "W7252667697",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252667697",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "Effective integration between early warning dissemination and public response is essential for adapting to future climate risks. However, the public agencies responsible for issuing warnings often lack a timely understanding of how the public perceives and reacts to warning messages, leading to a disconnection between…",
+      "added": false
+    },
+    {
+      "title": "Drawing New Boundaries: A Global Warming Level Ramp for Infrastructure Design",
+      "abstract": "Climate science provides some foresight into possible future climatic conditions but faces challenges in integration with design, as design codes are retrospective in nature. Contemporary design codes assume a stationary climate, which is invalid in a changing climate. Furthermore, our nonstationary climate has already altered and will continue to alter environmental loads while also creating new and unforeseen future hazards. Assessing future climate impacts relies on scenarios that describe potential trajectories of climate warming. The climate science literature assigns no probabilities to potential scenarios of greenhouse gas emissions and subsequent warming, making it difficult to develop probabilistic estimates of warming outcomes that can be used to ensure suitable levels of reliability in design. Global warming levels (GWLs) are scenario-independent, which is a useful feature in probabilistic design frameworks. This paper uses a large ensemble simplified climate model (Finite-Amplitude Impulse Response, or FaIR) based on a current policy scenario (e.g., reference baseline or do nothing) to (1) estimate relevant risk horizons for built facilities, and (2) identify probable GWL thresholds needed for design. The risk horizon analyses used two different nonparametric statistical tests to compare rolling 31-year climatologies and identified a minimum period of 10 years for the emergence of a statistically significant climate signal, which translates to approximately a difference of 0.2°C in GWL. Probable GWL thresholds for exceedance were estimated using a probabilistic kernel density estimator to profile changes in quantiles at fixed global warming levels over time. By selecting a quantile that meets a risk threshold (e.g., 90%), appropriate GWLs can be chosen for anticipated service lives of built facilities. Global warming levels of 2.4°C, 2.9°C, and 3.6°C are projected at the 90% level under the climate change scenario aligned with current policies (i.e., do nothing) for periods centered on the years 2050, 2070, and 2100, respectively. Guidance on the use of GWLs for design is provided.",
+      "doi": "10.1061/aomjah.aoeng-0109",
+      "authors": [
+        "Robert Lepage",
+        "Elaine Barrow",
+        "Trevor Q. Murdock"
+      ],
+      "year": 2026,
+      "journal": "ASCE OPEN: Multidisciplinary Journal of Civil Engineering",
+      "openalex_id": "W7252681931",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252681931",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "Climate science provides some foresight into possible future climatic conditions but faces challenges in integration with design, as design codes are retrospective in nature. Contemporary design codes assume a stationary climate, which is invalid in a changing climate.",
+      "added": false
+    },
+    {
+      "title": "Global Environmental Crises Threaten Human Well‐Being and Prosperity: Deprioritizing the Environment Isn't ‘Pragmatic’ or ‘Realistic’",
+      "abstract": "On paper, governments agree that environmental crises need urgent action, that all three dimensions of sustainable development should be balanced, and that the Sustainable Development Goals (SDGs) should be implemented in an integrated manner. In practice, however, the SDGs' environmental dimension has been left behind. Governments often still prioritize ‘pragmatic’ but unsustainable consumption and production, while stronger climate and environmental action is considered ‘unrealistic’. However, this paper argues that the increased damages and costs from climate and environmental crises are now threatening governments' higher economic, social and political priorities. Interlinked global environmental crises—including climate change, pollution, biodiversity loss and land degradation—impose large economic and social costs and threaten human well‐being and prosperity, including the socioeconomic dimensions of the SDGs. Therefore, prioritizing economic and social goals and deprioritizing environmental sustainability is counterproductive and will not work. Environmental sustainability is not optional. Prioritizing environmental sustainability is the realistic, pragmatic and prudent path to safeguard the Earth's life support system for human civilization and precondition for human well‐being, prosperity, equity and peace. Moreover, actions to promote environmental sustainability should also be designed to contribute more directly to socioeconomic sustainability and address social inequalities.",
+      "doi": "10.1111/1758-5899.70264",
+      "authors": [
+        "Mark Elder",
+        "Riya Rahiman",
+        "Aliyu Aliyu",
+        "farshad Amir",
+        "Lindsay Beevers",
+        "Elliot Boateng",
+        "Erica Gaddis",
+        "Maryna Henrysson",
+        "Andrei Kirilenko",
+        "Mahdi Kolahi",
+        "Govind Kelkar",
+        "Tao Lin",
+        "Nomanesi Madikizela-Madiya",
+        "Valerie Nelson",
+        "Jaee Nikam",
+        "Simon Høiberg Olsen",
+        "Maria Cristina Tirado",
+        "Yuresha Gunasekara",
+        "Savio Rousseau Rozario"
+      ],
+      "year": 2026,
+      "journal": "Global Policy",
+      "openalex_id": "W7225960201",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7225960201",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "On paper, governments agree that environmental crises need urgent action, that all three dimensions of sustainable development should be balanced, and that the Sustainable Development Goals (SDGs) should be implemented in an integrated manner.",
+      "added": false
+    },
+    {
+      "title": "Quantum Optimization for Vehicle-to-Grid and Mobile Energy Storage in Power System Resilience: A Review",
+      "abstract": "Extreme weather events are causing increasingly frequent and severe power outages, making grid resilience and rapid restoration a growing priority. Electric vehicles (EVs) can support these efforts through vehicle-to-grid (V2G) services, supplying power to critical loads and regulating frequency, and they can also act as mobile storage units dispatched to disaster-affected areas. Coordinating EV charging, discharging, and routing at scale, however, leads to large combinatorial optimization problems under uncertainty. This paper reviews state-of-the-art optimization methods for resilience-oriented V2G scheduling and for mobile charging asset placement and mobile energy storage coordination, covering mathematical programming, metaheuristic, stochastic and robust, and machine learning approaches. We compare their objectives and limitations and find that scalability, real-time adaptability, and uncertainty handling remain the main open challenges for time-critical disaster response. We then examine quantum computing as an emerging alternative and present quadratic unconstrained binary optimization formulations of both problems suitable for quantum annealing, gate-based methods, and hybrid quantum-classical solvers. Finally, we outline future research directions, including benchmarking these formulations against classical methods on current quantum hardware and assessing the qubit, connectivity, and noise requirements of realistic grid restoration applications.",
+      "doi": "10.3390/en19246274",
+      "authors": [
+        "Tyler Christeson",
+        "Sky Sun",
+        "Rui Fan"
+      ],
+      "year": 2026,
+      "journal": "Energies",
+      "openalex_id": "W7253844010",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253844010",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "Extreme weather events are causing increasingly frequent and severe power outages, making grid resilience and rapid restoration a growing priority. Electric vehicles (EVs) can support these efforts through vehicle-to-grid (V2G) services, supplying power to critical loads and regulating frequency, and they can also act…",
+      "added": false
+    },
+    {
+      "title": "Biochar for sustainable agriculture: A SWOT-PEST assessment of adoption, opportunities, and challenges",
+      "abstract": "CONTEXT Declining soil fertility, climate change, and rising food demand have heightened the need for sustainable soil management strategies in agricultural systems. Biochar is widely recognised for its ability to improve soil fertility, enhance nutrient and water retention, support waste valorisation, and contribute to long-term carbon sequestration. Despite these agronomic and environmental benefits, biochar adoption remains limited in agricultural practice. OBJECTIVE This review aims to examine why biochar, despite its demonstrated agronomic, environmental, and emerging carbon-market benefits, remains underutilised in sustainable agriculture. Specifically, the study applies SWOT (Strengths, Weaknesses, Opportunities, and Threats) and PEST (Political, Economic, Social, and Technological) analytical frameworks to assess biochar's potential, constraints, and the factors influencing its adoption and scalability. METHODS A comprehensive literature review was conducted using major scholarly databases, including Google Scholar, ScienceDirect, and PubMed. Relevant studies were identified using keywords related to biochar, soil health, sustainable agriculture, crop productivity, biochar-fertiliser interactions, SWOT analysis, and PEST factors. Peer-reviewed publications were prioritised, and the selected literature was synthesised through SWOT and PEST analytical frameworks. RESULTS AND CONCLUSIONS The SWOT analysis identified several strengths of biochar, including improvements in soil health, crop productivity, carbon sequestration, and waste valorisation. It also highlighted opportunities for wider adoption associated with climate-smart agriculture, carbon markets, technological innovation, and growing sustainability initiatives. However, adoption is constrained by weaknesses such as variable product quality, inconsistent field performance, and limited long-term evidence. Major threats include high production costs (US$449–1,847 t⁻¹) and fragmented regulatory frameworks. The PEST analysis further indicated that wider implementation depends on supportive policies, economic viability, social acceptance, and technological advancement. Overall, biochar has considerable potential to contribute to sustainable agriculture, but its large-scale adoption will require coordinated efforts across policy, research, industry, and extension systems. SIGNIFICANCE This study extends beyond conventional assessments of biochar's agronomic performance to evaluate the broader factors influencing its adoption and scalability. The framework helps bridge the gap between demonstrated benefits and practical implementation by identifying key factors affecting the wider uptake and long-term sustainability of biochar.",
+      "doi": "10.1016/j.agsy.2026.105127",
+      "authors": [
+        "Deepak Kumar",
+        "Anil Kumar",
+        "Sheetal Thakur",
+        "Aarjoo Sharma",
+        "Teklit Gebregiorgis Ambaye",
+        "Anil Kumar Sharma",
+        "Helena I. Gomes"
+      ],
+      "year": 2026,
+      "journal": "Agricultural Systems",
+      "openalex_id": "W7253042969",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253042969",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/18 key interest terms (large)",
+      "tags": [],
+      "summary": "CONTEXT Declining soil fertility, climate change, and rising food demand have heightened the need for sustainable soil management strategies in agricultural systems.",
+      "added": false
+    },
+    {
+      "title": "Final Environmental Assessment for Olympic Coast Exploration Center",
+      "abstract": "Pursuant to the National Environmental Policy Act (42 U.S.C. Section 4321 et seq.), as amended, National Oceanic Atmospheric Administration (NOAA) Administrative Order 216-6A, and NOAA’s Policy and Procedures for Compliance with the National Environmental Policy Act and Related Authorities: Companion Manual for NOAA Administrative Order 216-6A (June 30, 2025), NOAA has prepared this Environmental Assessment (EA) for the proposed development of the new Olympic Coast Exploration Center (OCEC) visitor center at the Port Angeles Waterfront Center (PAWC) in Port Angeles, Washington (EAXX-006-48-2MS-1770291672). NOAA has determined that, in order to fulfill the purposes and policies of the National Marine Sanctuaries Act (NMSA) to enhance public awareness and support scientific research (16 U.S.C. § 1431(b)(4)-(5)) for Olympic Coast National Marine Sanctuary (OCNMS) and the Office of National Marine Sanctuaries (ONMS), a new facility must be found for NOAA ONMS in the Port Angeles, Washington region.",
+      "doi": "10.25923/xxnk-1q66",
+      "authors": [
+        "Olympic Coast National Marine Sanctuary (Agency : U.S.)"
+      ],
+      "year": 2026,
+      "journal": "NOAA Institutional Repository",
+      "openalex_id": "W7253954483",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253954483",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Pursuant to the National Environmental Policy Act (42 U.S.C. Section 4321 et seq.), as amended, National Oceanic Atmospheric Administration (NOAA) Administrative Order 216-6A, and NOAA’s Policy and Procedures for Compliance with the National Environmental Policy Act and Related Authorities: Companion Manual for NOAA Ad…",
+      "added": false
+    },
+    {
+      "title": "Canada: Country Systems Risk and Resilience 2026",
+      "abstract": "Three shocks in one year: an energy price surge, a trade agreement without renewal and a severe hazard season. How a resilient economy absorbed them, and what it spent doing so. Canada: Country Systems Risk and Resilience 2026 is the annual edition of NXS Reports · Country Systems Risk and Resilience for Canada: a national baseline of risk and resilience at the evidence close of 2026-11-30. Every figure carries its source and evidence status; every judgement carries its confidence and the grade of evidence behind it. 346 pages; 356 numbered sources. Coverage: Canada (ISO 3166-1 CA, CAN); 13 provinces and territories (ADM1), 76 economic regions (ADM2), 5,162 municipalities (ADM3); 2026-01-01/2026-11-30. Status. Public review preprint; review copy, version 1.0.0-rc. Public review runs January to March 2027; the corrected final version is deposited as a new version of this record. It is not a government assessment, an official warning, a rating, a certification or investment advice. AI-use disclosure. AI assistance was used for drafting, consistency checks and page composition. Every number, citation and status label was checked against its source by the editorial team before freeze. No AI system is recorded as an author or a reviewer, and no AI output is printed as fact without a source.",
+      "doi": "10.5281/zenodo.25516215",
+      "authors": [
+        "NXS Reports Editorial Team"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253991482",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253991482",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Three shocks in one year: an energy price surge, a trade agreement without renewal and a severe hazard season. How a resilient economy absorbed them, and what it spent doing so.",
+      "added": false
+    },
+    {
+      "title": "Warming temperatures may disrupt the seasonal timing of a temperate bark beetle by averting diapause",
+      "abstract": "Understanding factors affecting the phenology of eruptive forest insects will improve predictions of outbreak potential and impacts under climate change. We conducted common garden laboratory and field experiments with geographically distant mountain pine beetle Dendroctonus ponderosae populations to elucidate mechanisms and thermal conditions affecting its seasonal timing and phenology. Late instar larvae subjected to 15 and 18°C experienced an extended developmental delay consistent with diapause, while most individuals at 20.5°C displayed continuous development. After a cold period, development commenced at the cooler temperatures indicating that a cold‐associated cue plays a role in diapause termination. In the absence of a proxy winter, diapause was more likely to be induced in larvae experiencing a short photoperiod than a long photoperiod, but the effect was strongest at 18°C. Population variation in diapause incidence observed at field sites along an elevational gradient was consistent with local adaptation to climate. Diapause incidence decreased with warmer growing season temperatures. We demonstrate that summer temperatures are already warm enough in core historic habitat at 50° N to disrupt seasonal timing in over half of individuals in some years. Warming temperatures may increasingly exceed the mountain pine beetle's ability to optimally time key life history events in core historic habitat through phenotypic plasticity. Suboptimal seasonal timing has potential implications for overwintering survival as well as coordinating mass attack of defended host trees. Understanding and incorporating the complex responses of insects to climate change into population and climatic suitability models will improve future risk assessments.",
+      "doi": "10.1111/afe.70100",
+      "authors": [
+        "Katherine P. Bleiker",
+        "Gregory David Smith"
+      ],
+      "year": 2026,
+      "journal": "Agricultural and Forest Entomology",
+      "openalex_id": "W7253962878",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253962878",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Understanding factors affecting the phenology of eruptive forest insects will improve predictions of outbreak potential and impacts under climate change. We conducted common garden laboratory and field experiments with geographically distant mountain pine beetle Dendroctonus ponderosae populations to elucidate mechanis…",
+      "added": false
+    },
+    {
+      "title": "Regional Climate-Risk Monitoring and Parametric Trigger Design in Türkiye Using an Extended Actuaries Climate Index",
+      "abstract": "Climate adaptation in Türkiye requires regional assessment of an increasingly diverse range of climate hazards. This paper constructs an extended Actuaries Climate Index (ACI) for Türkiye’s seven geographical regions over 1983–2025 and illustrates how the resulting regional series can be used to calibrate parametric insurance triggers. The index includes five meteorological components—warm-temperature extremes, cool-temperature extremes with an inverted sign, heavy precipitation, consecutive dry days, and extreme wind power—with sea-level anomalies added as a sixth component in the four coastal regions. Regional ACI values generally increased over the study period, although their levels and component structures differed. At the end of 2025, the 60-month moving average was highest in the Aegean (0.71), followed by the Mediterranean (0.67) and Marmara (0.59). An illustrative trigger design was evaluated monthly during 2012–2025, using a trailing-12-month consecutive-dry-day measure, with thresholds recalibrated each year from the preceding 29 years. At the 95th-percentile threshold, the empirical trigger frequency was highest in the Mediterranean (24.4%), Marmara (23.2%), and Aegean (22.6%); the highest seasonal frequency occurred in the Marmara summer months (33.3%). The resulting regional series provides a common basis for comparing multi-hazard climate-risk patterns across Türkiye and, as a secondary application, for calibrating regional and seasonal parametric triggers.",
+      "doi": "10.3390/app162412623",
+      "authors": [
+        "Hanife Taylan Selamlar"
+      ],
+      "year": 2026,
+      "journal": "Applied Sciences",
+      "openalex_id": "W7253901066",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253901066",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate adaptation in Türkiye requires regional assessment of an increasingly diverse range of climate hazards. This paper constructs an extended Actuaries Climate Index (ACI) for Türkiye’s seven geographical regions over 1983–2025 and illustrates how the resulting regional series can be used to calibrate parametric in…",
+      "added": false
+    },
+    {
+      "title": "Climate Change Vulnerability and Climate Justice in Africa’s Least Developed Countries: Implications for Climate Action (SDG 13)",
+      "abstract": "This At-Issue provides a new perspective on the intensified climate vulnerability among Africa’s Least Developed Countries (LDCs) and implications for Climate Action (SDG 13). Building on climate justice theory, and following critical perspectives, it links climate injustice to inequality. It reviews existing metadata that highlight climate vulnerability across Africa’s LDCs and argues that while there has been a growing recognition of climate justice discourse, scholars and policy makers know very little about disproportionate climate vulnerability among Africa’s LDCs. In particular, the ways in which climate hazards and shocks have led to vulnerability among the LDCs suggest the urgency of Climate Action. The piece highlights a further climate action implication, namely, how inclusive response and social movements can mitigate climate change vulnerability, foster equality, and promote or shape the broader context of Sustainable Development Goals (SDGs). Distinctively, we advance two interrelated arguments in climate justice debate. First, a new kind of vulnerability persists among Africa’s LDCs as a result of climate change that runs counter to climate justice. Second, vulnerability and risks have obscured the links between Climate Action (SDG 13) and climate justice outcomes in ways that make the understanding of climate justice in the transformation of LDCs particularly challenging. In the alternative, it proposes a research agenda centered on a transformative approach to climate action, placing the LDCs at the center of enquiry.",
+      "doi": "10.32473/asq.24.4.140873",
+      "authors": [
+        "Luke Amadi",
+        "Olayinka Babatunde Adebogun",
+        "Oriloye Gabriel",
+        "Davis Ochuko Efereughobo"
+      ],
+      "year": 2026,
+      "journal": "African Studies Quarterly",
+      "openalex_id": "W7253950919",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253950919",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "This At-Issue provides a new perspective on the intensified climate vulnerability among Africa’s Least Developed Countries (LDCs) and implications for Climate Action (SDG 13). Building on climate justice theory, and following critical perspectives, it links climate injustice to inequality.",
+      "added": false
+    },
+    {
+      "title": "Comprehending climate justice in an unequal world: New insights from selected countries at the climate vulnerability and readiness extremes",
+      "abstract": "Amid widespread vulnerability to the global climate crisis, this study aims to reveal contemporary insights on the extent to which countries at both ends of the climate vulnerability and readiness extremes consider climate justice in their Nationally Determined Contributions (NDCs). We employed data from the International Disaster Database, thematic analysis and Geographic Information Systems techniques, guided by the Notre Dame Global Adaptation Initiative's Country Index, to identify Eritrea and Sudan as the most vulnerable and least adaptation-ready, and Norway and Switzerland as the least vulnerable and most adaptation-ready countries. We discovered that all the NDCs considered distributive climate justice, although to varying degrees shaped by national contexts. Except Norway's NDC, the rest demonstrate relatively ambitious commitments relating to recognition justice. However, Sudan's and Norway's NDCs make no explicit reference to intergenerational climate justice, which limits the extent to which children's and future generations' perspectives can be assessed in the current ambitions. Based on these findings, we recommend further assessment of the intersectional vulnerability of groups and locations impacted but absent in the NDCs, and how their distinct adaptation needs can be considered. Further research should integrate local-level climate impact and vulnerability data to improve accuracy in determining micro-level spatial (in)equalities.",
+      "doi": "10.1016/j.pdisas.2026.100829",
+      "authors": [
+        "Bashiru Turay",
+        "Sheku Gbetuwa",
+        "Alpha Bilahl Sesay",
+        "Ishmail Conteh"
+      ],
+      "year": 2026,
+      "journal": "Progress in Disaster Science",
+      "openalex_id": "W7253181352",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253181352",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Amid widespread vulnerability to the global climate crisis, this study aims to reveal contemporary insights on the extent to which countries at both ends of the climate vulnerability and readiness extremes consider climate justice in their Nationally Determined Contributions (NDCs).",
+      "added": false
+    },
+    {
+      "title": "On the importance of tail assumptions in climate extreme event attribution",
+      "abstract": "Extreme weather events are becoming more frequent and intense, posing serious threats to human life, biodiversity, and ecosystems. A key objective of extreme event attribution (EEA) is to assess whether and to what extent anthropogenic climate change influences such events. Central to EEA is the accurate statistical characterization of atmospheric extremes, which are inherently multivariate or spatial due to their measurement over high-dimensional grids. Within the counterfactual causal inference framework of Pearl, we evaluate how tail assumptions affect attribution conclusions by comparing three multivariate modeling approaches for estimating causation metrics. These include: (i) the multivariate generalized Pareto distribution, which imposes an invariant tail dependence structure; (ii) the exponential factor copula model, which offers flexible subasymptotic behavior; and (iii) a generalized scale-mixture model which smoothly transitions between different forms of extremal dependence. We assess the implications of these modeling choices in both simulated scenarios (under varying forms of model misspecification) and real data applications, using weekly winter maxima over Europe from the Météo-France CNRM climate model and daily precipitation from the ACCESS-CM2 climate model over the U.S. Our findings highlight that tail assumptions critically shape causality metrics in EEA. Misspecification of the extremal dependence structure can lead to substantially different and potentially misleading attribution conclusions, underscoring the need for careful statistical model selection and evaluation when quantifying the influence of climate change on extreme events.",
+      "doi": "10.1007/s10584-026-04366-3",
+      "authors": [
+        "Mengran Li",
+        "Daniela Castro‐Camilo"
+      ],
+      "year": 2026,
+      "journal": "Climatic Change",
+      "openalex_id": "W4416834971",
+      "citation_count": 2,
+      "url": "https://openalex.org/W4416834971",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Extreme weather events are becoming more frequent and intense, posing serious threats to human life, biodiversity, and ecosystems. A key objective of extreme event attribution (EEA) is to assess whether and to what extent anthropogenic climate change influences such events.",
+      "added": false
+    },
+    {
+      "title": "Climate Change, Environmental Pollution, and Economic Growth: A Review of Transmission Mechanisms and Evidence",
+      "abstract": "Climate change and environmental pollution are important influences on economic growth, particularly in developing economies. However, their effects are often examined separately, leaving the mechanisms linking climate and air, water, and soil pollution to growth poorly understood. Here, we synthesize evidence on these effects, focusing on transmission mechanisms, differences across countries and income groups, and climate–pollution interactions. The evidence indicates a comparatively robust non-linear relationship between temperature and economic growth, with greater losses in less-developed, tropical economies. River pollution is also associated with reduced downstream growth, while extreme heat affects income groups unevenly. By contrast, evidence linking air pollution to productivity remains largely correlational, and the joint effects of climate and pollution are insufficiently tested. These findings highlight the need for an integrated understanding of climate–pollution impacts on economic growth and for stronger evidence on compound effects in developing economies. Keywords Climate change; environmental pollution; air pollution; water pollution; land degradation; economic growth; Vietnam; risk.",
+      "doi": "10.25073/2588-1094/vnuees.5558",
+      "authors": [
+        "Vu Tuan Anh"
+      ],
+      "year": 2026,
+      "journal": "VNU Journal of Science: Earth and Environmental Sciences",
+      "openalex_id": "W7252929679",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252929679",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate change and environmental pollution are important influences on economic growth, particularly in developing economies. However, their effects are often examined separately, leaving the mechanisms linking climate and air, water, and soil pollution to growth poorly understood.",
+      "added": false
+    },
+    {
+      "title": "Penance for the beach house, compunction for the boardwalk: tough decisions for local governments facing climate change",
+      "abstract": "Local governments increasingly confront difficult adaptation decisions as climate hazards intensify. While global and national frameworks provide broad guidance, land use, property governance, and disaster management are primarily municipal responsibilities. We synthesize recent scholarship in a selective narrative review on risk perception, collective action, managed retreat, insurance markets, and environmental justice to examine the institutional and psychological barriers to effective local climate adaptation. The literature suggests that cognitive biases, short electoral time horizons, uneven institutional capacity, and inequitable market dynamics constrain proactive decision-making and implementation. Managed retreat from climate change hazards, which was once politically taboo, is emerging as a fiscally rational and, in some contexts, ethically necessary strategy. However, absent deliberate governance, retreat driven by insurance market forces risks exacerbating inequality. Our argument concludes that local resilience requires institutional creativity, transparent framing, and long-term political commitment commensurate with the scale of the problem.",
+      "doi": "10.3389/fpos.2026.1945548",
+      "authors": [
+        "David Oliver Kasdan",
+        "Jiang Tao"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Political Science",
+      "openalex_id": "W7252922241",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252922241",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Local governments increasingly confront difficult adaptation decisions as climate hazards intensify. While global and national frameworks provide broad guidance, land use, property governance, and disaster management are primarily municipal responsibilities.",
+      "added": false
+    },
+    {
+      "title": "Sustainable Functional Concrete: Emerging Materials for Climate‐Adaptive and Durable Infrastructure",
+      "abstract": "Functional concrete can regulate heat and moisture, sense damage, repair cracks, harvest or store energy, and capture carbon. However, functional improvements can compromise mechanical performance and durability, increase embodied environmental impacts and costs, and introduce barriers to industrial‐scale manufacturing. To address these challenges, the review introduces the integrated performance–sustainability–scalability framework as a conceptual tool for material evaluation and design. Comparisons across material systems are further complicated by fragmented testing protocols and inconsistent functional units. Accordingly, future research should prioritize standardized assessment of retained functionality under coupled service exposures, lifecycle benefits, and production reproducibility over isolated improvements in initial performance. Intrinsically multifunctional constituents, graded interfaces, and geometry‐enabled designs offer promising routes to integration when they preserve structural load paths. A technology‐readiness roadmap relates these requirements to material qualification, pilot production, certification, and field validation, providing a structured perspective on the development and deployment of climate‐adaptive functional concretes.",
+      "doi": "10.1002/sus2.70118",
+      "authors": [
+        "Weijian Xu",
+        "Muduo Li",
+        "Ajit Kumar Sarmah",
+        "Doo‐Yeol Yoo",
+        "Viktor Mechtcherine",
+        "Nemkumar Banthia",
+        "Daniel C.W. Tsang"
+      ],
+      "year": 2026,
+      "journal": "SusMat",
+      "openalex_id": "W7252821979",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252821979",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Functional concrete can regulate heat and moisture, sense damage, repair cracks, harvest or store energy, and capture carbon. However, functional improvements can compromise mechanical performance and durability, increase embodied environmental impacts and costs, and introduce barriers to industrial‐scale manufacturing…",
+      "added": false
+    },
+    {
+      "title": "Governing the Displaced School: AI-Augmented Distributed Leadership for Ethical Management of Climate-Induced Displacement, Learning Continuity, and Teacher Wellbeing in Post-Pandemic Africa",
+      "abstract": "Climate-induced displacement is now one of the most disruptive threats to schooling in Africa and across the Global South, yet educational leadership theory has not kept pace with this reality. Schools are increasingly forced to function without buildings, records, and stable staff, while principals must make rapid, high-stakes decisions under conditions of uncertainty, trauma, and data scarcity. This conceptual paper proposes a new model, AI-Augmented Distributed Leadership for Displacement (AADL-D), for the ethical management of climate-displaced schools. Drawing on distributed leadership theory, crisis management theory, and ethical AI governance, the paper argues that neither traditional bureaucratic leadership nor AI alone is sufficient: bureaucratic leadership is too slow for displacement crises, while unguided AI risks bias, exclusion, and dehumanisation. AADL-D integrates human distributed leadership with AI as a decision-support partner across four pillars: Predictive Governance, Distributed Human Leadership, Ethical Algorithmic Leadership, and Wellbeing-Centred Continuity. The model is illustrated through a scenario of a flood-displaced secondary school in Nigeria, showing how AI early warning, distributed decision-making, and wellbeing monitoring can sustain learning continuity. The paper concludes that AADL-D offers a globally relevant, ethically grounded framework for governing the displaced school, with implications for principals, policymakers, and researchers in climate-vulnerable contexts. Keywords: AI-Augmented Leadership, Distributed Leadership, Climate Displacement, School Governance, Teacher Wellbeing",
+      "doi": "10.5281/zenodo.25321074",
+      "authors": [
+        "Clement Ojodale MICHAEL"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7252733913",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252733913",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Climate-induced displacement is now one of the most disruptive threats to schooling in Africa and across the Global South, yet educational leadership theory has not kept pace with this reality.",
+      "added": false
+    },
+    {
+      "title": "Tourism in Europe's Circular Economy (ETC CE Report 17/2026)",
+      "abstract": "Tourism provides important economic and societal benefits across Europe, but also generate substantial environmental and climate pressures. At the same time, tourism is increasingly exposed to climate change, biodiversity loss and resource scarcity, threatening the very conditions on which it depends. This report explores how circular economy approaches can contribute to a more sustainable, competitive and resilient European tourism ecosystem. Combining consumption-based environmental footprint modelling with a review of scientific literature and policy developments, it examines tourism trends and their environmental, climate, social and economic implications. The analysis reveals that, despite increasing economic value creation, tourism’s greenhouse gas emissions, material use and water footprints remained broadly stable between 2012 and 2023, with a substantial share of these pressures occurring outside the EU. The report looks beyond individual tourism activities to examine the interconnected systems of mobility, accommodation, food, infrastructure and recreation that shape tourism supply and demand. It highlights how infrastructure, business models, policy incentives, digital platforms and social norms reinforce established tourism patterns. Four interconnected leverage points for change are identified: transforming provisioning systems, enabling circular and regenerative business models, strengthening policy and governance, and reshaping tourism norms and aspirations. Drawing on examples from across Europe, the report illustrates opportunities for change while recognising the limitations of circular approaches. It provides insights to inform European tourism policy, destination management and business practices. Ultimately, it calls for a reorientation of tourism development that places the long-term wellbeing and resilience of destinations, communities and ecosystems at its centre.",
+      "doi": "10.5281/zenodo.25025138",
+      "authors": [
+        "Saskia Manshoven",
+        "Pieter Fonteyn",
+        "Luca Coscieme",
+        "Viivi Toivio",
+        "Eric Barberà Mas",
+        "Alessandro Galli",
+        "Lise Smed Olsen",
+        "Amalie Engelbrecht Hansen",
+        "Lars Fogh Mortensen",
+        "Serafin Gröbner"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7252905322",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252905322",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Tourism provides important economic and societal benefits across Europe, but also generate substantial environmental and climate pressures. At the same time, tourism is increasingly exposed to climate change, biodiversity loss and resource scarcity, threatening the very conditions on which it depends.",
+      "added": false
+    },
+    {
+      "title": "Early Warning Information for Migrants: Insights from Internal Migrant Workers’ Typhoon Experiences in Coastal China",
+      "abstract": "With increasing population mobility, migrant populations face particular challenges in accessing and understanding risk information during emergencies. In China, internal migrant workers constitute a socioeconomically vulnerable group, highly concentrated in economically developed but disaster-prone coastal areas. Early warning is particularly important for this group as a key component of increasing disaster resilience. However, existing research on disaster risk communication for internal migrant workers in China needs to be further strengthened, especially in terms of optimizing the dissemination and interpretation of early warning information to meet their needs. This study focuses on Zhuhai and Zhongshan Cities in Guangdong Province, exploring how internal migrant workers access, interpret, and respond to early warning information during typhoons. Semistructured interviews revealed that language (dialects) is not a major barrier, as the widespread use of Mandarin ensures basic comprehension of official early warnings. While short message service is the preferred communication method, issues such as technical jargon limit its clarity. Short video platforms are more effective in delivering key early warning information due to their intuitive and easily understandable nature and their fit with internal migrant workers’ daily media usage habits. Based on these findings, this article proposes the development of more inclusive disaster risk communication strategies, including simplifying information content, diversifying communication channels, and integrating formats that resonate with the target audience, to achieve “early warnings for all” and provide actionable insights for improving emergency management in disaster-prone regions.",
+      "doi": "10.1007/s13753-026-00789-9",
+      "authors": [
+        "Jun Hu",
+        "Meng Duo",
+        "Kai Liu",
+        "Zhetao Fang",
+        "Fengshi Tian"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Disaster Risk Science",
+      "openalex_id": "W7252705432",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252705432",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "With increasing population mobility, migrant populations face particular challenges in accessing and understanding risk information during emergencies. In China, internal migrant workers constitute a socioeconomically vulnerable group, highly concentrated in economically developed but disaster-prone coastal areas.",
+      "added": false
+    },
+    {
+      "title": "A corporate sustainability framework for pulp and paper adaptability ecosystem in South Africa",
+      "abstract": "The pulp and paper industry (PPI) underpins essential socio-economic activities through the provision of packaging, communication materials, sanitary products, and specialty papers, yet faces mounting environmental and market pressures. This study develops and empirically tests a multidimensional sustainability framework for South African pulp and paper companies that integrates technology innovation, climate change strategies, resources and capabilities, stakeholder influence, institutional pressures, environmentalism, and governance. Using a quantitative survey of cluster samples from major pulp and paper companies listed on the Johannesburg Stock Exchange (JSE) and hierarchical multiple regression analysis, the results indicate that stakeholder influence is the strongest positive predictor of corporate sustainability performance, followed by environmentalism, climate change strategies, and governance mechanisms. In contrast, resources, capabilities, and technology innovation exhibit moderate effects, while institutional pressures exert the weakest influence. The findings suggest that South African pulp and paper firms should prioritise strategic stakeholder engagement, robust climate change responses, and strengthened governance, complemented by targeted investments in technological upgrading and capability development. The proposed framework provides managers and policymakers with an evidence‑based tool for advancing corporate sustainability in the pulp and paper industry and for enhancing the sector’s resilience amid environmental constraints and competitive pressures.",
+      "doi": "10.70132/k8624747554",
+      "authors": [
+        "Caroline Muzawazi",
+        "Job Dubihlela"
+      ],
+      "year": 2026,
+      "journal": "Insights into Regional Development",
+      "openalex_id": "W7252844589",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252844589",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "The pulp and paper industry (PPI) underpins essential socio-economic activities through the provision of packaging, communication materials, sanitary products, and specialty papers, yet faces mounting environmental and market pressures.",
+      "added": false
+    },
+    {
+      "title": "Estimating European Black Carbon Emissions by Assimilating Surface Measurements using Ensemble Kalman Filter in LOTOS-EUROS",
+      "abstract": "Black carbon (BC) is a major air pollutant and short-lived climate forcer whose emissions remain uncertain in bottom-up inventories. In this study, BC emissions over Europe were estimated using a top-down inversion framework that combines equivalent black carbon (eBC) observations with the LOTOS-EUROS (LE) chemical transport model and a Local Ensemble Transform Kalman Filter (LETKF) data assimilation system. Aerosol light absorption measurements were converted to eBC concentrations and assimilated to optimize BC emissions over Europe. The assimilation improved simulated BC concentrations by reducing biases and increasing correlations with both assimilated and independent observations. The posterior emissions were consistently lower than the prior estimates, decreasing from 502 ± 47 Gg to 406 ± 33 Gg in 2011 and from 356 ± 30 Gg to 299 ± 23 Gg in 2021, corresponding to reductions of 19 % and 16 %, respectively. The largest emission corrections occurred over central Europe, particularly in the Netherlands, Belgium, Germany, and northern Italy, where observational constraints were the strongest. Comparison of emissions between 2011 and 2021 indicated declines of approximately 29 % in the prior and 26 % in the posterior estimates. While the bottom-up inventory captures the declining trend in emissions, it appears to systematically overestimate their magnitude in both years. These findings demonstrate the value of integrating long-term surface observations with data assimilation to constrain BC emissions and reduce uncertainties in air-quality and climate assessments. Nevertheless, the estimated emissions remain subject to uncertainties arising from limited observational coverage and uncertainties in atmospheric transport and removal processes.",
+      "doi": "10.5194/egusphere-2026-7558",
+      "authors": [
+        "Babitha George",
+        "August Thomasson",
+        "Pontus Roldin",
+        "Arjo J. Segers",
+        "Hugo Denier van der Gon",
+        "Nick A. J. Schutgens"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7254006277",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254006277",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/18 key interest terms",
+      "tags": [],
+      "summary": "Black carbon (BC) is a major air pollutant and short-lived climate forcer whose emissions remain uncertain in bottom-up inventories. In this study, BC emissions over Europe were estimated using a top-down inversion framework that combines equivalent black carbon (eBC) observations with the LOTOS-EUROS (LE) chemical tra…",
+      "added": false
+    }
+  ]
+}
