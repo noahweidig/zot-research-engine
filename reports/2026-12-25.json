@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-25",
+  "statistics": {
+    "fetched": 121,
+    "duplicates_removed": 102,
+    "evaluated": 19,
+    "added": 0,
+    "ignored": 19,
+    "average_score": 1.53
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Wildfire Risk and Vulnerability at the Wildland–Urban Interface under Climate Change and Settlement Pressure",
+      "abstract": "Wildfires, in conjunction with climate change and the spatial impacts of human activities, are becoming a multidimensional risk, causing increasingly significant environmental, social, and spatial losses to natural ecosystems and human settlements. While climatic factors such as rising temperatures and drought increase wildfire hazard, human-induced ignitions and the expansion of settlements into forested areas are among the key factors shaping wildfire risk and associated vulnerabilities. In Türkiye, regions under the influence of the Mediterranean climate are particularly exposed due to their fire-prone natural characteristics and settlements subject to development pressure. Population growth, migration, and changing land-use decisions further intensify settlement pressure on forest areas. However, existing studies have predominantly addressed wildfire risk in terms of natural hazards and biophysical conditions, while giving limited attention to spatial variations associated with proximity within the wildland–urban interface (WUI) and to the contribution of development plan decisions to vulnerability. This study identifies the extent and characteristics of areas affected by wildfires in Türkiye during the 2020–2025 period and examines, through selected case study areas, their relationships with existing land use, settlement patterns, and development plan decisions. GIS-based analyses were conducted using satellite imagery, burned area records, built-up area data, and open-access geospatial datasets. The WUI was examined through a series of graduated buffer zones delineated around burned areas, while wildfire hazard, settlement exposure, and vulnerability components were assessed using an H3-based spatial assessment approach. Furthermore, existing settlement areas were compared with higher-level spatial plan decisions to evaluate the relationship between planned development areas, wildfire hazard, and vulnerability. The findings indicate that planned development areas occupy a larger extent than existing settlements in the immediate vicinity of major burned areas, and exhibit higher levels of wildfire hazard and vulnerability than existing settlements. These results demonstrate that the WUI should be assessed not only in terms of the relationship between existing built-up areas and natural vegetation, but also by taking future land-use and development decisions into account. The study highlights the importance of integrating wildfire risk into spatial planning processes to maintain the continuity of forest ecosystems and reduce potential loss of life and property in settlements.",
+      "doi": "10.5281/zenodo.25529177",
+      "authors": [
+        "Hayat Zengin Çelik",
+        "Ceren Bilgin",
+        "Yusuf Eminoğlu"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254202529",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254202529",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 79%: matched 8/17 key interest terms (urban interface, interface, wildland, wildland urban, wildfires); capped: no US geography terms",
+      "tags": [
+        "urban interface",
+        "wildland urban",
+        "wildfires"
+      ],
+      "summary": "Wildfires, in conjunction with climate change and the spatial impacts of human activities, are becoming a multidimensional risk, causing increasingly significant environmental, social, and spatial losses to natural ecosystems and human settlements.",
+      "added": false
+    },
+    {
+      "title": "Structural and Physiological Indicators in Post-Fire Pinus pinaster: An Exploratory Assessment of a Management Shadow Zone",
+      "abstract": "Post-fire forest management often requires decisions about tree retention or removal before long-term mortality outcomes are available. This exploratory study examines the alignment between structural crown damage, expressed as Percent Crown Volume Scorched (PCVS), and a glucose-based index (Δ), derived from normalized differences in extractable vascular-tissue glucose between two stem heights, across two post-disturbance Pinus pinaster case studies in Tuscany. Out of 286 visually assessed trees, 269 P. pinaster individuals were retained for analysis, and physiological measurements were obtained for a targeted, non-randomly selected subset of 26 trees. Because long-term survival outcomes were not yet available, Δ was evaluated as a complementary physiological indicator rather than as a validated mortality predictor, and the two sites were treated as separate case studies rather than compared by disturbance type. At Galceti (wildfire; n = 14; ~10 months post-fire), agreement between PCVS and Δ classifications was low within the sampled subset (overall agreement = 0.57, κ = 0.12), and divergence occurred in both directions. At Tocchi (prescribed burning; n = 12; ~3 months post-disturbance), agreement was high within the sampled subset (0.92, κ = 0.80), with a single discordant case. We propose the post-fire management shadow zone as a preliminary decision-support concept for prioritizing complementary assessments within a PCVS interval (0.60–0.80) around the operational threshold of 0.70.",
+      "doi": "10.3390/f0004762631",
+      "authors": [
+        "Elena Rossi",
+        "Alessandro Bizzarri",
+        "Enrico Marchi",
+        "Niccolò Frassinelli",
+        "Alessio Giovannelli",
+        "Margherita Paladini",
+        "Raffaella Margherita Zampieri",
+        "Claudia Cocozza"
+      ],
+      "year": 2026,
+      "journal": "Forests",
+      "openalex_id": "W7254308942",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254308942",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 31%: matched 5/17 key interest terms (prescribed burning, prescribed, burning, fire, wildfire)",
+      "tags": [
+        "prescribed burning",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Post-fire forest management often requires decisions about tree retention or removal before long-term mortality outcomes are available. This exploratory study examines the alignment between structural crown damage, expressed as Percent Crown Volume Scorched (PCVS), and a glucose-based index (Δ), derived from normalized…",
+      "added": false
+    },
+    {
+      "title": "The Warning That Worked Too Well: Perceptual False Alarms in Wildfire Early Warning Systems",
+      "abstract": "Fire weather warnings comprise a unique subset of early warning systems by helping prevent the hazard from manifesting through prompting human behavioral changes. We contend warnings without wildfires risk being perceived as false alarms. Using utility de-energization as an example, we illustrate how counterfactual messaging demonstrating avoided losses can communicate the value of ignition-preventing warnings. Social science research should evaluate whether post-event counterfactual framing effectively reduces perceived false alarms.",
+      "doi": "10.31223/x5w54q",
+      "authors": [
+        "Benjamin J. Hatchett",
+        "Emily Wells",
+        "Stephanie Hoekstra",
+        "T. Lindley"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7254183210",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254183210",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 24%: matched 4/17 key interest terms (ignition, wildfires, fire, wildfire)",
+      "tags": [
+        "ignition",
+        "wildfires",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Fire weather warnings comprise a unique subset of early warning systems by helping prevent the hazard from manifesting through prompting human behavioral changes. We contend warnings without wildfires risk being perceived as false alarms.",
+      "added": false
+    },
+    {
+      "title": "Fuel treatment reduces predicted wildfire intensity and burn probability, but effect declines rapidly with distance from treatment",
+      "abstract": "Background Fuel treatment objectives commonly include protecting highly valued resources like homes, forest carbon projects, and wildlife habitat from high-intensity fire. But should fuel treatments be located near resources or at a distance where they can slow the advance of fires approaching from miles away? To assess how fuel treatments affect probability of burning and fire intensity, we used a fire simulation approach employing the Large Fire Simulator (FSim). The strengths of this approach are: 1) it reflects the effect of hypothetical fuel treatments by integrating them into the landscape raster, 2) fire intensity and burn probability can be directly compared in treated and baseline runs, and 3) though fire-treatment interactions are rare in the real world, simulating 10,000 or more years produces frequent interactions and quantification of the effects on fire sizes, area burned, and intensity. We optimized fuel treatments in the Sierra National Forest of California to reduce risk to highly valued resources at four different budget levels. Results We found that fuel treatments greatly reduced burn probability and fire intensity within the treatment footprint, but this effect declined rapidly with distance and was negligible by 2 km from the treatment edge. Within treatments, burn probability decreased by 47–60%, and at a distance of 250–500 m, burn probability decreased 16–22%, depending on the treatment scenario. Treatments reduced the probability of high-intensity fire by a mean of over 90% on treated pixels, but this effect similarly declined with distance. Conclusions For the Sierra Nevada National Forest, treatment effects were shown to decay rapidly with distance, vanishing by 2 km from treatment edges. We expect this finding to hold for other landscapes, though the precise magnitude may vary. We further found that the greatest effects in risk reduction were achieved when 30% or more of an area was treated. We found that fuel treatments must be located strategically and in close proximity to highly valued resources to be effective in reducing wildfire risk to those resources, agreeing with previous studies. In addition, the greatest reduction in risk to highly valued resources can be accomplished by treating at least 30% of an area.",
+      "doi": "10.21203/rs.3.rs-12020113/v1",
+      "authors": [
+        "Karin L. Riley",
+        "Matthew Thompson",
+        "Laurel A. Sindewald",
+        "Haas Jessica",
+        "Dan R. Loeffler"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7254243937",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254243937",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 23%: matched 4/17 key interest terms (large, burning, fire, wildfire)",
+      "tags": [
+        "burning",
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Background Fuel treatment objectives commonly include protecting highly valued resources like homes, forest carbon projects, and wildlife habitat from high-intensity fire. But should fuel treatments be located near resources or at a distance where they can slow the advance of fires approaching from miles away?",
+      "added": false
+    },
+    {
+      "title": "United Kingdom: Country Systems Risk and Resilience 2026",
+      "abstract": "The hottest summer on record, a drought across most of England and a gas price set by a war abroad: a year in which the weather set the agenda and the bill landed on households and a public purse with little room. United Kingdom: Country Systems Risk and Resilience 2026 is the annual edition of NXS Reports · Country Systems Risk and Resilience for United Kingdom: a national baseline of risk and resilience at the evidence close of 2026-11-30. Every figure carries its source and evidence status; every judgement carries its confidence and the grade of evidence behind it. 329 pages; 294 numbered sources. Coverage: United Kingdom (ISO 3166-1 GB, GBR); four nations (ADM1) and 216 local authority areas (ADM2 and ADM3); 2026-01-01/2026-11-30. Status. Public review preprint; review copy, version 1.0.0-rc. Public review runs January to March 2027; the corrected final version is deposited as a new version of this record. It is not a government assessment, an official warning, a rating, a certification or investment advice. AI-use disclosure. AI assistance was used for drafting, consistency checks and page composition. Every number, citation and status label was checked against its source by the editorial team before freeze. No AI system is recorded as an author or a reviewer, and no AI output is printed as fact without a source.",
+      "doi": "10.5281/zenodo.25515817",
+      "authors": [
+        "NXS Reports Editorial Team"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7253974662",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253974662",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 1/17 key interest terms (united)",
+      "tags": [],
+      "summary": "The hottest summer on record, a drought across most of England and a gas price set by a war abroad: a year in which the weather set the agenda and the bill landed on households and a public purse with little room.",
+      "added": false
+    },
+    {
+      "title": "Spatiotemporal Patterns of Multiple Hazards Following the 2023 Türkiye Earthquakes",
+      "abstract": "On 6 February 2023, Kahramanmaraş, Türkiye, experienced two large earthquakes of magnitudes Mw 7.8 and 7.6 that were associated with significant aftershock activity and various secondary hazards. In existing studies, multiple hazard interactions have been modelled mainly for specific pairs, static representations and modelling hazards on the same family or conceptual, without real case tests. Assessments that consider recovery depend on vulnerability data and the spatiotemporal dynamics of multiple hazards, including consecutive events and evolving vulnerability between them, remain insufficiently captured in impact and risk assessment models. This study investigates the spatiotemporal patterns of multiple hazards at a spatial resolution of 200 m in the six months following the initial earthquakes. A framework was built to capture the spatiotemporal footprint of each hazard sourced from various satellite, in situ and modelled data, all of which fed into developing rasterised hazard reclassification based on severity thresholds. Then spatial patterns of multiple hazards were investigated using Moran’s I. A Multiple Hazard Occurrence Index (MHOI) was developed by spatially summing the severity-based hazard classification index for all hazards within a given time frame. This showed that over time the spatial characteristics moved from localised tectonics with high severity and clustering patterns into climatic diffuse action with less severity and widely spread patterns. The cumulative MHOI was characterised as low for 22.7% of the applied research area, medium for 60.6% and high for the remaining 16.7% of the area. We found that the MHOI cum follows a normal distribution for land-based multiple hazards, with most values clustered around the mean MHOI cum of 24 and a standard deviation of 2.9. These insights are expected to capture the spatiotemporal, severity quantification and statistical patterns of multiple hazards to improve decision-making and mitigate them.",
+      "doi": "10.1016/j.ijdrr.2026.106638",
+      "authors": [
+        "Ayman Alhawamdeh",
+        "Ekbal Hussain",
+        "Holly Hourston",
+        "Stephen R. Grebby",
+        "Stuart Marsh",
+        "Alessandro Novellino",
+        "Valentin Heller"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Disaster Risk Reduction",
+      "openalex_id": "W7252751145",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7252751145",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/17 key interest terms (occurrence, large)",
+      "tags": [],
+      "summary": "On 6 February 2023, Kahramanmaraş, Türkiye, experienced two large earthquakes of magnitudes Mw 7.8 and 7.6 that were associated with significant aftershock activity and various secondary hazards.",
+      "added": false
+    },
+    {
+      "title": "Recent Deep Learning Approaches for Wildfire Spread Prediction: A Review",
+      "abstract": "Accurate wildfire spread prediction is essential for effective emergency response, timely evacuation, and efficient resource allocation. Physics-based and empirical simulators remain the primary operational tools for this task. More recently, deep learning has emerged as a promising, complementary approach for predicting fire dynamics from diverse data sources, including satellite imagery, meteorological conditions, fuel characteristics, and UAV observations. This review examines recent advances in deep learning for wildfire spread prediction across convolutional, recurrent, transformer, diffusion, adversarial, and state-space architectures, and describes how these architectures relate to one another. The literature is analysed in terms of architecture design, prediction target and horizon, observed versus simulated training data, generalisation across geographic regions, and uncertainty estimation. Encoder–decoder architectures, particularly U-Net-based models, are the most widely used, but only one independent controlled comparison ranks them first, and rankings change with the dataset, prediction target, and forecast horizon. Current fire-state information is a key input for forecasting fire spread, yet only one study, a peer-reviewed workshop paper, measures skill above a persistence baseline, and seven of the eighteen datasets are simulator outputs rather than observed fires. The review identifies several directions for future research, including tests of whether physics-informed hybrid models improve predictions on observed fires, improved uncertainty quantification, greater cross-regional generalisation, and standardised benchmarking frameworks to enable fair comparison between models.",
+      "doi": "10.3390/rs0004691292",
+      "authors": [
+        "Adam Gaida",
+        "Moulay A. Akhloufi"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing",
+      "openalex_id": "W7254326703",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254326703",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/17 key interest terms (fire, wildfire)",
+      "tags": [
+        "fire",
+        "wildfire"
+      ],
+      "summary": "Accurate wildfire spread prediction is essential for effective emergency response, timely evacuation, and efficient resource allocation. Physics-based and empirical simulators remain the primary operational tools for this task.",
+      "added": false
+    },
+    {
+      "title": "LESSONS LEARNED FROM THE 2019 DURRËS EARTHQUAKE: DEVELOPING AN INTEGRATED DISASTER RISK MANAGEMENT AND URBAN RESILIENCE FRAMEWORK FOR TIRANA",
+      "abstract": "The 26 November 2019 Durrës earthquake caused heavy damages in Albania's built environment and highlighted important challenges in disaster preparedness, infrastructure resilience, and post-disaster recovery. Although the earthquake hit Durrës city, its consequences provide valuable lessons for Tirana, Albania's capital, where population concentration, rapid urbanization, ageing building stock, construction quality variations, create significant challenges for earthquake risk management. The experience of the 2019 earthquake showed the importance of translating post-disaster lessons into proactive urban risk reduction strategies, focussing the continuity of essential public services after a disaster. This study aims to evaluate the implications of the 2019 Durrës earthquake for disaster risk management in Tirana and to develop an integrated framework for improving the city's preparedness, resilience, and functional continuity during and after a disaster. This study also examines the vulnerability and operational resilience of residential and public buildings, and other essential urban infrastructure. Beyond physical damage assessment, the study considers the ability of these systems to maintain or rapidly restore their essential functions following a disaster. Based on a review of earthquake reconnaissance studies, post-disaster needs assessments, seismic vulnerability research, and disaster risk management literature, the study proposes an integrated framework connecting four fundamental components: risk identification and assessment, prevention and mitigation, emergency preparedness and response, and recovery and reconstruction. The proposed approach emphasizes seismic microzonation, systematic assessment and retrofitting of vulnerable buildings, improved enforcement of construction regulations, protection of critical infrastructure, emergency service preparedness, and the integration of disaster risk considerations into urban planning and transformation policies. Particular importance is assigned to public service continuity planning, infrastructure redundancy, emergency access. The ultimate criteria is not only to reduce casualties and physical damage but also to ensure the uninterrupted or timely restoration of essential public services, including healthcare, education, transportation, water supply, electricity, telecommunications, and emergency services of Tirana.",
+      "doi": "10.5281/zenodo.25529976",
+      "authors": [
+        "Deniz Güney",
+        "Erdal Emre Çeçen",
+        "Kenan Büyükatak"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254188699",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254188699",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 10%: matched 1/17 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "The 26 November 2019 Durrës earthquake caused heavy damages in Albania's built environment and highlighted important challenges in disaster preparedness, infrastructure resilience, and post-disaster recovery.",
+      "added": false
+    },
+    {
+      "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+      "abstract": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu",
+      "doi": null,
+      "authors": [
+        "Lauren E. Gillespie",
+        "Elena Sierra",
+        "Kevin Valencia",
+        "Sherrie Wang",
+        "Sara Beery"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7254367175",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254367175",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/17 key interest terms (species, wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs.",
+      "added": false
+    },
+    {
+      "title": "When safety meets sequestration: A cost-benefit analysis of preventive tree clearance and tree-strike risk on Czech railways",
+      "abstract": "Preventive lineside tree clearance reduces the risk of trains striking fallen trees but destroys carbon storage and habitat within railway corridors. This study evaluates whether the statutory falling-distance clearance standard in force on the Czech railway network since 2020 is economically justified, relative to a demonstrated-risk regime, once carbon and ecosystem-service losses are valued alongside avoided tree-strike accidents. We combined a societal benefit-transfer model with Monte Carlo simulation (200,000 iterations) over a 30-year horizon. Avoided accident costs were compared with felling and maintenance costs net of timber revenue, the value of released carbon and foregone sequestration at a rising social cost of carbon, and forest ecosystem-service losses adjusted for scope. The appraisal is confined to tree-strike risk, so the benefit-cost ratio is a lower bound over a subset of benefits. Results indicate a negative outcome for blanket clearance of the falling-distance strip, with a median net present value of − 55,000 EUR per kilometre and a benefit-cost ratio of about 0.05. Break-even would require the avoided-accident value to be 8 to 48 times larger than observed, equivalent to about 15 fatalities or 114 serious injuries annually, compared with no recorded fatalities and about two injuries per year. Structural sensitivity analysis of the accident counterfactual, omitted benefit categories, storm frequency, clearance footprint, carbon accounting and discounting conventions does not reverse the sign unless several pessimistic assumptions are combined. Clearance width, the social cost of carbon and forested track frontage were the main drivers. Targeted removal guided by hazard mapping or inspection imposes far smaller losses and offers a more proportionate basis for railway vegetation management.",
+      "doi": "10.1016/j.trd.2026.105795",
+      "authors": [
+        "Petr Procházka",
+        "Giri Prasad Kandel",
+        "Dražan Kozak"
+      ],
+      "year": 2026,
+      "journal": "Transportation Research Part D: Transport and Environment",
+      "openalex_id": "W7254170840",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254170840",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/17 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Preventive lineside tree clearance reduces the risk of trains striking fallen trees but destroys carbon storage and habitat within railway corridors. This study evaluates whether the statutory falling-distance clearance standard in force on the Czech railway network since 2020 is economically justified, relative to a d…",
+      "added": false
+    },
+    {
+      "title": "Low Sagebrush (Artemesia arbuscula Nutt.)—Overlooked and Understudied",
+      "abstract": "Low sagebrush ( Artemesia arbuscula Nutt.) communities are an important component of the imperiled sagebrush biome. In order to improve management and restoration of these important communities, we conducted a structured literature search in Google Scholar to identify research trends and knowledge gaps. Our search returned a total of 3 450 journal articles that included low sagebrush anywhere within the article. Of that total, only 649 mentioned low sagebrush in the methods or results section and were therefore classified as “low sagebrush articles.” The majority of these articles (40%) only included low sagebrush in the study area description. Studies that investigated the effects of treatments on low sagebrush communities (3%) and recovery or restoration of low sagebrush (2%) were rare and made up the lowest proportion of the articles. The total number of low sagebrush articles has increased over time since the 1950s except for a brief decrease in the 1990s. The proportion of different types of low sagebrush articles has fluctuated over time. Articles that include low sagebrush as a component of the community type of the study area are the largest or second largest proportion of articles from the 1960s to 2010s. Low sagebrush articles which describe low sagebrush have decreased while articles which combine low sagebrush with another species for analysis have increased. The number of articles investigating restoration and recovery have remained low. Major research gaps for low sagebrush include descriptions of low sagebrush communities across the sagebrush ecosystem, the effects of environmental factors on low sagebrush plant associations, distribution, and establishment, low sagebrush response to and recovery from disturbances, and restoration treatment effects and efficiency. With ongoing widespread degradation of the sagebrush biome, filling these research gaps will be essential to the management and restoration of low sagebrush, a critical and overlooked component of the sagebrush ecosystem.",
+      "doi": "10.1016/j.rama.2026.101242",
+      "authors": [
+        "Danielle R. Clenet",
+        "Kirk W. Davies"
+      ],
+      "year": 2026,
+      "journal": "Rangeland Ecology & Management",
+      "openalex_id": "W7253846382",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253846382",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/17 key interest terms (species)",
+      "tags": [],
+      "summary": "Low sagebrush ( Artemesia arbuscula Nutt.) communities are an important component of the imperiled sagebrush biome. In order to improve management and restoration of these important communities, we conducted a structured literature search in Google Scholar to identify research trends and knowledge gaps.",
+      "added": false
+    },
+    {
+      "title": "Conservation easements’ unintentional climate change mitigation and adaptation potential in twelve rapidly urbanizing us counties",
+      "abstract": "Conservation easements (CEs) are an increasingly integral element of the conservation toolkit and may offer climate change (CC) adaptation and mitigation benefits. They provide open-space preservation of the in-between lands under growth pressure from adjacent urbanization, as well as nature-based solutions and locales for food production. However, they are static documents that may be susceptible to legal defeat from climate change because it alters the CE-encumbered lands’ biomes, impacting CE efficacy and/or original purposes. Using a triangulated combination of datasets (CE documents, land trust interviews, and landowner surveys), this study seeks to understand the relationship between the land trust’s intent and approach to addressing climate change, the landowners’ understanding of their CE’s potential and actual climate change impact, and the purposes of the CE itself. We used descriptive statistics, cross-tabulation, and logistic regression to assess how the CEs may contribute to climate change mitigation and to determine the extent to which the CE documents align with landowners’ and land trusts’ climate change perspectives. While most landowners did not intend to address climate change with their CEs at the time of placement, the majority identified their CEs’ physical and biological effects and land conservation benefits for climate change mitigation and adaptation. Land trusts were actively addressing climate change impacts on their CE holdings and recognized the risk of CE purpose defeat, affirming current academic discussions. Only 211 of the 2,823 CEs actually identified CC-related words, which may be attributed to the nascency of public knowledge of CC in the era when they were placed (1997–2008/2009). Still, the majority of the surveyed landowners’ CEs are preventing land conversion and offering forest conservation, carbon-sequestering plantings, and riparian protection that offset climate change impacts in the region, regardless of their originally enumerated purposes. These CEs are unintentional mechanisms that—at least in the fringe lands adjacent to rapidly growing urban areas—offer climate change mitigation and adaptation benefits.",
+      "doi": "10.3389/frsc.2026.1895760",
+      "authors": [
+        "Caitlin S. Dyckman",
+        "Stella Coker Watson Self",
+        "Anna Treado Overby",
+        "David L. White"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Sustainable Cities",
+      "openalex_id": "W7254320694",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254320694",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/17 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Conservation easements (CEs) are an increasingly integral element of the conservation toolkit and may offer climate change (CC) adaptation and mitigation benefits.",
+      "added": false
+    },
+    {
+      "title": "Unsettling consensus: Agonism, conflict, and the politics of a transforming world",
+      "abstract": "This special collection explores conflicts’ potential as generative and transformative force, drawing on Chantal Mouffe’s theory of agonistic pluralism. We position conflict as central to transformation, especially amid ongoing environmental, cultural, and epistemic crises. Through interdisciplinary case studies, contributors examine how climate and environmental conflicts are lived, contested, and creatively expressed. From resistance to green energy projects to youth experiences of wildfire trauma, these studies reveal how conflict shapes and reflects struggles over collective futures. The article proposes the concept of agonized groups to comprehend the landscape of conflicts and the processes that emerge from the inequalities of power, considers how platforms air or curtail agonistic plurality, and analyses institutions’ role in supporting the recognition and inclusion of dissent and the creation of agonistic processes, demonstrating its importance, but also its diversity in the form of creative and educational institutions. As these strive for an increased level of participation, they reveal also the potential of non-human participation, ultimately engaging this vitally important ally into the process of transformation.",
+      "doi": "10.68336/a3k04h16",
+      "authors": [
+        "Aet Annist",
+        "Alexandra Revez"
+      ],
+      "year": 2026,
+      "journal": "Open Research Europe",
+      "openalex_id": "W7254010364",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254010364",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/17 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "This special collection explores conflicts’ potential as generative and transformative force, drawing on Chantal Mouffe’s theory of agonistic pluralism. We position conflict as central to transformation, especially amid ongoing environmental, cultural, and epistemic crises.",
+      "added": false
+    },
+    {
+      "title": "Geopolitical extortion: Trump and the transactional business of war and peace",
+      "abstract": "The second Trump administration has reconfigured U.S. foreign policy by explicitly linking diplomatic support and military protection with access to natural resources, in effect transforming ‘peace and security’ into transactional commodities. This article conceptualizes this emerging mode of statecraft as geopolitical extortion or the coercive use of geopolitical insecurities to extract economic concessions. Building on recent debates on U.S. politics and resource geopolitics, this article underlines the broader transformation from state-centered geopolitics toward neo-royalism, a personalized system of elite rule in which policies and institutions increasingly serve a ruling clique rather than the national interest. Drawing on 11 case studies, we identify distinct strategies through which the Trump administration has sought to secure preferential access to critical minerals, hydrocarbons, strategic infrastructure, and foreign capital. These include security guarantees, strategic alliance-building, peace-making, business development, revived Monroeism/Donroeism, self-securitization, and investment-for-security arrangements. This article suggests that while not new, geopolitical extortion constitutes a significant departure from post-World War II U.S. alliance management and subordinates diplomacy to explicitly transactional deal-making. It also reframes extractive resources as currencies through which peace, protection, and geopolitical alignment are negotiated. While presented as advancing national security and economic resilience, these arrangements primarily reinforce elite accumulation, weaken international norms, and risk normalizing coercive bargaining as a central mechanism of global resource governance.",
+      "doi": "10.1016/j.polgeo.2026.103718",
+      "authors": [
+        "Raphael Deberdt",
+        "Philippe Le Billon"
+      ],
+      "year": 2026,
+      "journal": "Political Geography",
+      "openalex_id": "W7254145888",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254145888",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "The second Trump administration has reconfigured U.S. foreign policy by explicitly linking diplomatic support and military protection with access to natural resources, in effect transforming ‘peace and security’ into transactional commodities.",
+      "added": false
+    },
+    {
+      "title": "Switching from Low-Sulfur Heavy Fuel Oil (LS-HFO) to Marine Gas Oil (MGO) Reduces Primary Emissions and Secondary Formation of VOCs",
+      "abstract": "Increasingly stringent marine emission regulations have driven a transition from heavy fuel oil (HFO) to lighter fuels. However, the impact of this fuel switching on VOC emissions and their atmospheric evolution is poorly understood. In this study, low-sulfur HFO (LS-HFO, S = 0.5%) represents fuels compliant with the post-2020 global sulfur cap, while marine gas oil (MGO, S = 0.01%) represents fuels typically used in emission control areas. A marine auxiliary engine was operated separately with both fuels, and photochemical aging of the exhaust was conducted in a laboratory setup. Switching from LS-HFO to MGO reduced primary VOC emissions and ozone formation potential by 22–37% and 11–37%, respectively, across engine loads of 25–100% at the same energy output. At an engine load of 25%, secondary VOC formation in MGO exhaust after approximately 9 days of equivalent photochemical aging was 67 ± 15% lower than that in LS-HFO exhaust. In exhaust from both fuels, maleic anhydride and phthalic anhydride exhibited high primary emission factors and retained more than 50% of their initial levels after 9 days of aging, while rapid formation of organic acids, carbonyl compounds, and methanol persisted during the initial 4–9 days of aging. The persistence in ambient ship plumes remains to be independently established.",
+      "doi": "10.1021/acsestair.6c00365",
+      "authors": [
+        "Zheng Fang",
+        "Quanfu He",
+        "Alexandre Barth",
+        "Andreas Paul",
+        "Mika Ihalainen",
+        "Tuukka Kokkola",
+        "Deeksha Shukla",
+        "Alexandra M. Lai",
+        "Michal Pardo",
+        "Thomas Gröger",
+        "Johannes Passig",
+        "Uwe Etzien",
+        "Sandra Katharina Piel",
+        "Bert Buchholz",
+        "Thorsten Hohaus",
+        "Hendryk Czech",
+        "Martin Bauer",
+        "Olli Sippula",
+        "Markus Kalberer",
+        "Ralf Zimmermann",
+        "Yinon Rudich"
+      ],
+      "year": 2026,
+      "journal": "ACS ES&T Air",
+      "openalex_id": "W7253944937",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253944937",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "Increasingly stringent marine emission regulations have driven a transition from heavy fuel oil (HFO) to lighter fuels. However, the impact of this fuel switching on VOC emissions and their atmospheric evolution is poorly understood.",
+      "added": false
+    },
+    {
+      "title": "Fast energy transitions can reduce climate tipping risks",
+      "abstract": "Exceeding 1.5◦C warming is now unavoidable, which increases the risk for triggering climate tipping elements. Although ambitious mitigation and carbon dioxide removal might still reduce these risks, the extent of feasible risk reduction remains unclear. Here, we couple three models—the 3-machines energy transition model, the FaIR climate emulator, and the conceptual model for interacting tipping elements PyCascades—to simulate tipping probabilities of four climate tipping elements. With this model pipeline, we quantify the probability of triggering climate tipping elements under fastest-possible, yet technically feasible energy transitions that return to 1.0◦C warming. We find that, relative to following current policies, the mean probability of tipping at least one element could still be reduced from 5.8% to 0.1% over the next 100 years and by 78.0 percentage points over the next 50,000 years. Besides lowering tipping probabilities, starting fast energy transitions earlier may also delay tipping events by centuries, providing more adaptation time to adverse tipping impacts. Keeping long-term tipping probabilities below 0.5% would require limiting peak warming to 2.0◦C and returning to 0.8◦C or lower in the long term. Although our analysis is limited to four tipping elements and a simplified representation of the global energy and carbon removal system, we expect the reduction in tipping risk achieved by the highest-ambition pathways compared with current policies to be robust.",
+      "doi": "10.1088/1748-9326/aed313",
+      "authors": [
+        "Hauke Schlesier",
+        "Nico Wunderling",
+        "Gonzalo Guillén‐Gosálbez",
+        "Harald Desing"
+      ],
+      "year": 2026,
+      "journal": "Environmental Research Letters",
+      "openalex_id": "W7220401386",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7220401386",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "Exceeding 1.5◦C warming is now unavoidable, which increases the risk for triggering climate tipping elements. Although ambitious mitigation and carbon dioxide removal might still reduce these risks, the extent of feasible risk reduction remains unclear.",
+      "added": false
+    },
+    {
+      "title": "Microbial Gatekeepers of the Terrestrial Carbon Cycle and Climate Change",
+      "abstract": "Soil microorganisms govern the fate of ~2,500 Pg of terrestrial organic carbon, yet explicit microbial-process representation in most operational Earth system models remains limited. This Review synthesises recent advances (2023–2026) across three interconnected domains: microbial carbon use efficiency (CUE), the microbial carbon pump (MCP)–necromass–mineral-associated organic carbon (MAOC) stabilisation pipeline, and climate feedbacks through permafrost thaw, priming and thermal adaptation. Emerging evidence reveals CUE as a depth-dependent, nonlinear and productivity-governed variable that decouples from both heterotrophic respiration and MAOC formation under specific conditions, challenging foundational assumptions of the Microbial Efficiency-Matrix Stabilisation framework. Model-dependent projections that couple these microbial mechanisms to shared socioeconomic pathways suggest that microbial-derived carbon stocks could decline by an estimated 6–37 Pg C by 2100, a scenario-based range whose width reflects both the choice of emissions pathway and the sparse observational constraint in tropical and subsoil systems. Taken together, the evidence indicates that soil microorganisms act as active regulators, rather than passive conduits, of the terrestrial carbon cycle. Whether their net effect this century is stabilising or destabilising remains a central open question, the answer to which will depend on how the competing feedbacks reviewed here resolve across biomes.",
+      "doi": "10.1093/ismeco/ycag384",
+      "authors": [
+        "Arnab Majumdar",
+        "Ioly Kotta‐Loizou",
+        "Martin Buck"
+      ],
+      "year": 2026,
+      "journal": "ISME Communications",
+      "openalex_id": "W7254195146",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254195146",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "Soil microorganisms govern the fate of ~2,500 Pg of terrestrial organic carbon, yet explicit microbial-process representation in most operational Earth system models remains limited.",
+      "added": false
+    },
+    {
+      "title": "Safeguarding Aging Levees in an Uncertain Future: An Interdisciplinary Framework for Levee Adaptation",
+      "abstract": "Levees have evolved from agricultural flood defenses into critical infrastructure protecting billions of people and trillions of dollars in assets, yet their management has not kept pace. At least 243,000 km of levees have been documented worldwide, many of them aging and now facing rising seas, more extreme rainfall, stronger storm surges, land subsidence, and continued development behind them. Despite these trends, levee adaptation remains largely reactive, triggered by catastrophic failures rather than guided by systematic, forward-looking prioritization. This report from UNU-INWEH proposes a risk-informed, multi-criteria framework for levee adaptation that balances technical reliability, economic and practical feasibility, and social equity. Its five interconnected steps begin with the Levee Risk Index, a screening tool to prioritize leveed communities across entire portfolios, followed by structured stakeholder engagement, multi-scale risk assessment, co-produced adaptation pathways evaluated through multi-objective optimization, and continuous performance and equity monitoring that guards against maladaptation. Although developed for levees, the framework's architecture applies to virtually all aging critical infrastructure, from dams and coastal defenses to stormwater networks, transportation corridors, and energy and water systems.",
+      "doi": "10.53328/inr26fav001",
+      "authors": [
+        "Mohammed Azhar",
+        "Paul H. Kirshen",
+        "Amir AghaKouchak",
+        "Farshid Vahedifard"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7254216612",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254216612",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "Levees have evolved from agricultural flood defenses into critical infrastructure protecting billions of people and trillions of dollars in assets, yet their management has not kept pace.",
+      "added": false
+    },
+    {
+      "title": "Identifying gaps and envisioning adaptation futures: Collaborative insights from Early Career Researchers",
+      "abstract": "The climate crisis requires system-level transformations that pair effective adaptation with ambitious emissions mitigation. In this essay, we advocate for transformational adaptation through multi-scalar initiatives that challenge the social-political systems that produce climate change and differential vulnerabilities. To achieve this, researchers and practitioners should facilitate equitable and effective knowledge-sharing through community-engaged methods, participatory planning, and accessible research products. We present this essay as a co-authorship endeavor by 26 Early Career Researchers (ECRs) across five continents, spanning multiple disciplines, professional stages, research and life experiences, all of whom attended the Adaptation Futures (AF) 2025 conference in Aotearoa New Zealand. Our work builds on the AF 2025 ECR Workshop, a full-day session—attended by approximately 70 ECRs—aiming to strengthen connections, explore emerging directions in adaptation science and practice, and reflect on research-policy engagement. This essay draws on collaboratively generated insights from ECRs to identify gaps in adaptation scholarship, synthesize emerging directions for research and practice, and envision adaptation futures that center transformative climate justice. Perspectives from newcomers to the adaptation space are valuable, as they illuminate areas where knowledge-sharing can be improved, and critically engage with dominant disciplinary norms. Through our co-writing process we describe four themes for the evolution of adaptation research and practice: 1) Reimagining Community Engagement and Local Leadership, 2) Revolutionizing Adaptation Financing and Funding, 3) Breaking Disciplinary and Sectoral Silos, and 4) Broadening the Epistemic Scope of Adaptation Knowledges.",
+      "doi": "10.1371/journal.pclm.0001135",
+      "authors": [
+        "Ashley Eugley",
+        "Kieren Rudge",
+        "Ana Terra Amorim‐Maia",
+        "Natalie Barnett",
+        "Estefania Arteaga",
+        "Fernanda Contreras Caballero",
+        "Chia-Wei Chang",
+        "Valeria Di Fant",
+        "A Diallo",
+        "Dalila Gharbaoui",
+        "Kendrick Hardaway",
+        "Ben Christopher Howard",
+        "Avery Krovetz",
+        "Johanna Loehr",
+        "Rebecca McNaught",
+        "Esdras Abréwa Rêmilokoun Obossou",
+        "Takahiro Oyama",
+        "Mia Cassidy Prall",
+        "Zoe Qu",
+        "Georgia Sharp",
+        "Amy C. Steel",
+        "Karan Titus",
+        "Arthur Wyns",
+        "Qiuyan Wu",
+        "Nicola Yuen",
+        "Johanna Nalau"
+      ],
+      "year": 2026,
+      "journal": "PLOS Climate",
+      "openalex_id": "W7254181283",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254181283",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "The climate crisis requires system-level transformations that pair effective adaptation with ambitious emissions mitigation. In this essay, we advocate for transformational adaptation through multi-scalar initiatives that challenge the social-political systems that produce climate change and differential vulnerabilitie…",
+      "added": false
+    }
+  ]
+}
