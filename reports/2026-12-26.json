@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-26",
+  "statistics": {
+    "fetched": 125,
+    "duplicates_removed": 104,
+    "evaluated": 21,
+    "added": 1,
+    "ignored": 20,
+    "average_score": 1.9
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Ecological Burn Severity Atlas for Forests of the Western United States",
+      "abstract": "As wildfire activity accelerates in many regions worldwide, quantifying how wildfires affect forest ecosystems is increasingly important. In recent decades, the characterization and tracking of burn severity in forests has advanced thanks to a suite of indices derived from satellite imagery. Although these approaches enable wall-to-wall mapping of fire effects across landscapes and regions, the translation of satellite-derived burn severity indices into ecological changes occurring on the ground has not yet been fully realized. To address this challenge, we developed Bayesian models connecting satellite-derived indices of burn severity to a large dataset of detailed on-the-ground measures of burn severity (1059 field plots measuring tree basal area mortality, tree stem mortality, live canopy cover loss, needle/leaf retention, tree bole charring, and ground surface charring). We incorporated important geospatial covariates (prefire forest conditions, climate, topography) that mediated these relationships and improved model performance. Using the best-performing models, we produced an atlas of ecological fire effects across forests of the Western United States. For each of 6771 wildfire events, this atlas includes modeled best estimates of seven on-the-ground burn severity measures, spatially explicit estimates of uncertainty for each measure, and maps of the probability each measure exceeds thresholds typically associated with high-severity fire. By translating unitless satellite-derived burn severity indices into interpretable and field-measurable metrics, this atlas is well-positioned to catalyze new understanding of how fires are changing forest ecosystems. Characterizing and tracking specific ecological effects of wildfire can support better detection of shifting fire regimes and how those changes are driven by changing climate and land management practices, providing strong utility for the research, management, and policy communities.",
+      "doi": "10.1002/eap.70412",
+      "authors": [
+        "Michele S. Buonanduci",
+        "Kristin H. Braziunas",
+        "Madison M. Laughlin",
+        "Garrett W. Meigs",
+        "Alicia L. Reiner",
+        "Saba J. Saberi",
+        "Brian J. Harvey"
+      ],
+      "year": 2026,
+      "journal": "Ecological Applications",
+      "openalex_id": "W7254175689",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254175689",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 70%: matched 9/16 key interest terms (fire regimes, regimes, wildfires, united, united states)",
+      "tags": [
+        "fire regimes",
+        "wildfires",
+        "united states"
+      ],
+      "summary": "As wildfire activity accelerates in many regions worldwide, quantifying how wildfires affect forest ecosystems is increasingly important. In recent decades, the characterization and tracking of burn severity in forests has advanced thanks to a suite of indices derived from satellite imagery.",
+      "added": true
+    },
+    {
+      "title": "Prescribed Burns Impact Female Investment Decisions: The Trade‐Off Between Clutch Size and Egg Size in a Resident Songbird",
+      "abstract": "Prescribed fire is widely used as an environmental management tool to reduce wildfire fuel and woody encroachment in fire-adapted ecosystems. We describe for the first time within-year impacts of dormant season fire on reproductive investment strategies in a songbird. Using long-term data on a resident, multi-brooded population of Eastern Bluebirds (Sialia sialis) at a site subject to irregular rotational prescribed burns, we examined the effects of burning on life history traits and seasonal investment patterns. Nests of individually marked breeding birds were monitored to determine clutch sizes and initiation dates. Egg dimensions were measured from standardized clutch photographs. Mean (±SE) clutch sizes in first nesting attempts (n = 332) in units burned prior to the breeding season were significantly smaller (3.95 ± 0.10) than clutch sizes in unburned areas and in years without burns (4.34 ± 0.05). Parental investment theory predicts a fundamental life history trade-off between clutch size and egg size. Females that laid small clutches in burned areas produced significantly larger eggs (β = -0.035, p = 0.003). Late burns (within ~6 weeks of first nesting attempts) had stronger effects on egg size (β = 0.286, p = 0.0008). Seven of 39 (18%) clutches in late burned units also had at least one egg with shell deformities consistent with those reported in studies of dietary calcium limitation. Females with reduced clutch sizes compensated by increasing egg size. In unburned areas, females exhibited a typical seasonal decline in clutch size: smaller clutch sizes observed late in the breeding season without a change in egg size. By contrast, females in burned units significantly altered their seasonal patterns of investment, increasing their clutch size and decreasing egg size as the habitat recovered. As wildfires become more frequent and severe, the need for fire management is more urgent. Timing of prescribed burns should be optimized to minimize negative impacts on wildlife while maintaining habitat quality.",
+      "doi": "10.1002/ece3.74926",
+      "authors": [
+        "Susan B. McRae",
+        "Caroline Grace Balch",
+        "Heather N. Mainor",
+        "Michael S. Brewer"
+      ],
+      "year": 2026,
+      "journal": "Ecology and Evolution",
+      "openalex_id": "W7253810931",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253810931",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 37%: matched 5/16 key interest terms (prescribed, burning, wildfires, wildfire, fire)",
+      "tags": [
+        "prescribed",
+        "burning",
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Prescribed fire is widely used as an environmental management tool to reduce wildfire fuel and woody encroachment in fire-adapted ecosystems. We describe for the first time within-year impacts of dormant season fire on reproductive investment strategies in a songbird.",
+      "added": false
+    },
+    {
+      "title": "Areas With High Predicted Breeding Bird Richness Lack Protection and Are Likely Affected by Buildings in Their Vicinity",
+      "abstract": "Strong demand for housing near natural amenities has caused rapid development in and near wildland vegetation. In many cases, housing development and associated infrastructure and landscaping have led to fragmented natural plant communities, introduced exotic species, reduced plant species richness, and simplified plant community structure. Consequently, some breeding bird species lose habitat while others gain habitat in \"disturbance zones\" around houses. Our goals were to (1) assess where building disturbance zones intersect with areas of high predicted richness of breeding birds with resulting high likelihood of habitat degradation for three habitat specialist guilds: forest, shrubland, and grassland specialists, (2) compare bird species richness on private lands and in federal protected areas, and (3) determine the extent to which specialist bird richness in federal protected areas overlaps with disturbance zones. We analyzed maps of predicted species richness derived from models based on North American Breeding Bird Survey data, and of disturbance zones surrounding ca. 125 million buildings, as well as public lands of the conterminous United States. We found that many high-richness areas overlapped extensively with disturbance zones, especially in the eastern and southern United States for all three guilds, but with some spatial variability. Most publicly managed land in the United States is concentrated in the west and does not coincide with the specialist habitat or the areas of highest species richness for all three guilds. Grassland specialist habitat, especially, is underrepresented in federal protected areas. Despite the limited extent of public land and the extensive overlap with disturbance zones in the eastern and southern United States, richness of forest specialists is higher on average in federal protected areas than on private lands in every US Forest Service region. Overall, our study suggests that richness hotspots are frequently affected by the disturbances associated with buildings and that current protected areas may not mitigate that threat but are likely especially valuable in the eastern United States where they are rare and housing density is high. These general patterns are likely to be found in other countries too because many people like to live near nature, and protected areas are difficult to establish once areas are settled.",
+      "doi": "10.1002/eap.70427",
+      "authors": [
+        "Emma Lather",
+        "Kathleen A. Carroll",
+        "Amanda R. Carlson",
+        "David P. Helmers",
+        "Miranda H. Mockrin",
+        "Zachary L. Steel",
+        "Volker Christian Radeloff",
+        "Anna M. Pidgeon"
+      ],
+      "year": 2026,
+      "journal": "Ecological Applications",
+      "openalex_id": "W7254310995",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254310995",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 30%: matched 5/16 key interest terms (wildland, united, united states, states, species)",
+      "tags": [
+        "wildland",
+        "united states"
+      ],
+      "summary": "Strong demand for housing near natural amenities has caused rapid development in and near wildland vegetation. In many cases, housing development and associated infrastructure and landscaping have led to fragmented natural plant communities, introduced exotic species, reduced plant species richness, and simplified plan…",
+      "added": false
+    },
+    {
+      "title": "Modelling Spatially Varying Habitat Relationships in a Bat Community Using GEDI ‐Derived Forest Structure",
+      "abstract": "Aim Limited availability of high‐quality forest structure covariates and heterogeneous, nonstationary species–environment relationships present challenges to model species distributions and biodiversity over large spatial extents. We evaluated how forest structure, derived from spaceborne LiDAR, influenced bat occupancy and diversity across broad environmental gradients and identified nonstationary relationships with canopy cover. Location Northwestern United States. Methods We modelled occupancy and detection for 10 bat species using detection/non‐detection data collected in 2020 by the Northwestern Bat Hub in contribution to the North American Bat Monitoring Program. Forest structure was characterized by the Global Ecosystem Dynamics Investigation, a spaceborne LiDAR, fused with other remote sensing platforms to create continuous forest structural covariates. We compared multispecies Bayesian occupancy models that treated canopy cover effects on occupancy as either stationary, varying among ecoregions, or as a spatially varying coefficient. Model performance was evaluated with WAIC, Bayesian p values and AUC. We mapped predicted distributions and derived patterns of species richness. Results Allowing the effect of canopy cover on occupancy to spatially vary improved model fit; however, the most supported model differed among species. Bat detection increased with minimum temperature and water presence, while foliage height diversity had species‐specific effects. We developed a forest heterogeneity covariate that showed consistent positive associations with occupancy. Canopy cover exhibited nonstationary relationships with occupancy, generally negative or neutral in densely forested ecoregions and strongly positive in sparsely forested regions. Species richness was greatest in regions with higher canopy cover, forest heterogeneity and topographic diversity but lower elevations. Main Conclusions Accounting for nonstationarity improves inference into species‐habitat relationships and spatial predictions across large landscapes. Bat management strategies should consider local forest conditions to modify canopy cover for species of interest and increase forest heterogeneity. Incorporating spaceborne LiDAR and flexible spatial models can better support biodiversity assessments across broad, ecologically heterogeneous landscapes.",
+      "doi": "10.1111/ddi.70309",
+      "authors": [
+        "Brent R. Barry",
+        "Joseph D. Holbrook",
+        "Jody C. Vogeler",
+        "Thomas J. Rodhouse",
+        "Beth Ward",
+        "Kerri T. Vierling"
+      ],
+      "year": 2026,
+      "journal": "Diversity and Distributions",
+      "openalex_id": "W7254156361",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254156361",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 5/16 key interest terms (united, united states, states, large, species)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Aim Limited availability of high‐quality forest structure covariates and heterogeneous, nonstationary species–environment relationships present challenges to model species distributions and biodiversity over large spatial extents.",
+      "added": false
+    },
+    {
+      "title": "Exclusion of Fire and Grazing Does Not Reduce Annual Grass Invasion in a Sagebrush Steppe Ecosystem",
+      "abstract": "Disturbance is widely recognized as a catalyst of invasion, but growing evidence suggests even protected communities are susceptible to severe infestation. We used kīpukas-naturally isolated patches of minimally disturbed vegetation surrounded by lava flows-as a large-scale natural experiment to test the long-term biotic resistance of protected sagebrush ecosystems threatened by Bromus tectorum and other invasive annual grasses. Employing a robust causal inference approach combining matching with regression adjustment, we compared protected communities within kīpukas to otherwise similar communities exposed to contemporary disturbance regimes. Despite their near-total protection from fire and livestock grazing, kīpukas were extensively invaded by annual grasses (19.1% ± 0.28% cover), with abundance slightly exceeding that at disturbed sites (16.2% ± 0.28% cover). These findings challenge the notion that protection from disturbance confers effective long-term resistance to invasion, instead demonstrating that invaders can establish, proliferate, and drive ecosystem transformation where favorable abiotic conditions prevail. Our findings reveal the limits of passive protection as a conservation strategy, suggesting active management may be necessary to prevent ecosystem degradation by aggressive invaders.",
+      "doi": "10.1002/eap.70406",
+      "authors": [
+        "Joseph T. Smith",
+        "Brady W. Allred",
+        "Chad S. Boyd",
+        "Kirk W. Davies",
+        "Scott L. Morford",
+        "David E. Naugle",
+        "Thomas J. Rodhouse",
+        "Devin S. Stucki"
+      ],
+      "year": 2026,
+      "journal": "Ecological Applications",
+      "openalex_id": "W7162441101",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7162441101",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 4/16 key interest terms (invasive, regimes, large, fire)",
+      "tags": [
+        "invasive",
+        "fire"
+      ],
+      "summary": "Disturbance is widely recognized as a catalyst of invasion, but growing evidence suggests even protected communities are susceptible to severe infestation. We used kīpukas-naturally isolated patches of minimally disturbed vegetation surrounded by lava flows-as a large-scale natural experiment to test the long-term biot…",
+      "added": false
+    },
+    {
+      "title": "From spillover to predictive surveillance: integrating ecology, genomics, and One Health perspectives on hantavirus emergence",
+      "abstract": "Hantaviruses are emerging zoonotic pathogens responsible for hemorrhagic fever with renal syndrome (HFRS) and hantavirus cardiopulmonary syndrome (HCPS/HPS), severe diseases associated with substantial morbidity and mortality. Climate change, land-use modification, urbanization, and increasing human mobility are reshaping hantavirus ecology and spillover risk worldwide. Recent Andes virus (ANDV) outbreaks and international transmission clusters have renewed concerns regarding hantavirus emergence and outbreak preparedness. This narrative review critically synthesizes current evidence on hantavirus epidemiology, ecological drivers, transmission dynamics, diagnostics, surveillance, therapeutics, and vaccine development within a One Health framework to identify knowledge gaps and future priorities. Current evidence indicates that reservoir ecology, environmental change, and human exposure are the principal drivers of hantavirus emergence. Although ANDV can cause localized person-to-person transmission clusters, current evidence does not demonstrate efficient, sustained community transmission comparable to that of pandemic respiratory viruses. Advances in molecular diagnostics and genomic surveillance have strengthened outbreak investigations, while emerging monoclonal antibody therapies and next-generation vaccine candidates offer promising avenues for future preparedness. However, important challenges persist, including variable viral RNA detection kinetics, uncertainty regarding infectiousness, uneven surveillance capacity, limited genomic coverage, and insufficient integration of ecological, veterinary, and public health data. Emerging evidence further supports the integration of predictive ecological modeling, machine-learning approaches, and interdisciplinary One Health surveillance systems to improve spillover risk assessment and early outbreak detection. Overall, the public health significance of hantaviruses derives primarily from severe clinical outcomes, recurrent zoonotic spillover, and changing ecological conditions, while the potential for localized ANDV transmission clusters warrants continued epidemic preparedness. Strengthening integrated surveillance systems that combine ecological monitoring, genomic epidemiology, and coordinated public health preparedness will be essential for improving outbreak detection, response, and future risk assessment.",
+      "doi": "10.1016/j.onehlt.2026.101722",
+      "authors": [
+        "Corneliu Ovidiu Vrâncianu",
+        "Roxana-Elena Cristian",
+        "Marian Constantin",
+        "Eduard C. Milea",
+        "Mihaela Paun",
+        "Bogdan Marian OANCEA",
+        "Claudia Oana Cobilinschi",
+        "Georgiana-Alexandra Grigore",
+        "Mariana Carmen Chifiriuc"
+      ],
+      "year": 2026,
+      "journal": "One Health",
+      "openalex_id": "W7254181137",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254181137",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 23%: matched 2/16 key interest terms (ecology, drivers)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Hantaviruses are emerging zoonotic pathogens responsible for hemorrhagic fever with renal syndrome (HFRS) and hantavirus cardiopulmonary syndrome (HCPS/HPS), severe diseases associated with substantial morbidity and mortality.",
+      "added": false
+    },
+    {
+      "title": "Increasing fire frequency threatens carbon storage in the world’s largest extant temperate woodland",
+      "abstract": "Fire is a major driver of carbon (C) dynamics in many biomes globally, yet the long-term consequences of changing fire regimes for carbon storage remain poorly quantified. We quantified post-fire recovery of live tree biomass carbon across a > 400-year chronosequence in the world’s largest remaining temperate woodland – the Great Western Woodlands (GWW) of Australia – to assess how fire shapes woodland carbon stocks. Using measurements of 11,214 trees from 310 sites spanning recently burnt to old-growth woodlands, we estimated live tree biomass carbon with allometric equations and fitted asymptotic models to quantify carbon recovery trajectories. Carbon stocks increased relatively rapidly during the first decades after fire (~0.4 t C ha⁻¹ yr⁻¹), reaching ~20 t C ha⁻¹ by 50 years, before slowing and approaching an asymptote of ~45 t C ha⁻¹ after ~200 years. These findings demonstrate exceptionally slow post-fire carbon recovery, with woodlands requiring more than two centuries to approach their maximum live tree carbon stocks. While only one-third of the GWW’s woodlands are currently > 200 years old, they store more than half of the region’s live tree carbon stocks (142 out of 234 Mt C). These carbon stores are vulnerable to increasing fire frequency, which we show has shifted the age distribution of the woodlands towards younger ages and may prevent stands from attaining their full carbon potential. Our findings provide an empirical foundation for assessing both the sequestration potential and the vulnerability of Australia’s temperate woodlands under changing fire regimes, with implications for carbon accounting and climate mitigation.",
+      "doi": "10.1016/j.foreco.2026.124532",
+      "authors": [
+        "Alison J. O’Donnell",
+        "Carl R. Gosper",
+        "Georg Wiehl",
+        "Tommaso Jucker",
+        "Jason Graham",
+        "Helen Langley",
+        "William Newchurch",
+        "Suzanne Mary Prober"
+      ],
+      "year": 2026,
+      "journal": "Forest Ecology and Management",
+      "openalex_id": "W7254287805",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254287805",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 3/16 key interest terms (fire regimes, regimes, fire)",
+      "tags": [
+        "fire regimes"
+      ],
+      "summary": "Fire is a major driver of carbon (C) dynamics in many biomes globally, yet the long-term consequences of changing fire regimes for carbon storage remain poorly quantified.",
+      "added": false
+    },
+    {
+      "title": "Calibrating a fire intensity model to predict topkill risk for trees in an African savanna",
+      "abstract": "Fires might intensify in tropical savannas due to climate change. The probability of topkill (above‐ground mortality) for trees of heights 1–4 m is known to be species‐specific and varies substantially with fire intensity. Large trees (>5 m tall) could be vulnerable to exceptionally intense fires, but whether this is due to intensity per se or prior structural damage by elephants remains unclear. However, predicting fire intensity is challenging as most fires are unplanned or occur without human supervision. In Kruger National Park, South Africa, we used a hierarchical Bayesian framework to inversely parameterize a fire intensity model with data from 1274 plot‐scale fires (PFE) and predict intensities (with uncertainty) for a landscape‐scale high‐intensity fire experiment (LFE) conducted in the park. We analysed how modeled fire intensities, fire season and tree height influenced topkill probability across diverse tree sizes. For a subset of LFE tree observations, we examined if elephant damage increased topkill risk to large trees. The parameterized model reproduced fire intensities in the PFE. Mean predicted intensities in the LFE ranged between 4565 and 13,061 , consistent with an extreme fire. Fire intensity predictions of LFE were sensitive to fuel moisture at higher intensities and to wind speed at lower intensities. Consistent with previous work, species differed considerably in their topkill probability. Neither fire intensity nor elephant damage influenced the topkill probability of large trees in the LFE. Synthesis and applications. In the study ecosystem, the parameterized fire intensity model combined with fuel load, fuel moisture and wind speed provides a way to predict possible fire intensities in unsupervised or unplanned fires. The lack of effect of the intense fire on large trees may stem from insufficient spatial resolution of driver variables, which failed to capture the environmental conditions surrounding individual trees. High‐resolution fuel moisture measurements must be prioritized given the sensitivity of high fire intensity to it. Standardized protocols to measure elephant damage to trees are crucial to synthesize elephant impacts on large trees. Ultimately, we offer a general framework for combining fire behaviour and trait data to predict topkill in savannas.",
+      "doi": "10.1111/1365-2664.70694",
+      "authors": [
+        "Shasank Ongole",
+        "Tercia Midzi",
+        "Navashni Govender",
+        "Izak P. J. Smit",
+        "Laurence M Kruger",
+        "Steven I. Higgins"
+      ],
+      "year": 2026,
+      "journal": "Journal of Applied Ecology",
+      "openalex_id": "W7253150705",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253150705",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 20%: matched 3/16 key interest terms (large, species, fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Fires might intensify in tropical savannas due to climate change. The probability of topkill (above‐ground mortality) for trees of heights 1–4 m is known to be species‐specific and varies substantially with fire intensity.",
+      "added": false
+    },
+    {
+      "title": "Performance of the FY-4A Active Fire Product over China: A Comprehensive Comparison with Polar-Orbiting and Geostationary Satellite Products",
+      "abstract": "Polar-orbiting and geostationary satellites differ in their spatiotemporal observation characteristics, fire detection algorithms, and fire radiative power (FRP) retrieval methods, potentially leading to discrepancies in fire detection and FRP estimates among satellite active fire (AF) products. As a geostationary satellite with high-frequency observations, FY-4A provides an important complement to dynamic fire monitoring over China. In this study, we used observations from 2023 to systematically evaluate differences in fire detection and FRP estimates between the FY-4A active fire product and those of MODIS, VIIRS, and Himawari-9. Results suggest that all four products captured the major seasonal and spatial patterns of fire activity, but differed markedly in fire counts and FRP distributions. VIIRS detections were concentrated at 1–2 MW, whereas those from MODIS, Himawari-9, and FY-4A occurred predominantly at 5–10 MW. For matched fire detections, the Pearson correlations between VIIRS FRP and the corresponding MODIS, Himawari-9, and FY-4A FRP were 0.67, 0.65, and 0.54, respectively. Relative to VIIRS, MODIS, Himawari-9, and FY-4A exhibited a higher proportion of overestimated FRP values at low FRP levels, with the relative differences gradually shifting toward underestimation as FRP increased. Among the three products, FY-4A showed the most pronounced negative relative differences at medium-to-high FRP levels. In addition, using VIIRS detections as the reference, the relative omission rate of FY-4A exceeded 88% for fires with VIIRS FRP below 5 MW but decreased to 17.1% for those with VIIRS FRP above 50 MW. These findings support more reliable use of FY-4A in multi-source FRP integration, fire radiative energy estimation, and biomass-burning emission inventories.",
+      "doi": "10.3390/rs0004758567",
+      "authors": [
+        "Sihan Zhao",
+        "Rong Li",
+        "Lu Gui",
+        "Minghui Tao",
+        "Xi Chen",
+        "Liang Zhang",
+        "Congwu Huang",
+        "Yi Wang",
+        "Yonggui Wang"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing",
+      "openalex_id": "W7254350284",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254350284",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 2/16 key interest terms (burning, fire)",
+      "tags": [
+        "burning",
+        "fire"
+      ],
+      "summary": "Polar-orbiting and geostationary satellites differ in their spatiotemporal observation characteristics, fire detection algorithms, and fire radiative power (FRP) retrieval methods, potentially leading to discrepancies in fire detection and FRP estimates among satellite active fire (AF) products.",
+      "added": false
+    },
+    {
+      "title": "Hybrid Mechanistic‐Statistical Approach to High Resolution Water Temperature and Flow Models: II. Vegetation × Climate Scenarios",
+      "abstract": "Forest practices can exacerbate or moderate risks to coldwater habitat (CWH) related to climate variability, wildfire, and forest disease. We applied a high‐resolution hybrid mechanistic/statistical stream network (SSN) model to evaluate effects of riparian management practices and future climate in the Upper Rogue, OR basin on flow and temperature. We compared recent (1990–2018) and 2040's climate scenarios for temperature and precipitation, considering both average, minimum, and maximum based on the Palmer Drought Severity Index. Riparian management conditions included historical reference, current vegetation (CV), and vegetation managed via the Oregon Forest Practices (FPA) Act which prescribes minimum forest buffer widths of 100–110 ft. for fish‐bearing (F) and 35 ft. for nonfish‐bearing (NF) streams. Under the 2040s scenario, flow will be lost by the end of August in 79% of F reaches and 93% of NF reaches in a dry year. Interannual variability of CWH extent will increase during the 2040s. In cool/wet years, core F CWH (< 16°C) extent will decline by ~10% while habitat > 18°C will increase under the FPA scenario as compared to the current vegetation regime. For 2040s flowing streams under mean climate, the extent of NF reaches with < 15°C 7DADM will be reduced under the FPA to 2.2% of reaches as compared to current vegetation (4.5% of reaches). Thus, reduced protections prescribed for NF streams will impact downstream CWH as well as headwater NF habitat.",
+      "doi": "10.1111/1752-1688.70185",
+      "authors": [
+        "Naomi E. Detenbeck",
+        "Matthew R. Fuller",
+        "Peter Leinenbach",
+        "Dan Brown"
+      ],
+      "year": 2026,
+      "journal": "JAWRA Journal of the American Water Resources Association",
+      "openalex_id": "W7140437311",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7140437311",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/16 key interest terms (prescribed, wildfire)",
+      "tags": [
+        "prescribed",
+        "wildfire"
+      ],
+      "summary": "Forest practices can exacerbate or moderate risks to coldwater habitat (CWH) related to climate variability, wildfire, and forest disease. We applied a high‐resolution hybrid mechanistic/statistical stream network (SSN) model to evaluate effects of riparian management practices and future climate in the Upper Rogue, OR…",
+      "added": false
+    },
+    {
+      "title": "Bitterbrush Shrubland Restoration: Effects of a Pre-Emergent Herbicide and a Micronutrient Fertilizer",
+      "abstract": "Bitterbrush ( Purshia tridentata ) rangelands have high wildlife value but are imperiled by invasive annuals. The pre-emergent herbicide indaziflam and the micronutrient fertilizer NutraFix can control invasive annuals, but their effects on desirable species remain unclear. We experimentally evaluated the effects of invasive annual control products on seeded plant establishment and mature plant leader length and cover. In our seedling experiment, we evaluated seedling density of planted species (bitterbrush and bottlebrush squirreltail [ Elymus elymoides ]), unseeded plant groups, and invasive annuals 1 yr (2021) vs. 2 yr (2022) after application of indaziflam, NutraFix, or no chemical treatment. Indaziflam reduced seedling density for all plant groups in both years, except for bitterbrush in 2022. NutraFix reduced seedling density for all groups in 2021 but had neutral or positive impacts on planted species in 2022. Densities of planted species in control plots were high, suggesting that competition with invasive annuals may not inhibit seed-based restoration at our site. Our mature plant experiment included glyphosate, a nonselective foliar herbicide, because it is recommended for tandem use with indaziflam for spring applications. We compared plant cover and leader length on indaziflam + glyphosate, glyphosate, and control plots for 4 yr. Glyphosate alone had an effect only in yr 1, when annual cover was slightly lower than control. Indaziflam + glyphosate greatly reduced cover of all annuals, including invasive cheatgrass ( Bromus tectorum ), native 6-wk fescue ( Festuca octoflora ), and annual forbs throughout the study. Indaziflam + glyphosate slightly increased perennial grass cover in yr 4, but had no impact on perennial forb cover, shrub cover, or bitterbrush leader length. Indaziflam and NutraFix had negative to weakly positive impacts on desirable species and were not necessary for seed-based restoration at our site, although they may reduce annual grass-fueled fires. Place-based considerations are important when evaluating chemical vegetation management products.",
+      "doi": "10.1016/j.rama.2026.10.007",
+      "authors": [
+        "Danielle Bilyeu Johnston",
+        "Adam C. Behney",
+        "Jacob E. Lucero"
+      ],
+      "year": 2026,
+      "journal": "Rangeland Ecology & Management",
+      "openalex_id": "W7254183197",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254183197",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/16 key interest terms (invasive, species)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Bitterbrush ( Purshia tridentata ) rangelands have high wildlife value but are imperiled by invasive annuals. The pre-emergent herbicide indaziflam and the micronutrient fertilizer NutraFix can control invasive annuals, but their effects on desirable species remain unclear.",
+      "added": false
+    },
+    {
+      "title": "Heat-Related Health Impacts and Economics in a Warming World: A Review of Evidence in the Global South",
+      "abstract": "This scoping review synthesizes evidence on the health and economic burdens of heat-related exposures in the Global South, with a particular focus on methodological approaches to economic valuation. Literature searches were conducted in PubMed, Scopus, and Web of Science on 6 May 2025, considering articles published in English between 2015 and 2025. Seven studies met the eligibility criteria. We map the current literature across heat stress, wildfire-related air pollution, droughts, and associated health outcomes, highlighting geographic and sectoral disparities in study coverage. We critically assess the diversity of valuation methods, including healthcare cost estimation, productivity-adjusted life years, value of a statistical life, labor market and earnings analyses, and macroeconomic modeling, and examine how equity, demographic vulnerability, and local climate contexts are integrated (or not) into quantitative estimates. The review reveals significant heterogeneity in methods and data, which complicates inter-country comparisons, but nonetheless indicates that heat and related climatic hazards impose substantial economic burdens, as demonstrated by estimates based on historical data and projected future losses under climate change scenarios. Within the geographical scope of this review, limited evidence was identified for Africa, South Asia, and small island states, and subgroup-specific economic estimates remain limited. We propose a set of methodological recommendations to strengthen future work: harmonize exposure-response modeling, adopt standardized valuation frameworks, increase transparency of assumptions, and integrate health–climate–economic data in a way that explicitly considers vulnerable populations. Ultimately, by improving both the breadth and rigor of economic–health assessments in heat-exposed settings, the evidence base can better inform adaptation policies, health system preparedness, and climate policy targeting in the Global South.",
+      "doi": "10.3390/tph0004763457",
+      "authors": [
+        "Simone Georges El Khouri Miraglia",
+        "Daniela Debone",
+        "Mariana Matera Veras",
+        "Thandi Kapwata",
+        "Gabriela Marques Di Giulio",
+        "Luciana Schwandner Ferreira",
+        "Caradee Yael Wright"
+      ],
+      "year": 2026,
+      "journal": "Trends in Public Health",
+      "openalex_id": "W7254488119",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254488119",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/16 key interest terms (states, wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "This scoping review synthesizes evidence on the health and economic burdens of heat-related exposures in the Global South, with a particular focus on methodological approaches to economic valuation.",
+      "added": false
+    },
+    {
+      "title": "CLIMOL PROJECT - Deliverable Phase 3 – Climate Adaptation strategies and improved RMP Italy, Molise Region",
+      "abstract": "This deliverable documents Phase 3 of the CLIMOL project, funded by the CLIMAAX programme (Horizon Europe, Grant Agreement No. 101093864) and implemented by the Civil Protection Service of the Molise Region. Phase 3 aims to translate the outcomes of the climate risk assessment in Phases 1 and 2 into a contribution to the regional adaptation strategy and the improvement of risk management plans for the two priority risks: intense rainfall and wildfires.",
+      "doi": "10.5281/zenodo.25599523",
+      "authors": [
+        "Antonio Cardillo"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254315972",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254315972",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/16 key interest terms (wildfires)",
+      "tags": [
+        "wildfires"
+      ],
+      "summary": "This deliverable documents Phase 3 of the CLIMOL project, funded by the CLIMAAX programme (Horizon Europe, Grant Agreement No. 101093864) and implemented by the Civil Protection Service of the Molise Region.",
+      "added": false
+    },
+    {
+      "title": "Closed-loop anchor calibration of language-model population simulators: the case of hurricane evacuation",
+      "abstract": "Large language models prompted with a person’s attributes are increasingly used to simulate survey populations, but the results are biased. In hurricane evacuation surveys, the errors in the overall rate and in the risk-to-decision gradient are coupled and change sign between surveys, so no fixed correction can remove them, and none of the prompt strategies we tested did. We describe closed-loop anchor calibration (CLAC), which shows each persona similar real respondents and their decisions. It adjusts the share of evacuators among them until each risk band’s simulated rate matches an aggregate target. On two surveys of the 2017 hurricanes ($$N=825$$, $$N=891$$), it reduces the rate bias from $$+9.1$$ and $$+29.4$$ to $$+0.0$$ and $$+1.9$$ percentage points. The gradient bias falls from $$+15$$ and $$-19$$ to $$+2$$ and $$+6$$, and spurious subgroup differences shrink. On a survey of Hurricane Ian ($$N=531$$), CLAC meets targets from an independent sample. Its output inherits errors in its targets, so its value before an event depends on their quality. Given the same information, a gradient-boosted model (LightGBM) is more accurate in all but one setting. CLAC corrects the population-level bias of a language-model simulator, while a fitted model remains the better predictor of individual decisions.",
+      "doi": "10.1038/s41598-026-84610-z",
+      "authors": [
+        "Jinzhen Han",
+        "Seok Bum Hong",
+        "Hee Jeong Park",
+        "Jae‐Joon Lee"
+      ],
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "openalex_id": "W7253139526",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253139526",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/16 key interest terms (large)",
+      "tags": [],
+      "summary": "Large language models prompted with a person’s attributes are increasingly used to simulate survey populations, but the results are biased. In hurricane evacuation surveys, the errors in the overall rate and in the risk-to-decision gradient are coupled and change sign between surveys, so no fixed correction can remove…",
+      "added": false
+    },
+    {
+      "title": "Land ecosystems collapsed twice during the end-Permian extreme warming event",
+      "abstract": "Mass extinctions represent major biodiversity losses, but extinctions alone cannot reveal how severely ecosystems have been disrupted, since productivity decline and mass mortality can occur with negligible species loss. As a consequence of rapid and extreme global warming, productivity reductions might be an early warning sign of impending ecosystem collapse and mass extinction. We apply a novel fossil-based proxy for terrestrial ecosystem productivity (biomass production rate) to the end-Permian event (EPE, ~252 Ma), an extreme warming event and the largest mass extinction in Earth’s history. The EPE was investigated in four non-marine stratigraphic sections across eastern Australia, where it is characterized by two catastrophic productivity declines. New records from Tasmania show that the second and most severe collapse reduced organic matter sequestration by up to 98%, followed by a multi-million-year baseline ≥80% below pre-EPE levels. Supported by extinction of the supercontinent-wide glossopterid biome and independent geochemical and palaeontological markers of ecosystem and climate disruption, these results establish a quantitative framework for detecting and characterizing terrestrial ecosystem collapse and carbon-sink dysfunction throughout most of the Phanerozoic.",
+      "doi": "10.21203/rs.3.rs-11039922/v1",
+      "authors": [
+        "Chris Mays",
+        "Tracy D. Frank",
+        "Michael T. Hren",
+        "Christopher R. Fielding",
+        "Vivi Vajda",
+        "Jennifer C. McElwain",
+        "Miriam A. Slodownik",
+        "Anthony Mays",
+        "Stephen Forsyth",
+        "Marcos Amores",
+        "Holly-Anne G. Turner",
+        "Stephen McLoughlin"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7254352083",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254352083",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/16 key interest terms (species)",
+      "tags": [],
+      "summary": "Mass extinctions represent major biodiversity losses, but extinctions alone cannot reveal how severely ecosystems have been disrupted, since productivity decline and mass mortality can occur with negligible species loss.",
+      "added": false
+    },
+    {
+      "title": "Environmental Niches in Dual‐Mycorrhizal and Non‐Mycorrhizal Australian Forest Trees",
+      "abstract": "Mycorrhizal associations shape forest-tree environmental niches. Most environmental niche studies have focused on arbuscular mycorrhizal (AM) and ectomycorrhizal (EcM) trees, while dual-mycorrhizal (species that associate with both AM and EcM fungi) and non-mycorrhizal trees remain underexplored. We quantified environmental niches for 2334 Australian forest-tree species spanning AM, EcM, dual-mycorrhizal and non-mycorrhizal types. Dual-mycorrhizal trees had the broadest environmental niches. Dual-mycorrhizal and EcM trees overlapped strongly in environmental space, while dual-mycorrhizal geographic distributions extended into mid-latitudes, bridging AM-dominated tropical and EcM-dominated temperate biomes. Non-mycorrhizal trees showed weak environmental structuring shaped by distinct tropical and temperate niche preferences, with tropical taxa showing AM-like preferences and temperate taxa EcM-like preferences. Across all mycorrhizal types, latitudinal niche breadth peaked at mid-latitudes (mid-domain effect) rather than increasing monotonically with latitude (Rapoport effect). Forest-tree niches in Australia are therefore shaped by mycorrhizal type, environmental filtering and landmass geometry, with all four types showing distinct biogeographic signatures.",
+      "doi": "10.1111/ele.70505",
+      "authors": [
+        "L. Z. Florence",
+        "John W. Morgan",
+        "Peter Anton Vesk",
+        "Jennifer L. Wood",
+        "Camille Truong"
+      ],
+      "year": 2026,
+      "journal": "Ecology Letters",
+      "openalex_id": "W7253327932",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253327932",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/16 key interest terms (species)",
+      "tags": [],
+      "summary": "Mycorrhizal associations shape forest-tree environmental niches. Most environmental niche studies have focused on arbuscular mycorrhizal (AM) and ectomycorrhizal (EcM) trees, while dual-mycorrhizal (species that associate with both AM and EcM fungi) and non-mycorrhizal trees remain underexplored.",
+      "added": false
+    },
+    {
+      "title": "Global Warming Outlook: Critical Threats to Human Wellbeing",
+      "abstract": "Synthesizes observed warming, extreme heat, human climate niche displacement, food and water insecurity, vector-borne disease and air quality, sea-level rise and migration, economic and insurance losses, and climate tipping points through 2100 — and the adaptation and mitigation pathways that protect human wellbeing. Anchored in WMO, Copernicus C3S, UNEP Emissions Gap Report 2026, IPCC AR6, the Lancet Countdown, WRI Aqueduct 4.0, the World Bank Groundswell report, Swiss Re sigma, and Armstrong McKay et al. on tipping points, the report documents the December 2025 Nature retraction of Kotz et al. (2024) rather than relying on superseded damage figures.",
+      "doi": "10.5281/zenodo.25604496",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254339396",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254339396",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "Synthesizes observed warming, extreme heat, human climate niche displacement, food and water insecurity, vector-borne disease and air quality, sea-level rise and migration, economic and insurance losses, and climate tipping points through 2100 — and the adaptation and mitigation pathways that protect human wellbeing.",
+      "added": false
+    },
+    {
+      "title": "Standardization and Climate Change: An Analysis of Gaps in Addressing Low-Carbon Technologies",
+      "abstract": "International standards are increasingly expected to underpin the credibility of climate mitigation, yet little is known about how completely the portfolio of the International Organization for Standardization (ISO) covers the technologies on which net-zero pathways depend. This paper asks which ISO deliverables have been developed for five domains with high mitigation potential in the scenarios of the Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report (AR6)—carbon capture and storage (CCS), carbon capture and utilization (CCU), bioenergy with carbon capture and storage (BECCS), nature-based solutions (NBS), and greenhouse gas (GHG) management—and which gaps remain. A qualitative systematic review based on a documented, reproducible search of ISO Open Data and of the responsible technical committees yielded 149 relevant deliverables, and gaps were identified deductively by comparing their coverage with a requirement matrix for each domain. The results show a mature but sectorally fragmented framework for GHG accounting and a well-developed set of standards for the capture, transport, and geological storage stages of CCS. Coverage of CCU beyond enhanced oil recovery is limited to projects under development, there is no integrated standard for BECCS as a negative-emissions system, and no ISO deliverable defines NBS or sets out measurement, reporting, and verification (MRV) rules for nature-based removals. Cross-cutting gaps concern the permanence of stored carbon, removal accounting, and the interoperability of ISO and non-ISO frameworks. The paper also contributes one of the first fully documented systematic search protocols for standards, which can be reused for other domains and standards organizations.",
+      "doi": "10.59490/jos.2026.8215",
+      "authors": [
+        "Eduardo Guedes Pereira",
+        "Alexandre de Barros Gallo",
+        "Alberto José Fossa",
+        "Maria Eduarda de Oliveira Rocha",
+        "Nathalia de Oliveira Souza",
+        "Edmilson Moutinho Dos Santos"
+      ],
+      "year": 2026,
+      "journal": "Journal of Standardisation",
+      "openalex_id": "W7254610039",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254610039",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "International standards are increasingly expected to underpin the credibility of climate mitigation, yet little is known about how completely the portfolio of the International Organization for Standardization (ISO) covers the technologies on which net-zero pathways depend.",
+      "added": false
+    },
+    {
+      "title": "Global assessment of eco-anxiety: A systematic review of measurement quality, cross-cultural validity, and geographic equity",
+      "abstract": "Background Climate change is increasingly recognised as a driver of psychological distress, and self-report instruments assessing eco-anxiety have proliferated rapidly. Prior reviews described instrument origin at the scale level (Samarawickrama et al., 2025), but validation evidence has not been mapped at the instrument–language unit level, nor used to interpret certainty. Objective To identify available eco-anxiety instruments, appraise their methodological quality with COSMIN, map the geographical and linguistic distribution of validation evidence, and compare their conceptual frameworks. Methods Following PRISMA (PROSPERO: CRD420251057796), we searched PubMed/MEDLINE, PsycInfo, Scopus and Web of Science with no date restriction, updated to May 2026. Methodological quality was assessed with the COSMIN Risk of Bias checklist and certainty of evidence with a modified GRADE approach. Results Forty-nine articles met the eligibility criteria, yielding 58 instrument–language units across 10 instruments. The Climate Anxiety Scale (CAS) and the Hogg Eco-Anxiety Scale (HEAS) were the most extensively validated, reaching High certainty for structural validity and internal consistency and Moderate certainty for cross-cultural validity. Validation was concentrated in Europe and the Asia-Pacific region, with none from Sub-Saharan Africa or Pacific Island nations. Content validity, test–retest reliability, measurement error and responsiveness were under-investigated. Conclusions Eco-anxiety assessment has matured psychometrically for a few instruments, but validation evidence remains concentrated in Western, high-income contexts and several core measurement properties are unaddressed. Because climate-related worry and grief are proportionate responses to a documented threat and no clinical thresholds exist, scores should characterise emotional responses rather than identify psychopathology. Instrument development in underrepresented regions is a priority.",
+      "doi": "10.1016/j.geopsy.2026.100159",
+      "authors": [
+        "Federica Marcolini",
+        "Martina Albertini",
+        "Alexandra Casarano",
+        "Matteo Cantelli",
+        "Silvia Tempia Valenta",
+        "Diana De Ronchi",
+        "Antonio Ventriglio",
+        "Elena Tomba",
+        "Anna Rita Atti"
+      ],
+      "year": 2026,
+      "journal": "Geopsychiatry",
+      "openalex_id": "W7253841825",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253841825",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "Background Climate change is increasingly recognised as a driver of psychological distress, and self-report instruments assessing eco-anxiety have proliferated rapidly.",
+      "added": false
+    },
+    {
+      "title": "Hazard-contingent patterns of social media functions in disaster communication: a systematic review and evidence-informed framework",
+      "abstract": "Social media platforms have become important components of disaster communication, but their communicative roles may vary across hazard contexts. This study systematically reviews 52 empirical journal articles published between 2011 and 2025 to examine how social media functions are distributed by hazard type, disaster phase, stakeholder focus, and research method. The review used PRISMA-based screening, multi-label functional coding, stratified full-text validation, and MMAT 2018 appraisal of all final included studies. Seven communicative functions were coded, while analytical use of social-media data was treated separately. Information dissemination and crisis management/coordination were the most frequent communicative functions (24/52 each; 46.2%), followed by public engagement/participation (21/52; 40.4%). Descriptive cross-hazard differences were observed, including high public-engagement prevalence in flood studies; however, none of the seven hazard–function associations was statistically significant after false-discovery-rate correction. The findings therefore support hazard-contingent tendencies rather than deterministic functional activation. Based on the post-synthesis evidence, the study proposes an evidence-informed framework linking hazard characteristics, communicative functions, disaster phase, stakeholder configuration, and methodological lens. The framework is intended as a preliminary scenario-planning aid rather than a prescriptive decision rule and requires further expert and field validation.",
+      "doi": "10.1016/j.pdisas.2026.100839",
+      "authors": [
+        "Wasana Kowhakul",
+        "Anuwat Budda",
+        "Kongkoon Tochaiwat",
+        "Chi-tathon Kupwiwat"
+      ],
+      "year": 2026,
+      "journal": "Progress in Disaster Science",
+      "openalex_id": "W7254352325",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254352325",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "Social media platforms have become important components of disaster communication, but their communicative roles may vary across hazard contexts. This study systematically reviews 52 empirical journal articles published between 2011 and 2025 to examine how social media functions are distributed by hazard type, disaster…",
+      "added": false
+    },
+    {
+      "title": "ORMAN YANGINLARINA KARŞI MÜLK VE BAHÇELERDE ALINAN ÖNLEMLER VE DÜNYADAKİ UYGULAMALARININ İNCELENMESİ",
+      "abstract": "Türkiye’de orman yangınları her yaz mevsiminde gündeme gelen bir konu olagelmiştir. Zaman zaman büyük alanları yakan yangınlar gerçekleşmiş, bu yangınların bazılarında üzücü şekilde can kayıpları olmuştur. Özellikle 1970’lerin sonlarından itibaren giderek artan büyük yangınlar sonrasında, 1994 Gelibolu Millî Parkı Yangını, 2008 Antalya-Taşağıl Yangını ve en nihayet 2021 yılı yaz mevsimi ile yangın aktivitesi zirveye ulaşmış ve Türkiye’de tüm zamanların en kötü yangın sezonu olmuştur. 2025 yaz mevsimi de ülkemiz için orman yangınları yönünden oldukça olumsuz bir yangın sezonu olarak gerçekleşmiştir. Avrupa Birliği Orman Yangını Bilgi Sistemi’ne (EFFIS) göre, bu yıl Türkiye’de yanan alan, 154000 hektar olarak ifade edilmiştir. Ancak bu yüksek miktarın yanında bir başka büyük tehlike, bu yangınların yerleşim yerlerini de tehdit eder hâle gelmiş olmasıdır. Nitekim bu yangınlar artık daha sık bir şekilde can kayıplarına yol açarken, bu yıl önemli bir miktarda konut ve çeşitli yapının tahrip olmasına da yol açmıştır. Bu nedenle özellikle vatandaşların kendilerine ait ev ve bahçelerinde de can ve mal kayıplarının önüne geçilebilmesi için gereken hazırlıkları yapmaları gerekmektedir. Bu sebeplerle bu çalışma, ev ve bahçeler için dünyada alınan önlem ve hazırlıklardan derlenmiştir. Önümüzdeki yangın sezonlarında daha çok konut ve yerleşim yerinin zarar görmemesi ve can kayıplarının meydana gelmemesi temel motivasyon olarak belirlenmiş, bu niyetle özellikle dünyanın çeşitli yerlerinde alınmakta olan önlemlere işaret edilerek vurgu yapılmıştır. Metot olarak konuyla ilgili makaleleri içeren bir literatür taraması ve kurumlar tarafından yayınlanmış olan kitap ve dokümanlarda belirlenmiş olan teknikler toplanarak, ülkemizdeki orman içi ve kıyısı ev ve bahçe sahipleri için makale haline getirilmiştir.",
+      "doi": null,
+      "authors": [
+        "Mertol Ertuğrul"
+      ],
+      "year": 2026,
+      "journal": "Türk Bilimsel Derlemeler Dergisi",
+      "openalex_id": "W7254398449",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254398449",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/16 key interest terms",
+      "tags": [],
+      "summary": "Türkiye’de orman yangınları her yaz mevsiminde gündeme gelen bir konu olagelmiştir. Zaman zaman büyük alanları yakan yangınlar gerçekleşmiş, bu yangınların bazılarında üzücü şekilde can kayıpları olmuştur.",
+      "added": false
+    }
+  ]
+}
