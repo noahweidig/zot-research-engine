@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-27",
+  "statistics": {
+    "fetched": 129,
+    "duplicates_removed": 117,
+    "evaluated": 12,
+    "added": 0,
+    "ignored": 12,
+    "average_score": 1.67
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Flammability testing of species from endangered ecological communities identifies both conservation and fire mitigation benefits",
+      "abstract": "Background A key goal of plant flammability research is to identify low-flammability species suitable for planting in green firebreaks to help mitigate fire spread. Green firebreaks may support a range of ecosystem functions in addition to fire mitigation, including the conservation of native biodiversity; however, flammability studies rarely evaluate both outcomes concurrently. One method to do this is to first identify species of high conservation value, such as those belonging to endangered ecological communities, and then screen them for their flammability. We compared the shoot or whole-plant flammability of 53 common species from two endangered ecological communities (box-gum grassy woodland, BGGW, and semi-evergreen vine thicket, SEVT) and adjacent hummock grassland, in eastern Australia to identify low flammability species suitable for green firebreaks. We also compared the flammability of different growth forms. Results We found that species varied widely in their flammability. The two most flammable species were hummock grasses (Triodia spp.), followed by two invasive grasses (Cenchrus ciliaris and Hyparrhenia hirta), which are noted beneficiaries and causal agents of invasion-fire cycles. Six native tussock grasses comprised the remainder of the 10 most flammable species. At the very low end of flammability, three species, including two succulents, failed to ignite during our testing, and another three species had only one of their six samples sustain a fire. A wide range of species, from both endangered communities were identified as being suitable for low flammability plantings, including Portulaca oleracea, Boerhavia domini, Solanum parviflora, Parsonsia eucalyptophylla, Abutilon spp., Myoporum montanum, Teucrium junceum, Lomandra longifolia, Ehretia membranifolia, and Rhagodia parabolica. Graminoids were the most flammable growth form, while forbs were the least flammable, reflecting findings elsewhere. Trees, shrubs and vines were intermediate between these in decreasing order of flammability. Conclusions We have demonstrated that measuring the shoot or whole-plant flammability of common species from endangered ecological communities allows the identification of species with high conservation value that have low flammability and that could be planted in green firebreaks. This information is useful to land and fire managers aiming to restore either BGGW or SEVT in areas where fire hazard is a concern, such as wildland-urban interfaces, and the approach can be applied to other systems. Our results suggest that green firebreaks can serve dual biodiversity conservation and fire-mitigation roles. Such multifunctionality is key to a sustainable future in an increasingly fire-prone world.",
+      "doi": "10.32942/x2bt5w",
+      "authors": [
+        "Timothy J. Curran",
+        "Molly Wallace",
+        "Boyd Wright",
+        "Inna Osmolovsky",
+        "Jon Sullivan",
+        "Zoe A. Xirocostas",
+        "Yvonne Davila",
+        "Jonathan Webb",
+        "Brad Murray"
+      ],
+      "year": 2026,
+      "journal": "EcoEvoRxiv",
+      "openalex_id": "W7254514482",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254514482",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 45%: matched 6/17 key interest terms (invasive, species, wildland urban, wildland, urban); capped: no US geography terms",
+      "tags": [
+        "invasive",
+        "wildland urban"
+      ],
+      "summary": "Background A key goal of plant flammability research is to identify low-flammability species suitable for planting in green firebreaks to help mitigate fire spread.",
+      "added": false
+    },
+    {
+      "title": "Orman-Yerleşim-Arayüz (OYA) Ekosistemlerinde Yangın Risk Değerlendirilmesi: Akdeniz Bölgesi Örneği 2015–2025",
+      "abstract": "Türkiye'de orman yangınları, özellikle Akdeniz ve Ege bölgelerinde ekolojik, ekonomik ve toplumsal açıdan önemli kayıplara neden olan başlıca çevresel sorunlardan biridir. Son yıllarda yangınların sayısı, büyüklüğü ve etkilediği alanlar üzerinde iklim değişikliğinin yanı sıra insan faaliyetlerinin ve arazi kullanımındaki olumsuz anlamda değişimlerin de belirleyici olduğu görülmektedir. Orman yangınlarıyla mücadelede geleneksel yaklaşım, ağırlıklı olarak orman alanları içerisinde yangınların gözetlenmesi, erken tespiti ve söndürülmesi üzerine kuruludur. Ancak orman ekosistemlerinin tarım alanları, kırsal ve kentsel yerleşimler, turizm tesisleri ve ulaşım altyapısıyla giderek daha fazla iç içe geçtiği dikkate alındığında, yangınların çıkış noktalarının bu geçiş alanları üzerinden değerlendirilmesi gerekmektedir. Uluslararası literatürde bu alanlar, özellikle yerleşim-orman ilişkisi bakımından Wildland-Urban Interface (WUI) kavramıyla açıklanmaktadır; ancak Akdeniz Bölgesi'nde tarım-orman ve turizm-orman arayüzleri de belirleyici olduğundan çalışmada üç arayüz birlikte ele alınmaktadır. Bu çalışmada Türkiye'de 2015–2025 dönemine ilişkin Orman Genel Müdürlüğü (OGM) yangın istatistikleri, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı çevresel göstergeleri ve Antalya Orman Bölge Müdürlüğü bünyesinde hazırlanan yangın yönetim planları esas alınarak orman yangınlarının çıkış nedenleri ve mekânsal risk bileşenleri değerlendirilmiştir. Özellikle üç temel arayüz alanı (OYA) üzerinde durulmuştur: Orman–tarım alanı arayüzü. Orman–yerleşim alanı arayüzü. Orman–turizm ve rekreasyon alanı arayüzü. Resmî belgelerde yer alan bulgular, insan faaliyetlerinin yangın çıkışlarında önemli bir paya sahip olduğunu ve Antalya örneğinde tarım-orman geçişleri, yerleşim sınırları, turizm alanları, ulaşım güzergâhları ve enerji nakil hatlarının potansiyel yangın başlangıç alanları olarak tanımlandığını göstermektedir. Çalışma sonucunda, yangın önleme politikalarının yalnızca orman sınırları içerisinde değil, ormanlarla ekonomik ve sosyal faaliyetlerin kesiştiği arayüz alanlarını da (OYA) kapsayan bütüncül bir arazi yönetimi anlayışıyla yürütülmesi gerektiği ortaya konulmaktadır.",
+      "doi": "10.58830/ozgur.pub1784.c7864",
+      "authors": [
+        "Rumi Sabuncu",
+        "Ufuk Coşgun",
+        "M. Necati Baş"
+      ],
+      "year": 2026,
+      "journal": "Özgür Yayınları eBooks",
+      "openalex_id": "W7254723413",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254723413",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 5/17 key interest terms (urban interface, interface, wildland urban, wildland, urban)",
+      "tags": [
+        "urban interface",
+        "wildland urban"
+      ],
+      "summary": "Türkiye'de orman yangınları, özellikle Akdeniz ve Ege bölgelerinde ekolojik, ekonomik ve toplumsal açıdan önemli kayıplara neden olan başlıca çevresel sorunlardan biridir.",
+      "added": false
+    },
+    {
+      "title": "Wildfires that start in larger road-bounded compartments grow larger: a preregistered replication in northeast Washington",
+      "abstract": "Working paper, not peer reviewed. Context. Roads, water and bare ground divide forests into compartments. Fire managers plan around such lines, but few studies have tested, across many fires and years, whether the size of the compartment a fire starts in predicts how large it becomes. Objectives. To test in a new region whether fires that start in larger compartments end larger, and whether wind weakens the pattern. Methods. We mapped compartments bounded by vehicle roads, water and non-burnable ground at 30 m in northeast Washington, USA. We related compartment area to final size for 11,314 ignitions from 1992 to 2024, adjusting for fire weather, fuel, cause, season, year, barrier density, road distance and region. The plan, code and decision rule were public before any fire size was requested. A second registered test examined wind. Results. Fires in compartments ten times larger ended 13% larger (slope 0.053, registered interval 0.023 to 0.084), replicating a pilot in the adjoining region. In exploratory analysis they were about a third more likely to reach 40 ha (100 acres). Wind did not weaken the slope as predicted (change per standard deviation +0.006, registered interval −0.025 to 0.036; verdict inconclusive). Most fires were tiny: 93% burned less than 1% of their compartment, and about 11% were large enough to reach the nearest barrier. Conclusions. Compartment size carries a small, repeatable signal about fire growth. Physical blocking at the boundary cannot explain the typical fire, though it may matter for large ones. Access for fire crews is a plausible explanation that this design cannot confirm. Data and code. Plans, frozen inputs, code and outputs: github.com/jdhart81/viridis-canon/tree/main/preregistrations Use of AI. Claude (Anthropic) designed the analyses, wrote and ran the code, audited earlier versions of the plan, searched the literature and drafted the manuscript under the direction of the author. The author is responsible for the content. Competing interests. The author owns Viridis LLC, which is developing paid landscape and wildfire mapping services that use compartments of this kind. The work had no outside funding.",
+      "doi": "10.5281/zenodo.25635668",
+      "authors": [
+        "Justin Hart"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254495401",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254495401",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 28%: matched 4/17 key interest terms (wildfires, wildfire, fire, large)",
+      "tags": [
+        "wildfires",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Working paper, not peer reviewed. Context. Roads, water and bare ground divide forests into compartments. Fire managers plan around such lines, but few studies have tested, across many fires and years, whether the size of the compartment a fire starts in predicts how large it becomes. Objectives.",
+      "added": false
+    },
+    {
+      "title": "Beyond Support: Risk, Ethical, and Governance Evaluations of Solar Geoengineering Across Five National Online Samples",
+      "abstract": "Public responses to solar geoengineering are often examined through support, perceived risks, and perceived benefits. Yet risk judgments are embedded in broader ethical and governance evaluations concerning misuse, responsibility, fairness, trust, participation, and control. We examine these dimensions in five national online samples and use normative ethics, Ethical, Legal and Social Issues/Aspects (ELSI/ELSA), and Responsible Research and Innovation (RRI) as complementary analytical lenses. We analyze a cross-sectional online quota survey of 5,000 respondents in the United States, Japan, India, the Philippines, and Pakistan. The samples were recruited through professional online panels with targets based on geography, gender, and age; they are non-probability samples and are not treated as nationally representative. Respondents evaluated small- and large-scale outdoor stratospheric aerosol injection (SAI) experiments and 26 ethical and governance items. Country-specific OLS models with HC3 robust standard errors were complemented by ordered-logit sensitivity analyses and exploratory pooled interaction tests. Within these online samples, support was lower for large-scale than small-scale experimentation in four countries, with the largest reductions in Japan and the United States. Ethical and governance evaluations differed markedly across samples, yet transparency, regulation, accountability, dialogue, independent assessment, and care received broad endorsement. Concern about possible misuse was the only evaluation associated with lower large-scale SAI support in all five samples. Cross-national interaction tests showed limited heterogeneity in other key associations, except for benefit-risk evaluation: judging that benefits outweighed risks was associated with support in the United States, the Philippines, India, and Pakistan, but not Japan. Because recruitment used non-probability online panels and all measures were cross-sectional, descriptive percentages characterize the achieved samples rather than national populations, and the regression results are interpreted as associations rather than causal effects.",
+      "doi": "10.21203/rs.3.rs-12239562/v1",
+      "authors": [
+        "조윤빈",
+        "Hiromi M. Yokoyama",
+        "Nobutsugu Kanzaki",
+        "Masahiro Sugiyama",
+        "Yasushi Ando",
+        "Shotaro Kinoshita",
+        "Yuko Ikkatai",
+        "Shizuka Sasaki",
+        "Momoyo Matsuyama",
+        "Naohiro Takanashi"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7254425150",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254425150",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 24%: matched 4/17 key interest terms (united, states, united states, large)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Public responses to solar geoengineering are often examined through support, perceived risks, and perceived benefits. Yet risk judgments are embedded in broader ethical and governance evaluations concerning misuse, responsibility, fairness, trust, participation, and control.",
+      "added": false
+    },
+    {
+      "title": "Hybrid Mechanistic‐Statistical Approach to High Resolution Water Temperature Models: I. Rogue R Model Development and Calibration",
+      "abstract": "High‐resolution temperature models are needed to describe and predict the thermal regime of streams/rivers under current and future management. Statistical models (e.g., spatial stream network models—SSN) can cover large extents at fine resolutions. Mechanistic models (e.g., Soil and Water Assessment Tool—SWAT) offer refined temporal resolution and process‐based drivers in predictions, but are time consuming to parameterize. Hybrid modeling (e.g., hybrid SSN‐SWAT) approaches can leverage benefits of both types to improve temporal robustness of thermal regime model predictions across entire networks. In the Upper Rogue River Basin, OR, we compared performance of a NorWeST August mean temperature (AMT) SSN model with a hybrid SSN‐SWAT AMT (Hybrid AMT) model. We extended the hybrid SSN‐SWAT approach to the 7‐day average daily maximum temperature metric (Hybrid 7DADM). The Hybrid AMT and Hybrid 7DADM models performed well, with similar model diagnostics between the Hybrid AMT and NorWeST AMT models, and with other SSN and mechanistic temperature models (used for temperature total maximum daily loads—TMDLs). The hybrid SSN‐SWAT approach was able to incorporate the effect of dams on downstream hydrology and temperature regimes. The best‐fitting hybrid SSN models incorporated upstream shade effects spanning distances of 1–5 km or 1–3 hours travel time, highlighting the need to maintain upstream riparian zones to protect downstream thermal regimes.",
+      "doi": "10.1111/1752-1688.70183",
+      "authors": [
+        "Naomi E. Detenbeck",
+        "Matthew R. Fuller",
+        "Peter Leinenbach",
+        "Dan Brown"
+      ],
+      "year": 2026,
+      "journal": "JAWRA Journal of the American Water Resources Association",
+      "openalex_id": "W7140593709",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7140593709",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 3/17 key interest terms (regimes, drivers, large)",
+      "tags": [],
+      "summary": "High‐resolution temperature models are needed to describe and predict the thermal regime of streams/rivers under current and future management. Statistical models (e.g., spatial stream network models—SSN) can cover large extents at fine resolutions.",
+      "added": false
+    },
+    {
+      "title": "Global Living Cultural Heritage and Multilingual Urban Commons Beyond Facade Preservation",
+      "abstract": "Preserving historic streetscapes solely as architectural shells routinely produces high physical-stock indicators while extinguishing the apprenticeships, languages, rehearsal rooms, and affordable workshops that sustain living culture. Global Living Cultural Heritage and Multilingual Urban Commons Beyond Facade Preservation develops a unified empirical, formal, and institutional diagnostic across all 247 populated UN M49 economies and all eight official UNSD SDG regions, keeping Australia and New Zealand strictly separated from Oceania (excluding Australia and New Zealand). Integrating 19 SHA-256-verified global datasets, including 1,184 curated UNESCO World Heritage sites, 263 transboundary co-stewardship dyads, 3,052 cross-border Glottolog linguistic bridges, 10,457 bilateral migration corridors, 16,828 geocoded urban agglomerations, 2,209 peace agreements, 7,430 multilateral policy documents, and multi-decadal ND-GAIN, ERA5, CMIP6, and Eurostat panels, the book enforces strict zero-imputation discipline and dual reporting of unweighted regional medians and population-weighted means. Across 236 scored economies, exact three-layer Practice-Carrier-Volume Pareto peeling identifies 13 non-dominated frontier profiles alongside 73 cases of Facade-Preservation Divergence, while migration diagnostics reveal 139.22 million international migrants (50.2%) living across zero-shared-language urban corridors. Supported by 26 machine-checked Lean 4.36.0 theorems, 16 bespoke vector maps and analytical figures, ten comparative heritage-district profiles, and a strictly quarantined Grade C plural-attractor governance model, the volume advances conditional, revisable municipal tools (workshop tenure trusts, scoped festival-use warrants, and multilingual operative signage) bounded throughout by right-of-refusal safeguards, third-party effects statements, and 24–36 month reopening triggers.",
+      "doi": "10.17613/gjn34-1g344",
+      "authors": [
+        "Wanhong HUANG"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254453724",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254453724",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 1/17 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Preserving historic streetscapes solely as architectural shells routinely produces high physical-stock indicators while extinguishing the apprenticeships, languages, rehearsal rooms, and affordable workshops that sustain living culture.",
+      "added": false
+    },
+    {
+      "title": "Does Natura 2000 protection enhance forest ecosystem services? An ecoregional assessment in Spain",
+      "abstract": "Forests are a major component of the Natura 2000 Network (NN2000), highlighting the importance of integrating forest ecosystem services (ES) into the conservation and management of these protected areas. However, despite previous assessments of forest ES provision within and outside protected areas, little attention has been paid to how these differences vary among ecological settings, particularly in NN2000. Using an ecoregional approach, we assessed the effectiveness of NN2000 in preserving forest ES in Castile and León region (Spain). We compared four ES (biomass, carbon stocks, soil erosion protection, and recreational and aesthetic value) between NN2000 sites and surrounding unprotected areas, across five ecoregions. We also identified hotspots of individual and multiple ES. NN2000 effectiveness in maintaining forest ES varied among ecoregions and services. Linear mixed-effects models showed higher provision of biomass and carbon stocks within NN2000 in mountain ecoregions (i.e., Eurosiberian-Mediterranean transition mountains and Mediterranean mountains). In contrast, soil erosion protection was lower within NN2000 in the Eurosiberian-Mediterranean transition mountains and fluvial systems. Recreational and aesthetic values varied among ecoregions but were not associated with NN2000, with the highest values occurring in the Eurosiberian-Mediterranean transition mountains. Hotspot patterns also differed from mean ES provision. Biomass, carbon stocks, and multiple-ES hotspots were associated with e ecoregion but not with NN2000 sites, with greater values in mountain ecoregions. Soil erosion protection hotspots were more frequent outside NN2000, with their highest occurrence in Mediterranean mountains. Recreational and aesthetic hotspots were also more frequent in surrounding unprotected areas. Integrating ES into forest conservation and management within NN2000 should therefore consider ecoregional variability, mean service provision and hotspot occurrence, and the contribution of surrounding unprotected forests.",
+      "doi": "10.1016/j.tfp.2026.101630",
+      "authors": [
+        "Paula García-Llamas",
+        "Guerra-Hernández Juan",
+        "Susete Marques",
+        "Acácio Vanda"
+      ],
+      "year": 2026,
+      "journal": "Trees, Forests and People",
+      "openalex_id": "W7253981330",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7253981330",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/17 key interest terms (occurrence)",
+      "tags": [],
+      "summary": "Forests are a major component of the Natura 2000 Network (NN2000), highlighting the importance of integrating forest ecosystem services (ES) into the conservation and management of these protected areas.",
+      "added": false
+    },
+    {
+      "title": "Perspective on effectiveness of current agricultural best management practices for water quality management under a changing climate",
+      "abstract": "Diagram showing some major impacts of climate change on agricultural catchments. Climate change is defined as wildfire, heatwave, heavy rainfall, flooding, drought, storm, and cold snaps. The diagram links climate change with the population growth, food-demand increase, and consequent food-production increase, and it shows the cumulative impact of these on natural resources such as changes in soil moisture, water quality, soil organic carbon, biodiversity, sea level, soil erosion, etc. Agricultural intensification remains a major driver of nutrients, sediments, and pesticide losses to aquatic systems worldwide. Best management practices (BMPs) have been widely implemented to mitigate diffuse agricultural pollution and improve water quality; however, their effectiveness is increasingly challenged by the changing weather patterns and the growing frequency of extreme hydrological events such as heavy rainfall and prolonged drought periods. In this perspective, this study synthesised commonly implemented BMPs for water quality management in agricultural catchments and examined the limitations of current frameworks to evaluate their performance. Drawing on a perspective review of the literature, BMPs were grouped into three categories: in-field practices, edge-of-field measures, and engineered structures. While these measures can reduce pollutant transport under favourable conditions, their effectiveness varies widely across catchments and is strongly influenced by catchment typologies, hydrological connectivity, climatic variability, BMP design and location, climatic stressors, and monitoring duration/approaches. The inconsistent evaluation metrics, limited long-term monitoring data, lag time in water quality responses, pollution swapping, and limited integration of climate projections into BMPs' design in policy frameworks are highlighted as critical knowledge gaps in performance evaluation of existing mitigation measures. Improving water quality under future climate scenarios requires development of adaptive climate-resilient strategies that are tailored to catchment characteristics and supported by long-term monitoring, integrated assessment frameworks, and stronger stakeholder engagement.",
+      "doi": "10.2166/wcc.2026.564",
+      "authors": [
+        "Golnaz Ezzati",
+        "Per‐Erik Mellander"
+      ],
+      "year": 2026,
+      "journal": "Journal of Water and Climate Change",
+      "openalex_id": "W7254775040",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254775040",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/17 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Diagram showing some major impacts of climate change on agricultural catchments. Climate change is defined as wildfire, heatwave, heavy rainfall, flooding, drought, storm, and cold snaps.",
+      "added": false
+    },
+    {
+      "title": "On The Experiences of Motivated Climate Change Educators: A British Columbia Case Study",
+      "abstract": "Climate change is rarely adopted as a topic in schools, even though the issue continues to face human beings and ecosystems. This qualitative, multi-case study examines the experiences of 22 British Columbia middle-school and secondary-school educators who participated in immersive climate change professional development (The Collaborative) and who were particularly motivated to address the topic in their classrooms or schools. One or more, but not all, of the following five factors shaped these teachers’ engagement in taking up climate change education: an awareness of the multi-layered challenge; a concern for students’ mental health; teachers’ care for nature; parenthood; and a perceived existential threat. As teachers engaged in climate change learning with their students, they experienced one or more, but not all, of these four potential barriers and challenges: their own negative emotions from interactions with others, a weak curricular mandate for the topic, a lack of support from administrators, and insufficient conceptual knowledge and pedagogical skills to take up the topic. The findings in this study suggest that axiological dimensions shaped these teachers’ feelings of responsibility or sense of care to include climate change learning, and these accompanied the epistemological and affective drivers that students need to know about to be mentally prepared for the multi-layered issue. Additionally, this study demonstrates that these teachers successfully navigated the challenges that arose while prioritizing climate change learning in their courses or initiatives, which often included solutions-focused thinking. Thus, this research contributes to a much-needed narrative of hope in climate change education.",
+      "doi": "10.11575/prism/52412",
+      "authors": [
+        "Thomas Paul George Harding"
+      ],
+      "year": 2026,
+      "journal": "Libraries and Cultural Resources (University of Calgary)",
+      "openalex_id": "W7254495219",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254495219",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/17 key interest terms (drivers)",
+      "tags": [],
+      "summary": "Climate change is rarely adopted as a topic in schools, even though the issue continues to face human beings and ecosystems. This qualitative, multi-case study examines the experiences of 22 British Columbia middle-school and secondary-school educators who participated in immersive climate change professional developme…",
+      "added": false
+    },
+    {
+      "title": "HAZARDOUS ECOLOGICAL PROCESSES ASSOCIATED WITH CLIMATE CHANGE IN FOREST LANDSCAPES OF THE NORTHEASTERN SLOPE OF THE LESSER CAUCASUS: GEOGRAPHICAL ASPECTS",
+      "abstract": "This review examines approaches to assessing forest fire danger and drought in forest landscapes of the northeastern slope of the Lesser Caucasus. Meteorological conditions, fuel moisture, relief, vegetation and human activity are considered as interacting factors. International fire danger rating systems, including the Nesterov index and the Canadian Fire Weather Index system, are discussed alongside drought indicators based on precipitation, atmospheric water demand, soil moisture and river discharge. The geographic variation between lowlands, foothills and mountain forests requires local calibration of indicators. An integrated approach combining station records, satellite observations and geographic information systems is proposed for regional monitoring. The review does not establish numerical fire probabilities or long-term trends for individual stations.",
+      "doi": "10.5281/zenodo.25623141",
+      "authors": [
+        "Səbinə Elman qızı Əliyeva"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254512400",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254512400",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/17 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "This review examines approaches to assessing forest fire danger and drought in forest landscapes of the northeastern slope of the Lesser Caucasus. Meteorological conditions, fuel moisture, relief, vegetation and human activity are considered as interacting factors.",
+      "added": false
+    },
+    {
+      "title": "Frontier Issues in Risk Analysis and Crisis Response in the AI Era",
+      "abstract": "Amid intensifying systemic turbulence, 2026 unfolds as a year of strategic games and 2027 is set to enter a stage of major reshuffling—‌shifts driven by structural forces rather than by artificial intelligence (AI)‌—yet it is against this backdrop that the AI era raises frontier issues for risk analysis and crisis response. As a key juncture in the structural transformation of the global risk landscape, 2026 is characterized by interwoven and overlapping crises and amplified cross-domain risk transmission. This article first examines how the 2026 situation shapes the mission and positioning of the Journal of Risk Analysis and Crisis Response (JRACR). Taking the clearing of China's real estate bubble and the escalating Russia-Ukraine war as entry points, it then analyzes the two major systemic variables reshaping the global order. Combining the evolution of dynamic risk analysis, the modernization of emergency management, and the new landscape in which AI deeply intervenes in risk management, we explain the paradigm shift in risk science. It highlights AI-induced epistemic risks in education and scientific publishing. This article argues that in the AI era, the strategic status of climate change research has risen rather than declined; summarizes the core operational and academic adjustments that JRACR has implemented since the inauguration of its fourth editorial board. Finally, it holds that 11 categories of routine work — including probabilistic assessment and scenario deduction in natural disaster risk analysis — will gradually be undertaken by AI, while 10 categories of frontier topics — such as dynamic risk analysis, multidimensional risk analysis, and embodied intelligence for rescue scenarios — are expected to become the key research directions in the next stage of risk analysis and crisis response.",
+      "doi": "10.54560/jracr.v16i4.1017",
+      "authors": [
+        "Chongfu Huang"
+      ],
+      "year": 2026,
+      "journal": "Journal of risk analysis and crisis response",
+      "openalex_id": "W7254805803",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254805803",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "Amid intensifying systemic turbulence, 2026 unfolds as a year of strategic games and 2027 is set to enter a stage of major reshuffling—‌shifts driven by structural forces rather than by artificial intelligence (AI)‌—yet it is against this backdrop that the AI era raises frontier issues for risk analysis and crisis resp…",
+      "added": false
+    },
+    {
+      "title": "EU and UK legislation on deforestation-free supply chains: conditions for effective implementation in exporting countries",
+      "abstract": "The EU Deforestation Regulation (EUDR) and the associated UK legislation have been the subject of heated debate, partly due to opposition from exporting countries. Although the legislation was passed by consumer (importing) countries, it affects countries that export forest risk commodities to the EU and UK. Based on a tripartite theory of policy implementation, this article evaluates the conditions for effectiveness in the largest supplier countries of beef, coffee, forest products and soya (Brazil) as well as cocoa and rubber (Côte d’Ivoire), and palm oil (Indonesia). Our analysis supports research suggesting that the EU and UK have at least limited market power to impose norms in the sectors most relevant to deforestation. At the same time, exporting countries emphasise their sovereignty, pointing to the differentiated responsibilities resulting from their post-colonial trajectories. We therefore highlight the importance of considering political and historical factors, alongside economic structures, when assessing the implementation and effectiveness of supply-chain regulations aimed at reducing deforestation.",
+      "doi": "10.1080/1523908x.2026.2777259",
+      "authors": [
+        "Lena Partzsch",
+        "Michael Mason"
+      ],
+      "year": 2026,
+      "journal": "Journal of Environmental Policy & Planning",
+      "openalex_id": "W7250260002",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7250260002",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/17 key interest terms",
+      "tags": [],
+      "summary": "The EU Deforestation Regulation (EUDR) and the associated UK legislation have been the subject of heated debate, partly due to opposition from exporting countries. Although the legislation was passed by consumer (importing) countries, it affects countries that export forest risk commodities to the EU and UK.",
+      "added": false
+    }
+  ]
+}
