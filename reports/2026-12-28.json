@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-28",
+  "statistics": {
+    "fetched": 73,
+    "duplicates_removed": 71,
+    "evaluated": 2,
+    "added": 2,
+    "ignored": 0,
+    "average_score": 5.0
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Toward Efficient Valorization of Ponderosa Pine Lignin through Structural Preservation in High-Boiling-Point Solvent Systems",
+      "abstract": "Mitigating catastrophic wildfires in the western United States requires large-scale forest restoration efforts that generate substantial residual biomass. In this study, Pinus ponderosa forest restoration biomass was subjected to organosolv pulping using two high-boiling, biorenewable solvents, 1,4-butanediol (BDO) and γ-valerolactone (GVL), under low-severity acidolytic (AC) and high-severity autocatalytic (AU) conditions to produce lignins with tunable structures and properties. The physicochemical, thermal, morphological characteristics, and optical and interfacial properties of the isolated lignins were comprehensively characterized and compared with milled wood lignin, representative of native lignin, and kraft lignin, the most abundant technical lignin. The AC process preserved a greater portion of the native lignin structure, making AC lignins promising candidates for valorization through depolymerization strategies. Although AU lignins underwent some condensation and cleavage of β-O-4 bonds, they remained less condensed and retained more β-O-4 linkages than kraft lignin. The α-alkoxylation potential of BDO provides several advantages over GVL, despite GVL being the more lignin-compatible solvent. These advantages include a higher hydroxyl group content, a lower condensation index, and a lower glass transition temperature, making BDO lignin suitable for extrusion and copolymerization. In contrast, the hydrophobic nature of GVL lignin provides great potential for use in packaging applications and water-barrier coatings.",
+      "doi": "10.1021/acssuschemeng.6c09932",
+      "authors": [
+        "Prajakta Dongre",
+        "Anqi Ji",
+        "Dennis V. Haak",
+        "Jason Coplien",
+        "Clayton Mickles",
+        "Peter Kitin",
+        "Steven D. Karlen",
+        "Edwin Suarez-Zayas",
+        "Ji-Ae Ryu",
+        "Chang Geun Yoo",
+        "Troy Michael Runge",
+        "Biljana M. Bujanovic"
+      ],
+      "year": 2026,
+      "journal": "ACS Sustainable Chemistry & Engineering",
+      "openalex_id": "W7254791177",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254791177",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 70%: matched 5/7 key interest terms (united states, states, large, united, wildfires)",
+      "tags": [
+        "united states",
+        "wildfires"
+      ],
+      "summary": "Mitigating catastrophic wildfires in the western United States requires large-scale forest restoration efforts that generate substantial residual biomass. In this study, Pinus ponderosa forest restoration biomass was subjected to organosolv pulping using two high-boiling, biorenewable solvents, 1,4-butanediol (BDO) and…",
+      "added": true
+    },
+    {
+      "title": "Wildfire-related home impacts and longitudinal mental health outcomes following the 2025 Los Angeles Wildfires",
+      "abstract": "OBJECTIVE: To examine longitudinal associations between wildfire-related home impacts and mental health following the January 2025 Los Angeles wildfires. METHODS: Adult Southern California residents completed surveys 2-3 and 14-16 months after the wildfires (N = 607). Multilevel random-intercept logistic regression models examined associations between wildfire-related home impacts and anxiety, depression, and posttraumatic stress disorder (PTSD) controlling for pre-fire mental health. A cross-sectional exploratory model examined associations with brain fog symptoms over a year after the fires. RESULTS: Across waves, participants with fire-impacted homes had greater odds of anxiety (AOR = 4.42, 95% CI: 1.80, 10.83), depression (AOR = 3.45, 95% CI: 1.67, 7.10), and probable PTSD (AOR = 6.48, 95% CI: 3.10, 13.52). Over time, odds of anxiety (AOR = 0.47, 95% CI: 0.29, 0.76) and depression (AOR = 0.24, 95% CI: 0.16, 0.37) decreased. Odds of probable PTSD decreased, but did not reach significance (AOR = 0.65, 95% CI: 0.41, 1.02). Wildfire-related home impacts were associated with greater brain fog severity over one year later (beta = 5.23, 95% CI: 1.79, 8.67). CONCLUSIONS: Wildfire-related home impacts were associated with poorer mental health across two post-fire assessments. Although anxiety and depression declined over time, probable PTSD remained more prevalent among wildfire-impacted homes. These findings highlight the importance of continued mental health monitoring and support during long-term wildfire recovery.",
+      "doi": "10.1016/j.ypmed.2026.108756",
+      "authors": [
+        "Ryan C. Lee",
+        "G. Sanghez de Luna",
+        "Monica Pattarroyo",
+        "Jennifer Beth Unger",
+        "Daniel W. Soto",
+        "Eric S. Kawaguchi",
+        "Frank D. Gilliland"
+      ],
+      "year": 2026,
+      "journal": "Preventive Medicine",
+      "openalex_id": "W7254355381",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254355381",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 66%: matched 3/7 key interest terms (fire, wildfire, wildfires)",
+      "tags": [
+        "fire",
+        "wildfire",
+        "wildfires"
+      ],
+      "summary": "OBJECTIVE: To examine longitudinal associations between wildfire-related home impacts and mental health following the January 2025 Los Angeles wildfires. METHODS: Adult Southern California residents completed surveys 2-3 and 14-16 months after the wildfires (N = 607).",
+      "added": true
+    }
+  ]
+}
