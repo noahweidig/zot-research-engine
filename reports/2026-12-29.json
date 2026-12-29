@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-29",
+  "statistics": {
+    "fetched": 75,
+    "duplicates_removed": 69,
+    "evaluated": 6,
+    "added": 1,
+    "ignored": 5,
+    "average_score": 2.0
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Analog Ecology: Capturing Environmental Change Before Remote Sensing Technologies",
+      "abstract": "Historical wildlife monitoring data, often collected as population indices for harvestable species, provide longitudinal trends that can address contemporary conservation questions. However, these data frequently lack corresponding environmental information needed to evaluate drivers of population change. Many long-term harvest monitoring programs predate remote sensing, with their survey protocols rarely including concurrent environmental data collection. Here, we present a generalized workflow for constructing ecological covariates to complement historical monitoring data. We also summarize sources of longitudinal environmental information spanning the pre-1970 era to the present. Using prairie-chickens and sharp-tailed grouse in Nebraska’s Sandhills as a case study, we demonstrate recommended practices for developing covariates that reflect species biology and ecological scale. Our covariates capture long-term trends in recreation, wildlife populations, land use, grazing pressure, and climate that may influence habitat quality for grassland obligates in one of the largest intact grassland ecosystems in the continental United States. We also introduce a private-land grazing pressure index, the first longitudinal grazing index compiled for the Sandhills, with potential applications beyond ecological modeling. By providing practical guidance and resources for constructing long-term ecological covariates, we aim to encourage wildlife practitioners to repurpose historical monitoring data to address emerging conservation challenges.",
+      "doi": "10.3390/wild0004699729",
+      "authors": [
+        "Danielle J. Berger",
+        "John P. Carroll",
+        "Jeffrey J. Lusk",
+        "Walter Schacht",
+        "Jay Parsons",
+        "Larkin Andrew Powell"
+      ],
+      "year": 2026,
+      "journal": "Wild",
+      "openalex_id": "W7226040660",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7226040660",
+      "source": "openalex",
+      "score": 5,
+      "reason": "Lexical relevance 78%: matched 6/9 key interest terms (species, states, united states, united, ecology)",
+      "tags": [
+        "united states",
+        "ecology"
+      ],
+      "summary": "Historical wildlife monitoring data, often collected as population indices for harvestable species, provide longitudinal trends that can address contemporary conservation questions. However, these data frequently lack corresponding environmental information needed to evaluate drivers of population change.",
+      "added": true
+    },
+    {
+      "title": "Risk assessments support large trees and irrecoverable carbon through strategic fire management",
+      "abstract": "Preventing the worst impacts of climate change requires proactive management of carbon sequestration and storage in ecosystems. In forests, large trees store a disproportionate amount of carbon over long timescales, making them essential to climate targets like the Paris Agreement's 2050 net zero emissions goal. However, due to increasing wildfire risk, the persistence of large trees is not guaranteed. When wildfire kills large trees, their potential for carbon sequestration and storage is effectively lost for the short timescales relevant to climate targets. Large trees therefore sit at the intersection of climate and wildfire mitigation, yet their carbon potential is rarely integrated into strategic fire management. Here, we propose a framework integrating persistence of large trees and their “irrecoverable carbon” into quantitative wildfire risk assessments. Our findings show that low‐ and moderate‐intensity fire increases the likelihood of large tree persistence through 2050, uniting climate and wildfire mitigation goals within a shared decision‐making space.",
+      "doi": "10.1002/fee.70094",
+      "authors": [
+        "Jamie L. Peeler",
+        "Philip E. Higuera",
+        "Christopher D. O’Connor"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Ecology and the Environment",
+      "openalex_id": "W7254882011",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254882011",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 56%: matched 3/9 key interest terms (large, wildfire, fire); capped: no US geography terms",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Preventing the worst impacts of climate change requires proactive management of carbon sequestration and storage in ecosystems. In forests, large trees store a disproportionate amount of carbon over long timescales, making them essential to climate targets like the Paris Agreement's 2050 net zero emissions goal.",
+      "added": false
+    },
+    {
+      "title": "Clean Energy Economics and Polycrisis Resilience",
+      "abstract": "In an era of entangled shocks spanning energy markets, inflation, geopolitical chokepoints, climate extremes, public health, and sovereign debt, clean energy functions not merely as a decarbonization instrument but as a structural resilience asset. While conventional energy policy evaluates power technologies in narrow single-metric silos, correlated tail risks turn hydrocarbon shocks into simultaneous inflation spikes, currency depreciations, emergency fiscal subsidies—reaching a record $7.0 trillion (7% of world GDP) in 2022 (IMF 2023)—and sovereign debt stress. This 24-page monograph maps the transmission channels of polycrisis shocks across geopolitical chokepoints (20.9 mb/d oil and ~20% LNG transiting the Strait of Hormuz, EIA 2026), macroeconomic contagion, physical climate extremes, and the air-pollution/food-water-health nexus. Grounded in Lawrence et al. (2024), IRENA (2025), Ember (2026), IEA (2025), and Steffen (2020), it contrasts unrecyclable daily fossil-fuel flows against durable, recyclable clean-energy stocks—highlighting that 91% of new 2024 renewables outperformed fossil alternatives on direct cost while battery storage project costs dropped 93% between 2010 and 2024 to $192/kWh. Confronting emerging transition risks candidly—including 86% top-3 critical-mineral refining concentration, interconnection queues, dunkelflaute cold snaps, inverter cybersecurity, and punitive 11%–15%+ frontier-market WACCs—the report closes with a five-phase 2026–2030 policy roadmap centered on joint macro-grid stress testing, resilience-adjusted VALCOE procurement, multilateral FX hedging, build-before-retire sequencing, and islandable solar-plus-LFP backup for critical public facilities.",
+      "doi": "10.5281/zenodo.25674240",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254836638",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254836638",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "In an era of entangled shocks spanning energy markets, inflation, geopolitical chokepoints, climate extremes, public health, and sovereign debt, clean energy functions not merely as a decarbonization instrument but as a structural resilience asset.",
+      "added": false
+    },
+    {
+      "title": "Nitrogen Oxide and Ammonia Control Strategies for Particulate Nitrate in South Korea: A Narrative Review",
+      "abstract": "Particulate nitrate remains an important component of secondary fine particles in South Korea, but its response to nitrogen oxide and ammonia controls is frequently nonlinear. This narrative review evaluates the role of nitrogen oxide reduction and conditions governing its effectiveness relative to ammonia reduction. We compared emission inventories, observations, thermodynamic calculations, satellite diagnostics and transport simulations in light of the underlying chemical mechanisms. In 2023, reported national emissions of sulfur oxides, nitrogen oxides, ammonia and primary PM2.5 were 64.2%, 30.2%, 18.4% and 51.5% lower than in 2015, respectively. Inventory revisions limit direct comparisons with 2015. Published studies support both nitric-acid-limited and ammonia-responsive conditions. In winter simulations for two regions of China, modest reductions in nitrogen oxide emissions increased ozone availability and enhanced nighttime nitrate formation. Korean simulations indicate that domestic ammonia can support additional nitrate formation from transported precursors. Nitrogen oxide abatement is a relevant additional nitrate-management strategy, but no precursor is universally optimal. Regional priorities depend on the response of oxidants and gas–particle partitioning to feasible emission reductions. Seasonal simulations of individual and combined controls should be evaluated against concurrent gas and particle measurements.",
+      "doi": "10.3390/app0004772963",
+      "authors": [
+        "Joong-Bo Kwon",
+        "In-Sung Yu",
+        "Mu-Hyun Jung",
+        "Jisoo Wi",
+        "Jun-Su Park",
+        "Ha-Won Lee",
+        "SungChul Seo",
+        "Cheol-Min Lee",
+        "Sung-Won Yoon"
+      ],
+      "year": 2026,
+      "journal": "Applied Sciences",
+      "openalex_id": "W7254906952",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254906952",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "Particulate nitrate remains an important component of secondary fine particles in South Korea, but its response to nitrogen oxide and ammonia controls is frequently nonlinear. This narrative review evaluates the role of nitrogen oxide reduction and conditions governing its effectiveness relative to ammonia reduction.",
+      "added": false
+    },
+    {
+      "title": "Solar Energy Diffusion",
+      "abstract": "Solar Energy Diffusion is the study of how solar energy technologies, infrastructure, and adoption spread across economies, industries, geographic regions, and populations over time. Having crossed 1 TW of cumulative global capacity in 2022, 2 TW in 2024, and approaching 2.9 TW by end-2025—with a record 647 GW added in 2025 and 2,131 TWh generated in 2024 (+29% YoY)—solar PV has achieved the fastest sustained scaling trajectory in modern energy history. This 24-page monograph treats solar diffusion as a coupled socio-technical system separating fast hardware diffusion (modules crossing oceans in weeks, ~99% four-decade cost collapse, factory-gate prices near $0.14–$0.25/W) from slow complementary diffusion (soft costs exceeding 50% in the U.S., interconnection queues, certified electrician workforces, and WACC spreads exceeding 400–800 bps in emerging markets). Anchored in Ember, IEA, IRENA, NREL, LBNL, and peer-reviewed diffusion literature, it examines China's upstream manufacturing concentration (79% polysilicon, 97% wafers, 85% cells, 75% modules), demand-pull policy sequencing, causal spatial peer effects (~11% social multiplier of marketing; Bollinger & Gillingham, 2012), LFP battery storage co-diffusion (-93% project costs 2010–2024 to $192/kWh), and breakout emerging-market surges including Pakistan's ~10 GW distributed solar expansion in 2025. The monograph closes with a five-phase 2026–2030 implementation roadmap, standardized KPIs, and falsifiable empirical hypotheses designed to compress emerging-market WACC spreads, cut soft costs below 35%, expand storage attachment, and accelerate sustainable economic convergence.",
+      "doi": "10.5281/zenodo.25673657",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254839887",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254839887",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "Solar Energy Diffusion is the study of how solar energy technologies, infrastructure, and adoption spread across economies, industries, geographic regions, and populations over time.",
+      "added": false
+    },
+    {
+      "title": "Orman Mühendisliğinde Güncel Yaklaşımlar",
+      "abstract": "Orman Mühendisliğinde Güncel Yaklaşımlar başlıklı bu kitap, orman ekosistemlerinin ekolojik, yöntemsel ve kurumsal boyutlarını sürdürülebilir yönetim perspektifinde bir araya getirir. İklim değişikliği, arazi bozulumu ve artan piyasa beklentileri; günümüz orman mühendisliğinde yalnızca doğal süreçlerin anlaşılmasını değil, bu süreçlerin doğru ölçekte ölçülmesini ve kurumsal kararlara şeffaf biçimde aktarılmasını da gerekli kılmaktadır. Bu doğrultuda kitapta yer alan bölümler; ölü örtü ve toprak eksenindeki karbon dinamiklerini, uzaktan algılama ve üç boyutlu ölçüm teknolojileriyle su erozyonu ile yüzey değişimlerinin değerlendirilmesini ve gönüllü orman sertifikasyonunun kamu işletmelerindeki algı ile maliyet yansımalarını ortak bir düşünsel zeminde buluşturur. Biyofiziksel süreçlerden elde edilen verilerin, mekânsal izleme yöntemleriyle hesaplanan değişimlerin ve sahadaki kurumsal algıların birbirinin yerine kullanılmadan, kendi temsil gücü ve sınırları içinde ayrı ayrı ele alınması kitabın temel hareket noktasıdır. Ayrıca çalışma, ölçüm belirsizliklerinin raporlanmasından maliyet ve gelir görünürlüğünün artırılmasına kadar uzanan geniş bir çerçevede kanıt temelli yönetim anlayışını destekler. Güncel literatürü, uygulama deneyimlerini ve gelecekteki araştırma önceliklerini bir arada sunan bu eser; akademisyenler, araştırmacılar, orman yöneticileri ve karar alıcılar için bütüncül bir başvuru kaynağı olmayı amaçlamaktadır.",
+      "doi": "10.58830/ozgur.pub1818",
+      "authors": [
+        "Elif Çatıkkaş"
+      ],
+      "year": 2026,
+      "journal": "Özgür Yayınları eBooks",
+      "openalex_id": "W7254902909",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254902909",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/9 key interest terms",
+      "tags": [],
+      "summary": "Orman Mühendisliğinde Güncel Yaklaşımlar başlıklı bu kitap, orman ekosistemlerinin ekolojik, yöntemsel ve kurumsal boyutlarını sürdürülebilir yönetim perspektifinde bir araya getirir.",
+      "added": false
+    }
+  ]
+}
