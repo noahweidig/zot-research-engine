@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-30",
+  "statistics": {
+    "fetched": 67,
+    "duplicates_removed": 57,
+    "evaluated": 10,
+    "added": 4,
+    "ignored": 6,
+    "average_score": 2.7
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Adirondack Fire Futures: Proceedings of the Convergent Research and Policy Symposium, 27–29 July 2026",
+      "abstract": "This volume reports the proceedings of Adirondack Fire Futures: A Convergent Research and Policy Symposium, held at Clarkson University in Potsdam, New York, from 27 to 29 July 2026. The symposium was organized under the U.S. National Science Foundation's Fire Science Innovations through Research and Education (FIRE) program, through a FIRE-NET award to Clarkson University (Award #2536051), with St. Lawrence University and regional partners. Its purpose was to bring researchers, land managers, agency staff, utilities, Tribal and community partners, and students together to consider how fire in and around the Adirondack Park may change, what the region already knows and can do, and what it needs to learn next. Contents Adirondack Fire Futures: Different Does Not Mean Immune — Opening Remarks and Framing Questions for a Convergence Symposium — Casper, Stephen T. A Future Forward: Collaborations Rooted in Indigenous Values — Haumann, Jade Perspectives on Historical Fire in the Northeastern US: An Overview of Occurrence Across Ecosystems with a Focus on the Adirondack Mountain Region — Pederson, Neil, Faison, Edward, Smithwick, Erica Contextualizing the Complex Fire Ecologies of the Eastern U.S. — Stambaugh, Michael C. Fire Smoke Damage at the Wildland–Urban Interface: Applying Lessons from California to the Adirondacks — Crimmins, Bernard Nutrient and Regeneration Responses to Prescribed Fire and Biomass Harvesting in a Northern Mixedwood Forest: A Conference Synthesis — Abramoff, Rose, Muñoz Delgado, Bethany, Kenefic, Laura, Fernandez, Ivan Pyrohealth Synchrony: Fire-Integrated One Health to Benefit Plants, Wildlife, Ecosystems, and People in the Northeastern United States — Vander Yacht, Andrew L. ODIN — Fighting Fire with Data: An Open Data Integration Framework for Wildland Fire Mitigation — Mehlitz, Peter Remotely Piloted Aircraft Systems (RPAS) — Applications to Wildfire Detection and Management — Saczuk, Eric Post-Wildfire Landslide Susceptibility: Asynchronous Recovery, Spatiotemporal Variability, and Uncertainty — Yang, Haoqing, Vahedifard, Farshid Vegetation–Atmosphere Interactions and Grid Vulnerability to Wildfire in a Changing Climate — Freedman, Jeffrey M. Electrical Infrastructure, Ignition Risks, and Partnership Opportunities for Eastern Wildfire Preparedness — Kirkpatrick, Casey Restoring Fire's Role in Ecosystem Health: A Case Study in Barrens and Biodiversity — Gifford, Neil Prescribed Burn: Accomplishments and Plans for NYSDEC's Division of Lands & Forests — Cole, Robert Beyond the Burn: Exploring Barriers to Prescribed Fire Use in Maine — Horne, Lydia Helping Build Prescribed Fire Communication and Collaboration in New York: The North Atlantic Fire Science Exchange and the New York Prescribed Fire Council — Weigand, Polly Building Collaborative Capacity in the Adirondacks: Lessons for Wildfire Preparedness and Regional Resilience — Halasz, Sunita From Disaster to Coordination: Data, Engagement, and Regional Wildfire Preparedness after Hurricane Helene — Cox, Liz, Dissen, Jenny Conference Posters: Abstracts from the Adirondack Fire Futures Symposium — Casper, Stephen T., Powers, Susan E. What Should an Adirondack Fire Research Network Learn First? A Three-Round Modified Delphi Study of Research Needs — Casper, Stephen T. Mapping the Adirondack Wildfire Partner and Stakeholder Landscape: A Pre-Symposium Partner and Stakeholder Analysis — Casper, Stephen T., Powers, Susan E. Summary and Findings: What the Adirondack Fire Futures Symposium Learned — Casper, Stephen T., Powers, Susan E.",
+      "doi": "10.5281/zenodo.25726546",
+      "authors": [
+        "Stephen T. Casper",
+        "Susan E. Powers"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255049997",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255049997",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 53%: matched 13/23 key interest terms (ignition, occurrence, prescribed, states, wildland urban)",
+      "tags": [
+        "ignition",
+        "prescribed",
+        "wildland urban"
+      ],
+      "summary": "This volume reports the proceedings of Adirondack Fire Futures: A Convergent Research and Policy Symposium, held at Clarkson University in Potsdam, New York, from 27 to 29 July 2026. The symposium was organized under the U.S.",
+      "added": true
+    },
+    {
+      "title": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires",
+      "abstract": "Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning. Few published data-driven studies report both discrimination and probability calibration, and key challenges remain in representing physical fire exposure pathways and evaluating generalizability across independent incidents. This study develops an interpretable, physics-guided machine learning framework for assessing the damage probability of structures in WUI fires. The framework uses CAL FIRE Damage Inspection (DINS) records, which cover structures inside or within 300 ft of a wildfire perimeter, and integrates building attributes, weather conditions, and geospatial characteristics. A central contribution is a set of physics-informed features that characterize potential flame contact, radiative heating, and ember exposure from vegetation and other structures. Performance and generalizability are evaluated using within-incident testing, three held-out California incidents, and damaged structures from the 2021 Marshall Fire in Colorado. The model achieves ROC-AUC values of 0.883 on the within-incident test subset and 0.784 across the three held-out incidents. Calibration using leave-one-incident-out predictions improves pooled probability estimates, though its effectiveness varies among fires; after calibration, the pooled held-out Brier score and expected calibration error are 0.193 and 0.074. SHAP analysis identifies wind gust, vent screening, fuel moisture, and terrain slope among the most influential predictors, with notable contributions from radiative exposure from neighboring buildings and vegetation and from ember proxies. The model supports incorporating structure-level damage probabilities into probabilistic wildfire risk and loss assessment frameworks.",
+      "doi": "10.48550/arxiv.2612.42960",
+      "authors": [
+        "Chenzhi Ma",
+        "Majid Bavandpour",
+        "Negar Elhami Khorasani",
+        "Hamed Ebrahimian"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7255073891",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255073891",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 43%: matched 7/23 key interest terms (wildland urban, wildland, urban interface, interface, urban)",
+      "tags": [
+        "wildland urban",
+        "urban interface"
+      ],
+      "summary": "Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning.",
+      "added": true
+    },
+    {
+      "title": "Prescribed Burn: Accomplishments and Plans for NYSDEC's Division of Lands & Forests",
+      "abstract": "This paper provides an overview of the New York State Department of Environmental Conservation's (NYSDEC) transition from historical fire exclusion to the active, planned use of prescribed fire. Drawing on historical records, soils-based spatial modeling, land manager surveys, and ecological case studies, this paper examines the ecological, regulatory, and institutional dynamics of fire management in New York. Spatial analyses reveal up to 2.5 million acres of potential pine barrens soils statewide, while NYSDEC land managers estimate that at least 50,000 acres of state-managed lands outside the Adirondack and Catskill Park Blue Lines require prescribed fire. Currently, a significant management deficit exists, with only about 1,600 acres burned annually compared to an estimated ecological need of 9,400 acres. Case studies demonstrate that combining mechanical thinning with prescribed fire yields immediate benefits, including enhanced resistance to the southern pine beetle, increased pollinator abundance, cultural resource restoration, and reduced wildfire risk in the wildland–urban interface. Title 6 NYCRR Part 194 establishes a regulatory framework for prescribed burning on public and private lands, but legal prohibitions on state-owned Forest Preserve lands inside the Blue Line remain. Key operational barriers—specifically strict liability standards for practitioners and limited access to specialty insurance—hinder statewide scaling. Overcoming these challenges will require targeted legislative reforms and coordinated advocacy through the newly established New York Prescribed Burn Council.",
+      "doi": "10.5281/zenodo.25726586",
+      "authors": [
+        "Robert Cole"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255077104",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255077104",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 43%: matched 10/23 key interest terms (prescribed burning, prescribed, burning, wildland urban, wildland)",
+      "tags": [
+        "prescribed burning",
+        "wildland urban"
+      ],
+      "summary": "This paper provides an overview of the New York State Department of Environmental Conservation's (NYSDEC) transition from historical fire exclusion to the active, planned use of prescribed fire.",
+      "added": true
+    },
+    {
+      "title": "Contextualizing the Complex Fire Ecologies of the Eastern U.S.",
+      "abstract": "This paper, based on a symposium presentation, placed Adirondack fire history within the fire ecology of the eastern United States and neighboring Canada. Fire-adapted species occur throughout the northeastern U.S., yet the region's historical fire patterns are poorly documented and fire's past role is debated. Tree-ring dated fire scars, which establish exact years and often seasons to past fires, supply strong evidence of the varied frequency of fire across the U.S. Two Adirondack red pine fire scar records showed fires occurred every 10 to 20 years on average prior to 1900 and mostly in the dormant season. These and other limited fire scar datasets in the northeastern U.S. confirm the existence of relatively frequent fire regimes; however, more studies are needed for better context. These wood records are vulnerable to being lost due to decay, disturbances, and other land-use factors, and therefore capturing these records where they currently exist should be prioritized.",
+      "doi": "10.5281/zenodo.25726566",
+      "authors": [
+        "Michael C. Stambaugh"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255048161",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255048161",
+      "source": "openalex",
+      "score": 4,
+      "reason": "Lexical relevance 42%: matched 9/23 key interest terms (ecology, fire ecology, species, fire regimes, regimes)",
+      "tags": [
+        "fire ecology",
+        "fire regimes"
+      ],
+      "summary": "This paper, based on a symposium presentation, placed Adirondack fire history within the fire ecology of the eastern United States and neighboring Canada. Fire-adapted species occur throughout the northeastern U.S., yet the region's historical fire patterns are poorly documented and fire's past role is debated.",
+      "added": true
+    },
+    {
+      "title": "Global Patterns and Drivers of Post‐Fire Forest Aboveground Carbon Accumulation",
+      "abstract": "Wildfires release large amounts of carbon, but whether these carbon losses are transient or persistent depends in part on the pace and extent of post‐fire forest carbon recovery. However, the global patterns and climatic controls of this compensatory carbon uptake remain poorly constrained. Here we integrate global field inventories and satellite observations with an observation‐constrained growth framework to reconstruct post‐fire aboveground carbon (AGC) recovery at 1‐km resolution globally. We estimate that forests recovering from fire have re‐accumulated 1.64 ± 0.23 Pg C between 2002 and 2020, offsetting roughly one‐quarter of contemporary forest aboveground biomass burning emissions over the same period. Recovery rates vary by more than an order of magnitude across biomes and exhibit a pronounced climatic optimum, peaking under moderate radiation and mild temperatures but declining sharply with increasing vapor pressure deficit. This sensitivity indicates that atmospheric drying can strongly constrain post‐fire carbon uptake, particularly in boreal and semi‐arid forests. As fire frequency and aridity intensify under climate change, this compensatory regrowth sink is unlikely to keep pace with increasing forest fire emissions, potentially amplifying a positive fire‐carbon feedback. Our findings provide a spatially explicit, observation‐informed basis for improving the representation of post‐fire recovery in Earth system models and for informing climate‐adaptive forest management under rapidly changing fire regimes.",
+      "doi": "10.1029/2026ef008914",
+      "authors": [
+        "Wenhua Guo",
+        "Siyu Zhou",
+        "Ashley P. Ballantyne",
+        "Zheng Fu",
+        "Futao Guo",
+        "Hong Shi He",
+        "Shengwei Zong",
+        "Qiushuang Lv",
+        "Kewei Jiao",
+        "Wen J. Wang",
+        "Wenru Xu",
+        "Zhihua Liu"
+      ],
+      "year": 2026,
+      "journal": "Earth's Future",
+      "openalex_id": "W7255054205",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255054205",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 40%: matched 7/23 key interest terms (wildfires, large, drivers, fire regimes, burning)",
+      "tags": [
+        "wildfires",
+        "fire regimes",
+        "burning"
+      ],
+      "summary": "Wildfires release large amounts of carbon, but whether these carbon losses are transient or persistent depends in part on the pace and extent of post‐fire forest carbon recovery. However, the global patterns and climatic controls of this compensatory carbon uptake remain poorly constrained.",
+      "added": false
+    },
+    {
+      "title": "Beyond the Fireline: Spatial Spillovers of Wildfire Smoke and Cardiovascular Disease Progression",
+      "abstract": "Wildfire smoke is an increasingly important cardiovascular hazard, but its interaction with social vulnerability varies geographically. We develop a county-level spatial model linking wildfire smoke exposure to cardiovascular disease progression across 3,109 contiguous U.S. counties. The model incorporates distributed-lag smoke effects, the CDC/ATSDR Social Vulnerability Index (SVI), demographic turnover, and cross-county smoke dispersion through a distance-decay kernel. The spatial simulations incorporate observed county geography and social vulnerability data, using synthetic wildfire smoke exposure fields and standardized county populations. Distributed-lag exposure altered the timing of cardiovascular effects while having relatively little influence on cumulative burden, whereas social vulnerability substantially amplified modeled wildfire-attributable burden. Under the baseline parameterization, the largest share of modeled attributable cardiovascular burden occurred in high-smoke, high-vulnerability counties (33.2\\%), followed by high-smoke, low-vulnerability counties (29.6\\%). This ordering depends on the strength of the SVI interaction, which is uncertain: with the interaction set to zero, the two high-smoke groups carry nearly equal shares (31.0\\% and 31.7\\%, respectively). Under a four-region exposure pattern placed at documented high-exposure regions, high-smoke, low-vulnerability counties were concentrated primarily in the North-Central United States and Northeast, whereas high exposure and high vulnerability more often coincided in the Southeast. These findings support consideration of a regionally tailored approach to wildfire-smoke cardiovascular interventions. Targeting should account for both smoke exposure and social vulnerability, ensuring that highly exposed populations are not overlooked where vulnerability and exposure do not coincide.",
+      "doi": "10.21203/rs.3.rs-12241751/v1",
+      "authors": [
+        "Folashade B. Agusto"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7254894166",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254894166",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 4/23 key interest terms (states, united, united states, wildfire)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Wildfire smoke is an increasingly important cardiovascular hazard, but its interaction with social vulnerability varies geographically. We develop a county-level spatial model linking wildfire smoke exposure to cardiovascular disease progression across 3,109 contiguous U.S. counties.",
+      "added": false
+    },
+    {
+      "title": "High-resolution projections reveal multi-day intensification of compound precipitation–wind extremes in a complex urban coastal region",
+      "abstract": "Compound precipitation–wind extremes (CPWEs) pose significant risks to densely populated coastal regions with complex terrain, such as the San Francisco Bay Area, where atmospheric rivers (ARs) and extratropical storm systems generate concurrent heavy precipitation and strong winds. Here, we assessed future changes in CPWEs using statistically downscaled climate projections at ~4 km under SSP2–4.5 and SSP5–8.5 scenarios. Results indicate substantial increases in frequency and intensity of extreme precipitation events (EPEs), with frequency increases becoming more pronounced from 1-day to 5-day timescales. In contrast, extreme wind speed events (EWSEs) decline in frequency across all timescales, while their intensity remains largely unchanged. These contrasting trends produce a strong timescale dependence in CPWE frequency. At the 1-day scale, CPWE return periods decrease by 0–20% in the near future and 0–40% in the far future across much of the SFBA under SSP2–4.5 but increase by 0–20% across most of the region under SSP5–8.5. The stronger decline in EWSE frequency under SSP5–8.5 may limit the co-occurrence of extremes. However, at longer timescales (3-day and 5-day), the stronger EPE frequency signal may drive more consistent increases in CPWE frequency, despite fewer extreme wind speed events, although the direction of change under SSP5–8.5 depends on threshold selection. CPWE precipitation intensity increases across all three aggregation timescales; at the 1-day scale, increases are generally 0–20%, while wind-speed changes remain mostly within ±1.5% under both scenarios. Thus, future CPWE changes are primarily precipitation-led, and daily-scale analyses alone may understate multi-day CPWE hazards relevant to urban infrastructure and vulnerable communities.",
+      "doi": "10.1016/j.uclim.2026.103286",
+      "authors": [
+        "Nikhil Kumar",
+        "Yufang Jin",
+        "Gregory Brian Pasternack",
+        "Costanza Rampini",
+        "Serena E. Alexander",
+        "Zhihao Wang",
+        "Stephanie A. Moreno",
+        "Chaehwan Lim",
+        "Rune Storesund",
+        "Igor Laćan"
+      ],
+      "year": 2026,
+      "journal": "Urban Climate",
+      "openalex_id": "W7254863122",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254863122",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/23 key interest terms (occurrence, urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Compound precipitation–wind extremes (CPWEs) pose significant risks to densely populated coastal regions with complex terrain, such as the San Francisco Bay Area, where atmospheric rivers (ARs) and extratropical storm systems generate concurrent heavy precipitation and strong winds.",
+      "added": false
+    },
+    {
+      "title": "A New Age of Fire: Linking Wildfire Smoke Exposure to Cardiovascular Disease Progression",
+      "abstract": "Wildfire smoke is an increasingly important cardiovascular hazard, but its effects may extend beyond the smoke event itself and may differ across socially vulnerable populations. We develop a compartmental model of cardiovascular disease progression with acute and chronic wildfire-smoke exposure, distributed-lag effects on first and recurrent acute cardiovascular events, and social vulnerability as an effect modifier. The model is analyzed mathematically and evaluated using literature-derived parameters, sensitivity analysis, and a national county ensemble that combines CDC/ATSDR Social Vulnerability Index data with a geography-structured smoke-exposure function. Four results emerge. First, distributing the smoke effect across lags changes the timing of excess cardiovascular risk even when the total exposure-response effect is held fixed. Second, social vulnerability amplifies smoke-related risk and can compound over repeated cardiovascular transitions. Third, projected burden is most sensitive to baseline disease-progression and case-fatality parameters. Fourth, county-level vulnerability interacting with a geography-structured exposure function produces substantial geographic heterogeneity in projected burden. Together, the results suggest that wildfire smoke should be viewed as a temporally distributed cardiovascular stressor whose long-term consequences depend on both disease progression and social vulnerability.",
+      "doi": "10.21203/rs.3.rs-12241728/v1",
+      "authors": [
+        "Folashade B. Agusto"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7254912317",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7254912317",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 11%: matched 2/23 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfire smoke is an increasingly important cardiovascular hazard, but its effects may extend beyond the smoke event itself and may differ across socially vulnerable populations.",
+      "added": false
+    },
+    {
+      "title": "Physics-Informed Parameter Estimation for Wildfire Smoke Transport Based on Predictive Gradient-Based Identification",
+      "abstract": "To address the problem of estimating unknown transport and source parameters of wildfire smoke from sparse atmospheric observations, this paper develops a physics-informed parameter-estimation framework based on Predictive Gradient-Based Identification (PGBI). First, a two-dimensional advection–diffusion–decay (ADE) model is established to describe smoke transport, attenuation, and localized emissions. The inverse problem is formulated in a normalized parameter space using a normalized weighted least-squares objective. PGBI uses a ridge-regularized autoregressive model to extract recent gradient trends, constructs a memory-augmented predictive direction, applies a current-gradient safeguard, and accepts parameter updates through projected Armijo backtracking. A standard gradient (SG) identification method with accumulated sensitivity normalization is used as the baseline. Under model-consistent synthetic conditions, PGBI achieves more accurate parameter recovery and concentration reconstruction than SG and yields lower terminal objectives for all three tested initializations. In the single-station real-data case study, PGBI also provides lower within-window reconstruction errors and lower normalized objective values than SG. The inferred source and transport quantities are interpreted as model-dependent effective parameters.",
+      "doi": "10.54254/2753-8818/2027.ta40671",
+      "authors": [
+        "William Chan"
+      ],
+      "year": 2026,
+      "journal": "Theoretical and Natural Science",
+      "openalex_id": "W7254875268",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254875268",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 6%: matched 1/23 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "To address the problem of estimating unknown transport and source parameters of wildfire smoke from sparse atmospheric observations, this paper develops a physics-informed parameter-estimation framework based on Predictive Gradient-Based Identification (PGBI).",
+      "added": false
+    },
+    {
+      "title": "The Cheapest Drug in the Room: How AI Is Exposing the Fight Against Cheap Innovation, and How to Tell a Real Solution from a Story",
+      "abstract": "A textbook audit of cheap, off-patent and repurposed cancer drug claims in the age of AI. Built from a catalogue of 875 published patient testimonial posts, entry by entry verification, clinical literature, trial registries, retraction notices and primary documents, the book separates every case into claim, evidence, incentive and unknown. It examines mebendazole, ivermectin, fenbendazole and common adjuncts, the pioneers who promoted them, the patients behind the headlines, the harms and missing denominators inside testimonial culture, and how a fair trial of a cheap drug should be designed when nobody owns it. AI is treated as a witness, never the judge. This book is education and audit, not medical advice. It recommends no drug or protocol and provides no dosing guidance.",
+      "doi": "10.5281/zenodo.25732411",
+      "authors": [
+        "Moses Martin Kobojjo"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7254889490",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254889490",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/23 key interest terms",
+      "tags": [],
+      "summary": "A textbook audit of cheap, off-patent and repurposed cancer drug claims in the age of AI. Built from a catalogue of 875 published patient testimonial posts, entry by entry verification, clinical literature, trial registries, retraction notices and primary documents, the book separates every case into claim, evidence, i…",
+      "added": false
+    }
+  ]
+}
