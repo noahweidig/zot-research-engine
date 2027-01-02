@@ -1,0 +1,1288 @@
+{
+  "date": "2027-01-02",
+  "statistics": {
+    "fetched": 139,
+    "duplicates_removed": 88,
+    "evaluated": 51,
+    "added": 0,
+    "ignored": 51,
+    "average_score": 1.43
+  },
+  "dry_run": false,
+  "papers": [
+    {
+      "title": "Conference Posters: Abstracts from the Adirondack Fire Futures Symposium",
+      "abstract": "Abstracts of the 26 posters listed for the symposium poster session, held on 28 July 2026 at Clarkson University. They cover student studies of community preparedness in the Adirondacks and research and practice on smoke, sensing, forest and fire ecology, public health, prescribed fire and science communication. P1. Adirondack Fire Futures: Community Climate Resilience – A Project-Based Student Experience — Susan E. Powers, Diane Husic P2. Wildfires in the Adirondacks: Scouting Resilience to Wildfires — Daniel Jarzembowski, Owen Fleming P3. Wildfire Preparedness and Awareness in Forestport & Old Forge — Haley Kovitch, Johannah Northrop, Hannah Smith P4. How Prepared and Resilient Is Tupper Lake in Case of Wildfire? — Ella Thompson, Davyed Leonovets P5. Are Adirondack Economies Wildfire Ready? — Palmer Steward P6. Adirondack Wildfire Preparedness and Resilience – DEC Region 6 — Brodie Lanoue P7. Wildfire Awareness & Prevention in Au Sable Forks, NY — Habiba Boureima, Alex McLean P8. Evaluating Perception and Preparedness for Climate-Induced Risk in the Saranac Lakes Region of New York — Allison Gill, Olivia Cohn, Katelyn Bouchard, Diane Husic P9. Evaluating Hazard Perception and Preparedness in Keene, NY — Josie Dittman, Campbell Jenkins, Latham Billingsley P10. Analysis of Perceived Wildfire Risk and Preparedness in the Agricultural Community in Northern New York — Leah Rice, Jordanna Samburgh, Lars Fattinger P11. Payload Integration for Environmental Sensing — Caitlin Lozeau P12. Low-Cost Sensor Network as an Early Indicator of Smoke from Forest Fires — Sreekesh Kookkal, Drake Adams, Jaeide Jawahill, Alan Rossner, Andrea R. Ferro, Philip Hopke, Suresh Dhaniyala P13. Smartphone-Assisted 3D-Printed Sensor for Detecting Smoke-Derived Volatile Phenols in Grapes and Wine — Aqsa Khan, Arran Rumbaugh, Silvana Andreescu P14. Modeling and Understanding the Kinematics Model of Tactical Robots to Gauge the Range of Their Capabilities as It May Apply to Determining the Feasibility of Their Application in Crisis Response Roles — Nathaniel Button P15. Evaluation of Firefighter Exposure to Wood Smoke during Training Exercises — Sujan Fernando P16. Protecting Indoor Air Quality and Human Health from Wildfire Smoke — Ashish Bhushan, Laney Tiernan, Andrea R. Ferro P17. Advancing Wildfire Air Quality Monitoring and Public Health Response Using Low-Cost Sensors — Richard Owusu Ansah P18. Introducing and Applying the National Fire Scar Survey — Sasha Goodnow P19. Comics for Conservation: Educating a Florida Community about Florida Scrub-Jays and Prescribed Fire through an Art/Science Collaboration — Anicka Chaffey P20. Prescribed Fire in the Volunteer Fire Service: A Tool for Recruitment, Retention and Training in Rural Communities — Jake O'Connell P21. Aboveground and Belowground Responses to a Prescribed Burn in a Red Oak–White Pine Forest, Maine, USA — Cameron Chin, Mar Wiltz, Logan Quinn, Rose Abramoff P22. Effects of Fire Frequency on Tick Populations in Northeast Pitch Pine Barrens — Samuel C. Gilvarg, B. Leydet, M. Dovciak, K. L. Schwager, Andrew L. Vander Yacht P23. Pyrohealth Synchrony: Integrating Wildland Fire into One Health to Benefit Plants, Animals, Ecosystems, and People — Samuel C. Gilvarg, B. Leydet, M. Dovciak, A. M. S. Smith, D. L. Miller, S. Luckhart, Marcus Lashley, Andrew L. Vander Yacht P24. Enhancing Biodiversity and Resilience via Summertime Patch Cutting to Create Uneven-Aged Northern Forests — Audrey Tamasy P25. Fire Effects on the Growth and Survival of American Chestnut Seedlings: How Do Planted Seedlings React to Different Firing Strategies? — Maria Loughran, Andrew Newhouse, Andrew L. Vander Yacht P26. Fire Effects on Hydrology in Forest Soils of the Northeastern United States — Maria Loughran, Nathan Young, Andrew L. Vander Yacht",
+      "doi": "10.5281/zenodo.25726595",
+      "authors": [
+        "Stephen T. Casper",
+        "Susan E. Powers"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255051841",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255051841",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 39%: matched 10/24 key interest terms (fire ecology, wildfires, ecology, wildland, prescribed)",
+      "tags": [
+        "fire ecology",
+        "wildfires",
+        "wildland",
+        "prescribed"
+      ],
+      "summary": "Abstracts of the 26 posters listed for the symposium poster session, held on 28 July 2026 at Clarkson University. They cover student studies of community preparedness in the Adirondacks and research and practice on smoke, sensing, forest and fire ecology, public health, prescribed fire and science communication. P1.",
+      "added": false
+    },
+    {
+      "title": "Adirondack Fire Futures: Different Does Not Mean Immune — Opening Remarks and Framing Questions for a Convergence Symposium",
+      "abstract": "This paper summarizes the opening address of the Adirondack Fire Futures Symposium, a National Science Foundation convergence conference held under the FIRE-NET initiative at Clarkson University in July 2026. The Adirondack Park is not California, New Mexico, or the Southeast, but difference does not mean immunity. The history of the 1903 and 1908 fire years and the 1909 reforms shows the region's record to be one of successful fire management rather than special immunity. Several contemporary pressures now bear on that record: episodic heat and drought under climate change, fuels and abandoned structures accumulated under a century of suppression, an expanding wildland–urban interface, dispersed communities with thinning emergency services, large numbers of visitors unfamiliar with fire risk, and possible shifts in federal support. Smoke from distant fires may be among the most consequential fire futures facing the region. The symposium's purpose is to understand a range of possible futures, take stock of existing regional capacity, and build durable networks; resilience, however, also depends on individual judgment.",
+      "doi": "10.5281/zenodo.25726562",
+      "authors": [
+        "Stephen T. Casper"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255096561",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255096561",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 31%: matched 7/24 key interest terms (urban interface, wildland urban, interface, urban, wildland)",
+      "tags": [
+        "urban interface",
+        "wildland urban"
+      ],
+      "summary": "This paper summarizes the opening address of the Adirondack Fire Futures Symposium, a National Science Foundation convergence conference held under the FIRE-NET initiative at Clarkson University in July 2026. The Adirondack Park is not California, New Mexico, or the Southeast, but difference does not mean immunity.",
+      "added": false
+    },
+    {
+      "title": "Daily fire weather projections for mid- and late-century climate in Canada and the United States",
+      "abstract": "The Canadian Fire Weather Index System (CFWIS) is widely used to characterize fire weather conditions and support wildfire risk assessments in real time as well as in historical trend analysis. To extend its application to future climate scenarios, we generated a daily CFWIS dataset for the 2050 s (2041–2070) and 2080 s (2071–2100) across Canada and the United States at 0.25° spatial resolution. The dataset is based on four CMIP6 global climate models (CanESM5, EC-Earth3, GFDL-ESM4, and UKESM1) and multiple Shared Socioeconomic Pathways (SSP1-2.6, SSP2-4.5, SSP3-7.0, and SSP5-8.5). Daily meteorological inputs were generated by applying monthly CMIP6 climate change factors to ERA5 reanalysis data (1991–2020). This approach preserves the daily variability and temporal sequencing of the ERA5 baseline while incorporating projected changes in mean climate conditions. Compared with raw daily GCM data, ERA5-derived inputs more closely reproduce observed meteorological distributions and produce substantially more realistic CFWIS component distributions. The dataset provides internally consistent daily fire-weather sequences suitable for comparative and scenario-based analyses across Canada and the United States.",
+      "doi": "10.1038/s41597-026-08628-8",
+      "authors": [
+        "Dante Castellanos‐Acuña",
+        "Andreas Hamann",
+        "Aseem Raj Sharma",
+        "Sean C. P. Coogan",
+        "Leona M. Shepherd",
+        "Piyush Jain",
+        "Kaiwei Luo",
+        "Xianli Wang",
+        "Mike D. Flannigan"
+      ],
+      "year": 2026,
+      "journal": "Scientific Data",
+      "openalex_id": "W7225774137",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7225774137",
+      "source": "openalex",
+      "score": 3,
+      "reason": "Lexical relevance 26%: matched 5/24 key interest terms (states, united states, united, wildfire, fire)",
+      "tags": [
+        "united states",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "The Canadian Fire Weather Index System (CFWIS) is widely used to characterize fire weather conditions and support wildfire risk assessments in real time as well as in historical trend analysis.",
+      "added": false
+    },
+    {
+      "title": "Remotely Piloted Aircraft Systems (RPAS) — Applications to Wildfire Detection and Management",
+      "abstract": "Remotely piloted aircraft systems (RPAS), commonly called drones, are increasingly used across the wildfire management cycle, from assessing fuels before a fire to mop-up after it. This paper, based on a symposium presentation, reviews Canadian operational experience against a backdrop of rising area burned and wildfire costs. Some uses work well, notably night-time thermal detection of smoldering ground fires with precise locations for ground crews, and drone-dropped ignition spheres for prescribed burning; others do not, such as small agricultural spray drones used for suppression. A machine-learning dashboard, demonstrated live, combines consumer drone imagery with weather, terrain, and fire-history data to produce a community-scale flammability index, pointing toward crowdsourced local fuel-risk assessment. Also central are First Nations knowledge and cultural burning in British Columbia, Indigenous data sovereignty, and the rules that limit flights beyond the pilot's line of sight. Drones are safe, cost-effective, high-resolution data tools whose value depends on integration with Indigenous knowledge, collaboration, and open sharing of data.",
+      "doi": "10.5281/zenodo.25726576",
+      "authors": [
+        "Eric Saczuk"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255095761",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255095761",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 25%: matched 6/24 key interest terms (ignition, prescribed burning, burning, prescribed, wildfire)",
+      "tags": [
+        "ignition",
+        "prescribed burning",
+        "wildfire"
+      ],
+      "summary": "Remotely piloted aircraft systems (RPAS), commonly called drones, are increasingly used across the wildfire management cycle, from assessing fuels before a fire to mop-up after it.",
+      "added": false
+    },
+    {
+      "title": "Comparative Evaluation and Improvement of Wildfire Smoke PM2.5 Modeling in the United States: Integrating Machine Learning and Chemical Transport Models",
+      "abstract": "Wildfire smoke poses increasing risks to air quality and public health. A key challenge in assessing its health impacts is the uncertainty in quantifying smoke-related air pollution, particularly fine particulate matter (PM2.5). Despite new products being developed and used, systematic long-term evaluations of these estimates remain limited. We evaluate two existing wildfire smoke PM2.5 products, one based on machine learning (ML) and the other using chemical transport models (CTM), across the contiguous United States during 2006–2021 against an observation-based reference derived from surface monitoring data. Among smoke events identified by at least one product, the CTM-based product detected 88.79%, compared with 32.86% for the ML-based product, especially at low-to-moderate concentrations. However, for smoke days detected by both products, ML provides more accurate concentration estimates (R2 = 0.93). By integrating complementary information from these approaches, we develop a new smoke PM2.5 product that improves agreement with observations and reproduces spatial and temporal patterns. Applying the three products to mortality assessments yields national mean annual smoke-attributable deaths ranging from approximately 36,000 to 52,000, with consistently high burdens in the Southeast. Our findings highlight the implications of smoke exposure uncertainty for health burden estimates and the importance of improving product reliability across different smoke conditions and applications.",
+      "doi": "10.31223/x5753f",
+      "authors": [
+        "Xin-Yi Zhou",
+        "Daniel Tong",
+        "Marissa L. Childs",
+        "Siqi Ma",
+        "Yangmingkai Li",
+        "Yang Liu",
+        "Minghao Qiu"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7255060521",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255060521",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 24%: matched 4/24 key interest terms (states, united states, united, wildfire)",
+      "tags": [
+        "united states",
+        "wildfire"
+      ],
+      "summary": "Wildfire smoke poses increasing risks to air quality and public health. A key challenge in assessing its health impacts is the uncertainty in quantifying smoke-related air pollution, particularly fine particulate matter (PM2.5).",
+      "added": false
+    },
+    {
+      "title": "Perspectives on Historical Fire in the Northeastern US: An Overview of Occurrence Across Ecosystems with a Focus on the Adirondack Mountain Region",
+      "abstract": "Our extended abstract presents two ways in which we are addressing some of the uncertainties regarding wildfires in the eastern U.S. The first is an institutional approach. The second is a case study examining how ecosystem diversity in the northeastern U.S. can be a source of uncertainty regarding the potential for wildfires. We found that fire occurs far more often in ecosystems with more Pitch Pine over the prior 2,500 years across New England than ecosystems dominated by Northern Hardwood Forest species, a finding that concurs with the modern FIA data despite notable limitations of these data. The remarkable conclusion is that differences in the occurrence of fire between ecosystem types hold despite the abrupt and devastating impact of the Colonial Encounter & Ongoing Era that eliminated the land stewardship of the Indigenous / Turtle Island Era.",
+      "doi": "10.5281/zenodo.25726564",
+      "authors": [
+        "Neil Pederson",
+        "Edward K. Faison",
+        "Erica A. H. Smithwick"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255086750",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255086750",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 22%: matched 4/24 key interest terms (wildfires, occurrence, species, fire)",
+      "tags": [
+        "wildfires",
+        "fire"
+      ],
+      "summary": "Our extended abstract presents two ways in which we are addressing some of the uncertainties regarding wildfires in the eastern U.S. The first is an institutional approach. The second is a case study examining how ecosystem diversity in the northeastern U.S.",
+      "added": false
+    },
+    {
+      "title": "Summary and Findings: What the Adirondack Fire Futures Symposium Learned",
+      "abstract": "This concluding chapter synthesizes the presentations, posters, discussion, and Delphi study of the Adirondack Fire Futures Symposium (27–29 July 2026). Six findings emerged. First, the Adirondacks' modern record of few large fires reflects history and institutions rather than immunity, and several conditions behind that record are changing. Second, the region's historical fire regimes are poorly documented, and the physical evidence needed to document them is being lost. Third, smoke, much of it from distant fires, is already the most widely experienced fire hazard in the region and affects health, buildings, energy systems, and the seasonal economy. Fourth, the main barriers to prescribed fire and fuels management in New York are legal, institutional, and social, especially on the Forest Preserve. Fifth, the region has usable tools and networks, but they are fragmented and depend on relationships that must be built before an emergency. Sixth, Indigenous nations and many local communities must be partners in setting the research agenda, not only consulted about it. Delphi participants prioritized emergency response capacity and the mapping of fuels and assets at risk for the network's first year. The chapter closes with recommendations for the Adirondack Fire Network.",
+      "doi": "10.5281/zenodo.25726603",
+      "authors": [
+        "Stephen T. Casper",
+        "Susan E. Powers"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255042412",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255042412",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 5/24 key interest terms (fire regimes, regimes, prescribed, large, fire)",
+      "tags": [
+        "fire regimes",
+        "prescribed"
+      ],
+      "summary": "This concluding chapter synthesizes the presentations, posters, discussion, and Delphi study of the Adirondack Fire Futures Symposium (27–29 July 2026). Six findings emerged.",
+      "added": false
+    },
+    {
+      "title": "Nutrient and Regeneration Responses to Prescribed Fire and Biomass Harvesting in a Northern Mixedwood Forest: A Conference Synthesis",
+      "abstract": "Fire risk in the Northeast is projected to rise, and prescribed burning or removing logging debris during harvest may help reduce it, but few studies report long-term effects of these treatments in the region's forests. This synthesis, based on a symposium presentation, reports on an experiment at the Penobscot Experimental Forest in Maine, begun in 1964–65, that compares three ways of handling logging debris after strip clearcutting: leaving it (stem-only harvest), removing it (whole-tree harvest), or leaving and burning it. Researchers re-established the study in 2014 and repeated the treatments in 2018. Fifty years on, balsam fir dominated the understory everywhere and soil nutrients did not differ detectably. After the second treatments, harvested stands shifted strongly toward aspen, birch, and red maple, a shift that persisted into the sapling class by 2025. Within a year, burning sharply raised available ammonium, phosphorus, potassium, and sulfur and raised soil pH. Short-term nutrient gains, however, attenuate over time.",
+      "doi": "10.5281/zenodo.25726570",
+      "authors": [
+        "Rose Z. Abramoff",
+        "Bethany L. Muñoz Delgado",
+        "Laura S. Kenefic",
+        "Ivan J. Fernandez"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255053254",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255053254",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 21%: matched 4/24 key interest terms (prescribed burning, burning, prescribed, fire)",
+      "tags": [
+        "prescribed burning",
+        "fire"
+      ],
+      "summary": "Fire risk in the Northeast is projected to rise, and prescribed burning or removing logging debris during harvest may help reduce it, but few studies report long-term effects of these treatments in the region's forests.",
+      "added": false
+    },
+    {
+      "title": "CULTURAL WORLDVIEWS AND WILDFIRE RISK PERCEPTION: A STUDY FROM DESCHUTES COUNTY, OREGON",
+      "abstract": "Climate change is intensifying wildfire risk across the Western United States, with Oregon emerging as a critical site for understanding how communities perceive and respond to escalating fire threats. Drawing on survey data and regression analysis grounded in Cultural Theory, the research investigates how egalitarian, hierarchical, individualist, and fatalist orientations influence perceptions of wildfire probability and property damage risk. Nearly 1500 households in Deschutes County received two waves of mail surveys, first with initial contact and second as a reminder, including a URL link to an online Qualtrics survey. The total number of responses recorded was N=458, representing a response rate of 30.5%. Findings reveal that cultural traits significantly shape wildfire risk perception, with important implications for wildfire management and policy. Egalitarian values are associated with heightened risk perception, while fatalistic worldviews correspond to diminished risk perception. The results also show gender differences, with women perceiving lower overall wildfire risk but higher risk of property damage specifically. These results demonstrate that cultural orientations shape risk perception beyond objective factors like proximity or prior exposure to wildfire. These findings suggest that effective wildfire management and risk communication must be culturally informed and participatory. Policymakers should prioritize community engagement that bridges cultural divides and aligns with diverse values. Outreach emphasizing collective action may resonate with egalitarian populations, while education addressing fatalistic beliefs could build agency and encourage proactive mitigation. Participatory planning offers a promising pathway toward wildfire resilience by fostering trust and aligning strategies with community priorities. Challenges persist, including cultural diversity within communities, limited resources for participatory efforts, and the time needed to shift entrenched attitudes. Addressing these will require sustained investment in education, outreach, and collaborative governance that integrates cultural values into wildfire risk management.",
+      "doi": "10.22541/essoar.15015253/v1",
+      "authors": [
+        "Kanchan Ojha"
+      ],
+      "year": 2026,
+      "journal": "ESS Open Archive",
+      "openalex_id": "W7255191982",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255191982",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 5/24 key interest terms (states, united states, united, wildfire, fire)",
+      "tags": [
+        "united states",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Climate change is intensifying wildfire risk across the Western United States, with Oregon emerging as a critical site for understanding how communities perceive and respond to escalating fire threats.",
+      "added": false
+    },
+    {
+      "title": "Electrical Infrastructure, Ignition Risks, and Partnership Opportunities for Eastern Wildfire Preparedness",
+      "abstract": "Electric utilities face two wildfire risks: that their equipment starts a fire, and that a fire damages their equipment. The first carries the largest legal and financial consequences, as recent western cases show. This paper, based on a symposium presentation, describes how National Grid, which serves upstate New York and Massachusetts, has approached a risk that is comparatively low but, in Kirkpatrick's recurring phrase, \"low risk does not equal no risk.\" Following an industry white paper, the company set up group-wide coordination, benchmarked against western utilities, improved fire-weather awareness, prepared crisis playbooks, and commissioned a geospatial risk assessment. In New York, 1% of the 2,123 distribution lines (feeders) accounted for 35% of modeled wildfire risk, concentrated south of Albany and in windy pockets of the western territory. Mitigations range from hardening lines to proactive operating measures; Northeastern utilities should favor targeted investments that also address wind, flooding, and ice. Discussion emphasized the trade-offs of shutting off power, customer communication, and community wildfire planning.",
+      "doi": "10.5281/zenodo.25726582",
+      "authors": [
+        "Casey Kirkpatrick"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255049836",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255049836",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 17%: matched 3/24 key interest terms (ignition, wildfire, fire)",
+      "tags": [
+        "ignition",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Electric utilities face two wildfire risks: that their equipment starts a fire, and that a fire damages their equipment. The first carries the largest legal and financial consequences, as recent western cases show.",
+      "added": false
+    },
+    {
+      "title": "Advancing Exotic Annual Grass Mapping for Rangeland Monitoring",
+      "abstract": "Exotic species can disrupt ecosystems since they often possess competitive advantages over native species. In the western United States, the spread of Exotic Annual Grasses (EAGs) like cheatgrass (Bromus tectorum) and medusahead (Taeniatherum caput-medusae) has degraded habitats and reduced native species diversity through its acceleration of fire frequency. Application of remote sensing to capture the extent of EAG invasion across years enables managers to evaluate treatment success and strategize for defending and growing core habitats. At the same time, finer temporal scale (weekly) classification of EAG cover empowers decision making for fire management and grazing. Weekly maps of EAG cover for a set of common species and individual maps for especially challenging species using Harmonized Landsat Sentinel (HLS) imagery were previously developed. Here, we describe major methodological advancements: predictor and training data, expanded mapping window, post-processing, additional mapped component, nesting within Rangeland Condition Monitoring Assessment and Projection (RCMAP) components, and validation. Commensurate with integration of EAGs into the RCMAP hierarchy, shared training data, and methods, the terms “Exotic Plant Monitoring System” and “EPMS” are retired and replaced with “RCMAP-EAG.” The new generation of mapping products has been developed weekly for 2016–2026. An accuracy assessment using 5498 independent Bureau of Land Management (BLM) Assessment, Inventory, and Monitoring (AIM) observations showed that RCMAP-EAG maps accuracies compared favorably with prior EPMS maps for total herbaceous cover (r2 = 0.75, RMSE = 12.69%, MAE = 9.42%, bias = 1.50%), total EAG (r2 = 0.61, RMSE = 8.49%, MAE = 4.56%, bias = 0.27%), cheatgrass (r2 = 0.61, RMSE = 7.73%, MAE = 3.73%, bias = 0.16%), medusahead (r2 = 0.45, RMSE = 2.15%, MAE = 0.26%, bias = 0.06%), field brome (r2 = 0.34, RMSE = 3.21%, MAE = 0.69%, bias = −0.01%), and Sandberg bluegrass (r2 = 0.41, RMSE = 6.00%, MAE = 3.23%, bias = 1.12%). We depict long-term statistics on seasonal EAG cover progression. Next, we compare the near-real-time weekly RCMAP-EAG percent cover to long-term weekly products. Finally, we compare EAG cover anomalies to long-term conditions to foster real-time grazing and fire decision making.",
+      "doi": "10.3390/rs0004671713",
+      "authors": [
+        "Devendra Dahal",
+        "Matthew B Rigge",
+        "Kory Postma",
+        "Jordan M Dornbierer",
+        "Logan J. Megard",
+        "Brett Bunde",
+        "Trenton D. Benedict"
+      ],
+      "year": 2026,
+      "journal": "Remote Sensing",
+      "openalex_id": "W7255220772",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255220772",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 16%: matched 5/24 key interest terms (species, states, united states, united, fire)",
+      "tags": [
+        "united states",
+        "fire"
+      ],
+      "summary": "Exotic species can disrupt ecosystems since they often possess competitive advantages over native species. In the western United States, the spread of Exotic Annual Grasses (EAGs) like cheatgrass (Bromus tectorum) and medusahead (Taeniatherum caput-medusae) has degraded habitats and reduced native species diversity thr…",
+      "added": false
+    },
+    {
+      "title": "Spatial drivers analysis and risk zone construction of severe fever with thrombocytopenia syndrome in Shandong Province, China",
+      "abstract": "BACKGROUND: The geographical distribution of Severe Fever with Thrombocytopenia Syndrome(SFTS) has been continuously expanding in Asia since it was firstly identified in 2009. Shandong Province continues to face the challenge of SFTS outbreaks as one of the primary epicenters in China. To tackle this issue, the purpose of this study was to analyse the spatial drivers of SFTS in Shandong Province and identify potential high-risk zones, thereby providing a basis for targeted prevention and control measures. METHODS: Data on SFTS cases in Shandong Province from 2020 to 2024 were collected and analyzed, alongside climatic, geographical, socio-economic, and livestock-related factors. GeoDetector and Pearson correlation coefficients were used to screen drivers, Machine learning models (MaxEnt, Random Forest) were used to predict spatial risk distributions. The results of all models' importance assessments were applied to identify and interpret key drivers. RESULTS: The number of SFTS cases in Shandong Province has shown a consistent upward trend, increasing from 708 cases in 2020-1,657 cases in 2024. The majority of cases occur between April and October. Based on GeoDetector and Pearson correlation coefficients, a total of 16 drivers were selected for model analysis. The MaxEnt and RF models showed that high-risk zones for SFTS are primarily found in the central, eastern, and southeastern regions of the province, with a new high-risk zone identified in the north. This high-risk zone spans 37,196.78 km2, representing 23.53% of the total land area of the province. Furthermore, Key drivers of SFTS occurrence include slope, average annual temperature, elevation, cattle density, average annual relative humidity, and average annual wind speed. CONCLUSION: The SFTS risk zone continues to expand, influenced by both internal provincial factors and potentially inter-provincial transmission. The occurrence of SFTS is driven by multiple factors. It is necessary to integrate the \"human-animal-environment\" holistic approach into the SFTS monitoring and early warning system, carry out health education for risk groups, and strengthen information sharing and collaboration across provinces.",
+      "doi": "10.1371/journal.pntd.0014930",
+      "authors": [
+        "Ruiqing Ma",
+        "Xiangjuan Chen",
+        "Yuwei Zhang",
+        "Qing Duan",
+        "Zhenxu Wang",
+        "Jiaqi Luo",
+        "Xiaomei Zhang",
+        "郑文贵",
+        "Xiao-Lin Jiang"
+      ],
+      "year": 2026,
+      "journal": "PLoS neglected tropical diseases",
+      "openalex_id": "W7255073913",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255073913",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 2/24 key interest terms (drivers, occurrence)",
+      "tags": [],
+      "summary": "BACKGROUND: The geographical distribution of Severe Fever with Thrombocytopenia Syndrome(SFTS) has been continuously expanding in Asia since it was firstly identified in 2009. Shandong Province continues to face the challenge of SFTS outbreaks as one of the primary epicenters in China.",
+      "added": false
+    },
+    {
+      "title": "A Widespread Decline in Western US Forest Carbon Storage Under +2°C of Warming and Disturbance Interactions",
+      "abstract": "Climate change and climate‐driven disturbances are reshaping forest ecosystems worldwide, affecting their carbon carrying capacity. Here we quantified potential carbon carrying capacity changes across 10,505 conifer‐dominated watersheds in the western United States under a +2°C warming scenario, using an analog approach to incorporate climate, high‐severity wildfire, and insect mortality. Western forests could lose up to 54.0% of their current carbon stocks of 4,322 TgC, with fire (35.2%), climate (11.2%), and insects (7.6%) jointly driving declines. Climate stress alone could account for carbon density declines or forest‐to‐non‐forest transitions in 55.8% of watersheds. Fire would drive most carbon loss across both coastal and interior ecoregions, with climate‐driven loss concentrated in the southernmost, driest ecoregions, the California Central Coast, California South Coast, and Arizona‐New Mexico Mountains. These findings suggest a shift in the role of western conifer forests as stable carbon sinks and underscore the need for regionally tailored forest management and climate mitigation strategies.",
+      "doi": "10.1029/2026ef009690",
+      "authors": [
+        "Kyotaek Hwang",
+        "Chang Gyo Jung",
+        "Emily J. Francis",
+        "Matthew D. Hurteau"
+      ],
+      "year": 2026,
+      "journal": "Earth's Future",
+      "openalex_id": "W7255425396",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255425396",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 14%: matched 5/24 key interest terms (states, united states, united, wildfire, fire)",
+      "tags": [
+        "united states",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Climate change and climate‐driven disturbances are reshaping forest ecosystems worldwide, affecting their carbon carrying capacity. Here we quantified potential carbon carrying capacity changes across 10,505 conifer‐dominated watersheds in the western United States under a +2°C warming scenario, using an analog approac…",
+      "added": false
+    },
+    {
+      "title": "Impacts of the Extreme Transatlantic 2020 “Godzilla” North African Dust Event on Ambient PM10 in Houston, Texas: Elemental Composition, Source Apportionment, and Risk Assessment",
+      "abstract": "Large quantities of mineral dust are carried from the Sahara-Sahel region to the Caribbean Basin and southeastern United States, influencing climate, ecosystems, air quality, and health. We report ambient PM10 elemental concentrations measured in Houston, Texas, during a historically intense African dust event, informally named “Godzilla,” that impacted the region in June-July 2020, in support of source apportionment and health risk assessment. This extreme event occurred during the COVID-19 lockdown period when anthropogenic emissions were substantially reduced, thereby enabling more thorough characterization of natural emissions. Chemical mass balance modeling estimated African dust to dominate during the event (~52%) with local soil and sea spray contributing substantially (~31%) whereas vehicles and oil combustion together contributed only 7%. We validated sources by signature elemental ratios, ternary plots, lanthanoid geochemistry, and enrichment factors. Cumulative human health risks were assessed using aerosol metal concentrations, which revealed that on 4 of the 16 dust days, the total hazard index exceeded adverse health effects thresholds. The specific number of days is sensitive to uncertainties in measured metal concentrations, the chemical identity of each metal, specifically those that exist in both toxic and nontoxic forms in dust such as Cr and Si, as well as the bioavailability of the metal when the dust is inhaled. Under most sensitivity scenarios investigated here, at least 1 day still exceeded the threshold. The calculated oxidative potential increased 21-fold during the Godzilla event compared to low-dust days. Potential public health risks were not apparent just from PM10 mass concentrations, highlighting the need to speciate ambient PM to better assess impacts of long-range transported desert dust.",
+      "doi": "10.1021/acsestair.6c00264",
+      "authors": [
+        "Akshat Verma",
+        "Meredith Schervish",
+        "Sourav Das",
+        "Joseph M. Prospero",
+        "Weihsueh A. Chiu",
+        "Shankararaman Chellam"
+      ],
+      "year": 2026,
+      "journal": "ACS ES&T Air",
+      "openalex_id": "W7254788084",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254788084",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 4/24 key interest terms (large, states, united states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Large quantities of mineral dust are carried from the Sahara-Sahel region to the Caribbean Basin and southeastern United States, influencing climate, ecosystems, air quality, and health.",
+      "added": false
+    },
+    {
+      "title": "Laboratory Use of a Closed‐Path “Industrial Emissions” FTIR Spectrometer for High‐Concentration Sampling of Biomass Burning Smoke and Retrieval of Fire Emission Factors",
+      "abstract": "Biomass‐burning emission factors (EFs) are critical for quantifying the impacts of landscape fires on atmospheric composition, air quality, and climate. Here we develop and evaluate a methodology for deriving fire emission factor data sets using a closed‐path industrial gas analyzer designed for high‐temperature sampling. The system enables collection of biomass smoke close to the combustion source, prior to substantial dilution with ambient air, thereby improving the detectability of trace gases which are in relatively low abundance or are otherwise difficult to measure (such as formaldehyde). Measurements were performed using a Bruker MATRIX Fourier‐transform infrared (FTIR) spectrometer coupled to a closed 5 m pathlength MG5 heatable gas cell. We present a retrieval framework for deriving trace‐gas concentrations from FTIR spectra that integrates flexible spectral window selection, automated gas identification, and temporal regularization to stabilize concentration time series. Maintaining a heated transfer line (>100°C) for smoke sampling is proven essential: its absence caused EF underestimation of up to 60 and errors of in the linear best fit between derived EFs and the modified combustion efficiency (MCE), presumably due to gases dissolving in water condensing out of the cooling smoke. Regularization reduced reported trace gas concentration uncertainty by and dampened noise‐driven fluctuations. Evaluation methods included the use of calibration gas mixtures, cross‐instrument comparisons, and burns of different fuel types ‐ demonstrating that the approach yields accurate trace gas concentration retrievals and EF and MCE values consistent with the literature.",
+      "doi": "10.1029/2026jg010407",
+      "authors": [
+        "Luke Richardson‐Foulger",
+        "Martin J. Wooster",
+        "Jose Luis Gomez-Dans",
+        "Mark J. Grosvenor"
+      ],
+      "year": 2026,
+      "journal": "Journal of Geophysical Research: Biogeosciences",
+      "openalex_id": "W7130684011",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7130684011",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 2/24 key interest terms (burning, fire)",
+      "tags": [
+        "burning",
+        "fire"
+      ],
+      "summary": "Biomass‐burning emission factors (EFs) are critical for quantifying the impacts of landscape fires on atmospheric composition, air quality, and climate. Here we develop and evaluate a methodology for deriving fire emission factor data sets using a closed‐path industrial gas analyzer designed for high‐temperature sampli…",
+      "added": false
+    },
+    {
+      "title": "Forest Fire Risk Management Supported by Geographic Information Systems and Life Cycle Assessment: A Review",
+      "abstract": "The frequency and severity of forest fires are increasing due to climate change and the expansion of human activities into wildland areas. Managing forest fire risk requires tools that characterize spatial conditions, simulate fire behavior, and evaluate environmental impacts across the fire life cycle, yet these tools are typically applied separately. This review examines how geographic information systems (GIS), fire growth and behavior models, and life cycle assessment (LCA) are used across the pre-fire, during-fire, and post-fire stages and what information they need to exchange for an integrated assessment. Fire models use geospatial inputs to estimate fire spread, intensity, and fuel consumption, which can inform LCA of fuel treatment, emissions, and recovery. The reviewed literature indicates that integration is most feasible at the pre-fire and post-fire stages, when data can be exchanged offline. During-fire integration, however, remains limited by rapidly changing conditions, scale mismatches, scarce real-time data, and the limited applicability of LCA methods developed for building fires. Artificial intelligence (AI) and machine learning (ML) can ease these limits through surrogate models and satellite-derived inventories, but interpretability and transferability remain unresolved. This review specifies the variables to be exchanged and identifies methodological gaps that limit integration during active burning.",
+      "doi": "10.1002/gch2.70185",
+      "authors": [
+        "Yinqiao Wang",
+        "Jiawei Huang",
+        "Ziyue Qin",
+        "Zhenzhen Zhang",
+        "Kai Lan"
+      ],
+      "year": 2026,
+      "journal": "Global Challenges",
+      "openalex_id": "W7255420739",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255420739",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 13%: matched 3/24 key interest terms (burning, wildland, fire)",
+      "tags": [
+        "burning",
+        "wildland",
+        "fire"
+      ],
+      "summary": "The frequency and severity of forest fires are increasing due to climate change and the expansion of human activities into wildland areas. Managing forest fire risk requires tools that characterize spatial conditions, simulate fire behavior, and evaluate environmental impacts across the fire life cycle, yet these tools…",
+      "added": false
+    },
+    {
+      "title": "Restoring Fire's Role in Ecosystem Health: A Case Study in Barrens and Biodiversity",
+      "abstract": "Northeastern pine barrens are globally rare, fire-dependent communities and biodiversity hotspots, yet every surviving example is smaller, more fragmented, and more fire-starved than it once was, and none retains an intact reference community to guide restoration. This paper, based on a symposium presentation, reviews more than three decades of fire-based restoration at the Albany Pine Bush Preserve, a pitch pine–scrub oak barrens in New York's capital. It covers the preserve's legal origins, its strict burn prescriptions in a dense urban setting, and the distinction between restoration and maintenance, in which mechanical and other pre-treatments prepare sites for fire. Lacking a reference condition, the preserve judges ecosystem health by the mix of successional stages and the response of rare, fire-dependent wildlife. Since 1991 about 5,000 acres have been burned across a roughly 2,000-acre footprint. Wild blue lupine has grown from 13 to more than 800 acres, the Karner blue butterfly has passed its federal recovery threshold, and native bees, birds, and rare plants have responded, while sustained communication has built strong public support. If prescribed fire can succeed in view of the state capitol, it can succeed almost anywhere in New York, including the Adirondacks.",
+      "doi": "10.5281/zenodo.25726584",
+      "authors": [
+        "Neil A. Gifford"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255101212",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255101212",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 3/24 key interest terms (urban, prescribed, fire)",
+      "tags": [
+        "urban",
+        "prescribed",
+        "fire"
+      ],
+      "summary": "Northeastern pine barrens are globally rare, fire-dependent communities and biodiversity hotspots, yet every surviving example is smaller, more fragmented, and more fire-starved than it once was, and none retains an intact reference community to guide restoration.",
+      "added": false
+    },
+    {
+      "title": "Resin Tapping and Forest Regimes in Europe: An Environmental History of Integration and Marginality",
+      "abstract": "This review article synthesises scholarship on resin tapping in Europe from the nineteenth century to the present, bringing together research previously dispersed across national historiographies and languages. It examines resin tapping as a distinctive form of living-tree extraction: repeatedly wounding standing trees to obtain resin without felling them. Depending on the forest-management regime, the same intervention could be regulated, tolerated, or criminalised, and understood as rational management, subsistence, industrial resource use, cultural heritage, or unacceptable damage. Using the analytical categories of integration and marginality, the article compares the durable, integrated tapping regimes of the Iberian Peninsula and the Landes de Gascogne with more unstable and contested forms in Central and South-Eastern Europe, and with Northern Europe as an ecological boundary case, where climatic constraints generally limited comparable systems. Integrated regimes depended on the alignment of ecological suitability, labour organisation, technical standards, processing industries, market demand, and state regulation. Less durable regimes often expanded during scarcity or wartime necessity, while socialist planning could produce substantial yet institutionally fragile forms of integration. However, institutional integration did not necessarily confer social recognition: whether the wounding of trees was accepted as skilled management or condemned as theft and damage also depended on the social position of those who carried it out. The article further situates these regional regimes within wider commodity networks, showing how processing capacity could persist even as domestic extraction declined and the centre of global production shifted towards Asia and Latin America. By tracing resin tapping across environmental, industrial, social, and political contexts, it shows how European societies defined acceptable injury to trees and how living-tree extraction connected ecology, labour, property, industry, and state power. This history also informs current debates on the bioeconomy and ecosystem services.",
+      "doi": "10.51663/pnz.66.4.07",
+      "authors": [
+        "Meta Remec",
+        "Zahida Ademović",
+        "Amélia Branco",
+        "Renata Costa",
+        "Borislav G. Grigorov",
+        "Sofia Teives Henriques",
+        "Elisabeth Johann",
+        "Jaan Kers",
+        "Tomáš Krofta",
+        "Mojca Ramšak",
+        "Aida Rodríguez-García",
+        "Péter Szabó",
+        "Paula Soares",
+        "Katja Tikka",
+        "Andrea Varga",
+        "Anna Varga"
+      ],
+      "year": 2026,
+      "journal": "Contributions to Contemporary History",
+      "openalex_id": "W7255231868",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255231868",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 2/24 key interest terms (ecology, regimes)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "This review article synthesises scholarship on resin tapping in Europe from the nineteenth century to the present, bringing together research previously dispersed across national historiographies and languages.",
+      "added": false
+    },
+    {
+      "title": "From Disaster to Coordination: Data, Engagement, and Regional Wildfire Preparedness after Hurricane Helene",
+      "abstract": "In late September 2024, Hurricane Helene and a preceding storm dropped 14 inches of rain in 72 hours on Asheville, North Carolina, and damaged more than 822,000 acres of forest across 16 counties of western North Carolina. The blowdown created extraordinary fuel loads, damaged natural firebreaks, blocked access routes, and destabilized slopes, producing a wildfire hazard expected to last two decades or more. This paper, based on a symposium presentation, describes how the Engagement Team of the North Carolina Institute for Climate Studies (NCICS), consisting of Jenny Dissen, Nicholas Shanahan, and Liz Cox, moved from an unplanned role in disaster response to a sustained convening role. Roundtables brought together Buncombe County Emergency Management, the North Carolina Forest Service, municipal and wildland fire services, and academic partners. Outcomes included a wildfire briefing and GIS resources for Buncombe County, the regional Western North Carolina Wildfire Summit, a structure-level analysis of combined blowdown and dryness risk, support for rapid post-storm LiDAR mapping, and six state grant proposals to improve situational awareness. Resources relevant to the Adirondacks include updated NCICS State Climate Summaries for New York and interactive engagement tools. Science co-produced with its users, and cross-sector networks built before a disaster, are central to regional wildfire resilience.",
+      "doi": "10.5281/zenodo.25726593",
+      "authors": [
+        "Liz Cox",
+        "Jenny Dissen"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255091632",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255091632",
+      "source": "openalex",
+      "score": 2,
+      "reason": "Lexical relevance 12%: matched 3/24 key interest terms (wildland, wildfire, fire)",
+      "tags": [
+        "wildland",
+        "wildfire",
+        "fire"
+      ],
+      "summary": "In late September 2024, Hurricane Helene and a preceding storm dropped 14 inches of rain in 72 hours on Asheville, North Carolina, and damaged more than 822,000 acres of forest across 16 counties of western North Carolina.",
+      "added": false
+    },
+    {
+      "title": "A probabilistic framework for estimating and managing the resilience–sustainability trade-off of aging power distribution infrastructure",
+      "abstract": "Proactive replacement of aging wooden utility poles can reduce hurricane-induced outages, but whether avoided reactive replacements offset its embodied environmental burden remains unclear. Utility pole life cycle assessments treat service life as an input rather than an outcome of aging and hazards. Risk-informed life cycle assessments of bridges and buildings do not carry over to repeatedly replaced poles. Meanwhile, resilience-based replacement metrics omit this embodied burden. To address these issues, we develop a Markov-based, risk-informed life cycle assessment framework that jointly estimates failure risk and cumulative environmental impact under climate-dependent fungal decay and sequential stochastic hurricanes. For pentachlorophenol-treated poles in ten United States coastal regions, static assessments underestimate the 60-year system-level footprint by 31% for greenhouse gas emissions and 35% for water use in the highest hazard region, with the gap diminishing toward the lowest hazard region. We introduce a new green hardening index that ranks poles by network-level outage reduction and gates proactive replacement by a policy-defined environmental-payback threshold. The expected avoided-failure ratio stays below unity for the treated poles, hurricane conditions, and 60-year horizon studied; proactive replacement therefore does not recover its embodied carbon through the failures it averts alone. Because emission reductions come from deferral at a resilience cost that scales with hazard, resilience and sustainability compete through replacement timing. Given deterioration, climate, hazard, and network data, the framework is designed to apply to distribution systems with other pole materials for region-specific infrastructure management.",
+      "doi": "10.1016/j.rser.2026.117867",
+      "authors": [
+        "Jaeyeong Lim",
+        "Nariman L. Dehghani",
+        "Abdollah Shafieezadeh"
+      ],
+      "year": 2026,
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "openalex_id": "W7255259655",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255259655",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 3/24 key interest terms (states, united states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "Proactive replacement of aging wooden utility poles can reduce hurricane-induced outages, but whether avoided reactive replacements offset its embodied environmental burden remains unclear. Utility pole life cycle assessments treat service life as an input rather than an outcome of aging and hazards.",
+      "added": false
+    },
+    {
+      "title": "A Conceptual Framework for Evaluating Extreme Drought and Grazing Interactions in Southern Great Plains Grassland Ecosystems",
+      "abstract": "The frequency of extreme droughts, those historically occurring three to five times per century, is projected to increase in the coming decades throughout the Southern Great Plains (SGP), United States. In SGP grasslands, grazing is the dominant land use, and grazing frequently coincides with drought events. Collectively, extreme drought and grazing alter soil and plant ecosystem processes through complex mechanisms that affect SGP grasslands. Understanding how increases in extreme drought frequency and grazing will not only alter ecosystem processes but also drive state changes that shift SGP grasslands into different ecosystem states that may not be reversible with conservation management practices is essential. In this paper, we 1) review published works on the independent and interactive effects of drought and grazing on SGP ecosystem processes, 2) outline conceptual state-and-transition model (STM) frameworks to understand how extreme drought and grazing influence SGP grassland ecosystem states, 3) identify the likely outcomes of extreme drought and grazing interactions using the STM framework, and 4) briefly consider research and management implications. The main finding of this investigation is that moderate-to-heavy grazing during prolonged extreme drought is the most likely scenario to cause an ecosystem state change, although additional extreme drought and grazing interactions are likely to induce reversible changes (i.e., phase shifts) within SGP grassland plant communities. These results are critical for informing conservation management and promoting ecosystem resilience in the SGP, especially during extreme drought events.",
+      "doi": "10.1016/j.rama.2026.101243",
+      "authors": [
+        "D. I. Rowley",
+        "Merilynn C. Schantz",
+        "Jenifer L. Yost",
+        "Kelly R. Thorp",
+        "William E. Rogers"
+      ],
+      "year": 2026,
+      "journal": "Rangeland Ecology & Management",
+      "openalex_id": "W7255269991",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255269991",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 10%: matched 3/24 key interest terms (states, united states, united)",
+      "tags": [
+        "united states"
+      ],
+      "summary": "The frequency of extreme droughts, those historically occurring three to five times per century, is projected to increase in the coming decades throughout the Southern Great Plains (SGP), United States. In SGP grasslands, grazing is the dominant land use, and grazing frequently coincides with drought events.",
+      "added": false
+    },
+    {
+      "title": "Climate-driven invasion risks of Mimosa pigra (Giant sensitive plant) across global wetlands",
+      "abstract": "Mimosa pigra is a highly invasive shrub threatening wetland ecosystems worldwide by disrupting native vegetation, hydrology, and biodiversity. We used maximum entropy (MaxEnt) modeling to predict its global habitat suitability under current conditions and two future climate scenarios (SSP2-4.5 and SSP5-8.5) for 2041-2060. Precipitation of the wettest month (Bio13), ultraviolet-B radiation, and temperature seasonality (Bio4) collectively contributed approximately 88% to model predictions. Riverine wetlands contained the largest area of suitable habitat, whereas palustrine wetlands showed the greatest projected relative increase, reaching 58.57%. Our risk assessment identified 14 countries, including Bangladesh, Bhutan, Nepal, Somalia, and the Philippines, with no occurrence records in the study dataset but potentially suitable habitats indicating emerging invasion risks. Additionally, 30 countries, including Australia, India, Ethiopia, Mozambique, and Myanmar, showed projected increases in wetland habitat suitability, reaching approximately 94% in some countries. In contrast, 26 countries, including Cambodia, Ghana, and Eswatini, maintained consistently high suitability (approximately 95-99%) across scenarios. These findings highlight the importance of early detection, biosecurity measures, and targeted wetland monitoring to mitigate potential future invasions of M. pigra.",
+      "doi": "10.1371/journal.pone.0365043",
+      "authors": [
+        "Anil Poudel",
+        "Pradeep Adhikari",
+        "Prabhat Adhikari",
+        "Yong Ho Lee",
+        "Sun Hee Hong"
+      ],
+      "year": 2026,
+      "journal": "PLoS ONE",
+      "openalex_id": "W7255084671",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255084671",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 9%: matched 2/24 key interest terms (invasive, occurrence)",
+      "tags": [
+        "invasive"
+      ],
+      "summary": "Mimosa pigra is a highly invasive shrub threatening wetland ecosystems worldwide by disrupting native vegetation, hydrology, and biodiversity. We used maximum entropy (MaxEnt) modeling to predict its global habitat suitability under current conditions and two future climate scenarios (SSP2-4.5 and SSP5-8.5) for 2041-20…",
+      "added": false
+    },
+    {
+      "title": "Vegetation–Atmosphere Interactions and Grid Vulnerability to Wildfire in a Changing Climate",
+      "abstract": "This paper, based on a symposium presentation, examines the weather and climate controls on wildfire potential in New York State and their relevance to power lines in heavily forested upstate areas. It opens with a mid-July 2026 smoke episode that cut sunlight reaching the ground at Albany by about 25%. The New York State Mesonet offers utilities a dense observing network, and Harvard Forest research shows that fair-weather clouds and forest transpiration create a land–atmosphere feedback that keeps the air moist and eases stress on vegetation. New York's great fire years of 1903 and 1908 followed long spring and fall dry spells. The state has been unusually wet since the late 1960s, yet short, intense dry spells have recurred since 2014. Downscaled climate projections show modestly more annual precipitation, warming of 1–3 °C by the 2050s, and increases of 20% or more in the atmosphere's drying power (vapor pressure deficit, VPD) during the growing season. Freedman asked whether the Northeast's long-standing forest–atmosphere balance may approach a tipping point, and closed with a description of SAWTI2, a real-time fire-threat index adapted for humid climates.",
+      "doi": "10.5281/zenodo.25726580",
+      "authors": [
+        "Jeff Freedman"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255050823",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255050823",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 2/24 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "This paper, based on a symposium presentation, examines the weather and climate controls on wildfire potential in New York State and their relevance to power lines in heavily forested upstate areas. It opens with a mid-July 2026 smoke episode that cut sunlight reaching the ground at Albany by about 25%.",
+      "added": false
+    },
+    {
+      "title": "Post-Wildfire Landslide Susceptibility: Asynchronous Recovery, Spatiotemporal Variability, and Uncertainty",
+      "abstract": "Wildfire-induced changes in soil-hydraulic properties and root reinforcement can substantially alter hillslope stability, leaving burned landscapes vulnerable to rainfall-triggered landslides long after a fire. Importantly, post-fire recovery is not necessarily a monotonic process. Soil-hydraulic conditions may gradually recover while fire-damaged roots continue to lose strength, potentially creating delayed periods of elevated landslide susceptibility. This paper reviews the hydrological and mechanical processes governing post-fire landscape recovery, with particular emphasis on their asynchronous evolution and implications for shallow-landslide susceptibility. The discussion further highlights the substantial spatiotemporal variability arising from differences in burn severity, soil properties, vegetation, and rainfall conditions. Limited field observations and incomplete knowledge of subsurface recovery processes introduce additional uncertainties in predicting when and where slopes are most susceptible to failure. These challenges emphasize the need to move beyond static hazard assessments toward dynamic, uncertainty-aware approaches that account for evolving landscape conditions. Integrating physics-based modeling, probabilistic methods, and multi-source observations offers opportunities to improve long-term post-wildfire landslide susceptibility assessment and inform hazard monitoring and mitigation strategies.",
+      "doi": "10.5281/zenodo.25726578",
+      "authors": [
+        "Haoqing Yang",
+        "Farshid Vahedifard"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255060364",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255060364",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 8%: matched 2/24 key interest terms (wildfire, fire)",
+      "tags": [
+        "wildfire",
+        "fire"
+      ],
+      "summary": "Wildfire-induced changes in soil-hydraulic properties and root reinforcement can substantially alter hillslope stability, leaving burned landscapes vulnerable to rainfall-triggered landslides long after a fire. Importantly, post-fire recovery is not necessarily a monotonic process.",
+      "added": false
+    },
+    {
+      "title": "Ecosystem Restoration - Forest Wetlands",
+      "abstract": "Forested wetlands are among the most biodiverse and ecologically significant ecosystems on Earth, providing essential services such as carbon sequestration, water filtration, flood regulation, and habitat conservation. However, these ecosystems have faced widespread degradation due to deforestation, urban expansion, agricultural drainage, and climate change-induced hydrological alterations. The restoration of forested wetlands has become a global priority, requiring an interdisciplinary approach that integrates ecological principles, hydrological engineering, policy implementation, and community engagement. This chapter explores the methodologies, challenges, and future perspectives in the restoration of forested wetlands. Hydrological restoration, including rewetting drained wetlands, reestablishing floodplain connectivity, and removing artificial barriers, plays a fundamental role in restoring wetland functionality. Additionally, native vegetation reintroduction, soil rehabilitation, and biodiversity conservation are key ecological strategies to accelerate natural regeneration. Advanced technologies such as remote sensing, machine learning, and environmental DNA (eDNA) analysis have significantly improved the accuracy of wetland assessment and monitoring, ensuring more effective and adaptive restoration strategies. Despite scientific advancements, several challenges persist, including conflicting land-use priorities, policy gaps, insufficient funding, and the long-term ecological uncertainties of restoration projects. The success of wetland restoration depends on integrated governance, strong environmental legislation, and the active involvement of local and Indigenous communities in conservation efforts. Furthermore, emerging mechanisms such as blue carbon markets and nature-based climate solutions offer financial incentives for large-scale wetland restoration, promoting economic and environmental sustainability. Looking ahead, the future of forested wetland restoration lies in the synergistic application of climate-adaptive strategies, data-driven restoration models, and transboundary conservation policies. A comprehensive and collaborative approach is essential to mitigate the impacts of climate change, reverse wetland degradation, and enhance ecological resilience. By prioritizing science-based restoration methodologies and sustainable policy frameworks, we can ensure that forested wetlands continue to provide their critical ecosystem functions for future generations.",
+      "doi": "10.5281/zenodo.25752368",
+      "authors": [
+        "Rajesh Kumar Mishra",
+        "Divyansh Mishra"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Scientific Research and Engineering Trends",
+      "openalex_id": "W7255062389",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255062389",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 7%: matched 2/24 key interest terms (urban, large)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "Forested wetlands are among the most biodiverse and ecologically significant ecosystems on Earth, providing essential services such as carbon sequestration, water filtration, flood regulation, and habitat conservation.",
+      "added": false
+    },
+    {
+      "title": "After the Smoke Clears: Delayed Cardiovascular Mortality, Wildfire Smoke, and Social Vulnerability",
+      "abstract": "Mechanistic models of wildfire-smoke-related cardiovascular disease (CVD) have relied on assumed distributed-lag and vulnerability parameters. We combine 10~km wildfire PM$_{2.5}$ estimates (2006--2023), CDC WONDER county-month CVD mortality, and the CDC/ATSDR Social Vulnerability Index (SVI) for 3,100 U.S. counties with a five-compartment model of CVD progression. A distributed-lag Poisson model with county fixed effects and a censored likelihood for suppressed counts supplies the lag kernel and a smoke--SVI interaction. The cumulative mortality rate ratio at SVI~$=0$ is 1.058 (95\\% CI 1.033--1.084) at 10~$\\mu$g/m$^3$; the contemporaneous coefficient is near zero, and a nonnegative kernel places weights of 0.08, 0.29, and 0.63 on lags 1, 2, and 3 months. The national smoke--SVI interaction is $-0.0023$ per $\\mu$g/m$^3$ (95\\% CI $-0.0050$ to 0.0004), whereas regional estimates range from $-0.0126$ in the Northeast to $+0.0007$ in the West (heterogeneity $p<10^{-5}$). Statistically significant positive interactions were observed in the 537-county Rocky Mountain and Great Plains subset (0.0147) and in nonmetropolitan Southern counties (0.0168). Regional differences persisted after adjustment for metropolitan-specific smoke--mortality associations, although the interaction differed by metropolitan status within the Midwest and South. The calibrated mechanistic model estimated 26,885 wildfire-attributable cardiovascular deaths over 2006--2023. In the simulations, the lag kernel changed the timing of attributable deaths, with negligible differences in cumulative burden (less than 0.1\\%), and the SVI term changed the mean attributable mortality rate by $-12.5\\%$ with the national estimate and $+83\\%$ with the subset estimate. Attributable deaths are most sensitive to baseline progression and chronic exposure--response parameters that were not identifiable from mortality data under the present calibration framework.",
+      "doi": "10.21203/rs.3.rs-12243841/v1",
+      "authors": [
+        "Folashade B. Agusto"
+      ],
+      "year": 2026,
+      "journal": "Research Square",
+      "openalex_id": "W7255260736",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255260736",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/24 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Mechanistic models of wildfire-smoke-related cardiovascular disease (CVD) have relied on assumed distributed-lag and vulnerability parameters. We combine 10~km wildfire PM$_{2.5}$ estimates (2006--2023), CDC WONDER county-month CVD mortality, and the CDC/ATSDR Social Vulnerability Index (SVI) for 3,100 U.S.",
+      "added": false
+    },
+    {
+      "title": "Accessible in-situ low-cost sensor calibration method for indoor PM 2.5 monitoring: Application to wildfire smoke",
+      "abstract": "Monitoring and controlling indoor air quality (IAQ) is crucial to prevent health issues from exposure to particulate matter (PM). Low-cost sensors are widely used for IAQ monitoring and require regular calibration to ensure accuracy. Current calibration methods are expensive, labor-intensive, or require lab-grade equipment like chambers and reference sensors. Also, many calibration methods do not cover a wide range of PM concentrations. In this study, we propose an accessible on-site calibration method that spans a wide range of PM concentrations, ensuring coverage from low to high values that mimic wildfire smoke events. The resulting calibration model was then tested on a dataset that includes smoke event tests for that specific microenvironment. Then, we compared the model against widely accepted calibration models for the used low-cost sensor (PurpleAir). The proposed model demonstrated considerable improvement, decreasing the root mean square error (RMSE) from 175.33 to 16.96 μgm3 and the mean absolute error (MAE) from 117.26 to 11.05 μgm3. Furthermore, to improve accessibility, the feasibility of replacing OPS, a lab-grade sensor, with a calibrated IC-Sentinel, a mid-cost sensor, was evaluated. The calibration line with the IC-Sentinel as the reference sensors stays within 15% range of the OPS in the low to medium PM2.5 ranges (18.7 to 60.8 μgm3). These findings can help reduce the costs and barriers associated with low-cost sensor calibration while significantly improving calibration accuracy compared to generic calibration lines. Future studies can implement the proposed method using reference sensors with a wider detection range than OPS to extend the method’s applications.",
+      "doi": "10.1080/02786826.2026.2771957",
+      "authors": [
+        "Jalil Mokhtarian Mobarakeh",
+        "Camilla Victoria McCrary",
+        "Sara Jones",
+        "Perry Hystad",
+        "Molly L. Kile",
+        "Parichehr Salimifard"
+      ],
+      "year": 2026,
+      "journal": "Aerosol Science and Technology",
+      "openalex_id": "W7255392972",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255392972",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/24 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "Monitoring and controlling indoor air quality (IAQ) is crucial to prevent health issues from exposure to particulate matter (PM). Low-cost sensors are widely used for IAQ monitoring and require regular calibration to ensure accuracy.",
+      "added": false
+    },
+    {
+      "title": "Landscape fire sourced PM2.5, cause-specific paediatric hospitalisations, and the role of tree cover",
+      "abstract": "Landscape fire smoke threatens child health, but tree cover’s role is unclear. We analyse 67.9 million hospitalisations among children aged 0-19 years in 1012 communities across seven countries/territories during 2000-2019 using time-series models and meta-analysis. Here we show that each 10 µg/m 3 increase in daily landscape fire-sourced fine particulate matter is associated with a 1.4% increase in all-cause hospitalisation risk (95% confidence interval 1.2-1.6%) with low tree cover versus 0.5% (0.2-0.8%) with high tree cover. Differences are significant in communities with low or middle gross domestic product, with similar patterns for respiratory, infectious, neurological and digestive hospitalisations. Under a counterfactual 10% increase in tree cover, attributable fractions decrease significantly for all-cause (−0.03%, 95% confidence interval −0.05% to −0.01%), respiratory (−0.05%, −0.09% to −0.01%) and infectious (−0.04%, −0.07% to −0.01%) hospitalisations, with significant reductions in communities with low gross domestic product. These findings support considering tree cover alongside broader smoke-protection strategies.",
+      "doi": "10.1038/s41467-026-79586-3",
+      "authors": [
+        "Shuang Zhou",
+        "Zhihu Xu",
+        "Zhengyu Yang",
+        "Wenhua Yu",
+        "Wenzhong Huang",
+        "Éric Lavigne",
+        "Michael John Abramson",
+        "Lidia Morawska",
+        "Micheline de Sousa Zanotti Stagliorio Coêlho",
+        "Kraichat Tantrakarnapa",
+        "Wissanupong Kliengchuay",
+        "Yao Yu Wu",
+        "Bo Wen",
+        "Rongbin Xu",
+        "Gongbo Chen",
+        "Pei Yu",
+        "Tingting Ye",
+        "Yiwen Zhang",
+        "Ke Ju",
+        "Yanming Liu",
+        "Botian Chen",
+        "Yunfei Xing",
+        "Shanshan Li",
+        "Junwang Huang",
+        "Linxi Tang",
+        "方青波",
+        "Fay Helena Johnston",
+        "Simon Hales",
+        "Yue Leon Guo",
+        "Jane Shirley Heyworth",
+        "Luke D. Knibbs",
+        "Guy Barrington Marks",
+        "Patricia Matus Correa",
+        "Paulo Hilário Nascimento Saldiva",
+        "Yuming Guo",
+        "Shanshan Li"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7237362226",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7237362226",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 5%: matched 1/24 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Landscape fire smoke threatens child health, but tree cover’s role is unclear. We analyse 67.9 million hospitalisations among children aged 0-19 years in 1012 communities across seven countries/territories during 2000-2019 using time-series models and meta-analysis.",
+      "added": false
+    },
+    {
+      "title": "Advances in Earthworm Research - Contemporary Reviews and Emerging Insights - Vol. I. Application of AI",
+      "abstract": "Advances in earthworm research: Contemporary reviews and emerging insights explore the fascinating world of earthworms-the unseen ecosystem engineers that sustain soil health, biodiversity, nutrient cycling, and climate resilience. Blending classical ecological knowledge with transformative advances in Artificial Intelligence, remote sensing, molecular biology, DNA barcoding, machine learning, and computational ecology, this volume presents a contemporary perspective on earthworm science. It demonstrates how emerging technologies are reshaping biodiversity assessment, taxonomy, habitat monitoring, and ecological research while opening new frontiers for sustainable environmental management. Written for researchers, educators, students, environmental professionals, and policymakers, this book offers an authoritative synthesis of current knowledge and future directions, highlighting the indispensable role of earthworms in ecosystem restoration, sustainable agriculture, and global environmental stewardship.A compelling fusion of ecology and innovation, this volume reveals how understanding the smallest engineers beneath our feet can help secure the future of life above it.",
+      "doi": "10.5281/zenodo.25750572",
+      "authors": [
+        "S Aditi Apurva",
+        "Rohit Srivastava",
+        "Manoranjan Prasad SINHA"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255099022",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255099022",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/24 key interest terms (ecology)",
+      "tags": [
+        "ecology"
+      ],
+      "summary": "Advances in earthworm research: Contemporary reviews and emerging insights explore the fascinating world of earthworms-the unseen ecosystem engineers that sustain soil health, biodiversity, nutrient cycling, and climate resilience.",
+      "added": false
+    },
+    {
+      "title": "Linking actions to outcomes for biodiversity conservation in Nordic forestry",
+      "abstract": "The lack of a unified biodiversity metric to measure outcomes against a company's biodiversity ambitions and societal conservation goals has hindered the implementation of a rigorous, science‐based approach to biodiversity actions by companies. Here we propose that the Species Threat Abatement and Restoration (STAR) metric can offer a science‐based framework for Nordic forestry companies to measure and disclose their impact on biodiversity at the species level for spatial and temporal scales relevant for linking company actions to biodiversity outcomes. STAR could be integrated into the business decision support systems normally used in Nordic forestry to prioritize the biodiversity investments that most efficiently reduce species' extinction risks at landscape level through locally adapted measures for threat abatement and habitat restoration. Such an application of STAR could provide one approach for quantifying a company's biodiversity contributions credibly and transparently and allow them to be considered relative to business profitability.",
+      "doi": "10.1111/csp2.70509",
+      "authors": [
+        "Annika Nordin",
+        "Pär Wilhelmsson",
+        "Louise Mair",
+        "Ly Lindman",
+        "Francesca Anne Ridley",
+        "Florence Curet",
+        "Medha Bhasin",
+        "Martin Sneary",
+        "Toby Croucher",
+        "Philip J.K. McGowan"
+      ],
+      "year": 2026,
+      "journal": "Conservation Science and Practice",
+      "openalex_id": "W4414751014",
+      "citation_count": 1,
+      "url": "https://openalex.org/W4414751014",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/24 key interest terms (species)",
+      "tags": [],
+      "summary": "The lack of a unified biodiversity metric to measure outcomes against a company's biodiversity ambitions and societal conservation goals has hindered the implementation of a rigorous, science‐based approach to biodiversity actions by companies.",
+      "added": false
+    },
+    {
+      "title": "Analysis of Extreme Precipitation, Patterns and Return Period in the Northern Fluminense Region (RJ), Brazil",
+      "abstract": "The growing need for studies focused on understanding climate and its potential to trigger extreme events has become increasingly evident to prevent social, economic, and human losses. In this context, this study aimed to understand the behavior of trends and estimate the return levels of extreme precipitation, as well as to define extreme climate indices through seasonal analyses in the Northern Fluminense Region (NFR), Rio de Janeiro State, Brazil. The data used were obtained from the National Water and Basic Sanitation Agency (ANA) for the period 1982-2022. Extreme climate indices were defined, and trends were calculated using the Mann-Kendall test at a 95% significance level, with magnitudes estimated by Sen’s slope estimator. The pattern and return period were calculated based on the Generalized Extreme Value (GEV) distribution, and the goodness of fit was assessed using the Kolmogorov-Smirnov test. Trends indicated a dry regime in the eastern portion of the NFR, encompassing the municipalities of Campos dos Goytacazes and Quissamã, and higher precipitation regimes in the southern portion, such as the municipality of Macaé. Macaé exhibited return levels exceeding 150 mm/day over a 20-year period (autumn and spring). Winter showed the greatest magnitudes of reduction (≤ -0.30 mm/day in Campos dos Goytacazes). The results are expected to provide relevant information for the development of mitigation action plans aimed at public policy to reduce impacts, with a focus on future regional planning.",
+      "doi": "10.26848/rbgf.v19.06.p5077-5094",
+      "authors": [
+        "Tiago Martins Figueiredo"
+      ],
+      "year": 2026,
+      "journal": "Revista Brasileira de Geografia Física",
+      "openalex_id": "W7255416406",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255416406",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/24 key interest terms (regimes)",
+      "tags": [],
+      "summary": "The growing need for studies focused on understanding climate and its potential to trigger extreme events has become increasingly evident to prevent social, economic, and human losses.",
+      "added": false
+    },
+    {
+      "title": "Compound Hydroclimatic Extremes Drive Unexpected Hot Moments of Carbon Loss in a Semi‐Arid Grassland",
+      "abstract": "Atmospheric warming is projected to fundamentally alter precipitation regimes, leading to more frequent extreme drought and heavy precipitation (\"deluge\") events. Hydroclimatic whiplash, whereby ecosystems rapidly transition from exceptionally dry to wet conditions, is thus expected to become more common as deluge events overlap with drought. Because the ecological impacts of compound drought and deluge are likely to be particularly consequential in drylands where water limitation is chronic, we investigated the interactive effects of an extreme, multi-year drought interrupted by a deluge in a semi-arid C4 grassland. We imposed four treatments: (1) Control (average precipitation), (2) Drought (a continuous 67% precipitation reduction across two growing seasons), (3) Deluge (a 60 mm, 98th percentile event during the second growing season), and (4) Drought-Deluge (drought interrupted by a deluge in the second growing season). We expected deluge to partially offset carbon losses during drought by stimulating aboveground plant productivity, as a result of drought-induced increases in soil nitrogen combined with rapid responses of the dominant grasses to precipitation pulses. Surprisingly, aboveground productivity was unresponsive to a deluge during the extreme drought, while the deluge did stimulate a biogeochemical \"hot moment\" belowground via increased soil CO2 efflux and nutrient cycling. We conclude that while deluges in these grasslands have positive carbon balance consequences during years with average precipitation, during extreme drought, deluges may increase soil carbon losses more than drought alone. Such hydroclimatic whiplash can thus lead to unanticipated hot moments of carbon loss, suggesting that semi-arid ecosystem carbon stores may become increasingly vulnerable under shifting precipitation regimes.",
+      "doi": "10.1002/ecy.70683",
+      "authors": [
+        "J. Alexander Siggers",
+        "A. C. Roberts",
+        "Anna Hall",
+        "Matthew A. Sturchio",
+        "E. Greg Tooley",
+        "Maya Potter",
+        "Kathleen V. Condon",
+        "William C. Weinberg",
+        "Andrew J. Felton",
+        "David L. Hoover",
+        "Alan K. Knapp",
+        "Melinda D. Smith"
+      ],
+      "year": 2026,
+      "journal": "Ecology",
+      "openalex_id": "W7255207873",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255207873",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/24 key interest terms (regimes)",
+      "tags": [],
+      "summary": "Atmospheric warming is projected to fundamentally alter precipitation regimes, leading to more frequent extreme drought and heavy precipitation (\"deluge\") events.",
+      "added": false
+    },
+    {
+      "title": "CLIMAAX M22 Deliverable: MCR-RA – Climate Risk Management – Mersin, Türkiye",
+      "abstract": "This repository contains the Phase 3 – Climate Risk Management (M22) deliverable and supporting documentation of the Mersin Climate Ready: Multi-Risk Assessment for Urban, Coastal, and Rural Resilience (MCR-RA) project, implemented by Mersin Metropolitan Municipality within the framework of CLIMAAX. The repository includes the final Climate Risk Management report, technical workflow outputs, climate risk maps, adaptation prioritisation results, supporting datasets, stakeholder engagement documentation and communication and dissemination materials. Supporting materials are provided in English and Turkish, subject to applicable data-sharing and licensing requirements. Phase 2 Climate Risk Assessment repository: https://doi.org/10.5281/zenodo.21014342 CLIMAAX GeoNode: https://climaax.kajoservices.com/catalogue/#/map/1236 This work was supported through the CLIMAAX project, funded by the European Union’s Horizon Europe research and innovation programme under Grant Agreement No. 101093864.",
+      "doi": "10.5281/zenodo.25712842",
+      "authors": [
+        "Sinan Can",
+        "Nursel Cansu Kaya",
+        "Bilal Özay",
+        "Tamer Atalay"
+      ],
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "openalex_id": "W7255411193",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255411193",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 4%: matched 1/24 key interest terms (urban)",
+      "tags": [
+        "urban"
+      ],
+      "summary": "This repository contains the Phase 3 – Climate Risk Management (M22) deliverable and supporting documentation of the Mersin Climate Ready: Multi-Risk Assessment for Urban, Coastal, and Rural Resilience (MCR-RA) project, implemented by Mersin Metropolitan Municipality within the framework of CLIMAAX.",
+      "added": false
+    },
+    {
+      "title": "Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings",
+      "abstract": "Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference. Existing methods are typically developed for a fixed treatment type and do not address few-shot settings, where a new, sparsely observed treatment is of interest. In many such settings, structured but complex multimodal attributes of the new treatment, such as text descriptions of environmental exposures or graph-structured representations of chemical properties, may be available. Pretrained foundation models, including large language and vision models, can now encode these attributes as embeddings, i.e., as low-dimensional vectors in which treatments with similar properties plausibly lie close together. Here, we study ERF estimation for a new, sparsely observed continuous treatment by borrowing information from multiple datasets involving other treatments, confounders, and outcomes. Viewing each treatment type as a task, we propose a transfer framework that combines task-specific outcome models using weights based on embeddings of treatment attributes. Our method is lightweight, interpretable, and compatible with distributed or privacy-constrained settings. A theoretical analysis characterizes how task similarity, sample size, and covariate shift determine when borrowing across tasks is beneficial. Finally, experiments on synthetic and real-world data demonstrate the effectiveness of our framework for estimating ERFs of new treatments in few-shot settings.",
+      "doi": "10.48550/arxiv.2612.50951",
+      "authors": [
+        "Sophie M. Woodward",
+        "James C Kitch",
+        "Mauricio Tec",
+        "Francesca Dominici",
+        "Claudio Battiloro"
+      ],
+      "year": 2026,
+      "journal": "arXiv",
+      "openalex_id": "W7255652184",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255652184",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/24 key interest terms (large)",
+      "tags": [],
+      "summary": "Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference. Existing methods are typically developed for a fixed treatment type and do not address few-shot settings, where a new, sparsely observed treatment is of interest.",
+      "added": false
+    },
+    {
+      "title": "Agricultural economic responses to ecoclimate teleconnections induced by forest loss",
+      "abstract": "Forest disturbances are increasing globally, altering vegetation in ways that can affect distant agricultural systems through ecoclimate teleconnections. We examine how large-scale U.S. regional forest loss with C3 grass replacement affects agricultural production and markets. We integrate climate simulations, econometric yield models, and an agricultural sector model to trace impacts from vegetation change through climate anomalies to yields, land allocation, prices, and welfare, while isolating vegetation-driven effects from greenhouse-gas forcing. Teleconnection-induced yield responses are spatially heterogeneous. Soybean yields decline, particularly in the Southern Plains, while wheat gains occur there and corn responses are muted. This shifts regional crop mixes and increases total production by 1–3%, lowering crop prices, increasing consumer surplus, and reducing producer surplus, with small positive net agricultural welfare effects. Our study excludes forest-sector impacts and ecosystem-service losses and therefore does not imply that forest loss is beneficial.",
+      "doi": "10.1038/s41467-026-79375-y",
+      "authors": [
+        "Yayun Chen",
+        "Lunyu C. Zhao",
+        "Chengcheng J. Fei",
+        "Bruce A. McCarl",
+        "Xingguo Wang",
+        "Mengqiao Q. Liu",
+        "David D. Breshears",
+        "Xiao Feng",
+        "Elizabeth Baldwin",
+        "Haotian Cheng",
+        "Jonathan J. Derbridge",
+        "Jessie D. Golding",
+        "Aaron M. Lien",
+        "Laura López‐Hoffman",
+        "Danielle M. McLaughlin",
+        "Abigail L. S. Swann",
+        "José R. Soto"
+      ],
+      "year": 2026,
+      "journal": "Nature Communications",
+      "openalex_id": "W7233176129",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7233176129",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/24 key interest terms (large)",
+      "tags": [],
+      "summary": "Forest disturbances are increasing globally, altering vegetation in ways that can affect distant agricultural systems through ecoclimate teleconnections. We examine how large-scale U.S. regional forest loss with C3 grass replacement affects agricultural production and markets.",
+      "added": false
+    },
+    {
+      "title": "Preventable Emergency Department Visits Following Hurricane Helene: Estimated Cost Burden of Disrupted Primary Care Access",
+      "abstract": "Objective Ambulatory care sensitive conditions (ACSCs) are indicators of primary care access and continuity, yet their use following disasters remains understudied. We examined changes in preventable emergency department (ED) visits following Hurricane Helene and estimated associated excess health care costs. Methods We analyzed statewide ED visits (January 2022-December 2024) using difference-in-differences (DID) models to compare changes in composite, chronic, and acute ACSC visits between disaster-designated and non-designated counties. Counterfactual projections estimated excess visits and ED charges, and intersectional multilevel models quantified heterogeneity across intersecting demographic and geographic strata. Results Among 11,448,439 adult ED visits, acute ACSC encounters increased in disaster-designated counties relative to unexposed counties (aRR = 1.07; 95% CI: 1.01-1.14). Dehydration-related visits increased 20% and diabetes-related visits 11%. An estimated 1,888 excess acute ACSC visits occurred during the three months following Helene, representing approximately $16.1 million in additional ED charges. Increases were particularly large in counties with larger Hispanic populations. Intersectional analyses identified elevated risks among older adults, females, and rural residents. Conclusions Helene disrupted continuity of primary care, contributing to preventable emergency care and substantial health care costs. Findings highlight how climate-related disasters can destabilize health care systems as critical social infrastructure and amplify existing geographic and social disparities in access to care.",
+      "doi": "10.1017/dmp.2026.10530",
+      "authors": [
+        "Kelsey Herbst",
+        "Natasha P. Malmin",
+        "Margaret M. Sugg",
+        "Jennifer D. Runkle"
+      ],
+      "year": 2026,
+      "journal": "Disaster Medicine and Public Health Preparedness",
+      "openalex_id": "W7255072995",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255072995",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/24 key interest terms (large)",
+      "tags": [],
+      "summary": "Objective Ambulatory care sensitive conditions (ACSCs) are indicators of primary care access and continuity, yet their use following disasters remains understudied. We examined changes in preventable emergency department (ED) visits following Hurricane Helene and estimated associated excess health care costs.",
+      "added": false
+    },
+    {
+      "title": "Swarm Robotics for Environmental Applications: A Systematic Literature Review on Trends and Challenges from Bio-Inspired Control to Real-World Deployment",
+      "abstract": "This systematic literature review investigates and analyzes case studies that apply swarm robotics in environmental contexts, aiming to identify technological trends, control strategies, and key challenges in the implementation of such solutions. The analysis encompasses 44 articles selected based on strict inclusion criteria, all of which directly address environmental applications involving multiple autonomous robots with computational modeling of controllers. The results reveal a predominance of decentralized control architectures and a growing use of machine learning techniques, particularly deep reinforcement learning for coordination and Gaussian processes for environmental field estimation. Five main application domains were identified: environmental monitoring, wildfire management, waste collection, pollution control, and marine ecosystem conservation. The critical analysis also highlights challenges such as fault tolerance, communication constraints, and the transferability of solutions to real-world scenarios. Finally, the review discusses current research gaps and future directions, emphasizing the potential of swarm robotics as a promising approach for developing sustainable and scalable technological solutions to address complex environmental problems.",
+      "doi": "10.22456/2175-2745.151210",
+      "authors": [
+        "Maria Eugenia A. Ferreira",
+        "Daniel Costa Ramos",
+        "Danielli Araújo Lima"
+      ],
+      "year": 2026,
+      "journal": "Electronic System of Publishing Periodicals (Federal University of Rio Grande do Sul)",
+      "openalex_id": "W7254871778",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254871778",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/24 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "This systematic literature review investigates and analyzes case studies that apply swarm robotics in environmental contexts, aiming to identify technological trends, control strategies, and key challenges in the implementation of such solutions.",
+      "added": false
+    },
+    {
+      "title": "The Uninsurable Margin",
+      "abstract": "The Uninsurable Margin is a short book on why some climate-exposed property risks stop being insurable at an affordable price, and what that means for households, insurers and public budgets. It proposes an Insurability Test with six conditions: independence of losses, measurability, bounded loss, affordability, incentive alignment and durability. Twelve chapters in four parts apply the test to wildfire, flood and windstorm markets, residual insurers, parametric covers and catastrophe bonds, and public backstops. Each claim is labelled Demonstrated, Documented or Suggested. The worked calculations use invented numbers for illustration only and are not estimates of any real portfolio. Market figures come from public reports and trade press available up to late December 2026. The book is an unrefereed monograph, not a peer-reviewed article. AI-use statement: Claude (Anthropic) was used for structure support, verification of calculations with code, cross-checking of market figures against public sources, and language editing. The author read the whole book, reviewed all figures and takes full responsibility for its content. Conflict of interest: the author teaches at Universidad del Alba and Instituto Profesional IACC; neither institution funded or reviewed this book.",
+      "doi": "10.17613/t3cc4-hyf96",
+      "authors": [
+        "Alfredo Merlet"
+      ],
+      "year": 2026,
+      "journal": "Knowledge Commons Works (Michigan State University)",
+      "openalex_id": "W7255232319",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255232319",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/24 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "The Uninsurable Margin is a short book on why some climate-exposed property risks stop being insurable at an affordable price, and what that means for households, insurers and public budgets.",
+      "added": false
+    },
+    {
+      "title": "Economic feasibility of deadwood utilization in Mongolia: a spatial comparison of conventional Mongolian harvesting systems and mechanized harvesting systems common in Japan",
+      "abstract": "In Mongolia’s boreal forests, deadwood performs important ecological functions, but high accumulations may also contribute to wildfire hazard, underscoring the need for active management. This study evaluates the economic feasibility of utilizing deadwood resources under conventional Mongolian harvesting systems and mechanized harvesting systems common in Japan. The sub-compartment-level analysis used national forest inventory records integrated with GIS boundary polygons, the ASTER Global Digital Elevation Model (GDEM), and national road network layers. A spatially explicit framework was applied to integrate terrain constraints, harvesting system classification, transportation accessibility, and cost estimation. In total, 96,379 sub-compartments representing approximately 94.1 million m3 of deadwood were analyzed. Conventional Mongolian systems, based on motor-manual felling combined with human-, horse-, or tractor-based extraction, were profitable in 99.7% of sub-compartments under the base scenario. Mechanized harvesting systems common in Japan were profitable in 81.5% of all analyzed sub-compartments, with profitable outcomes occurring almost exclusively in sub-compartments assigned to cut-to-length (CTL) systems, while cable- and winch-based systems had higher operational costs. Sensitivity analyses revealed that rising labor costs and reduced truck transportation speeds considerably decreased profitability across all harvesting systems. Overall, while labor-intensive conventional Mongolian systems currently remain economically competitive, future wage increases and improvements in transportation infrastructure may increase the viability of capital-intensive mechanized harvesting systems common in Japan. The results highlight the importance of transportation accessibility and infrastructure development in determining the economic accessibility of forest biomass resources under different harvesting systems and provide insights relevant to forest resource planning and sustainable biomass utilization in Mongolia.",
+      "doi": "10.1080/14942119.2026.2775756",
+      "authors": [
+        "Kanta TAKAGI",
+        "Steffen Lahrsen",
+        "Ikumi Nezu",
+        "Futoshi Ishiguri",
+        "Yasushi Suzuki",
+        "Hiroaki Shirasawa",
+        "Bayasaa Tumenjargal",
+        "Togtokhbayar Erdene-Ochir",
+        "Bayartsetseg Baasan",
+        "Ganbaatar Chultem",
+        "Kazuhiro Aruga"
+      ],
+      "year": 2026,
+      "journal": "International Journal of Forest Engineering",
+      "openalex_id": "W7255091473",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255091473",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 3%: matched 1/24 key interest terms (wildfire)",
+      "tags": [
+        "wildfire"
+      ],
+      "summary": "In Mongolia’s boreal forests, deadwood performs important ecological functions, but high accumulations may also contribute to wildfire hazard, underscoring the need for active management.",
+      "added": false
+    },
+    {
+      "title": "Energetically extreme fires drive disastrous societal impacts",
+      "abstract": "Societally disastrous fires are often physically extreme. Using a global fire events dataset spanning 2002–2025, we demonstrate that 66% of disaster-linked fires rank in the top 0.5% globally for size, peak daily speed, or peak daily energy. Fire energy emerges as the dominant driver of these disasters, with the median energy of disaster-linked fires ranking in the 99.8th percentile of fires globally. In temperate conifer forests, primarily those in Western North America, the burned area from energetically extreme fires more than doubled during this period. The Global South accounted for 95% of total population exposure and 76% of powerline exposure to energetically extreme fires. These findings underscore the need for improved extreme fire prediction and mitigation efforts to protect lives, homes, and livelihoods.",
+      "doi": "10.1038/s43247-026-04217-0",
+      "authors": [
+        "Cong Yin",
+        "John T. Abatzoglou",
+        "Calum X. Cunningham",
+        "Matthew W. Jones",
+        "Mojtaba Sadegh"
+      ],
+      "year": 2026,
+      "journal": "Communications Earth & Environment",
+      "openalex_id": "W7225111111",
+      "citation_count": 2,
+      "url": "https://openalex.org/W7225111111",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 2%: matched 1/24 key interest terms (fire)",
+      "tags": [
+        "fire"
+      ],
+      "summary": "Societally disastrous fires are often physically extreme. Using a global fire events dataset spanning 2002–2025, we demonstrate that 66% of disaster-linked fires rank in the top 0.5% globally for size, peak daily speed, or peak daily energy.",
+      "added": false
+    },
+    {
+      "title": "Impacts of climate variability and Land use changes on streamflow in the continental Gambia river basin (West Africa)",
+      "abstract": "Understanding the influence of climate variability and land use/land cover change (LULCC) on hydrological processes is critical for sustainable water resource management in West African river basins facing climatic and anthropogenic pressures. This study assesses the impacts of climate variability and LULCC on simulated streamflow in the Continental Gambia River Basin (CGRB) using the Soil and Water Assessment Tool (SWAT). The model used a 30 m digital elevation model, LULC maps (1988, 2002, 2022), FAO soil data, CHIRPS precipitation, ERA5 temperature, and discharge observations at Simenti station. Model calibration (1992–2009) and validation (2011–2022) showed satisfactory performance, (calibration: NSE = 0.80, R 2 = 0.81, PBIAS = −9.7%; validation: NSE = 0.78, R 2 = 0.80, PBIAS = 9.1%). Nine scenarios combining three LULC maps and three climate periods (1990–2000, 2001–2011, and 2012–2022) assessed individual and combined effects. LULC changes were associated with small streamflow changes, ranging from −0.44% between 1988 and 2002 to +0.29% between 1988 and 2022. In contrast, climate variability had stronger influence, with simulated streamflow increasing by over 70% between 1990–2000 and 2012–2022 climate scenarios. The scenario combining 2022 LULC and 2012–2022 climate produced streamflow increases exceeding 72% relative to the baseline. However, second-order interaction estimates were small and negative −0.67 to −0.10 mm a -1 ), although their uncertainty was not quantified. These findings indicate that climate variability was associated with larger simulated streamflow changes than LULCC, highlighting the importance of considering both factors in watershed management and climate adaptation planning.",
+      "doi": "10.1016/j.indic.2026.101700",
+      "authors": [
+        "Matty Kah",
+        "Cheikh Faye",
+        "Mamadou Lamine Mbaye",
+        "Nicaise Yalo",
+        "Gunnar Lischeid"
+      ],
+      "year": 2026,
+      "journal": "Environmental and Sustainability Indicators",
+      "openalex_id": "W7254852882",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254852882",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Understanding the influence of climate variability and land use/land cover change (LULCC) on hydrological processes is critical for sustainable water resource management in West African river basins facing climatic and anthropogenic pressures.",
+      "added": false
+    },
+    {
+      "title": "Representativeness and Limitations of MODIS-Derived Aerosol Optical Depth as a Proxy for Surface PM₁₀ Concentrations in Southeastern Mexico",
+      "abstract": "This study evaluates the association between AOD from the MODIS-Terra sensor and surface PM10 concentrations at four sites in Southeast of Mexico: Villahermosa, Comalcalco, Campeche, and Merida. We collected gravimetric PM10 measurements using MiniVol samplers during the \"Nortes\" (cold-fronts), dry, and rainy seasons of 2024 and 2025 and compared them with satellite-derived AOD data using time-series analysis and linear regression. Results indicate significant spatial and seasonal variability. In Villahermosa and Comalcalco, PM10 concentrations peaked during the \"Nortes\" season, coinciding with low AOD values, while higher AOD values and lower PM10 concentrations occurred during the dry and rainy seasons. In Campeche, both variables demonstrated pronounced seasonality, with peaks during the dry season and a time lag of approximately one day between their respective maxima. In Merida, the peaks for both variables coincided, suggesting stronger coupling between atmospheric aerosols and surface-level particles. Correlations were weak across all four sites (r < 0.40), with slightly higher values in Merida (r = 0.334) than in Campeche (r = 0.124). These differences are primarily attributed to relative humidity, hygroscopic growth, precipitation, mixing layer height, regional aerosol transport, and local emission sources. In conclusion, while AOD provides valuable information on aerosol variability, using it as an indicator of surface level PM10 requires integrating meteorological variables and ground-based measurements to improve air quality estimates in humid tropical regions.",
+      "doi": "10.35429/a.2026.16.58.79",
+      "authors": [
+        "Julia Griselda Cerón Bretón",
+        "Rosa María Cerón Bretón",
+        "Ulises Barradas-Arenas",
+        "Antonio García Montero"
+      ],
+      "year": 2026,
+      "journal": null,
+      "openalex_id": "W7255371304",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255371304",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "This study evaluates the association between AOD from the MODIS-Terra sensor and surface PM10 concentrations at four sites in Southeast of Mexico: Villahermosa, Comalcalco, Campeche, and Merida.",
+      "added": false
+    },
+    {
+      "title": "A novel framework for drought susceptibility mapping using metaheuristic-optimized kernel-based machine learning and multi-source drought indicators",
+      "abstract": "Drought is a critical environmental hazard that threatens water resources, agriculture, and human livelihoods, particularly in arid and semi-arid MENA countries, where mining activities face growing challenges from climate-change-induced water scarcity. Despite the growing use of machine learning in environmental modeling, many existing approaches to drought susceptibility mapping (DSM) fail to integrate diverse drought indicators effectively or lack advanced spatial cross-validation and optimization strategies. This study proposes a novel drought susceptibility mapping framework that combines multi-source drought indicators with Support Vector Regression (SVR) models optimized using two metaheuristic algorithms: the Firefly Algorithm and Biogeography-Based Optimization (BBO). To prevent spatial autocorrelation and ensure robust evaluation, we implemented a spatial block cross-validation scheme alongside multi-seed stability checks. By integrating a Scaled Drought Condition Index (SDCI) constructed from remotely sensed indicators, we generated continuous drought susceptibility maps scaled to [0, 1]. Based on SHAP (SHapley Additive exPlanations) feature importance analysis, slope, elevation, Shortwave Infrared Water Stress Index (SIWSI), distance to river, aspect, Moisture Stress Index (MSI), and land cover emerged as the key predictors influencing model outputs. Model validation using an independent test set showed that the baseline SVR model achieved an area under the curve (AUC) of 0.846 (95% CI: 0.771–0.904), whereas the SVR-FFA and SVR-BBO models produced higher prediction-rate AUC estimates of 0.882 (95% CI: 0.812–0.933) and 0.899 (95% CI: 0.833–0.946), respectively, with SVR-BBO yielding the highest point estimate. The proposed framework advances methodological rigor through spatial cross-validation and metaheuristic optimization, providing a reliable, interpretable, and spatially explicit tool for assessing relative drought susceptibility and supporting regional water resource management.",
+      "doi": "10.3389/fenvs.2026.2033058",
+      "authors": [
+        "Zubeida Ali Aladwan",
+        "A’kif Al-Fugara",
+        "Mohammad Ahmadlou",
+        "Saad Sh. Sammen",
+        "Mouna Ettoumi",
+        "Miklas Scholz",
+        "Mustafa Bayram"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Environmental Science",
+      "openalex_id": "W7255371524",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255371524",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Drought is a critical environmental hazard that threatens water resources, agriculture, and human livelihoods, particularly in arid and semi-arid MENA countries, where mining activities face growing challenges from climate-change-induced water scarcity.",
+      "added": false
+    },
+    {
+      "title": "Assessing future hydrological droughts using structurally distinct regional climate modeling approaches",
+      "abstract": "Robust projections of future hydrological droughts are critical for long-term water resources assessments, yet they remain sensitive to the regional climate modeling strategy used to downscale Global Climate Model (GCM) information to hydrologically relevant regional scales. Two common dynamical downscaling designs, direct GCM dynamical downscaling (GCM-DD) and pseudo global warming (PGW) simulations, differ fundamentally in how they simulate historical baselines and how they impose future change signals, which can in turn shape simulated drought characteristics and their variability in distinct ways. In this study, we develop methodological considerations for assessing hydrological drought projections produced using these structurally distinct approaches. Using CONUS-scale regional climate datasets representing each approach, we perform hydrologic simulations to generate runoff and identify hydrological drought events for historical baselines and future scenarios. Historical drought characteristics are evaluated against observations, highlighting persistent biases in both approaches despite bias correction in the GCM-DD dataset and despite downscaling reanalysis in the PGW dataset. Projected changes in drought characteristics are then analyzed in relation to the underlying modeling designs. Our findings indicate that dedicated and sophisticated drought analysis is needed to account for design-specific constraints and to fully leverage their strengths. In particular, PGW enables event-by-event calculations, including evolution statistics, whereas commonly-used statistics, such as mean change metric, can be sensitive to marginal drought events. Based on the identified advantages and limitations of different dynamical downscaling designs, we derive fit-for-purpose best practices to guide model configuration choices and to contextualize drought projections in support of water resources management and planning.",
+      "doi": "10.31223/x5sz6g",
+      "authors": [
+        "Youngjun Son",
+        "Cameron W. Bracken",
+        "Goutam Konapala",
+        "Nathalie Voisin",
+        "Vince Tidwell",
+        "Connor Aghili",
+        "Jeremy Feinstein",
+        "W. Neal Mann"
+      ],
+      "year": 2026,
+      "journal": "EarthArXiv (California Digital Library)",
+      "openalex_id": "W7255067889",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255067889",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Robust projections of future hydrological droughts are critical for long-term water resources assessments, yet they remain sensitive to the regional climate modeling strategy used to downscale Global Climate Model (GCM) information to hydrologically relevant regional scales.",
+      "added": false
+    },
+    {
+      "title": "Solar Radiation Modification in Southeast Asia: A Regional Assessment for Climate Adaptation and Resilience",
+      "abstract": "Stratospheric aerosol injection (SAI) has been proposed as a potential intervention to reduce global warming. However, its regional climate consequences remain uncertain, particularly in Southeast Asia, where monsoon-driven rainfall underpins agriculture and water security. In this study, we apply SAI to maintain the temperature rise at 1.5 °C above pre-industrial levels in the SSP2-4.5 scenario. We analyse their impacts on temperature, heat exposure, precipitation, and water resources in Southeast Asia for the period 2035–2100. Using a publicly available climate emulator derived from CESM2 and ARISE-SAI simulations, we evaluate climate scenarios with and without SAI, without conducting new Earth system model simulations. By 2100, SAI reduces regional warming by approximately 1.64 °C and decreases annual heat exposure above 35 °C from 887 million to 588 million person-days. There are thermal benefits, but hydrological compromises might occur, including a reduction of approximately 1000 million person-days annually in exposure to rainfall exceeding 10 mm/day and a decline in water availability (precipitation minus evaporation) to approximately −0.39 mm/day relative to the 1850–1900 reference, which is approximately 0.42 mm/day below the no-SAI scenario in 2100. These findings suggest that geoengineering changes the climate rather than restoring it. SAI could reduce heat-related risks but increase regional water stress. This study examines Malaysia as a case study to explore governance in regional collaboration, risk management, and adaptability techniques. Given the single emulator realisation and absence of uncertainty ranges, results are indicative rather than definitive.",
+      "doi": "10.70322/rrd.2026.10034",
+      "authors": [
+        "Appalasamy Kaovinath",
+        "Mamat Rizalman",
+        "Kumarasamy Sudhakar"
+      ],
+      "year": 2026,
+      "journal": "Rural and regional development",
+      "openalex_id": "W7255228416",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255228416",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Stratospheric aerosol injection (SAI) has been proposed as a potential intervention to reduce global warming. However, its regional climate consequences remain uncertain, particularly in Southeast Asia, where monsoon-driven rainfall underpins agriculture and water security.",
+      "added": false
+    },
+    {
+      "title": "Climate change mitigation in the light of Jean-Paul Sartre's existentialist philosophical thought",
+      "abstract": "Climate change poses a challenge not only to international policy but also to the way individuals understand their responsibility to others. Despite international agreements and national mitigation commitments, progress is vulnerable to competing political priorities and institutional constraints. This article examines how Jean-Paul Sartre's existentialist philosophy can inform climate change mitigation. Through a critical philosophical analysis of Being and Nothingness, Existentialism Is a Humanism, and Critique of Dialectical Reason, it explores freedom, facticity, bad faith, authenticity, responsibility and collective action in relation to climate policy. Drawing on examples of individual climate and environmental initiatives and on concepts of behavioural contagion, the article argues that personal action can encourage collective changes in values and practices. It does not propose individual responsibility as a substitute for institutional action; rather, it considers individuals as potential catalysts for changes in public policy and social norms. The resulting framework emphasises authentic choice, concern for others and the capacity of collective action to respond to the constraints imposed by the climate crisis.",
+      "doi": "10.59652/b6z48702",
+      "authors": [
+        "Valentine Charles Massawa"
+      ],
+      "year": 2026,
+      "journal": "Journal of Contemporary Philosophical and Anthropological Studies",
+      "openalex_id": "W7255052413",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255052413",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Climate change poses a challenge not only to international policy but also to the way individuals understand their responsibility to others. Despite international agreements and national mitigation commitments, progress is vulnerable to competing political priorities and institutional constraints.",
+      "added": false
+    },
+    {
+      "title": "Climate vulnerability and external debt service burden in ASEAN: Does SDG 13 performance matter?",
+      "abstract": "Climate change increases fiscal pressures and threatens debt sustainability, especially in developing countries, while weak transparency in climate action reporting hampers fiscal resilience. This study aims to analyze the effect of climate vulnerability on the debt repayment capacity of ASEAN countries, with climate action performance (SDG 13) as a moderating variable. The study used an exploratory sequential mixed methods design (QUAN→QUAL). The quantitative phase analyzed panel data from seven ASEAN countries for the period 2000–2023 using Fixed Effects with Panel Corrected Standard Errors (FE-PCSE), while the qualitative phase was conducted through in-depth interviews with experts to explain the empirical results. The results show that climate vulnerability significantly increases the debt-to-GNI ratio, reflecting increasing fiscal pressure and weakening debt repayment capacity. Conversely, the interaction between climate vulnerability and SDG 13 has a significant negative effect, indicating that climate action can mitigate this fiscal impact. The qualitative findings confirm that the effectiveness of climate action depends on governance, data quality, and public sector sustainability reporting. The novelty of this study lies in the development of the concept of fiscal legitimacy based on sustainability accounting",
+      "doi": "10.28986/jtaken.v13i1.3113",
+      "authors": [
+        "Hasan Junaidi",
+        "Sutarti Sutarti",
+        "Dewi Sarifah Tullah"
+      ],
+      "year": 2026,
+      "journal": "Jurnal Tata Kelola dan Akuntabilitas Keuangan Negara",
+      "openalex_id": "W7255382830",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255382830",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Climate change increases fiscal pressures and threatens debt sustainability, especially in developing countries, while weak transparency in climate action reporting hampers fiscal resilience.",
+      "added": false
+    },
+    {
+      "title": "Climate Change, Human Rights and Cross-Border Displacement: Rethinking International Protection Beyond the Refugee Convention",
+      "abstract": "Climate change is driving more and more people from their homes, with most of this displacement happening within countries, but some people are displaced across international borders by sudden disasters and slow-onset processes such as sea-level rise. These people do not typically meet the definition of a refugee under the 1951 Refugee Convention, because environmental harm is usually not persecution and is not linked to a Convention ground. But returning them could still mean serious harm for them. This article examines the extent to which international human rights law can protect climate-displaced persons in circumstances where refugee law does not. It uses doctrinal analysis of refugee law, human rights treaties and relevant jurisprudence, supported by a comparative look at protection frameworks in several regions. It examines the limits of the Refugee Convention, the human rights-based principle of non-refoulement, the Human Rights Committee’s views in Teitiota v. New Zealand, complementary and temporary protection, and international cooperation. The article concludes that human rights law does offer a binding protection against return where there is a real, personal and reasonably foreseeable risk to life or of inhuman treatment, but that the threshold is high and the treatment of time decisive, with most people affected by slow-onset climate change not yet covered. Protection, in practice, depends heavily on discretionary domestic and regional mechanisms. The article proposes a six-stage framework to pinpoint the applicability of existing obligations and argues for strengthening interpretation, domestic codification and regional mobility instead of a new treaty.",
+      "doi": "10.68740/jjil33",
+      "authors": [
+        "Rai Sarmad"
+      ],
+      "year": 2026,
+      "journal": "Jurisocial journal of International Law",
+      "openalex_id": "W7255218058",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255218058",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Climate change is driving more and more people from their homes, with most of this displacement happening within countries, but some people are displaced across international borders by sudden disasters and slow-onset processes such as sea-level rise.",
+      "added": false
+    },
+    {
+      "title": "Disaster Risk Reduction Strategies: A Case Study of the City of Konjic",
+      "abstract": "This research evaluates the Project for Increasing Resilience to Natural Disasters and Enhancing Preparedness Strategy (PREPS II) in the City of Konjic, Bosnia and Herzegovina, funded by USAID and implemented by Catholic Relief Services. Moving beyond descriptive case reporting, the study explicitly operationalizes three core analytical concepts (community resilience, sustainability, and participatory governance) within Local Self-Government Units (LSGUs). Employing a qualitative case-study design, the methodology combines a semi-structured expert interview with systematic multi-source data triangulation, encompassing municipal strategic plans (SECAP 2030, Spatial Plan), cantonal hazard assessments, federal civil protection legislation, and official PREPS II project documentation. The findings reveal how localized micro-infrastructural interventions (e.g., riverbed regulation, landslide remediation, emergency access road clearance) and specialized equipment procurement enhance local operational readiness. Crucially, the paper highlights the novel integration of faith-based organizations (FBOs) and sub-municipal units (Local Community councils) into formal civil protection frameworks, establishing a cohesive, hybrid model of multi-actor disaster governance. Ultimately, the study presents a four-dimensional analytical governance model and offers actionable policy insights on institutionalizing local resilience beyond external donor project lifecycles",
+      "doi": "10.58527/2303-4033.2026.15.1-2.109",
+      "authors": [
+        "Žarko Marčeta"
+      ],
+      "year": 2026,
+      "journal": "Sarajevski žurnal za društvena pitanja",
+      "openalex_id": "W7255226955",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7255226955",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "This research evaluates the Project for Increasing Resilience to Natural Disasters and Enhancing Preparedness Strategy (PREPS II) in the City of Konjic, Bosnia and Herzegovina, funded by USAID and implemented by Catholic Relief Services.",
+      "added": false
+    },
+    {
+      "title": "CO2 and Climate Change: The Geologic History, the Climate Models, the Field Observations, the Institutional Bias, the Tropical Cyclones, the Dust Storms, the Ocean Currents, the Ocean Fertilization, the Blue Carbon, the Solar Modules, the Human Physiology, the Global Greening, and the Net-Zero Hypocrisy ? A Review",
+      "abstract": "Fossil fuels (Coal, Oil, and Natural Gas) are the foundation of modern civilization. CO2 concentrations have been much higher than present values of 430 ppm over most of the geologic history of life. A rigorous examination of 80,302 empirical data points from 25 countries on CO2 concentration values available from direct measurements and from publications related to classrooms, conference rooms, dwellings, and aircraft cabins was carried out. This robust data-set suggests that humans are able to function normally without adverse health effects even when CO2 concentration levels reach between 2,000 and 8,000 ppm. Extreme Weather Events, such as tropical cyclones and dust storms, are meteorological phenomena. Humans are utterly impotent when it comes to controlling Forces of Nature (e.g., Tropical Cyclones, Dust storms, Tsunamis, Volcanoes, Meteorite Impacts, and Earthquakes). Humans can neither create nor stop Extreme Weather Events. Climate models are biased toward higher temperatures. These models fail to take into account complex factors, such as clouds, Ocean Currents (No empirical data available), Plate Tectonics, among others. Natural ocean fertilization is a fundamental process in the global carbon cycle and is highly relevant to understanding climate change. In promoting a color-based climate narrative, the UN scheme that would classify all biological organic matter in the Oceans as “Blue Carbon” irrespective of their true color (e.g., blue, red, brown, etc.), is absurd! The IPCC Reports, the Net-zero Policy, and the UN annual conferences (COP) are of no practical relevance because of their institutional bias toward AGW. The Closure of the Strait of Hormuz, triggered by the U.S./Israel-Iran War on February 28, 2026, demonstrated the critical need for oil and LNG in the Global Economy. and the Obsolescence of Solar Modules during the energy crisis. Without LNG and fertilizers, billions would face food insecurity and would perish due to Global famine. In this context of LNG shortage caused by the closure of the Strait of Hormuz, solar modules are obsolete when it comes to feeding the billions. Available data suggest that there is no climate crisis.",
+      "doi": "10.51710/jias.v5iii.495",
+      "authors": [
+        "G. Shanmugam"
+      ],
+      "year": 2026,
+      "journal": "Indian Association of Sedimentologists",
+      "openalex_id": "W7254875449",
+      "citation_count": 0,
+      "url": "https://openalex.org/W7254875449",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Fossil fuels (Coal, Oil, and Natural Gas) are the foundation of modern civilization. CO2 concentrations have been much higher than present values of 430 ppm over most of the geologic history of life.",
+      "added": false
+    },
+    {
+      "title": "gTREND-P-Canada - A 250-m Gridded and Harmonized Phosphorus Mass Budget Dataset Across Canada (1961–2021)",
+      "abstract": "Phosphorus (P) pollution remains a major challenge for freshwater quality across Canada, yet comprehensive, high-resolution data on its sources and sinks have been limited. The gTREND-P-Canada addresses this gap by providing the first gridded and harmonized phosphorus mass budget dataset at the county-scale, as well at a 250-meter resolution for the entire country, covering the period from 1961 to 2021. This dataset integrates multiple national and global data sources, harmonizing land use, climate, population, livestock, and agricultural management information to estimate annual phosphorus inputs (fertilizer, manure, atmospheric deposition), outputs (crop removal), and net P balances across around 90 million grid cells. The dataset is openly available and will allow for fine-scale analysis of both historical and current P dynamics, offering a valuable tool for researchers, policymakers, and watershed managers to evaluate trends, identify hotspots, and inform sustainable nutrient management strategies. The dataset also supports integration with hydrological and ecological models to assess long-term impacts on water quality under historical and future scenarios.",
+      "doi": "10.1038/s41597-026-08182-3",
+      "authors": [
+        "Lamisa Malik",
+        "Danyka K. Byrnes",
+        "Kimberly J. Van Meter",
+        "Shuyu Y. Chang",
+        "Meghan McLeod",
+        "N. B. Basu"
+      ],
+      "year": 2026,
+      "journal": "Scientific Data",
+      "openalex_id": "W7225263513",
+      "citation_count": 1,
+      "url": "https://openalex.org/W7225263513",
+      "source": "openalex",
+      "score": 1,
+      "reason": "Lexical relevance 0%: matched 0/24 key interest terms",
+      "tags": [],
+      "summary": "Phosphorus (P) pollution remains a major challenge for freshwater quality across Canada, yet comprehensive, high-resolution data on its sources and sinks have been limited.",
+      "added": false
+    }
+  ]
+}
